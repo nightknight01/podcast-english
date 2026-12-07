@@ -1,259 +1,5 @@
 [
  {
-  "id": "pod_2b0e1983838e",
-  "kind": "podcast",
-  "url": "https://podcasts.apple.com/tw/podcast/schwab-market-update-audio/id1421968445?i=1000805214425",
-  "title": "Schwab Market Update Audio",
-  "feed_url": "https://feeds.schwab.com/schwabmarketupdate",
-  "source_kind": "apple",
-  "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
-  "added": "2026-12-07T05:21:00+08:00",
-  "updated": "2026-12-07T06:39:07+08:00",
-  "focus_episode": "ep_526969caf1ea",
-  "episodes": [
-   {
-    "id": "ep_f2821e66d0db",
-    "title": "Topping off Week, Nonfarm Payrolls Seen at 88,000",
-    "date": "2026-12-04",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/1f1a857f-a9bc-44af-b63b-d1311d15b259/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=1f1a857f-a9bc-44af-b63b-d1311d15b259&feed=ehQdhOq1",
-    "duration": 670.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_198baffd7cbb",
-    "title": "Huang to Testify in Public, with Jobs Data Looming",
-    "date": "2026-12-03",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a1fda432-301c-49d8-bb30-654fd278ee0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a1fda432-301c-49d8-bb30-654fd278ee0e&feed=ehQdhOq1",
-    "duration": 621.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_526969caf1ea",
-    "title": "More Nvidia Testimony Ahead, Along with Jobs Data",
-    "date": "2026-12-02",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4a400224-2a4c-46b5-afe7-1d0c9887eff8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4a400224-2a4c-46b5-afe7-1d0c9887eff8&feed=ehQdhOq1",
-    "duration": 626.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_592ce9e5d44e",
-    "title": "Nvidia in Spotlight at Capitol After Chips Rally",
-    "date": "2026-12-01",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1&feed=ehQdhOq1",
-    "duration": 622.0,
-    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_1d9ae17f8f71",
-    "title": "Another Test for Wall Street After Wild November",
-    "date": "2026-11-30",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/7f94bb9c-4152-4cdd-b428-05a3cbe4060a/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=7f94bb9c-4152-4cdd-b428-05a3cbe4060a&feed=ehQdhOq1",
-    "duration": 507.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_e0b4590e3eda",
-    "title": "No Holiday From Volatility For Wall Street",
-    "date": "2026-11-27",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72b114c6-211d-4833-a0b7-4fb0096cc7ab/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72b114c6-211d-4833-a0b7-4fb0096cc7ab&feed=ehQdhOq1",
-    "duration": 581.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_b8fdb72b69bd",
-    "title": "Inflation, GDP Dominate Market's Pre-Holiday Menu",
-    "date": "2026-11-25",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/c445dc5e-1f83-4515-aec0-44c49d972543/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=c445dc5e-1f83-4515-aec0-44c49d972543&feed=ehQdhOq1",
-    "duration": 660.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_d48240c817fd",
-    "title": "After Sell-Off, Price Data and Tech Earnings Loom",
-    "date": "2026-11-23",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/3e26d934-bde6-45a5-a232-7c3801a5bbd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=3e26d934-bde6-45a5-a232-7c3801a5bbd8&feed=ehQdhOq1",
-    "duration": 806.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_5230ce0b7f49",
-    "title": "Sentiment, Fed Speakers In-Focus as Markets Wobble",
-    "date": "2026-11-20",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/97a3dff7-620f-4189-bb08-19ce59ca2762/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=97a3dff7-620f-4189-bb08-19ce59ca2762&feed=ehQdhOq1",
-    "duration": 649.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_22df5eafad38",
-    "title": "Walmart, Anthropic in Focus After Nasdaq Rebounds",
-    "date": "2026-11-19",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/00f5984d-5eeb-4539-9633-57bf6c2a7613/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=00f5984d-5eeb-4539-9633-57bf6c2a7613&feed=ehQdhOq1",
-    "duration": 646.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_c485b1ae4de8",
-    "title": "Nvidia's Results, Q4 Outlook Initially Impress",
-    "date": "2026-11-18",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f54abacf-4c7c-464b-911f-00bf0bef88a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f54abacf-4c7c-464b-911f-00bf0bef88a2&feed=ehQdhOq1",
-    "duration": 705.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_d17aee50e140",
-    "title": "All Eyes on Nvidia Amid Market Volatility",
-    "date": "2026-11-17",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5514d6b-2f9c-4448-ade5-2e35b3b45872/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5514d6b-2f9c-4448-ade5-2e35b3b45872&feed=ehQdhOq1",
-    "duration": 689.0,
-    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_5e092b869b17",
-    "title": "Critical Week Brings Nvidia, Retail Sales, Warsh",
-    "date": "2026-11-16",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/196b5d65-8cde-4cfb-b4ef-1dff55e6b491/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=196b5d65-8cde-4cfb-b4ef-1dff55e6b491&feed=ehQdhOq1",
-    "duration": 687.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_1f03c2425eaa",
-    "title": "PPI Ahead as Market Grapples with Nvidia Fallout",
-    "date": "2026-11-13",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/bc89f0a9-c49e-41c5-bb3c-65cd947e9369/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=bc89f0a9-c49e-41c5-bb3c-65cd947e9369&feed=ehQdhOq1",
-    "duration": 695.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_a1f5a9260972",
-    "title": "After Tech-Led Rally, More AI-Related Results Loom",
-    "date": "2026-11-12",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/10eff052-02ed-4de0-8e83-89d87e86c4c8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=10eff052-02ed-4de0-8e83-89d87e86c4c8&feed=ehQdhOq1",
-    "duration": 656.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_5a73aad933de",
-    "title": "With Bonds Closed, Investors Mull Earnings, CPI",
-    "date": "2026-11-11",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/e89341bd-5c41-498d-98dd-2cdfb0a6b006/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=e89341bd-5c41-498d-98dd-2cdfb0a6b006&feed=ehQdhOq1",
-    "duration": 666.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_f77cf830b2da",
-    "title": "CPI Next, with Big Implications for Rates, Market",
-    "date": "2026-11-10",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4d9d9320-07da-4340-b96a-c4ba8a6fae5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4d9d9320-07da-4340-b96a-c4ba8a6fae5e&feed=ehQdhOq1",
-    "duration": 623.0,
-    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_e6ec06fedbb4",
-    "title": "After Sell-Off, Investors Brace for Inflation Data",
-    "date": "2026-11-09",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/9907cde5-e5be-4515-bdb6-644cbe04661e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=9907cde5-e5be-4515-bdb6-644cbe04661e&feed=ehQdhOq1",
-    "duration": 672.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_06515dec5bc5",
-    "title": "Jobs Report On-Deck After Tech-led Market Carnage",
-    "date": "2026-11-06",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/d7d4c26b-e632-43fb-8879-772da5f08dae/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=d7d4c26b-e632-43fb-8879-772da5f08dae&feed=ehQdhOq1",
-    "duration": 681.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_ee3dd36cb72b",
-    "title": "After Rally on Election Rout, Key Jobs Data Looms",
-    "date": "2026-11-05",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5eb5d09-062f-42af-b10c-b4fa9c4742b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5eb5d09-062f-42af-b10c-b4fa9c4742b5&feed=ehQdhOq1",
-    "duration": 779.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_d9e0d1bf3452",
-    "title": "Election Top of Mind but AMD, AI Results Impress",
-    "date": "2026-11-04",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/961ca216-5777-4d8a-b1a3-72cb4bdb2379/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=961ca216-5777-4d8a-b1a3-72cb4bdb2379&feed=ehQdhOq1",
-    "duration": 625.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_489459f3b523",
-    "title": "Vote Looms with Tech in Retreat, Apple in Focus",
-    "date": "2026-11-03",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/138f5ada-115a-4a30-a43b-4507ed2e33cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=138f5ada-115a-4a30-a43b-4507ed2e33cd&feed=ehQdhOq1",
-    "duration": 667.0,
-    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_6b191f5867e3",
-    "title": "Apple Earnings, Jobs Data In-Focus After Tech Rout",
-    "date": "2026-11-02",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72f47ddc-4fbd-4279-befe-ebce9ab793c6/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72f47ddc-4fbd-4279-befe-ebce9ab793c6&feed=ehQdhOq1",
-    "duration": 722.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_04f26278a67c",
-    "title": "More Misery for Tech as Amazon, Intel Disappoint",
-    "date": "2026-10-30",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/63ee7a2c-62ae-489c-b41b-54ea4412f2a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=63ee7a2c-62ae-489c-b41b-54ea4412f2a9&feed=ehQdhOq1",
-    "duration": 702.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_2cdfdfed3548",
-    "title": "Market Mulls Alphabet, Microsoft, Fed Before PCE",
-    "date": "2026-10-29",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/21443096-e133-439b-9e42-4dc1712b5623/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=21443096-e133-439b-9e42-4dc1712b5623&feed=ehQdhOq1",
-    "duration": 690.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_6dbf3745ac8b",
-    "title": "Fed Decision, Microsoft and Alphabet Results Ahead",
-    "date": "2026-10-28",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/216d4512-20f2-494c-80e7-5758da2d9ce4/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=216d4512-20f2-494c-80e7-5758da2d9ce4&feed=ehQdhOq1",
-    "duration": 662.0,
-    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_a7ec90a5f525",
-    "title": "Earnings Calendar Accelerates, Fed Meeting Begins",
-    "date": "2026-10-27",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/003c1607-d2c7-4a09-be9d-5ed02bdcdc33/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=003c1607-d2c7-4a09-be9d-5ed02bdcdc33&feed=ehQdhOq1",
-    "duration": 656.0,
-    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_fc08f24c309d",
-    "title": "Fed Meeting, Mega-Cap Earnings Next After Losses",
-    "date": "2026-10-26",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9&feed=ehQdhOq1",
-    "duration": 673.0,
-    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_c09ea261cbb6",
-    "title": "Market Licks Wounds After Carnage in Tech, Yields",
-    "date": "2026-10-23",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f38ad12a-f095-469f-8bc4-165ad93adda0/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f38ad12a-f095-469f-8bc4-165ad93adda0&feed=ehQdhOq1",
-    "duration": 738.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_c68c3bc1450d",
-    "title": "Meta, Tesla Earnings Impress, Helping Sentiment",
-    "date": "2026-10-22",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/c62403a7-b2be-486c-83de-0002758e0d5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=c62403a7-b2be-486c-83de-0002758e0d5e&feed=ehQdhOq1",
-    "duration": 618.0,
-    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
-   }
-  ]
- },
- {
   "id": "ar_76f911344e86",
   "kind": "article",
   "url": "https://edition.cnn.com/2026/12/03/business/china-us-ai-race-jensen-huang-nvidia",
@@ -513,6 +259,260 @@
     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e80e140c-2da1-4697-827e-cd6c62351285/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e80e140c-2da1-4697-827e-cd6c62351285&feed=TkQfZXMD",
     "duration": 2661.0,
     "link": "https://www.cnbc.com"
+   }
+  ]
+ },
+ {
+  "id": "pod_2b0e1983838e",
+  "kind": "podcast",
+  "url": "https://podcasts.apple.com/tw/podcast/schwab-market-update-audio/id1421968445?i=1000806130874",
+  "title": "Schwab Market Update Audio",
+  "feed_url": "https://feeds.schwab.com/schwabmarketupdate",
+  "source_kind": "apple",
+  "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
+  "added": "2026-12-07T05:21:00+08:00",
+  "updated": "2026-12-07T10:19:13+08:00",
+  "focus_episode": "ep_a1a2fd97d73f",
+  "episodes": [
+   {
+    "id": "ep_a1a2fd97d73f",
+    "title": "Fed Meeting, Inflation Data On Deck Amid Volatility",
+    "date": "2026-12-07",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4f1ab564-c264-40dc-9223-d1a90330ab6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4f1ab564-c264-40dc-9223-d1a90330ab6c&feed=ehQdhOq1",
+    "duration": 665.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_f2821e66d0db",
+    "title": "Topping off Week, Nonfarm Payrolls Seen at 88,000",
+    "date": "2026-12-04",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/1f1a857f-a9bc-44af-b63b-d1311d15b259/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=1f1a857f-a9bc-44af-b63b-d1311d15b259&feed=ehQdhOq1",
+    "duration": 670.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_198baffd7cbb",
+    "title": "Huang to Testify in Public, with Jobs Data Looming",
+    "date": "2026-12-03",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a1fda432-301c-49d8-bb30-654fd278ee0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a1fda432-301c-49d8-bb30-654fd278ee0e&feed=ehQdhOq1",
+    "duration": 621.0,
+    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_526969caf1ea",
+    "title": "More Nvidia Testimony Ahead, Along with Jobs Data",
+    "date": "2026-12-02",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4a400224-2a4c-46b5-afe7-1d0c9887eff8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4a400224-2a4c-46b5-afe7-1d0c9887eff8&feed=ehQdhOq1",
+    "duration": 626.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_592ce9e5d44e",
+    "title": "Nvidia in Spotlight at Capitol After Chips Rally",
+    "date": "2026-12-01",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1&feed=ehQdhOq1",
+    "duration": 622.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_1d9ae17f8f71",
+    "title": "Another Test for Wall Street After Wild November",
+    "date": "2026-11-30",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/7f94bb9c-4152-4cdd-b428-05a3cbe4060a/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=7f94bb9c-4152-4cdd-b428-05a3cbe4060a&feed=ehQdhOq1",
+    "duration": 507.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_e0b4590e3eda",
+    "title": "No Holiday From Volatility For Wall Street",
+    "date": "2026-11-27",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72b114c6-211d-4833-a0b7-4fb0096cc7ab/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72b114c6-211d-4833-a0b7-4fb0096cc7ab&feed=ehQdhOq1",
+    "duration": 581.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_b8fdb72b69bd",
+    "title": "Inflation, GDP Dominate Market's Pre-Holiday Menu",
+    "date": "2026-11-25",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/c445dc5e-1f83-4515-aec0-44c49d972543/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=c445dc5e-1f83-4515-aec0-44c49d972543&feed=ehQdhOq1",
+    "duration": 660.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_d48240c817fd",
+    "title": "After Sell-Off, Price Data and Tech Earnings Loom",
+    "date": "2026-11-23",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/3e26d934-bde6-45a5-a232-7c3801a5bbd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=3e26d934-bde6-45a5-a232-7c3801a5bbd8&feed=ehQdhOq1",
+    "duration": 806.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_5230ce0b7f49",
+    "title": "Sentiment, Fed Speakers In-Focus as Markets Wobble",
+    "date": "2026-11-20",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/97a3dff7-620f-4189-bb08-19ce59ca2762/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=97a3dff7-620f-4189-bb08-19ce59ca2762&feed=ehQdhOq1",
+    "duration": 649.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_22df5eafad38",
+    "title": "Walmart, Anthropic in Focus After Nasdaq Rebounds",
+    "date": "2026-11-19",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/00f5984d-5eeb-4539-9633-57bf6c2a7613/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=00f5984d-5eeb-4539-9633-57bf6c2a7613&feed=ehQdhOq1",
+    "duration": 646.0,
+    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_c485b1ae4de8",
+    "title": "Nvidia's Results, Q4 Outlook Initially Impress",
+    "date": "2026-11-18",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f54abacf-4c7c-464b-911f-00bf0bef88a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f54abacf-4c7c-464b-911f-00bf0bef88a2&feed=ehQdhOq1",
+    "duration": 705.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_d17aee50e140",
+    "title": "All Eyes on Nvidia Amid Market Volatility",
+    "date": "2026-11-17",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5514d6b-2f9c-4448-ade5-2e35b3b45872/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5514d6b-2f9c-4448-ade5-2e35b3b45872&feed=ehQdhOq1",
+    "duration": 689.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_5e092b869b17",
+    "title": "Critical Week Brings Nvidia, Retail Sales, Warsh",
+    "date": "2026-11-16",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/196b5d65-8cde-4cfb-b4ef-1dff55e6b491/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=196b5d65-8cde-4cfb-b4ef-1dff55e6b491&feed=ehQdhOq1",
+    "duration": 687.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_1f03c2425eaa",
+    "title": "PPI Ahead as Market Grapples with Nvidia Fallout",
+    "date": "2026-11-13",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/bc89f0a9-c49e-41c5-bb3c-65cd947e9369/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=bc89f0a9-c49e-41c5-bb3c-65cd947e9369&feed=ehQdhOq1",
+    "duration": 695.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_a1f5a9260972",
+    "title": "After Tech-Led Rally, More AI-Related Results Loom",
+    "date": "2026-11-12",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/10eff052-02ed-4de0-8e83-89d87e86c4c8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=10eff052-02ed-4de0-8e83-89d87e86c4c8&feed=ehQdhOq1",
+    "duration": 656.0,
+    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_5a73aad933de",
+    "title": "With Bonds Closed, Investors Mull Earnings, CPI",
+    "date": "2026-11-11",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/e89341bd-5c41-498d-98dd-2cdfb0a6b006/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=e89341bd-5c41-498d-98dd-2cdfb0a6b006&feed=ehQdhOq1",
+    "duration": 666.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_f77cf830b2da",
+    "title": "CPI Next, with Big Implications for Rates, Market",
+    "date": "2026-11-10",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4d9d9320-07da-4340-b96a-c4ba8a6fae5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4d9d9320-07da-4340-b96a-c4ba8a6fae5e&feed=ehQdhOq1",
+    "duration": 623.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_e6ec06fedbb4",
+    "title": "After Sell-Off, Investors Brace for Inflation Data",
+    "date": "2026-11-09",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/9907cde5-e5be-4515-bdb6-644cbe04661e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=9907cde5-e5be-4515-bdb6-644cbe04661e&feed=ehQdhOq1",
+    "duration": 672.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_06515dec5bc5",
+    "title": "Jobs Report On-Deck After Tech-led Market Carnage",
+    "date": "2026-11-06",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/d7d4c26b-e632-43fb-8879-772da5f08dae/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=d7d4c26b-e632-43fb-8879-772da5f08dae&feed=ehQdhOq1",
+    "duration": 681.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_ee3dd36cb72b",
+    "title": "After Rally on Election Rout, Key Jobs Data Looms",
+    "date": "2026-11-05",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5eb5d09-062f-42af-b10c-b4fa9c4742b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5eb5d09-062f-42af-b10c-b4fa9c4742b5&feed=ehQdhOq1",
+    "duration": 779.0,
+    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_d9e0d1bf3452",
+    "title": "Election Top of Mind but AMD, AI Results Impress",
+    "date": "2026-11-04",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/961ca216-5777-4d8a-b1a3-72cb4bdb2379/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=961ca216-5777-4d8a-b1a3-72cb4bdb2379&feed=ehQdhOq1",
+    "duration": 625.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_489459f3b523",
+    "title": "Vote Looms with Tech in Retreat, Apple in Focus",
+    "date": "2026-11-03",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/138f5ada-115a-4a30-a43b-4507ed2e33cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=138f5ada-115a-4a30-a43b-4507ed2e33cd&feed=ehQdhOq1",
+    "duration": 667.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_6b191f5867e3",
+    "title": "Apple Earnings, Jobs Data In-Focus After Tech Rout",
+    "date": "2026-11-02",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72f47ddc-4fbd-4279-befe-ebce9ab793c6/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72f47ddc-4fbd-4279-befe-ebce9ab793c6&feed=ehQdhOq1",
+    "duration": 722.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_04f26278a67c",
+    "title": "More Misery for Tech as Amazon, Intel Disappoint",
+    "date": "2026-10-30",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/63ee7a2c-62ae-489c-b41b-54ea4412f2a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=63ee7a2c-62ae-489c-b41b-54ea4412f2a9&feed=ehQdhOq1",
+    "duration": 702.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_2cdfdfed3548",
+    "title": "Market Mulls Alphabet, Microsoft, Fed Before PCE",
+    "date": "2026-10-29",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/21443096-e133-439b-9e42-4dc1712b5623/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=21443096-e133-439b-9e42-4dc1712b5623&feed=ehQdhOq1",
+    "duration": 690.0,
+    "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_6dbf3745ac8b",
+    "title": "Fed Decision, Microsoft and Alphabet Results Ahead",
+    "date": "2026-10-28",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/216d4512-20f2-494c-80e7-5758da2d9ce4/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=216d4512-20f2-494c-80e7-5758da2d9ce4&feed=ehQdhOq1",
+    "duration": 662.0,
+    "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_a7ec90a5f525",
+    "title": "Earnings Calendar Accelerates, Fed Meeting Begins",
+    "date": "2026-10-27",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/003c1607-d2c7-4a09-be9d-5ed02bdcdc33/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=003c1607-d2c7-4a09-be9d-5ed02bdcdc33&feed=ehQdhOq1",
+    "duration": 656.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_fc08f24c309d",
+    "title": "Fed Meeting, Mega-Cap Earnings Next After Losses",
+    "date": "2026-10-26",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9&feed=ehQdhOq1",
+    "duration": 673.0,
+    "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+   },
+   {
+    "id": "ep_c09ea261cbb6",
+    "title": "Market Licks Wounds After Carnage in Tech, Yields",
+    "date": "2026-10-23",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f38ad12a-f095-469f-8bc4-165ad93adda0/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f38ad12a-f095-469f-8bc4-165ad93adda0&feed=ehQdhOq1",
+    "duration": 738.0,
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
    }
   ]
  }
