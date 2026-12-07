@@ -6,8 +6,8 @@
  "show": "Schwab Market Update Audio",
  "date": "2026-12-04",
  "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
- "created": "2026-12-07T05:58:10+08:00",
- "notice": "有 4 批句子的 AI 解釋失敗，可重新處理。",
+ "created": "2026-12-07T06:05:13+08:00",
+ "notice": "有 2 批句子的 AI 解釋失敗，可重新處理。",
  "audio_url": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/1f1a857f-a9bc-44af-b63b-d1311d15b259/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=1f1a857f-a9bc-44af-b63b-d1311d15b259&feed=ehQdhOq1",
  "duration": 670.04,
  "asr_model": "faster-whisper small cpu int8",
@@ -24,9 +24,9 @@
    "keywords": []
   },
   {
-   "en": "I'm Colette O'Claire, and here's Schwab's early look at the markets for Friday, December 4th.",
+   "en": "I'm Colette O'Claire, and here's Schwab's early look at the markets for Friday, December 4.",
    "start": 17.94,
-   "end": 23.82,
+   "end": 23.52,
    "i": 2,
    "zh": "",
    "grammar": "",
@@ -35,7 +35,7 @@
   },
   {
    "en": "After spending Thursday wrestling with AI security concerns, the market turns its focus to old-fashioned U.S. jobs data this morning.",
-   "start": 24.38,
+   "start": 24.24,
    "end": 33.46,
    "i": 3,
    "zh": "",
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "en": "The November non-farm payrolls report is expected to show jobs growth of 88,000, according to consensus from Briefing.com, well below the 165,000 reported in October.",
+   "en": "The November non-farm payrolls report is expected to show jobs growth of 88,000, according to consensus from briefing.com, well below the 165,000 reported in October.",
    "start": 33.46,
    "end": 46.72,
    "i": 4,
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "en": "The jobs report follows yesterday's closely watched testimony by Nvidia CEO Jensen Huang to the Senate Banking Committee.",
+   "en": "The jobs report follows yesterday's closely watched testimony by Nvidia CEO Jensen Wang to the Senate Banking Committee.",
    "start": 47.7,
    "end": 55.5,
    "i": 5,
@@ -103,7 +103,7 @@
   },
   {
    "en": "This followed a sharp dive for cryptocurrency stocks in Bitcoin after the government and several large AI companies warned that AI could pose threats to encryption systems that protect digital information.",
-   "start": 55.5,
+   "start": 56.0,
    "end": 68.72,
    "i": 6,
    "zh": "",
@@ -139,7 +139,7 @@
   },
   {
    "en": "The U.S. government issued its own statement calling for increased coordination on cybersecurity between industry and government.",
-   "start": 69.72,
+   "start": 69.42,
    "end": 76.52,
    "i": 7,
    "zh": "",
@@ -149,7 +149,7 @@
   },
   {
    "en": "The warnings came after Amphropic announced that its AI technologies had discovered a weakness in a specialized form of encryption protecting data against attacks from quantum computers, the New York Times reported.",
-   "start": 76.52,
+   "start": 77.14,
    "end": 90.5,
    "i": 8,
    "zh": "",
@@ -169,7 +169,7 @@
   },
   {
    "en": "It's only theoretical because those computers don't exist yet.",
-   "start": 91.0,
+   "start": 91.12,
    "end": 94.84,
    "i": 9,
    "zh": "",
@@ -178,18 +178,28 @@
    "keywords": []
   },
   {
-   "en": "The government said there is not an immediate and widespread threat to cryptography protecting data and communications.",
+   "en": "The government said there is not an immediate and wide spread threat to cryptography protecting data and communications.",
    "start": 95.28,
-   "end": 101.26,
+   "end": 101.22,
    "i": 10,
    "zh": "",
    "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "vocab": [
+    {
+     "term": "spread",
+     "zh": "利差"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spread",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "Bitcoin took the biggest hit among major cryptocurrencies following security warnings from the National Security Agency or NSA and major tech companies because 36% of its circulating supply is seen as highly vulnerable to quantum computing risk.",
-   "start": 101.26,
+   "start": 102.2,
    "end": 118.72,
    "i": 11,
    "zh": "",
@@ -208,9 +218,9 @@
    ]
   },
   {
-   "en": "Crypto-related stocks plunged and Bitcoin hit its lowest level in more than two years.",
-   "start": 119.1,
-   "end": 124.76,
+   "en": "Crypto related stocks plunged and Bitcoin hit its lowest level in more than two years.",
+   "start": 119.14,
+   "end": 124.74,
    "i": 12,
    "zh": "",
    "grammar": "",
@@ -244,9 +254,9 @@
    ]
   },
   {
-   "en": "Cybersecurity and quantum computing stocks leaped Thursday as the government and companies scrambled to understand the new AI warnings and possibly defend against risk.",
-   "start": 125.74,
-   "end": 136.62,
+   "en": "Cyber security and quantum computing stocks leaped Thursday as the government and companies scrambled to understand the new AI warnings and possibly defend against risk.",
+   "start": 125.52,
+   "end": 136.64,
    "i": 13,
    "zh": "",
    "grammar": "",
@@ -273,8 +283,8 @@
   },
   {
    "en": "All this led to initial risk off-trading Thursday as the double threat of the AI security warning and Huang's testimony hung over markets.",
-   "start": 137.4,
-   "end": 146.82,
+   "start": 137.45,
+   "end": 146.78,
    "i": 14,
    "zh": "",
    "grammar": "",
@@ -301,7 +311,7 @@
   },
   {
    "en": "That reversed over the course of the morning and the Philadelphia Semiconductor Index, a good barometer of investor risk tolerance, was up by midday.",
-   "start": 146.82,
+   "start": 147.16,
    "end": 156.64,
    "i": 15,
    "zh": "",
@@ -328,9 +338,9 @@
    ]
   },
   {
-   "en": "In his public testimony, Huang frequently seemed to frustrate senators from both parties who expressed surprise that he didn't appear to realize that Alice Huang of Megaspeed, whom Huang admitted having an intimate affair with, might have connections to the Chinese government.",
-   "start": 157.34,
-   "end": 174.52,
+   "en": "In his public testimony, Huang frequently seemed to frustrate senators from both parties who expressed surprise that he didn't appear to realize that Alice Huang of Megaspede, whom Huang admitted having an intimate affair with, might have connections to the Chinese government.",
+   "start": 157.3,
+   "end": 174.5,
    "i": 16,
    "zh": "",
    "grammar": "",
@@ -349,8 +359,8 @@
   },
   {
    "en": "The big deals of the hearing were Huang's admission that Nvidia chips were smuggled to China and that his legal team told him he didn't have to report his contact with Alice Huang, a clear violation of his security clearance.",
-   "start": 175.37,
-   "end": 189.2,
+   "start": 175.56,
+   "end": 189.18,
    "i": 17,
    "zh": "",
    "grammar": "",
@@ -368,9 +378,9 @@
    ]
   },
   {
-   "en": "Another key point was how long the relationship continued after warnings about Megaspeed.",
+   "en": "Another key point was how long the relationship continued after warnings about Megaspede.",
    "start": 189.56,
-   "end": 194.42,
+   "end": 194.38,
    "i": 18,
    "zh": "",
    "grammar": "",
@@ -378,9 +388,9 @@
    "keywords": []
   },
   {
-   "en": "Huang admitted he'd have to be more careful in the future and verify that he heard from both President Trump and Vice President Vance during the 11 days he spent between stepping down as CEO and being rehired last month.",
-   "start": 194.42,
-   "end": 207.9,
+   "en": "Huang admitted he'd have to be more careful in the future and verify that he heard from both President Trump and Vice President Vance during the 11 days he spent between stepping down a CEO and being rehired last month.",
+   "start": 195.1,
+   "end": 207.88,
    "i": 19,
    "zh": "",
    "grammar": "",
@@ -389,7 +399,7 @@
   },
   {
    "en": "Trump, he said, urged him to return.",
-   "start": 208.22,
+   "start": 208.2,
    "end": 210.6,
    "i": 20,
    "zh": "",
@@ -399,32 +409,92 @@
   },
   {
    "en": "Senators made clear the investigation isn't over.",
-   "start": 211.44,
-   "end": 214.7,
+   "start": 211.34,
+   "end": 214.68,
    "i": 21,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "參議員們明白表示，調查尚未結束。",
+   "grammar": "make clear + 子句，用以表達「清楚表明某事」。",
+   "vocab": [
+    {
+     "term": "investigation",
+     "zh": "調查（監管或司法調查）"
+    },
+    {
+     "term": "senator",
+     "zh": "參議員"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investigation",
+     "kind": "vocab"
+    },
+    {
+     "text": "Senators",
+     "kind": "vocab"
+    }
+   ]
   },
   {
-   "en": "The committee discussed subpoenas for the entire Nvidia board and Commerce Secretary Howard Lucknick is expected to testify December 17th.",
-   "start": 214.7,
-   "end": 223.7,
+   "en": "The committee discussed subpoenas for the entire Nvidia board and Commerce Secretary Howard Lucknick is expected to testify December 17.",
+   "start": 215.26,
+   "end": 223.6,
    "i": 22,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "委員會討論了針對輝達全體董事會的傳票，商務部長霍華德·盧特尼克預計於 12 月 17 日出席作證。",
+   "grammar": "be expected to + V 用於財經新聞報導預期將發生的官方行程。",
+   "vocab": [
+    {
+     "term": "subpoena",
+     "zh": "傳票（國會或法院傳喚）"
+    },
+    {
+     "term": "board",
+     "zh": "董事會"
+    },
+    {
+     "term": "testify",
+     "zh": "作證"
+    },
+    {
+     "term": "secretary",
+     "zh": "部長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "subpoenas",
+     "kind": "vocab"
+    },
+    {
+     "text": "board",
+     "kind": "vocab"
+    },
+    {
+     "text": "testify",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Nvidia shares fell during Huang's appearance, which analysts said seemed to raise questions about Huang's management and judgment.",
-   "start": 224.52,
-   "end": 231.42,
+   "start": 224.64,
+   "end": 231.4,
    "i": 23,
-   "zh": "",
-   "grammar": "",
+   "zh": "黃仁勳現身期間輝達股價下跌，分析師表示這似乎引外界對黃仁勳的管理與判斷產生質疑。",
+   "grammar": "關係代間詞非限定用法 which 補充說明前面的事件。",
    "vocab": [
+    {
+     "term": "appearance",
+     "zh": "公開露面、出席"
+    },
+    {
+     "term": "judgment",
+     "zh": "決策判斷"
+    },
+    {
+     "term": "analyst",
+     "zh": "分析師"
+    },
     {
      "term": "shares",
      "zh": "股票"
@@ -442,57 +512,101 @@
     {
      "text": "analysts",
      "kind": "fin"
+    },
+    {
+     "text": "appearance",
+     "kind": "vocab"
+    },
+    {
+     "text": "management",
+     "kind": "vocab"
+    },
+    {
+     "text": "judgment",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "Shares finished off lows, down less than 1% for the day.",
-   "start": 231.42,
+   "start": 231.9,
    "end": 235.24,
    "i": 24,
-   "zh": "",
-   "grammar": "",
+   "zh": "股價脫離盤中低點，當日跌幅不到 1%。",
+   "grammar": "分詞構句 down less than 1% 補充說明收盤時的表現狀況。",
    "vocab": [
     {
+     "term": "finish off lows",
+     "zh": "脫離低點收盤"
+    },
+    {
      "term": "shares",
-     "zh": "股票"
+     "zh": "股票、股份"
     }
    ],
    "keywords": [
     {
      "text": "shares",
      "kind": "fin"
+    },
+    {
+     "text": "lows",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "But the sector in general clawed back from early losses yesterday, including Nvidia competitors like Broadcom, advanced micro devices, and Intel.",
-   "start": 235.7,
-   "end": 245.2,
+   "start": 235.68,
+   "end": 245.22,
    "i": 25,
-   "zh": "",
-   "grammar": "",
+   "zh": "但昨天該板塊整體從早盤跌勢中回升，包括輝達的競爭對手如博通、超微和英特爾。",
+   "grammar": "claw back 從失守的價位或跌勢中「收復失土、回升」。",
    "vocab": [
     {
+     "term": "claw back",
+     "zh": "收復跌幅、回升"
+    },
+    {
      "term": "sector",
-     "zh": "類股"
+     "zh": "產業板塊"
+    },
+    {
+     "term": "competitor",
+     "zh": "競爭對手"
     }
    ],
    "keywords": [
     {
      "text": "sector",
      "kind": "fin"
+    },
+    {
+     "text": "clawed back",
+     "kind": "vocab"
+    },
+    {
+     "text": "competitors",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "Taiwan semiconductor manufacturing, the world's largest chip maker, also rose.",
-   "start": 245.74,
+   "start": 245.22,
    "end": 250.74,
    "i": 26,
-   "zh": "",
-   "grammar": "",
+   "zh": "全球最大晶片製造商台灣積體電路製造公司也收高。",
+   "grammar": "同位語用法，用逗號補充說明世界最大晶片製造商就是台積電。",
    "vocab": [
+    {
+     "term": "chip maker",
+     "zh": "晶片製造商"
+    },
+    {
+     "term": "rose",
+     "zh": "上漲"
+    },
     {
      "term": "semiconductor",
      "zh": "半導體"
@@ -510,47 +624,133 @@
     {
      "text": "chip",
      "kind": "fin"
+    },
+    {
+     "text": "chip maker",
+     "kind": "vocab"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "Today, attention shifts at least briefly to the traditional economy.",
-   "start": 253.42,
+   "start": 253.4,
    "end": 257.46,
    "i": 27,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "今天，市場焦點至少暫時轉向傳統經濟。",
+   "grammar": "shift attention to 將注意力轉移至...",
+   "vocab": [
+    {
+     "term": "attention",
+     "zh": "市場焦點、注意力"
+    },
+    {
+     "term": "traditional economy",
+     "zh": "傳統經濟（相對於科技股）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "attention",
+     "kind": "vocab"
+    },
+    {
+     "text": "economy",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Though the headline expectation is in the range needed to keep up with population growth, any upward revisions to prior reports could move the market.",
-   "start": 257.46,
-   "end": 266.42,
+   "start": 257.98,
+   "end": 266.4,
    "i": 28,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "儘管頭條預期數據落在跟上人口成長所需的範圍內，但先前報告若有任何向上修正，都可能牽動市場。",
+   "grammar": "any + 名詞 + 假設或條件語氣，強調任何微小變動都有影響力。",
+   "vocab": [
+    {
+     "term": "headline expectation",
+     "zh": "頭條預期數據（總體經濟主要指標）"
+    },
+    {
+     "term": "upward revision",
+     "zh": "向上修正"
+    },
+    {
+     "term": "move the market",
+     "zh": "牽動市場、引發市場波動"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "headline expectation",
+     "kind": "vocab"
+    },
+    {
+     "text": "upward revisions",
+     "kind": "vocab"
+    },
+    {
+     "text": "market",
+     "kind": "vocab"
+    }
+   ]
   },
   {
-   "en": "If jobs growth again dramatically exceeds expectations and there aren't downward revisions to October, rate-high gods for 2027 could grow.",
-   "start": 266.92,
+   "en": "If jobs growth again dramatically exceeds expectations and there aren't downward revisions to October, rate high gods for 2027 could grow.",
+   "start": 266.9,
    "end": 276.5,
    "i": 29,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "如果就業成長再次大幅超出預期，且 10 月數據未遭向下修正，2027 年的升息預期可能會升高。",
+   "grammar": "exceed expectations 超出預期，財經財報常用語。",
+   "vocab": [
+    {
+     "term": "jobs growth",
+     "zh": "就業成長"
+    },
+    {
+     "term": "downward revision",
+     "zh": "向下修正"
+    },
+    {
+     "term": "rate hike",
+     "zh": "升息"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "jobs growth",
+     "kind": "vocab"
+    },
+    {
+     "text": "downward revisions",
+     "kind": "vocab"
+    }
+   ]
   },
   {
-   "en": "Elsewhere in the report, analysts look for unemployment to remain 4.1% and wages to rise 0.3% month-over-month, down from October 0.4% gain.",
-   "start": 276.5,
+   "en": "Elsewhere in the report, analysts look for unemployment to remain 4.1% and wages to rise 0.3% month over month, down from October 0.4% gain.",
+   "start": 277.28,
    "end": 288.22,
    "i": 30,
-   "zh": "",
-   "grammar": "",
+   "zh": "報告的其他部分顯示，分析師預期失業率將維持在 4.1%，薪資月增率將上升 0.3%，低於 10 月份 0.4% 的增幅。",
+   "grammar": "month over month 指「月增率」，財經數據常用縮寫 MoM。",
    "vocab": [
+    {
+     "term": "unemployment",
+     "zh": "失業率"
+    },
+    {
+     "term": "wages",
+     "zh": "薪資"
+    },
+    {
+     "term": "month over month",
+     "zh": "月增率"
+    },
     {
      "term": "analysts",
      "zh": "分析師"
@@ -560,50 +760,108 @@
     {
      "text": "analysts",
      "kind": "fin"
+    },
+    {
+     "text": "unemployment",
+     "kind": "vocab"
+    },
+    {
+     "text": "wages",
+     "kind": "vocab"
+    },
+    {
+     "text": "month over month",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "The economy has delivered positive jobs growth the last three months and in seven of the last eight.",
-   "start": 288.72,
-   "end": 294.78,
+   "start": 288.7,
+   "end": 294.76,
    "i": 31,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "過去三個月以及過去八個月中的七個月，經濟都實現了正向的就業成長。",
+   "grammar": "in seven of the last eight 用法表達頻率比例。",
+   "vocab": [
+    {
+     "term": "delivered",
+     "zh": "交出（成績、數據）"
+    },
+    {
+     "term": "positive jobs growth",
+     "zh": "正向就業成長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "jobs growth",
+     "kind": "vocab"
+    },
+    {
+     "text": "months",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Heading into the report, odds of a January rate hike reached 75% by late Thursday, according to the CME FedWatch tool.",
-   "start": 295.52,
+   "start": 295.5,
    "end": 303.14,
    "i": 32,
-   "zh": "",
-   "grammar": "",
+   "zh": "根據芝商所（CME）的 FedWatch 工具，在該報告公布前夕，截至週四晚間，1 月升息的機率已達到 75%。",
+   "grammar": "heading into... 指「在……來臨前夕、進入……階段之際」。",
    "vocab": [
+    {
+     "term": "odds",
+     "zh": "機率、勝率（市場預期機率）"
+    },
     {
      "term": "rate hike",
      "zh": "升息"
+    },
+    {
+     "term": "FedWatch tool",
+     "zh": "聯準會觀察工具（預測利率機率）"
     }
    ],
    "keywords": [
     {
      "text": "rate hike",
      "kind": "fin"
+    },
+    {
+     "text": "odds",
+     "kind": "vocab"
+    },
+    {
+     "text": "FedWatch tool",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "If that happens, following next week's expected rate hike when odds are 91%, it would mean three rate hikes in four meetings as policymakers grapple with swollen inflation.",
-   "start": 303.14,
+   "en": "If that happens, following next week's expected rate hike, when odds are 91%, it would mean three rate hikes in four meetings as policymakers grapple with swollen inflation.",
+   "start": 303.68,
    "end": 315.3,
    "i": 33,
-   "zh": "",
-   "grammar": "",
+   "zh": "如果情況屬實，在下週預期升息（機率為 91%）之後，這意味著在四次會議中將有三次升息，因為決策者正努力應對高漲的通膨。",
+   "grammar": "grapple with 努力應對、搏鬥（常形容央行面對通膨或危機）。",
    "vocab": [
     {
      "term": "rate hike",
      "zh": "升息"
+    },
+    {
+     "term": "policymakers",
+     "zh": "決策者（指央行官員）"
+    },
+    {
+     "term": "grapple with",
+     "zh": "努力克服、應對"
+    },
+    {
+     "term": "swollen inflation",
+     "zh": "高漲膨脹、膨脹的通膨"
     },
     {
      "term": "inflation",
@@ -618,17 +876,33 @@
     {
      "text": "inflation",
      "kind": "fin"
+    },
+    {
+     "text": "policymakers",
+     "kind": "vocab"
+    },
+    {
+     "text": "grapple with",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "Next Thursday's consumer price index or CPI for November comes in conveniently for the Fed just a day after its decision.",
-   "start": 316.1,
-   "end": 325.12,
+   "en": "Next Thursday's consumer price index or CPI for November comes inconveniently for the Fed just a day after its decision.",
+   "start": 316.14,
+   "end": 325.14,
    "i": 34,
-   "zh": "",
-   "grammar": "",
+   "zh": "下週四公布的 11 月消費者物價指數（CPI）對聯準會來說時間點很尷尬，剛好在其決議公布後的一天。",
+   "grammar": "inconveniently 副詞置於動詞前，形容時間點很不巧。",
    "vocab": [
+    {
+     "term": "consumer price index",
+     "zh": "消費者物價指數（CPI）"
+    },
+    {
+     "term": "inconveniently",
+     "zh": "不巧地、帶來不便地"
+    },
     {
      "term": "index",
      "zh": "指數"
@@ -654,17 +928,33 @@
     {
      "text": "Fed",
      "kind": "fin"
+    },
+    {
+     "text": "consumer price index",
+     "kind": "vocab"
+    },
+    {
+     "text": "inconveniently",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "The Fed meeting Wednesday includes updated economic and rate expectations from the central bank.",
-   "start": 325.12,
+   "start": 325.9,
    "end": 331.46,
    "i": 35,
-   "zh": "",
-   "grammar": "",
+   "zh": "週三的聯準會會議包含了該央行更新後的經濟與利率預期。",
+   "grammar": "包含最新預測的財經會議官方說法。",
    "vocab": [
+    {
+     "term": "economic and rate expectations",
+     "zh": "經濟與利率預期"
+    },
+    {
+     "term": "central bank",
+     "zh": "中央銀行（指聯準會）"
+    },
     {
      "term": "Fed",
      "zh": "聯準會"
@@ -674,17 +964,41 @@
     {
      "text": "Fed",
      "kind": "fin"
+    },
+    {
+     "text": "economic",
+     "kind": "vocab"
+    },
+    {
+     "text": "rate expectations",
+     "kind": "vocab"
+    },
+    {
+     "text": "central bank",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "Though Fed Chairman Kevin Warsh isn't a fan of the dot plot that maps out individual policymakers' views of the future rate path, that aspect of the report will likely get a close look for any signs of any increase in the so-called terminal rate or highest level that rates might go in the current cycle.",
-   "start": 331.82,
+   "start": 331.84,
    "end": 351.4,
    "i": 36,
-   "zh": "",
-   "grammar": "",
+   "zh": "儘管聯準會主席凱文·沃許不太喜歡描繪個別決策者對未來利率路徑看法的點陣圖，但報告的這項面向仍將受到密切關注，以尋找所謂終端利率（即當前循環中利率可能達到的最高水準）調升的任何跡象。",
+   "grammar": "get a close look 受到密切審視，常用於財經分析。",
    "vocab": [
+    {
+     "term": "dot plot",
+     "zh": "點陣圖（聯準會官員利率預測分佈圖）"
+    },
+    {
+     "term": "rate path",
+     "zh": "利率路徑"
+    },
+    {
+     "term": "terminal rate",
+     "zh": "終端利率（升息循環的最高點）"
+    },
     {
      "term": "Fed",
      "zh": "聯準會"
@@ -694,17 +1008,33 @@
     {
      "text": "Fed",
      "kind": "fin"
+    },
+    {
+     "text": "dot plot",
+     "kind": "vocab"
+    },
+    {
+     "text": "terminal rate",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "After the jobs report, investors received preliminary December University of Michigan consumer sentiment at 10am Eastern time today.",
-   "start": 352.52,
-   "end": 361.38,
+   "en": "After the jobs report, investors received preliminary December University of Michigan consumer sentiment at 10 a.m. Eastern time today.",
+   "start": 353.0,
+   "end": 361.36,
    "i": 37,
-   "zh": "",
-   "grammar": "",
+   "zh": "在就業報告公布後，投資人於今天美東時間上午 10 點迎來了密西根大學 12 月初步消費者信心指數。",
+   "grammar": "preliminary 意指「初步的」，常用於經濟數據發布前綴。",
    "vocab": [
+    {
+     "term": "preliminary",
+     "zh": "初步的"
+    },
+    {
+     "term": "consumer sentiment",
+     "zh": "消費者信心指數"
+    },
     {
      "term": "jobs report",
      "zh": "就業報告"
@@ -722,37 +1052,65 @@
     {
      "text": "investors",
      "kind": "fin"
+    },
+    {
+     "text": "preliminary",
+     "kind": "vocab"
+    },
+    {
+     "text": "consumer sentiment",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "The headline expectation is 52.1%, according to briefing.com consensus, up from the previous 51.5%.",
-   "start": 362.16,
-   "end": 370.4,
+   "en": "The headline expectation is 52.1% according to briefing.com consensus up from the previous 51.5%.",
+   "start": 362.14,
+   "end": 371.02,
    "i": 38,
-   "zh": "",
-   "grammar": "",
+   "zh": "根據 briefing.com 的市場共識，頭條預期為 52.1%，高於先前的 51.5%。",
+   "grammar": "up from... 表示「從……水準上升上來」。",
    "vocab": [
     {
      "term": "consensus",
-     "zh": "市場共識"
+     "zh": "市場共識預期"
+    },
+    {
+     "term": "headline expectation",
+     "zh": "頭條預期數據"
     }
    ],
    "keywords": [
     {
      "text": "consensus",
      "kind": "fin"
+    },
+    {
+     "text": "expectation",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "Long-run inflation expectations will be under a microscope after dipping to 3.3% in November from 3.4% in October.",
-   "start": 371.06,
+   "en": "Long run inflation expectations will be under a microscope after dipping to 3.3% in November from 3.4% in October.",
+   "start": 371.02,
    "end": 380.46,
    "i": 39,
-   "zh": "",
-   "grammar": "",
+   "zh": "在 11 月長期通膨預期從 10 月的 3.4% 下降至 3.3% 之後，長期的通膨預期將受到嚴格檢視。",
+   "grammar": "under a microscope 字面為「在顯微鏡下」，引申為「受到嚴格檢視與檢討」。",
    "vocab": [
+    {
+     "term": "under a microscope",
+     "zh": "受到嚴格檢視"
+    },
+    {
+     "term": "inflation expectations",
+     "zh": "通膨預期"
+    },
+    {
+     "term": "dipping",
+     "zh": "下跌、下滑"
+    },
     {
      "term": "inflation",
      "zh": "通膨"
@@ -762,22 +1120,52 @@
     {
      "text": "inflation",
      "kind": "fin"
+    },
+    {
+     "text": "inflation expectations",
+     "kind": "vocab"
+    },
+    {
+     "text": "microscope",
+     "kind": "vocab"
+    },
+    {
+     "text": "dipping",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "Data on Thursday included a sharp rise in November job cuts to 75,321, according to challenger Gray and Christmas, a six-month high.",
-   "start": 381.72,
+   "en": "Data on Thursday included a sharp rise in November job cuts to 75,321 according to Challenger Gray and Christmas, a six-month high.",
+   "start": 381.58,
    "end": 391.48,
    "i": 40,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "zh": "根據 Challenger, Gray and Christmas 的數據，週四的數據顯示 11 月份裁員人數急劇上升至 75,321 人，創下六個月來的新高。",
+   "grammar": "a six-month high 用來形容數據創下「半年新高」。",
+   "vocab": [
+    {
+     "term": "job cuts",
+     "zh": "裁員人數"
+    },
+    {
+     "term": "six-month high",
+     "zh": "六個月新高"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "job cuts",
+     "kind": "vocab"
+    },
+    {
+     "text": "six-month high",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Weekly initial jobless claims reported by the government, however, fell to a historic low of 181,000.",
-   "start": 391.92,
+   "start": 391.94,
    "end": 399.0,
    "i": 41,
    "zh": "",
@@ -796,8 +1184,8 @@
    ]
   },
   {
-   "en": "November's layoffs reflected companies adjusting to higher costs in an uncertain economy, the challenger report said, and the headline number was up 71% from October and 6% from November a year ago.",
-   "start": 399.0,
+   "en": "November's layoffs reflected companies adjusting to higher costs in an uncertain economy, the Challenger report said, and the headline number was up 71% from October and 6% from November a year ago.",
+   "start": 399.72,
    "end": 413.48,
    "i": 42,
    "zh": "",
@@ -808,7 +1196,7 @@
   {
    "en": "It's also 59% above the November average from 2015 to 2025.",
    "start": 414.12,
-   "end": 419.78,
+   "end": 419.8,
    "i": 43,
    "zh": "",
    "grammar": "",
@@ -816,8 +1204,8 @@
    "keywords": []
   },
   {
-   "en": "AI accounted for 28% of the cuts, challenger said.",
-   "start": 419.78,
+   "en": "AI accounted for 28% of the cuts, Challenger said.",
+   "start": 420.64,
    "end": 424.3,
    "i": 44,
    "zh": "",
@@ -836,9 +1224,9 @@
    ]
   },
   {
-   "en": "However, hiring plans also rose and job cuts year-to-date are well below last years.",
-   "start": 424.8,
-   "end": 430.8,
+   "en": "However, hiring plans also rose and job cuts year to date are well below last year's.",
+   "start": 424.78,
+   "end": 430.98,
    "i": 45,
    "zh": "",
    "grammar": "",
@@ -847,7 +1235,7 @@
   },
   {
    "en": "Treasury yields rose again yesterday and could take cues from the jobs report.",
-   "start": 431.5,
+   "start": 431.68,
    "end": 436.26,
    "i": 46,
    "zh": "",
@@ -884,7 +1272,7 @@
   {
    "en": "The AI security concerns initially pushed yields lower yesterday.",
    "start": 436.74,
-   "end": 440.68,
+   "end": 440.66,
    "i": 47,
    "zh": "",
    "grammar": "",
@@ -911,7 +1299,7 @@
   },
   {
    "en": "The dollar index and gold both rose Thursday, putting the dollar at new 20-month highs as rate hikes seem to loom.",
-   "start": 441.36,
+   "start": 441.38,
    "end": 449.08,
    "i": 48,
    "zh": "",
@@ -946,9 +1334,9 @@
    ]
   },
   {
-   "en": "Crude fell 3%, despite continued attacks on Gulf shipping.",
-   "start": 449.08,
-   "end": 453.84,
+   "en": "Crude fell 3% despite continued attacks on Gulf shipping.",
+   "start": 449.56,
+   "end": 453.86,
    "i": 49,
    "zh": "",
    "grammar": "",
@@ -966,9 +1354,9 @@
    ]
   },
   {
-   "en": "U.S. supplies spiked this week.",
-   "start": 454.36,
-   "end": 456.22,
+   "en": "U.S. supplies spiked this week, a bearish development.",
+   "start": 454.46,
+   "end": 457.78,
    "i": 50,
    "zh": "",
    "grammar": "",
@@ -976,9 +1364,9 @@
    "keywords": []
   },
   {
-   "en": "A bearish development.",
-   "start": 456.6,
-   "end": 457.8,
+   "en": "Market action Thursday saw the broader market pivot near unchanged.",
+   "start": 460.84,
+   "end": 464.62,
    "i": 51,
    "zh": "",
    "grammar": "",
@@ -986,20 +1374,10 @@
    "keywords": []
   },
   {
-   "en": "Market action Thursday saw the broader market pivot near unchanged.",
-   "start": 460.52,
-   "end": 464.62,
-   "i": 52,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
-  },
-  {
-   "en": "The Dow Jones industrial average break a seven-day winning streak, and the tech heavy Nasdaq gain ground, despite negative focus on Nvidia.",
+   "en": "The Dow Jones industrial average break, a seven-day winning streak, and the tech-heavy Nasdaq gained ground despite negative focus on Nvidia.",
    "start": 464.98,
-   "end": 472.78,
-   "i": 53,
+   "end": 472.76,
+   "i": 52,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1024,10 +1402,10 @@
    ]
   },
   {
-   "en": "Six of 11 S&P 500 sectors Thursday, led by materials as mining stock, got a lift from rising gold.",
-   "start": 472.78,
-   "end": 480.48,
-   "i": 54,
+   "en": "Six of 11 S&P 500 sectors Thursday, led by materials as mining stock got a lift from rising gold.",
+   "start": 473.76,
+   "end": 480.5,
+   "i": 53,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1069,9 +1447,9 @@
   },
   {
    "en": "Infotech rose on the cybersecurity and chip market rally, while cyclical industrials and defensive real estate also outperformed.",
-   "start": 481.22,
+   "start": 481.18,
    "end": 489.14,
-   "i": 55,
+   "i": 54,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1097,9 +1475,9 @@
   },
   {
    "en": "Financials fell more than 1% and have been burdened by rate hike concerns, the blue wave election, and Thursday's Internet data security scare.",
-   "start": 489.72,
-   "end": 499.02,
-   "i": 56,
+   "start": 489.6,
+   "end": 499.0,
+   "i": 55,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1116,10 +1494,10 @@
    ]
   },
   {
-   "en": "Among individual Movers Thursday, chip and AI-related stocks, aside from Nvidia, were mainly resilient.",
-   "start": 499.02,
+   "en": "Among individual movers Thursday, chip and AI related stocks, aside from Nvidia, were mainly resilient.",
+   "start": 499.92,
    "end": 506.58,
-   "i": 57,
+   "i": 56,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1152,10 +1530,10 @@
    ]
   },
   {
-   "en": "Besides ones mentioned earlier, Texas Instruments rose 3.4%, and memory firms Sandisk, SK, Heinecks, and Micron all were moderately to sharply higher.",
-   "start": 507.12,
-   "end": 518.6,
-   "i": 58,
+   "en": "Besides ones mentioned earlier, Texas instruments rose 3.4% and memory firms Sandisk, SK, Hynex, and Micron all were moderately to sharply higher.",
+   "start": 507.06,
+   "end": 518.58,
+   "i": 57,
    "zh": "",
    "grammar": "",
    "vocab": [],
@@ -1163,9 +1541,9 @@
   },
   {
    "en": "This came after Sandisk said at an industry event Wednesday that data center demand remains robust.",
-   "start": 519.04,
-   "end": 525.72,
-   "i": 59,
+   "start": 519.02,
+   "end": 525.7,
+   "i": 58,
    "zh": "",
    "grammar": "",
    "vocab": [],
@@ -1173,9 +1551,9 @@
   },
   {
    "en": "Crypto-related stocks dove along with Bitcoin.",
-   "start": 526.58,
-   "end": 529.68,
-   "i": 60,
+   "start": 526.64,
+   "end": 529.7,
+   "i": 59,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1209,25 +1587,33 @@
   },
   {
    "en": "Strategy fell 15%, while Coinbase and Circle Internet Group each dropped 9%.",
-   "start": 530.32,
+   "start": 530.3,
    "end": 536.72,
-   "i": 61,
+   "i": 60,
    "zh": "",
    "grammar": "",
    "vocab": [],
    "keywords": []
   },
   {
-   "en": "Bitcoin fell almost 13% to more than two-year lows on AI security worries.",
+   "en": "Bitcoin fell almost 13%, to more than two-year lows on AI security worries.",
    "start": 536.72,
    "end": 542.5,
-   "i": 62,
-   "zh": "",
-   "grammar": "",
+   "i": 61,
+   "zh": "受到 AI 安全疑慮影響，比特幣下跌將近 13%，創下兩年多來的低點。",
+   "grammar": "使用「fell... to... lows」表達跌至某個低點。",
    "vocab": [
     {
      "term": "Bitcoin",
      "zh": "比特幣"
+    },
+    {
+     "term": "lows",
+     "zh": "低點（市場行情）"
+    },
+    {
+     "term": "worries",
+     "zh": "疑慮、擔憂"
     },
     {
      "term": "AI",
@@ -1242,77 +1628,165 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "lows",
+     "kind": "vocab"
+    },
+    {
+     "text": "worries",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "Cybersecurity firms, including Cloudflare, soared by 13%.",
-   "start": 543.66,
-   "end": 548.84,
-   "i": 63,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "en": "Cyber security firms, including Cloudflare, soared by 13%.",
+   "start": 543.26,
+   "end": 548.82,
+   "i": 62,
+   "zh": "包含 Cloudflare 在內的網路安全公司股價飆升了 13%。",
+   "grammar": "「soared by」用來表示大幅度上漲的百分比。",
+   "vocab": [
+    {
+     "term": "Cyber security firms",
+     "zh": "資安公司"
+    },
+    {
+     "term": "soared",
+     "zh": "飆升、大漲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Cyber security firms",
+     "kind": "vocab"
+    },
+    {
+     "text": "soared",
+     "kind": "vocab"
+    }
+   ]
   },
   {
-   "en": "Besides Cloudflare, shares of CrowdStrike climbed 13% and Palo Alto Networks rose 14.5%.",
-   "start": 548.84,
-   "end": 557.32,
-   "i": 64,
-   "zh": "",
-   "grammar": "",
+   "en": "Besides Cloudflare, shares of CrowdStrike climbed 13%, and Palo Alto Networks rose 14.5%.",
+   "start": 548.82,
+   "end": 556.66,
+   "i": 63,
+   "zh": "除了 Cloudflare 之外，CrowdStrike 的股價攀升了 13%，Palo Alto Networks 也上漲了 14.5%。",
+   "grammar": "「shares of + 公司名」指該公司的股票。",
    "vocab": [
     {
      "term": "shares",
-     "zh": "股票"
+     "zh": "股票、股份"
+    },
+    {
+     "term": "climbed",
+     "zh": "攀升、上漲"
+    },
+    {
+     "term": "rose",
+     "zh": "上漲"
     }
    ],
    "keywords": [
     {
      "text": "shares",
      "kind": "fin"
+    },
+    {
+     "text": "climbed",
+     "kind": "vocab"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "Zscaler also rose 14%.",
-   "start": 557.32,
-   "end": 560.5,
-   "i": 65,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
-  },
-  {
-   "en": "Quantum computing stocks, including IonQ, Rigetti Computing, and D-Wave Quantum, spiked double digits along with cybersecurity.",
-   "start": 561.28,
-   "end": 570.16,
-   "i": 66,
-   "zh": "",
+   "start": 557.28,
+   "end": 561.04,
+   "i": 64,
+   "zh": "Zscaler 也上漲了 14%。",
    "grammar": "",
    "vocab": [
     {
+     "term": "rose",
+     "zh": "上漲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Quantum computing stocks, including IonQ, Rigetti Computing, and D-Wave Quantum spiked double digits along with cybersecurity.",
+   "start": 561.04,
+   "end": 570.22,
+   "i": 65,
+   "zh": "量子運算概念股，包括 IonQ、Rigetti Computing 以及 D-Wave Quantum，與資安股一同飆升了雙位数百分比。",
+   "grammar": "「spiked double digits」形容漲幅達到兩位數的強勁表現。",
+   "vocab": [
+    {
+     "term": "Quantum computing",
+     "zh": "量子運算"
+    },
+    {
      "term": "stocks",
      "zh": "股票"
+    },
+    {
+     "term": "spiked",
+     "zh": "急升、暴漲"
+    },
+    {
+     "term": "double digits",
+     "zh": "雙位數"
     }
    ],
    "keywords": [
     {
      "text": "stocks",
      "kind": "fin"
+    },
+    {
+     "text": "Quantum computing stocks",
+     "kind": "vocab"
+    },
+    {
+     "text": "spiked",
+     "kind": "vocab"
+    },
+    {
+     "text": "double digits",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "These were already up over the last few days based on Anthropics research, leading to ideas that AI advancements could accelerate the development of quantum algorithms.",
-   "start": 571.04,
-   "end": 580.84,
-   "i": 67,
-   "zh": "",
-   "grammar": "",
+   "start": 571.08,
+   "end": 580.88,
+   "i": 66,
+   "zh": "基於 Anthropic 的研究，這些股票在過去幾天已經上漲，引發了 AI 進展可能加速量子演算法開發的市場想法。",
+   "grammar": "用分詞構句「leading to...」表達前述情況所引發的後續結果或推測。",
    "vocab": [
+    {
+     "term": "advancements",
+     "zh": "進展、推進"
+    },
+    {
+     "term": "accelerate",
+     "zh": "加速"
+    },
+    {
+     "term": "algorithms",
+     "zh": "演算法"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -1322,34 +1796,76 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "leading to",
+     "kind": "vocab"
+    },
+    {
+     "text": "advancements",
+     "kind": "vocab"
+    },
+    {
+     "text": "accelerate",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "IBM, which also has a quantum program, rose 6%.",
-   "start": 581.34,
-   "end": 585.5,
-   "i": 68,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
-  },
-  {
-   "en": "Hyperscaler names, including Amazon, Alphabet, and Meta, turned red Thursday, possibly as investors contemplated additional spending it might take for them to upgrade security in light of the day's AI news.",
-   "start": 586.94,
-   "end": 600.42,
-   "i": 69,
-   "zh": "",
+   "start": 581.4,
+   "end": 586.32,
+   "i": 67,
+   "zh": "同樣擁有量子計畫的 IBM 則上漲了 6%。",
    "grammar": "",
    "vocab": [
     {
-     "term": "investors",
-     "zh": "投資人"
+     "term": "program",
+     "zh": "計畫、專案"
     },
     {
-     "term": "AI",
-     "zh": "人工智慧"
+     "term": "rose",
+     "zh": "上漲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "program",
+     "kind": "vocab"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Hyperscalar names, including Amazon, Alphabet, and Meta, turned red Thursday, possibly as investors contemplated additional spending it might take for them to upgrade security in light of the day's AI news.",
+   "start": 586.32,
+   "end": 600.42,
+   "i": 68,
+   "zh": "大型科技股（雲端巨頭）如亞馬遜、Alphabet 和 Meta 在週四收黑，可能是因為投資人考量到，鑑於當天的 AI 新聞，這些公司升級安全防護可能需要額外的支出。",
+   "grammar": "「turned red」在股市中指收盤下跌（呈紅色）。",
+   "vocab": [
+    {
+     "term": "Hyperscalar",
+     "zh": "超大規模雲端運算（巨頭）"
+    },
+    {
+     "term": "turned red",
+     "zh": "下跌、收黑"
+    },
+    {
+     "term": "contemplated",
+     "zh": "深思、考量"
+    },
+    {
+     "term": "in light of",
+     "zh": "鑑於、根據"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
     }
    ],
    "keywords": [
@@ -1360,17 +1876,37 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "Hyperscalar",
+     "kind": "vocab"
+    },
+    {
+     "text": "turned red",
+     "kind": "vocab"
+    },
+    {
+     "text": "contemplated",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "The Dow Jones industrial average fell 100.45 points Thursday or 0.20% to 51,156.87.",
-   "start": 603.06,
-   "end": 613.8,
-   "i": 70,
-   "zh": "",
-   "grammar": "",
+   "en": "The Dow Jones industrial average fell 100.45 points Thursday, or 0.20%, to 51,156.87.",
+   "start": 603.22,
+   "end": 613.82,
+   "i": 69,
+   "zh": "道瓊工業平均指數週四下跌 100.45 點，或 0.20%，收在 51,156.87 點。",
+   "grammar": "「fell... points, or...%, to...」是報導指數跌幅與收盤價的標準財經句型。",
    "vocab": [
+    {
+     "term": "industrial average",
+     "zh": "工業平均指數"
+    },
+    {
+     "term": "points",
+     "zh": "點（股市指數單位）"
+    },
     {
      "term": "Dow Jones industrial average",
      "zh": "道瓊工業平均指數"
@@ -1380,17 +1916,37 @@
     {
      "text": "Dow Jones industrial average",
      "kind": "fin"
+    },
+    {
+     "text": "industrial average",
+     "kind": "vocab"
+    },
+    {
+     "text": "fell",
+     "kind": "vocab"
+    },
+    {
+     "text": "points",
+     "kind": "vocab"
     }
    ]
   },
   {
-   "en": "The S&P 500 index gained 4.72 points or 0.06% to 7,405.98 and the NASDAQ composite rose 84.01 points or 0.34% to 24,773.02.",
-   "start": 613.8,
+   "en": "The S&P 500 index gained 4.72 points, or 0.06%, to 7,405.98, and the NASDAQ composite rose 84.01 points, or 0.34%, to 24,773.02.",
+   "start": 614.39,
    "end": 633.9,
-   "i": 71,
-   "zh": "",
+   "i": 70,
+   "zh": "標普 500 指數上漲 4.72 點，或 0.06%，收在 7,405.98 點；那斯達克綜合指數上漲 84.01 點，或 0.34%，收在 24,773.02 點。",
    "grammar": "",
    "vocab": [
+    {
+     "term": "gained",
+     "zh": "漲、獲得（點數）"
+    },
+    {
+     "term": "composite",
+     "zh": "綜合指數"
+    },
     {
      "term": "S&P 500",
      "zh": "標普 500 指數"
@@ -1416,48 +1972,164 @@
     {
      "text": "Nasdaq",
      "kind": "fin"
+    },
+    {
+     "text": "gained",
+     "kind": "vocab"
+    },
+    {
+     "text": "composite",
+     "kind": "vocab"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "This has been the Schwab Market Update Podcast.",
+   "start": 636.28,
+   "end": 639.22,
+   "i": 71,
+   "zh": "以上是嘉信理財市場更新Podcast節目。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Market Update",
+     "zh": "市場動態更新"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Market Update",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "To stay informed, visit Schwab.com-slash-market-update or follow for free in your favorite podcasting app.",
+   "start": 639.76,
+   "end": 647.92,
+   "i": 72,
+   "zh": "若要隨時掌握最新資訊，請造訪 Schwab.com/market-update 或在您喜愛的 Podcast 應用程式中免費訂閱。",
+   "grammar": "「stay informed」意為保持獲得最新資訊、隨時掌握動態。",
+   "vocab": [
+    {
+     "term": "stay informed",
+     "zh": "掌握最新資訊"
+    },
+    {
+     "term": "follow",
+     "zh": "關注、訂閱"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stay informed",
+     "kind": "vocab"
+    },
+    {
+     "text": "follow",
+     "kind": "vocab"
     }
    ]
   },
   {
    "en": "And if you like what you've heard, please consider leaving us a rating or review.",
-   "start": 647.44,
-   "end": 652.34,
-   "i": 72,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "start": 648.44,
+   "end": 652.32,
+   "i": 73,
+   "zh": "如果您喜歡我們節目的內容，請考慮給我們評分或留下評論。",
+   "grammar": "「consider + V-ing」表示考慮做某事。",
+   "vocab": [
+    {
+     "term": "rating",
+     "zh": "評分"
+    },
+    {
+     "term": "review",
+     "zh": "評論"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rating",
+     "kind": "vocab"
+    },
+    {
+     "text": "review",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "It really helps new listeners find the show.",
-   "start": 652.76,
-   "end": 654.96,
-   "i": 73,
-   "zh": "",
+   "start": 652.78,
+   "end": 654.94,
+   "i": 74,
+   "zh": "這真的能幫助新的聽眾找到這個節目。",
    "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "vocab": [
+    {
+     "term": "listeners",
+     "zh": "聽眾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "listeners",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Join us for another update Monday.",
-   "start": 655.42,
-   "end": 657.38,
-   "i": 74,
-   "zh": "",
+   "start": 655.46,
+   "end": 657.4,
+   "i": 75,
+   "zh": "週一請繼續收聽我們的另一集市場更新。",
    "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "vocab": [
+    {
+     "term": "update",
+     "zh": "更新、節目內容"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "update",
+     "kind": "vocab"
+    }
+   ]
   },
   {
-   "en": "For important disclosures, see the show notes and Schwab.com slash Market Update podcast.",
+   "en": "For important disclosures, see the show notes and Schwab.com-slash-market-update podcast.",
    "start": 663.64,
    "end": 669.42,
-   "i": 75,
-   "zh": "",
+   "i": 76,
+   "zh": "關於重要的免責聲明，請參閱節目資訊欄與 Schwab.com/market-update podcast。",
    "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "vocab": [
+    {
+     "term": "disclosures",
+     "zh": "揭露事項、免責聲明"
+    },
+    {
+     "term": "show notes",
+     "zh": "節目資訊欄、shownotes"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "disclosures",
+     "kind": "vocab"
+    },
+    {
+     "text": "show notes",
+     "kind": "vocab"
+    }
+   ]
   }
  ]
 }
