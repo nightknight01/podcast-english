@@ -1,0 +1,2539 @@
+{
+ "id": "ar_1aa378ac409b",
+ "source_id": "ar_1aa378ac409b",
+ "kind": "article",
+ "title": "Liang Jie Cai: What we know about the charges against the suspects",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+ "created": "2026-12-07T16:51:42+08:00",
+ "notice": "",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "A 13-year-old charged in the fatal beating of a Chinese chef on a New York City subway is due back in family court Monday as public outcry grows over transit safety and attacks against Asian Americans.",
+   "p": 0,
+   "i": 1,
+   "zh": "一名因在紐約市地鐵致命毆打一名華裔廚師而遭起訴的 13 歲少年，預計週一重返家事法庭；與此同時，大眾對大眾運輸安全及針對亞裔美國人攻擊事件的抗議聲浪也日益高漲。",
+   "grammar": "「charged...」過去分詞片語作後位修飾",
+   "vocab": [
+    {
+     "term": "charge",
+     "zh": "起訴、控告（財經指收費、記帳）"
+    },
+    {
+     "term": "be due",
+     "zh": "預計（財經指票據或款項到期）"
+    },
+    {
+     "term": "outcry",
+     "zh": "強烈抗議、公憤（財經指市場強烈反彈）"
+    },
+    {
+     "term": "transit",
+     "zh": "大眾運輸（財經指貨物轉運、過境）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "charged in",
+     "kind": "grammar"
+    },
+    {
+     "text": "is due",
+     "kind": "phrase"
+    },
+    {
+     "text": "public outcry",
+     "kind": "phrase"
+    },
+    {
+     "text": "transit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Liang Jie Cai, a 42-year-old Brooklyn resident, was left paralyzed after police say the boy, who was 12 at the time of the incident, and two teens attacked him in late November, causing severe trauma to his head when two of them punched and kicked him on the ground.",
+   "p": 0,
+   "i": 2,
+   "zh": "42 歲的布魯克林居民梁傑蔡（Liang Jie Cai）於去年 11 月底遭該名案發時僅 12 歲的男孩及兩名青少年襲擊後陷入癱瘓；警方指出，當時其中兩人在他倒地時拳打腳踢，造成他頭部嚴重創傷。",
+   "grammar": "逗號加「causing...」分詞構句表附帶結果",
+   "vocab": [
+    {
+     "term": "resident",
+     "zh": "居民（財經指稅務居民）"
+    },
+    {
+     "term": "paralyzed",
+     "zh": "癱瘓的（財經喻指市場或機構停擺）"
+    },
+    {
+     "term": "incident",
+     "zh": "事件（財經指資安或營運異常事件）"
+    },
+    {
+     "term": "trauma",
+     "zh": "創傷（財經喻指市場受創後的衝擊）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "resident",
+     "kind": "vocab"
+    },
+    {
+     "text": "was left",
+     "kind": "phrase"
+    },
+    {
+     "text": "incident",
+     "kind": "vocab"
+    },
+    {
+     "text": "causing",
+     "kind": "grammar"
+    },
+    {
+     "text": "severe trauma",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "After being hospitalized for more than a week, Liang died Friday.",
+   "p": 0,
+   "i": 3,
+   "zh": "在住院治療超過一週後，梁先生於週五逝世。",
+   "grammar": "「After being + p.p.」表被動動作之後",
+   "vocab": [
+    {
+     "term": "hospitalize",
+     "zh": "送醫住院治療"
+    },
+    {
+     "term": "more than",
+     "zh": "超過、多於（財經報告常用數據比較詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "After being hospitalized",
+     "kind": "grammar"
+    },
+    {
+     "text": "more than",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Prosecutors say they have not ruled out the possibility of hate crime charges, as the violence has drawn local and nationwide calls for accountability for attacks against Asian Americans.",
+   "p": 0,
+   "i": 4,
+   "zh": "檢方表示尚未排除以仇恨犯罪起訴的可能性，因為這起暴力事件已引發地方與全美呼籲追究針對亞裔美國人攻擊事件責任的聲浪。",
+   "grammar": "「as」引導原因副詞子句，相當於 because",
+   "vocab": [
+    {
+     "term": "prosecutor",
+     "zh": "檢察官"
+    },
+    {
+     "term": "rule out",
+     "zh": "排除……的可能性（常用於商業與政策風險評估）"
+    },
+    {
+     "term": "accountability",
+     "zh": "問責、責任歸屬（財經指公司治理與當責性）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Prosecutors",
+     "kind": "vocab"
+    },
+    {
+     "text": "ruled out",
+     "kind": "phrase"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    },
+    {
+     "text": "accountability",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "A weekend protest in New York City drew thousands, calling for justice.",
+   "p": 0,
+   "i": 5,
+   "zh": "紐約市一場週末抗議活動吸引了數千人參與，呼籲伸張正義。",
+   "grammar": "「calling for...」現在分詞片語補充說明訴求",
+   "vocab": [
+    {
+     "term": "protest",
+     "zh": "抗議、抗議活動"
+    },
+    {
+     "term": "draw",
+     "zh": "吸引（財經指吸引資金、提領款項）"
+    },
+    {
+     "term": "call for",
+     "zh": "呼籲、要求（財經指要求改革或增資）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "protest",
+     "kind": "vocab"
+    },
+    {
+     "text": "drew",
+     "kind": "vocab"
+    },
+    {
+     "text": "calling for",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "A 17-year-old boy and a 15-year-old girl have also been arrested and charged in the attack, according to police.",
+   "p": 0,
+   "i": 6,
+   "zh": "警方表示，另有兩名分別為 17 歲的少年與 15 歲的少女因涉入這起攻擊事件而被捕並遭到起訴。",
+   "grammar": "「have been + p.p.」現在完成被動式表結果",
+   "vocab": [
+    {
+     "term": "arrest",
+     "zh": "逮捕（財經喻指遏止、止住跌勢）"
+    },
+    {
+     "term": "according to",
+     "zh": "根據、依照（財經與新聞報告常用引述詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have also been arrested",
+     "kind": "grammar"
+    },
+    {
+     "text": "charged in",
+     "kind": "phrase"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Police have withheld the juveniles' names because of their ages.",
+   "p": 0,
+   "i": 7,
+   "zh": "基於年齡考量，警方並未公布這些青少年嫌犯的姓名。",
+   "grammar": "「because of + 名詞」表原因，後不接子句",
+   "vocab": [
+    {
+     "term": "withhold",
+     "zh": "隱瞞、保留不發（財經指預扣稅款、扣留款項）"
+    },
+    {
+     "term": "juvenile",
+     "zh": "青少年的、未成年人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "withheld",
+     "kind": "vocab"
+    },
+    {
+     "text": "juveniles",
+     "kind": "vocab"
+    },
+    {
+     "text": "because of",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Here's what we know about Liang's killing and the community's reaction to the attack.",
+   "p": 0,
+   "i": 8,
+   "zh": "以下是我們目前掌握關於梁先生遇害及社區對此攻擊事件反應的資訊。",
+   "grammar": "「what we know...」名詞子句作主詞補語",
+   "vocab": [
+    {
+     "term": "community",
+     "zh": "社區、社群（財經指投資人社群、商界）"
+    },
+    {
+     "term": "reaction",
+     "zh": "反應（財經指市場對消息或政策的反應）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what we know",
+     "kind": "grammar"
+    },
+    {
+     "text": "community",
+     "kind": "vocab"
+    },
+    {
+     "text": "reaction to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "What are the suspects charged with?",
+   "p": 0,
+   "i": 9,
+   "zh": "這些嫌犯被指控什麼罪名？",
+   "grammar": "「be charged with」疑問句，what 置句首",
+   "vocab": [
+    {
+     "term": "suspect",
+     "zh": "嫌疑犯；動詞表懷疑（財經常用於評估異常）"
+    },
+    {
+     "term": "be charged with",
+     "zh": "被指控……罪名"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "suspects",
+     "kind": "vocab"
+    },
+    {
+     "text": "charged with",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Liang had been on a northbound D train in Brooklyn at around 9:20 p.m. on November 25 when two people approached him, New York City police said in a news release.",
+   "p": 0,
+   "i": 10,
+   "zh": "紐約市警方在新聞稿中表示，11 月 25 日晚間約 9 點 20 分，梁先生當時正搭乘布魯克林一班北行 D 線列車，有兩名人士靠近他。",
+   "grammar": "「had been... when」表過去某事發生前的持續狀態",
+   "vocab": [
+    {
+     "term": "northbound",
+     "zh": "北行的（財經指北向資金）"
+    },
+    {
+     "term": "approach",
+     "zh": "靠近、接洽（財經指商業接洽或處理方法）"
+    },
+    {
+     "term": "news release",
+     "zh": "新聞稿（企業與公關部門常用詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "had been",
+     "kind": "grammar"
+    },
+    {
+     "text": "northbound",
+     "kind": "vocab"
+    },
+    {
+     "text": "approached",
+     "kind": "vocab"
+    },
+    {
+     "text": "news release",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Two of the juveniles struck Liang multiple times and caused him to fall to the ground, NYPD Det.",
+   "p": 0,
+   "i": 11,
+   "zh": "紐約市警局警探表示，其中兩名青少年多次毆打梁男，導致他倒地，",
+   "grammar": "cause + 受詞 + to V 表「導致某人做某事」",
+   "vocab": [
+    {
+     "term": "juvenile",
+     "zh": "青少年；未成年人（法律與合規常見詞）"
+    },
+    {
+     "term": "strike",
+     "zh": "毆打；罷工（勞資與財經新聞常用，過去式為 struck）"
+    },
+    {
+     "term": "multiple times",
+     "zh": "多次；數次（數據與稽核報告常見）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "juveniles",
+     "kind": "vocab"
+    },
+    {
+     "text": "struck",
+     "kind": "vocab"
+    },
+    {
+     "text": "multiple times",
+     "kind": "phrase"
+    },
+    {
+     "text": "caused him to fall",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Nathaniel Ullman wrote in a criminal complaint after reviewing surveillance video from the train and the subway station.",
+   "p": 0,
+   "i": 12,
+   "zh": "納撒尼爾·烏爾曼在檢視列車與地鐵站的監視器畫面後，於刑事起訴書中寫道。",
+   "grammar": "after + V-ing 表「在⋯⋯之後」",
+   "vocab": [
+    {
+     "term": "criminal complaint",
+     "zh": "刑事起訴書（法務與合規審查常見）"
+    },
+    {
+     "term": "review",
+     "zh": "檢視；審查（財報審計與風險評估常用）"
+    },
+    {
+     "term": "surveillance",
+     "zh": "監視；監管（金融監理常用 market surveillance 表市場監測）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "criminal complaint",
+     "kind": "phrase"
+    },
+    {
+     "text": "after reviewing",
+     "kind": "grammar"
+    },
+    {
+     "text": "surveillance",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "One of the suspects punched Liang in the head while he was lying on his back, with his head on the concrete, and another juvenile then stomped on Liang's face, the detective said in the complaint.",
+   "p": 0,
+   "i": 13,
+   "zh": "該名警探在起訴書中表示，其中一名嫌犯趁梁男仰躺、頭部貼著水泥地時朝他頭部揮拳，另一名青少年隨後踩踏梁男的臉部。",
+   "grammar": "with + 受詞 + 介系詞片語 表附帶狀態",
+   "vocab": [
+    {
+     "term": "suspect",
+     "zh": "嫌疑犯；懷疑（金融防制洗錢常用於可疑交易）"
+    },
+    {
+     "term": "punch",
+     "zh": "揮拳擊打"
+    },
+    {
+     "term": "concrete",
+     "zh": "水泥；具體的（商業企劃常用於具體方案）"
+    },
+    {
+     "term": "stomp",
+     "zh": "重踩；踩踏"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "suspects",
+     "kind": "vocab"
+    },
+    {
+     "text": "punched",
+     "kind": "vocab"
+    },
+    {
+     "text": "with his head on the concrete",
+     "kind": "grammar"
+    },
+    {
+     "text": "stomped",
+     "kind": "vocab"
+    },
+    {
+     "text": "complaint",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The suspects then fled on foot while first responders transported Liang to Maimonides Medical Center in critical condition, according to police.",
+   "p": 0,
+   "i": 14,
+   "zh": "根據警方說法，嫌犯隨後徒步逃逸，而急救人員則將命危的梁男送往邁蒙尼德醫療中心。",
+   "grammar": "while 連接兩個同時進行的對比動作",
+   "vocab": [
+    {
+     "term": "flee",
+     "zh": "逃離（過去式為 fled；財經常用於資本外逃 capital flight）"
+    },
+    {
+     "term": "on foot",
+     "zh": "徒步；步行"
+    },
+    {
+     "term": "first responder",
+     "zh": "第一線急救人員"
+    },
+    {
+     "term": "critical condition",
+     "zh": "危急狀況（商業專案亦指關鍵條件）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fled",
+     "kind": "vocab"
+    },
+    {
+     "text": "on foot",
+     "kind": "phrase"
+    },
+    {
+     "text": "while",
+     "kind": "grammar"
+    },
+    {
+     "text": "first responders",
+     "kind": "phrase"
+    },
+    {
+     "text": "critical condition",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Liang suffered a brain bleed, a fractured skull, was paralyzed and wasn't expected to survive, a doctor at the hospital told officials, according to the December 1 complaint.",
+   "p": 0,
+   "i": 15,
+   "zh": "根據 12 月 1 日的起訴書，該醫院的一名醫師告訴官員，梁男出現腦出血、顱骨骨折且癱瘓，預計難以存活。",
+   "grammar": "be expected to V 過去被動表不被預期",
+   "vocab": [
+    {
+     "term": "suffer",
+     "zh": "遭受；蒙受（財經常用於 suffer losses 蒙受虧損）"
+    },
+    {
+     "term": "fractured",
+     "zh": "骨折的；破裂的"
+    },
+    {
+     "term": "paralyzed",
+     "zh": "癱瘓的（商場亦比喻供應鏈或市場停擺）"
+    },
+    {
+     "term": "official",
+     "zh": "官員；官方的（常見於政府與監管機構公告）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "suffered",
+     "kind": "vocab"
+    },
+    {
+     "text": "wasn't expected to survive",
+     "kind": "grammar"
+    },
+    {
+     "text": "paralyzed",
+     "kind": "vocab"
+    },
+    {
+     "text": "officials",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Two days after the incident, on the afternoon of November 27, police arrested the 13-year-old, the NYPD said.",
+   "p": 0,
+   "i": 16,
+   "zh": "紐約市警局表示，事發兩天後的 11 月 27 日下午，警方逮捕了這名 13 歲少年。",
+   "grammar": "the + 數字-year-old 指特定年齡者",
+   "vocab": [
+    {
+     "term": "incident",
+     "zh": "事件；事故（企業資安或營運常稱 security incident）"
+    },
+    {
+     "term": "arrest",
+     "zh": "逮捕（金融犯罪新聞常見）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "incident",
+     "kind": "vocab"
+    },
+    {
+     "text": "arrested",
+     "kind": "vocab"
+    },
+    {
+     "text": "the 13-year-old",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Each juvenile was initially charged with attempted murder, along with assault counts connected to the attack, according to a law enforcement official.",
+   "p": 0,
+   "i": 17,
+   "zh": "根據一名執法官員的說法，每名青少年最初均被控謀殺未遂，以及與該起襲擊相關的傷害罪名。",
+   "grammar": "be charged with 表「被指控⋯⋯罪名」",
+   "vocab": [
+    {
+     "term": "initially",
+     "zh": "最初；起初（商業簡報常用於初期階段）"
+    },
+    {
+     "term": "charge with",
+     "zh": "指控；起訴（charge 財經亦指收費或記帳）"
+    },
+    {
+     "term": "along with",
+     "zh": "連同；以及（合約條款常見）"
+    },
+    {
+     "term": "count",
+     "zh": "罪名；計算（財經常用於總計與盤點）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "initially",
+     "kind": "vocab"
+    },
+    {
+     "text": "charged with",
+     "kind": "grammar"
+    },
+    {
+     "text": "along with",
+     "kind": "phrase"
+    },
+    {
+     "text": "counts",
+     "kind": "vocab"
+    },
+    {
+     "text": "law enforcement",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The 13-year-old entered a general denial to the charges and was remanded back into the custody of the Administration for Children's Services Division of Youth and Family Justice, according to a city official.",
+   "p": 0,
+   "i": 18,
+   "zh": "根據一名市府官員表示，這名 13 歲少年對指控提出全面否認，並被還押回兒童服務局青少年與家庭司法部門監管。",
+   "grammar": "was + V-pp 被動語態表被還押處置",
+   "vocab": [
+    {
+     "term": "general denial",
+     "zh": "全面否認（法務答辯用語）"
+    },
+    {
+     "term": "charge",
+     "zh": "指控；費用（財經核心字彙）"
+    },
+    {
+     "term": "remand",
+     "zh": "還押；發回重審（法律程序用語）"
+    },
+    {
+     "term": "custody",
+     "zh": "監管；託管（金融業指資產託管，如銀行託管業務）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "general denial",
+     "kind": "phrase"
+    },
+    {
+     "text": "charges",
+     "kind": "vocab"
+    },
+    {
+     "text": "was remanded",
+     "kind": "grammar"
+    },
+    {
+     "text": "custody",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He is due back in family court on Monday.",
+   "p": 0,
+   "i": 19,
+   "zh": "他預計於週一返回家事法庭出庭。",
+   "grammar": "be due + 副詞 表「預定於某時到達或返回」",
+   "vocab": [
+    {
+     "term": "due",
+     "zh": "預定的；到期的（財經極常用於票據或帳款到期 due date）"
+    },
+    {
+     "term": "family court",
+     "zh": "家事法庭"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "is due back",
+     "kind": "grammar"
+    },
+    {
+     "text": "family court",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The 17-year-old was arrested last Tuesday, police said.",
+   "p": 0,
+   "i": 20,
+   "zh": "警方表示，該名 17 歲少年已於上週二被捕。",
+   "grammar": "was + V-pp 過去被動搭明確過去時間",
+   "vocab": [
+    {
+     "term": "arrest",
+     "zh": "逮捕；阻止（金融犯罪或合規調查常見）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "was arrested",
+     "kind": "grammar"
+    },
+    {
+     "text": "last Tuesday",
+     "kind": "phrase"
+    },
+    {
+     "text": "police",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "A Brooklyn grand jury returned an indictment Friday charging him with second-degree attempted murder in connection with the beating, according to Brooklyn District Attorney Eric Gonzalez's office.",
+   "p": 0,
+   "i": 21,
+   "zh": "根據布魯克林區檢察官艾瑞克・岡薩雷斯辦公室的說法，布魯克林大陪審團週五提出起訴書，指控他與這起毆打事件有關，涉嫌二級謀殺未遂。",
+   "grammar": "現在分詞 charging 後位修飾起訴書內容。",
+   "vocab": [
+    {
+     "term": "indictment",
+     "zh": "起訴書（法律與金融犯罪調查常見詞）"
+    },
+    {
+     "term": "charge ... with",
+     "zh": "以…罪名指控（常用於司法或金融違規案件）"
+    },
+    {
+     "term": "in connection with",
+     "zh": "與…有關（商務與法律文件常用片語）"
+    },
+    {
+     "term": "District Attorney",
+     "zh": "地方檢察官（美國司法體系職稱）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "grand jury",
+     "kind": "phrase"
+    },
+    {
+     "text": "indictment",
+     "kind": "vocab"
+    },
+    {
+     "text": "charging",
+     "kind": "grammar"
+    },
+    {
+     "text": "in connection with",
+     "kind": "phrase"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "After Liang died, prosecutors planned to go back to the grand jury to seek second-degree murder charges following the completion of the medical examiner's report, the office said in a news release.",
+   "p": 0,
+   "i": 22,
+   "zh": "該辦公室在新聞稿中表示，在梁先生過世後，檢方計劃待法醫報告完成後，再次向大陪審團請求起訴二級謀殺罪。",
+   "grammar": "following 作介系詞，表「在…之後」。",
+   "vocab": [
+    {
+     "term": "prosecutor",
+     "zh": "檢察官（金融弊案中代表公權力起訴的一方）"
+    },
+    {
+     "term": "seek",
+     "zh": "尋求、請求（商務談判與法律訴訟常見動詞）"
+    },
+    {
+     "term": "completion",
+     "zh": "完成、結束（專案管理與合約常用名詞）"
+    },
+    {
+     "term": "news release",
+     "zh": "新聞稿（企業公關與財經資訊發布常用）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "prosecutors",
+     "kind": "vocab"
+    },
+    {
+     "text": "following",
+     "kind": "grammar"
+    },
+    {
+     "text": "completion",
+     "kind": "vocab"
+    },
+    {
+     "text": "news release",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The 17-year-old has a court date scheduled for December 14 in the Brooklyn Supreme Court's youth part.",
+   "p": 0,
+   "i": 23,
+   "zh": "這名 17 歲少年預定於 12 月 14 日在布魯克林最高法院青少年庭出庭。",
+   "grammar": "過去分詞 scheduled 後位修飾名詞。",
+   "vocab": [
+    {
+     "term": "court date",
+     "zh": "出庭日期（法律訴訟程序用語）"
+    },
+    {
+     "term": "scheduled for",
+     "zh": "排定於…（商務會議與排程高頻片語）"
+    },
+    {
+     "term": "Supreme Court",
+     "zh": "最高法院（紐約州審判體系指主要初審法院）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "court date",
+     "kind": "phrase"
+    },
+    {
+     "text": "scheduled",
+     "kind": "grammar"
+    },
+    {
+     "text": "Supreme Court",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The New York City Chief Medical Examiner's Office ruled Liang's death a homicide caused by complications of blunt force injuries to his head.",
+   "p": 0,
+   "i": 24,
+   "zh": "紐約市首席法醫辦公室裁定，梁先生的死因為頭部遭鈍器重擊引發併發症的殺人案。",
+   "grammar": "rule + 受詞 + 名詞補語，表「裁定某事為…」。",
+   "vocab": [
+    {
+     "term": "rule",
+     "zh": "裁定、判決（法院或主管機關對金融規範的認定）"
+    },
+    {
+     "term": "homicide",
+     "zh": "殺人案、他殺"
+    },
+    {
+     "term": "complication",
+     "zh": "併發症；複雜情況（商務上亦指棘手問題）"
+    },
+    {
+     "term": "blunt force",
+     "zh": "鈍器重擊、鈍力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ruled",
+     "kind": "grammar"
+    },
+    {
+     "text": "homicide",
+     "kind": "vocab"
+    },
+    {
+     "text": "complications",
+     "kind": "vocab"
+    },
+    {
+     "text": "blunt force",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Police arrested the 15-year-old last week, the NYPD said.",
+   "p": 0,
+   "i": 25,
+   "zh": "紐約市警局表示，警方已於上週逮捕這名 15 歲少女。",
+   "grammar": "the + 年齡複合形容詞作名詞，指特定的人。",
+   "vocab": [
+    {
+     "term": "arrest",
+     "zh": "逮捕（常見於金融犯罪或內線交易新聞）"
+    },
+    {
+     "term": "NYPD",
+     "zh": "紐約市警察局（New York Police Department 縮寫）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "arrested",
+     "kind": "vocab"
+    },
+    {
+     "text": "the 15-year-old",
+     "kind": "grammar"
+    },
+    {
+     "text": "last week",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Her case is also expected to be handled in family court.",
+   "p": 0,
+   "i": 26,
+   "zh": "她的案件預計也將交由家事法庭審理。",
+   "grammar": "be expected to + 原形動詞，表「預計將…」。",
+   "vocab": [
+    {
+     "term": "case",
+     "zh": "案件、個案（商業與法律領域皆極常用）"
+    },
+    {
+     "term": "handle",
+     "zh": "處理、審理（商務上指處理客戶、交易或危機）"
+    },
+    {
+     "term": "family court",
+     "zh": "家事法庭"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "case",
+     "kind": "vocab"
+    },
+    {
+     "text": "expected to",
+     "kind": "grammar"
+    },
+    {
+     "text": "handled",
+     "kind": "vocab"
+    },
+    {
+     "text": "family court",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "No hate crime charges have been filed.",
+   "p": 0,
+   "i": 27,
+   "zh": "目前尚未提出任何仇恨犯罪指控。",
+   "grammar": "現在完成被動語態，強調截至目前的狀態。",
+   "vocab": [
+    {
+     "term": "hate crime",
+     "zh": "仇恨犯罪"
+    },
+    {
+     "term": "charge",
+     "zh": "指控、罪名（財經上亦指費用、收費）"
+    },
+    {
+     "term": "file",
+     "zh": "提出（訴訟、申請或向監管機構申報財報）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hate crime",
+     "kind": "phrase"
+    },
+    {
+     "text": "charges",
+     "kind": "vocab"
+    },
+    {
+     "text": "have been filed",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Gonzalez told CNN affiliate WABC there wasn't enough evidence at this time, after reviewing video with audio of the moments leading up to the assault, to find bias motivated the attack.",
+   "p": 0,
+   "i": 28,
+   "zh": "岡薩雷斯告訴 CNN 旗下電視台 WABC，在檢視過攻擊發生前帶有音訊的影片後，目前沒有足夠證據認定這起攻擊是由偏見所引起。",
+   "grammar": "enough + 名詞 + to V，表「足夠…以致於能…」。",
+   "vocab": [
+    {
+     "term": "affiliate",
+     "zh": "附屬機構、聯播網（企業集團中指關聯企業）"
+    },
+    {
+     "term": "evidence",
+     "zh": "證據（稽核、合規與法律調查核心詞彙）"
+    },
+    {
+     "term": "lead up to",
+     "zh": "導致、在…之前發生（分析事件或市場波動前兆）"
+    },
+    {
+     "term": "motivate",
+     "zh": "驅使、激發（管理上指激勵員工，法律上指犯案動機）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "affiliate",
+     "kind": "vocab"
+    },
+    {
+     "text": "enough",
+     "kind": "grammar"
+    },
+    {
+     "text": "evidence",
+     "kind": "vocab"
+    },
+    {
+     "text": "leading up to",
+     "kind": "phrase"
+    },
+    {
+     "text": "motivated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The Brooklyn District Attorney's Office didn't respond to CNN's request for comment.",
+   "p": 0,
+   "i": 29,
+   "zh": "布魯克林區檢察官辦公室並未回應 CNN 的置評請求。",
+   "grammar": "respond to 為不及物動詞搭配，表「回應某事」。",
+   "vocab": [
+    {
+     "term": "respond to",
+     "zh": "回應（商務書信與公關危機處理高頻片語）"
+    },
+    {
+     "term": "request for comment",
+     "zh": "請求置評（媒體採訪與企業公關標準用語）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "District Attorney's Office",
+     "kind": "phrase"
+    },
+    {
+     "text": "respond to",
+     "kind": "grammar"
+    },
+    {
+     "text": "request for comment",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Family grieves beloved father Liang's family called him Jacky.",
+   "p": 0,
+   "i": 30,
+   "zh": "家屬哀悼摯愛的父親；梁先生的家人平時都叫他 Jacky。",
+   "grammar": "call + 受詞 + 名詞補語，表「稱呼某人為…」。",
+   "vocab": [
+    {
+     "term": "grieve",
+     "zh": "哀悼、深感悲痛"
+    },
+    {
+     "term": "beloved",
+     "zh": "摯愛的、深受愛戴的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "grieves",
+     "kind": "vocab"
+    },
+    {
+     "text": "beloved",
+     "kind": "vocab"
+    },
+    {
+     "text": "called him Jacky",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "He is remembered as a hardworking chef and Chinese immigrant who worked long hours to provide for his family, Jimmy Wu, Liang's cousin, said in a verified GoFundMe campaign.",
+   "p": 0,
+   "i": 31,
+   "zh": "梁的表弟吉米．吳在一個經過認證的 GoFundMe 募款活動中表示，梁被緬懷為一位勤奮的廚師和華裔移民，為了養家而長時間工作。",
+   "grammar": "be remembered as 表「被緬懷為」。",
+   "vocab": [
+    {
+     "term": "immigrant",
+     "zh": "移民"
+    },
+    {
+     "term": "provide for",
+     "zh": "扶養、供養（家庭）"
+    },
+    {
+     "term": "verified",
+     "zh": "經認證的、經核實的"
+    },
+    {
+     "term": "campaign",
+     "zh": "（募款／宣傳）活動"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "is remembered as",
+     "kind": "grammar"
+    },
+    {
+     "text": "hardworking",
+     "kind": "vocab"
+    },
+    {
+     "text": "immigrant",
+     "kind": "vocab"
+    },
+    {
+     "text": "provide for",
+     "kind": "phrase"
+    },
+    {
+     "text": "verified",
+     "kind": "vocab"
+    },
+    {
+     "text": "campaign",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Liang also left behind his 75-year-old mother and his 11-year-old son, who live in China.",
+   "p": 0,
+   "i": 32,
+   "zh": "梁還留下了住在中國的 75 歲母親和 11 歲兒子。",
+   "grammar": "逗點後 who 引導非限定關係子句。",
+   "vocab": [
+    {
+     "term": "leave behind",
+     "zh": "留下（遺屬或遺產）"
+    },
+    {
+     "term": "75-year-old",
+     "zh": "75 歲的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "left behind",
+     "kind": "phrase"
+    },
+    {
+     "text": "75-year-old",
+     "kind": "vocab"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "His family started the GoFundMe to help with medical costs, as well as support and travel costs for his son and mother to get to New York City, Wu said in the fundraiser, which has raised more than $5 million as of Monday afternoon.",
+   "p": 0,
+   "i": 33,
+   "zh": "吳在該募款活動中表示，他的家人發起 GoFundMe 是為了幫助支付醫療費用，以及他兒子和母親前往紐約市的撫養與旅費；截至週一下午，該活動已籌集超過 500 萬美元。",
+   "grammar": "as well as 連接名詞；which 補充說明。",
+   "vocab": [
+    {
+     "term": "medical costs",
+     "zh": "醫療費用"
+    },
+    {
+     "term": "fundraiser",
+     "zh": "募款活動、籌款項目"
+    },
+    {
+     "term": "raise",
+     "zh": "籌集（資金）"
+    },
+    {
+     "term": "as of",
+     "zh": "截至（特定時間點）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "medical costs",
+     "kind": "phrase"
+    },
+    {
+     "text": "as well as",
+     "kind": "grammar"
+    },
+    {
+     "text": "fundraiser",
+     "kind": "fin"
+    },
+    {
+     "text": "which",
+     "kind": "grammar"
+    },
+    {
+     "text": "raised",
+     "kind": "vocab"
+    },
+    {
+     "text": "as of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"It's been a tragic shock for (the family),\" Jennifer Wu, a lawyer representing the family, told CNN.",
+   "p": 0,
+   "i": 34,
+   "zh": "代表該家庭的律師珍妮佛．吳告訴 CNN：「這對（這家人）來說是一場悲慘的打擊。」",
+   "grammar": "分詞片語 representing 作後位修飾。",
+   "vocab": [
+    {
+     "term": "tragic",
+     "zh": "悲慘的、悲劇性的"
+    },
+    {
+     "term": "shock",
+     "zh": "打擊、震驚"
+    },
+    {
+     "term": "lawyer",
+     "zh": "律師"
+    },
+    {
+     "term": "represent",
+     "zh": "代表、代理（法律或商務事務）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tragic",
+     "kind": "vocab"
+    },
+    {
+     "text": "shock",
+     "kind": "vocab"
+    },
+    {
+     "text": "lawyer",
+     "kind": "vocab"
+    },
+    {
+     "text": "representing",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"They want to set a good example for their own family, and so they're approaching this with extreme courage and faith that they can make it through this and honor Jacky's life.\"",
+   "p": 0,
+   "i": 35,
+   "zh": "「他們想為自己的家庭樹立好榜樣，因此他們正以極大的勇氣和信念面對這件事，相信他們能度過難關並紀念傑基的一生。」",
+   "grammar": "that 引導同位語子句，說明 faith 內容。",
+   "vocab": [
+    {
+     "term": "set a good example",
+     "zh": "樹立好榜樣"
+    },
+    {
+     "term": "approach",
+     "zh": "處理、面對（問題或局勢）"
+    },
+    {
+     "term": "faith",
+     "zh": "信念、信任"
+    },
+    {
+     "term": "make it through",
+     "zh": "度過（難關）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "set a good example",
+     "kind": "phrase"
+    },
+    {
+     "text": "approaching",
+     "kind": "vocab"
+    },
+    {
+     "text": "faith",
+     "kind": "vocab"
+    },
+    {
+     "text": "that",
+     "kind": "grammar"
+    },
+    {
+     "text": "make it through",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"He worked so hard throughout his life, always trying to build a better future for his family,\" Liang's family said in a statement released Saturday.",
+   "p": 0,
+   "i": 36,
+   "zh": "梁的家人在週六發布的聲明中表示：「他一生都如此努力工作，總是試圖為家人建立更好的未來。」",
+   "grammar": "always trying 為分詞構句表伴隨。",
+   "vocab": [
+    {
+     "term": "throughout",
+     "zh": "貫穿、在整個……期間"
+    },
+    {
+     "term": "future",
+     "zh": "未來、前景"
+    },
+    {
+     "term": "statement",
+     "zh": "聲明、報告"
+    },
+    {
+     "term": "release",
+     "zh": "發布、公布"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "throughout",
+     "kind": "vocab"
+    },
+    {
+     "text": "always trying",
+     "kind": "grammar"
+    },
+    {
+     "text": "statement",
+     "kind": "vocab"
+    },
+    {
+     "text": "released",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"But he never had the chance to truly enjoy the life he worked so hard to build.\"",
+   "p": 0,
+   "i": 37,
+   "zh": "「但他從未有機會真正享受他如此努力打拚建立的生活。」",
+   "grammar": "the life 後省略關係代名詞 that。",
+   "vocab": [
+    {
+     "term": "have the chance to",
+     "zh": "有機會去做……"
+    },
+    {
+     "term": "truly",
+     "zh": "真正地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "had the chance to",
+     "kind": "phrase"
+    },
+    {
+     "text": "truly",
+     "kind": "vocab"
+    },
+    {
+     "text": "the life he worked so hard to build",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"He lived an exemplary life, where he worked seven days a week, 11-hour shifts to provide for his family.",
+   "p": 0,
+   "i": 38,
+   "zh": "「他過著堪為楷模的生活，每週工作七天、每次輪班 11 小時來養家。",
+   "grammar": "where 引導關係副詞子句，補充說明 life。",
+   "vocab": [
+    {
+     "term": "exemplary",
+     "zh": "堪為模範的、典範的"
+    },
+    {
+     "term": "shift",
+     "zh": "輪班、班次"
+    },
+    {
+     "term": "provide for",
+     "zh": "扶養、供養"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exemplary",
+     "kind": "vocab"
+    },
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "seven days a week",
+     "kind": "phrase"
+    },
+    {
+     "text": "11-hour shifts",
+     "kind": "phrase"
+    },
+    {
+     "text": "provide for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "He did not smoke.",
+   "p": 0,
+   "i": 39,
+   "zh": "他不抽菸。",
+   "grammar": "did not + 原形動詞表過去否定。",
+   "vocab": [
+    {
+     "term": "smoke",
+     "zh": "抽菸"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "did not",
+     "kind": "grammar"
+    },
+    {
+     "text": "smoke",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He did not drink.",
+   "p": 0,
+   "i": 40,
+   "zh": "他不喝酒。",
+   "grammar": "did not + 原形動詞表過去否定。",
+   "vocab": [
+    {
+     "term": "drink",
+     "zh": "喝酒、飲酒"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "did not",
+     "kind": "grammar"
+    },
+    {
+     "text": "drink",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "All he did was work for his family,\" Jennifer Wu said.",
+   "p": 0,
+   "i": 41,
+   "zh": "珍妮佛·吳說：「他所做的一切都是為了養家。」",
+   "grammar": "All S did was V：所做的只是…",
+   "vocab": [
+    {
+     "term": "all he did",
+     "zh": "他所做的一切（強調唯一目的）"
+    },
+    {
+     "term": "work for his family",
+     "zh": "為家庭打拚、養家活口"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "All he did was work",
+     "kind": "grammar"
+    },
+    {
+     "text": "work for his family",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Fundamentally, he was an optimist.",
+   "p": 0,
+   "i": 42,
+   "zh": "「從根本上來說，他是個樂觀主義者。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fundamentally",
+     "zh": "從根本上、本質上（財經中常用於基本面分析）"
+    },
+    {
+     "term": "optimist",
+     "zh": "樂觀主義者（市場上亦指看多派）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fundamentally",
+     "kind": "vocab"
+    },
+    {
+     "text": "optimist",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He believed deeply in the American dream.\"",
+   "p": 0,
+   "i": 43,
+   "zh": "他深信美國夢。」",
+   "grammar": "believe in + N：深信某事物",
+   "vocab": [
+    {
+     "term": "believe deeply in",
+     "zh": "深信、篤信"
+    },
+    {
+     "term": "the American dream",
+     "zh": "美國夢（透過努力實現財富與階級流動的信念）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "believed deeply in",
+     "kind": "grammar"
+    },
+    {
+     "text": "the American dream",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Liang's cousin said he did not want hatred or revenge.",
+   "p": 0,
+   "i": 44,
+   "zh": "梁的表親表示，他不希望看到仇恨或報復。",
+   "grammar": "said (that) + 子句：間接引述",
+   "vocab": [
+    {
+     "term": "hatred",
+     "zh": "仇恨、憎恨"
+    },
+    {
+     "term": "revenge",
+     "zh": "報復、復仇"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "said he did not want",
+     "kind": "grammar"
+    },
+    {
+     "text": "hatred",
+     "kind": "vocab"
+    },
+    {
+     "text": "revenge",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"We want love, we want justice,\" Jimmy Wu said.",
+   "p": 0,
+   "i": 45,
+   "zh": "吉米·吳說：「我們要愛，我們要正義。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "justice",
+     "zh": "正義、公正（亦指司法制度）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "love",
+     "kind": "vocab"
+    },
+    {
+     "text": "justice",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"And we want every ordinary person to have the right to return home safely.\"",
+   "p": 0,
+   "i": 46,
+   "zh": "「而且我們希望每個平凡人都有權平安回家。」",
+   "grammar": "want + O + to V：希望某人做某事",
+   "vocab": [
+    {
+     "term": "ordinary",
+     "zh": "平凡的、普通的（如 ordinary shares 普通股）"
+    },
+    {
+     "term": "have the right to",
+     "zh": "有權…（常見於法規與股東權益條款）"
+    },
+    {
+     "term": "return home safely",
+     "zh": "平安返家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "want every ordinary person to have",
+     "kind": "grammar"
+    },
+    {
+     "text": "ordinary",
+     "kind": "vocab"
+    },
+    {
+     "text": "have the right to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "New York City Mayor Zohran Mamdani said he spoke with President Donald Trump, who granted visas to Liang's family and son, on Sunday night.",
+   "p": 0,
+   "i": 47,
+   "zh": "紐約市長卓蘭·曼達尼表示，他週日晚間與川普總統通話，川普總統批准了梁家與其子的簽證。",
+   "grammar": ", who + V：非限定關係子句補充說明",
+   "vocab": [
+    {
+     "term": "spoke with",
+     "zh": "與…通話、會談"
+    },
+    {
+     "term": "grant",
+     "zh": "核准、授予（常用於政府補助、許可或選擇權）"
+    },
+    {
+     "term": "visa",
+     "zh": "簽證"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "who granted",
+     "kind": "grammar"
+    },
+    {
+     "text": "spoke with",
+     "kind": "phrase"
+    },
+    {
+     "text": "visas",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Mamdani said he was \"grateful\" Trump granted the request, but that \"there is still so much work to do to deliver justice.\"",
+   "p": 0,
+   "i": 48,
+   "zh": "曼達尼表示，他「感謝」川普批准這項請求，但「要伸張正義，仍有許多工作要做」。",
+   "grammar": "said...but that...：平行受詞子句",
+   "vocab": [
+    {
+     "term": "grateful",
+     "zh": "感激的、感謝的"
+    },
+    {
+     "term": "grant the request",
+     "zh": "批准請求（常用於行政與商業審核）"
+    },
+    {
+     "term": "deliver justice",
+     "zh": "伸張正義"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "but that",
+     "kind": "grammar"
+    },
+    {
+     "text": "grateful",
+     "kind": "vocab"
+    },
+    {
+     "text": "granted the request",
+     "kind": "phrase"
+    },
+    {
+     "text": "deliver justice",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Outrage grows from community Mamdani called the attack \"horrific.\"",
+   "p": 0,
+   "i": 49,
+   "zh": "社區憤怒情緒升溫，曼達尼稱這起襲擊「駭人聽聞」。",
+   "grammar": "call + O + 形容詞：稱某事物為…",
+   "vocab": [
+    {
+     "term": "outrage",
+     "zh": "憤怒、義憤（常用於公眾或市場反彈）"
+    },
+    {
+     "term": "community",
+     "zh": "社區、社群"
+    },
+    {
+     "term": "horrific",
+     "zh": "駭人聽聞的、極其可怕的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "called the attack \"horrific.\"",
+     "kind": "grammar"
+    },
+    {
+     "text": "Outrage",
+     "kind": "vocab"
+    },
+    {
+     "text": "community",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "On Friday, after Liang died, the mayor met with the family, saying in an X post that his killing \"is also being felt deeply by Asian Americans, Chinese Americans, as well as service workers across our city.\"",
+   "p": 0,
+   "i": 50,
+   "zh": "週五梁先生過世後，市長與家屬會面，並在 X 平台貼文中表示，他的遇害「讓亞裔美國人、華裔美國人以及本市各地的服務業工作者都深感痛心」。",
+   "grammar": ", saying...：分詞構句表附帶動作",
+   "vocab": [
+    {
+     "term": "meet with",
+     "zh": "與…會面、會談"
+    },
+    {
+     "term": "as well as",
+     "zh": "以及、和"
+    },
+    {
+     "term": "service workers",
+     "zh": "服務業從業人員（勞動市場與經濟統計常用詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": ", saying",
+     "kind": "grammar"
+    },
+    {
+     "text": "met with",
+     "kind": "phrase"
+    },
+    {
+     "text": "as well as",
+     "kind": "phrase"
+    },
+    {
+     "text": "service workers",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "China's Ministry of Foreign Affairs also expressed its condolences to Liang's family and said its consulate general had lodged \"solemn representations\" with the United States.",
+   "p": 0,
+   "i": 51,
+   "zh": "中國外交部也向梁家表達慰問，並表示其總領事館已向美國提出「嚴正交涉」。",
+   "grammar": "had lodged 為過去完成式，表更早發生的動作。",
+   "vocab": [
+    {
+     "term": "condolences",
+     "zh": "慰問、哀悼（常用複數）"
+    },
+    {
+     "term": "consulate general",
+     "zh": "總領事館"
+    },
+    {
+     "term": "lodge",
+     "zh": "正式提出（抗議、申訴或交涉）"
+    },
+    {
+     "term": "solemn representations",
+     "zh": "嚴正交涉（外交或商務正式聲明）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "had lodged",
+     "kind": "grammar"
+    },
+    {
+     "text": "condolences",
+     "kind": "vocab"
+    },
+    {
+     "text": "consulate general",
+     "kind": "phrase"
+    },
+    {
+     "text": "solemn representations",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"We hope the US side will take seriously the issues reflected by this case and take concrete and effective measures to prevent discriminatory violence,\" spokesperson Mao Ning said in a media briefing.",
+   "p": 0,
+   "i": 52,
+   "zh": "發言人毛寧在媒體簡報會上表示：「我們希望美方認真對待此案反映的問題，並採取具體有效措施防止歧視性暴力。」",
+   "grammar": "reflected by 為過去分詞片語，後位修飾名詞。",
+   "vocab": [
+    {
+     "term": "take seriously",
+     "zh": "認真對待、重視"
+    },
+    {
+     "term": "concrete",
+     "zh": "具體的、實質的（常見於政策與財經措施）"
+    },
+    {
+     "term": "discriminatory",
+     "zh": "歧視性的"
+    },
+    {
+     "term": "briefing",
+     "zh": "簡報會、新聞發布會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reflected by",
+     "kind": "grammar"
+    },
+    {
+     "text": "take seriously",
+     "kind": "phrase"
+    },
+    {
+     "text": "concrete",
+     "kind": "vocab"
+    },
+    {
+     "text": "discriminatory",
+     "kind": "vocab"
+    },
+    {
+     "text": "briefing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The incident has prompted an outpouring of messages on social media about the attack, including from prominent Asian Americans and elected officials.",
+   "p": 0,
+   "i": 53,
+   "zh": "這起事件引發社群媒體上大量關於該襲擊的訊息湧現，其中包括知名亞裔美國人與民選官員的發聲。",
+   "grammar": "has prompted 用現在完成式，強調事件影響至今。",
+   "vocab": [
+    {
+     "term": "prompt",
+     "zh": "促使、引發（財經報告常用於說明市場反應原因）"
+    },
+    {
+     "term": "outpouring",
+     "zh": "大量湧現、抒發"
+    },
+    {
+     "term": "prominent",
+     "zh": "傑出的、知名的"
+    },
+    {
+     "term": "elected officials",
+     "zh": "民選官員"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has prompted",
+     "kind": "grammar"
+    },
+    {
+     "text": "outpouring",
+     "kind": "vocab"
+    },
+    {
+     "text": "prominent",
+     "kind": "vocab"
+    },
+    {
+     "text": "elected officials",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "A rally Saturday afternoon drew an estimated 10,000 people, a law enforcement official said.",
+   "p": 0,
+   "i": 54,
+   "zh": "一名執法官員表示，週六下午的一場集會估計吸引了約一萬人參加。",
+   "grammar": "an estimated + 數字，表「估計約⋯⋯」。",
+   "vocab": [
+    {
+     "term": "rally",
+     "zh": "集會、遊行（在財經英語中也指股市反彈）"
+    },
+    {
+     "term": "draw",
+     "zh": "吸引（人潮、資金或關注）"
+    },
+    {
+     "term": "estimated",
+     "zh": "估計的、預估的"
+    },
+    {
+     "term": "law enforcement",
+     "zh": "執法（部門）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rally",
+     "kind": "fin"
+    },
+    {
+     "text": "an estimated",
+     "kind": "grammar"
+    },
+    {
+     "text": "drew",
+     "kind": "vocab"
+    },
+    {
+     "text": "law enforcement",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "They marched across the Brooklyn Bridge to New York City Hall in Manhattan, the official said.",
+   "p": 0,
+   "i": 55,
+   "zh": "該官員表示，他們遊行穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳。",
+   "grammar": "across... to... 精準標示移動路徑。",
+   "vocab": [
+    {
+     "term": "march",
+     "zh": "遊行、行進"
+    },
+    {
+     "term": "City Hall",
+     "zh": "市政廳"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "across",
+     "kind": "grammar"
+    },
+    {
+     "text": "marched",
+     "kind": "vocab"
+    },
+    {
+     "text": "City Hall",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Demonstrators chanted \"We are Jacky\" and \"We want justice\" to demand accountability and safer subways and streets.",
+   "p": 0,
+   "i": 56,
+   "zh": "示威者高喊「我們是 Jacky」和「我們要正義」，要求究責並呼籲建立更安全的地鐵與街道。",
+   "grammar": "to demand... 為不定詞片語，說明抗議目的。",
+   "vocab": [
+    {
+     "term": "demonstrator",
+     "zh": "示威者、抗議人士"
+    },
+    {
+     "term": "chant",
+     "zh": "反覆高喊（口號）"
+    },
+    {
+     "term": "justice",
+     "zh": "正義、司法公正"
+    },
+    {
+     "term": "accountability",
+     "zh": "究責、問責制（常用於公司治理與財經法規）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "to demand",
+     "kind": "grammar"
+    },
+    {
+     "text": "Demonstrators",
+     "kind": "vocab"
+    },
+    {
+     "text": "chanted",
+     "kind": "vocab"
+    },
+    {
+     "text": "accountability",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Many Asian New Yorkers recounted their own experiences facing discrimination in the city, including amid increases in anti-Asian sentiments during the Covid-19 pandemic.",
+   "p": 0,
+   "i": 57,
+   "zh": "許多亞裔紐約客述說自己在該市面臨歧視的親身經歷，包括在新冠疫情期間反亞裔情緒高漲之際。",
+   "grammar": "facing... 為現在分詞片語，修飾前方名詞。",
+   "vocab": [
+    {
+     "term": "recount",
+     "zh": "詳述、敘述"
+    },
+    {
+     "term": "discrimination",
+     "zh": "歧視"
+    },
+    {
+     "term": "amid",
+     "zh": "在⋯⋯之中（財經新聞常用於描述市場或總經背景）"
+    },
+    {
+     "term": "sentiment",
+     "zh": "情緒、觀感（財經中常指市場情緒）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "facing",
+     "kind": "grammar"
+    },
+    {
+     "text": "recounted",
+     "kind": "vocab"
+    },
+    {
+     "text": "amid",
+     "kind": "vocab"
+    },
+    {
+     "text": "sentiments",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"I feel like when we go on the public transportation or walk around, we have to be extra careful of our surroundings,\" Sandy Yang, a Manhattan resident, said at the rally.",
+   "p": 0,
+   "i": 58,
+   "zh": "曼哈頓居民楊桑迪在集會上說：「我覺得當我們搭乘大眾運輸或外出走動時，必須對周遭環境格外小心。」",
+   "grammar": "feel like + 子句，口語表「覺得好像⋯⋯」。",
+   "vocab": [
+    {
+     "term": "public transportation",
+     "zh": "大眾運輸"
+    },
+    {
+     "term": "extra careful",
+     "zh": "格外小心"
+    },
+    {
+     "term": "surroundings",
+     "zh": "周遭環境"
+    },
+    {
+     "term": "resident",
+     "zh": "居民"
+    },
+    {
+     "term": "rally",
+     "zh": "上漲、反彈"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rally",
+     "kind": "fin"
+    },
+    {
+     "text": "feel like",
+     "kind": "grammar"
+    },
+    {
+     "text": "public transportation",
+     "kind": "phrase"
+    },
+    {
+     "text": "extra careful",
+     "kind": "phrase"
+    },
+    {
+     "text": "surroundings",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"And living in New York, born and raised here, it has truly changed the way I feel about safety in the community.\"",
+   "p": 0,
+   "i": 59,
+   "zh": "「在紐約生活，而且在這裡土生土長，這真的改變了我對社區安全的感受。」",
+   "grammar": "the way + 子句省略關係詞，表「⋯⋯的方式」。",
+   "vocab": [
+    {
+     "term": "born and raised",
+     "zh": "土生土長"
+    },
+    {
+     "term": "truly",
+     "zh": "真正地、確實地"
+    },
+    {
+     "term": "community",
+     "zh": "社區、社群"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the way I feel",
+     "kind": "grammar"
+    },
+    {
+     "text": "born and raised",
+     "kind": "phrase"
+    },
+    {
+     "text": "community",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "City Councilwoman Susan Zhuang, who organized the march, said she, along with her friends and family, see themselves in Liang — as immigrants who came to the country not speaking English and faced discrimination in the city.",
+   "p": 0,
+   "i": 60,
+   "zh": "籌辦這場遊行的市議員莊文怡表示，她和親友都在梁先生身上看到了自己的影子——作為來到這個國家時不會說英語並在城市中面臨歧視的移民。",
+   "grammar": "along with 引導插入語，語意串聯親友作複數動詞。",
+   "vocab": [
+    {
+     "term": "Councilwoman",
+     "zh": "女性市議員"
+    },
+    {
+     "term": "along with",
+     "zh": "連同、與⋯⋯一起"
+    },
+    {
+     "term": "see oneself in",
+     "zh": "在某人身上看到自己的影子"
+    },
+    {
+     "term": "immigrant",
+     "zh": "移民"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "along with",
+     "kind": "grammar"
+    },
+    {
+     "text": "Councilwoman",
+     "kind": "vocab"
+    },
+    {
+     "text": "see themselves in",
+     "kind": "phrase"
+    },
+    {
+     "text": "immigrants",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"I want to make sure he's not just a number,\" she told CNN.",
+   "p": 0,
+   "i": 61,
+   "zh": "「我想確保他不只是一個統計數字而已，」她告訴 CNN。",
+   "grammar": "make sure + 省略 that 的子句，表確保。",
+   "vocab": [
+    {
+     "term": "make sure",
+     "zh": "確保、確認（商業溝通常用）"
+    },
+    {
+     "term": "just a number",
+     "zh": "只是一個數字（失去個人重視）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make sure",
+     "kind": "grammar"
+    },
+    {
+     "text": "just a number",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Reported crime in New York City has declined overall in 2026, but transit crime in the subway system has increased, according to NYPD statistics.",
+   "p": 0,
+   "i": 62,
+   "zh": "根據紐約市警局的統計數據，2026 年紐約市整體通報犯罪率有所下降，但地鐵系統的大眾運輸犯罪卻增加了。",
+   "grammar": "according to + 名詞，引述數據來源。",
+   "vocab": [
+    {
+     "term": "decline",
+     "zh": "下降、衰退（財經報告常用於描述數據或景氣下滑）"
+    },
+    {
+     "term": "overall",
+     "zh": "整體而言、全面地"
+    },
+    {
+     "term": "transit",
+     "zh": "大眾運輸、轉運"
+    },
+    {
+     "term": "statistics",
+     "zh": "統計數據、統計學"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "declined",
+     "kind": "vocab"
+    },
+    {
+     "text": "overall",
+     "kind": "vocab"
+    },
+    {
+     "text": "according to",
+     "kind": "grammar"
+    },
+    {
+     "text": "statistics",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Some 2,039 incidents were reported in the transit system so far this year, compared to 1,963 by this time in 2025, marking an increase of close to 4%.",
+   "p": 0,
+   "i": 63,
+   "zh": "今年截至目前，大眾運輸系統共通報了約 2,039 起事件，相較於 2025 年同期的 1,963 起，增幅接近 4%。",
+   "grammar": ", marking... 為分詞構句，補充說明結果。",
+   "vocab": [
+    {
+     "term": "some",
+     "zh": "大約（置於數字前，相當於 about）"
+    },
+    {
+     "term": "compared to",
+     "zh": "與……相比（財報與數據比較高頻片語）"
+    },
+    {
+     "term": "marking",
+     "zh": "標誌著、代表著（數據趨勢變化）"
+    },
+    {
+     "term": "close to",
+     "zh": "接近、將近"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Some",
+     "kind": "vocab"
+    },
+    {
+     "text": "so far",
+     "kind": "phrase"
+    },
+    {
+     "text": "compared to",
+     "kind": "phrase"
+    },
+    {
+     "text": "marking",
+     "kind": "grammar"
+    },
+    {
+     "text": "close to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Despite the increase, 2026 is set to go on record as the second-safest year for major reported crime in the transit system in the past 15 years, excluding the pandemic years, according to data released by the NYPD.",
+   "p": 0,
+   "i": 64,
+   "zh": "根據紐約市警局公布的數據，儘管犯罪數有所增加，但若排除疫情期間，2026 年仍可望創下過去 15 年來大眾運輸系統重大通報犯罪第二安全的紀錄。",
+   "grammar": "Despite + 名詞，表「儘管」的轉折語氣。",
+   "vocab": [
+    {
+     "term": "despite",
+     "zh": "儘管（後接名詞，財經新聞常用於利空或利多轉折）"
+    },
+    {
+     "term": "be set to",
+     "zh": "預計將、可望（市場預測常用）"
+    },
+    {
+     "term": "go on record",
+     "zh": "載入紀錄、公開表明"
+    },
+    {
+     "term": "excluding",
+     "zh": "排除、不包括（財報常用於剔除一次性項目）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Despite",
+     "kind": "grammar"
+    },
+    {
+     "text": "is set to",
+     "kind": "phrase"
+    },
+    {
+     "text": "go on record",
+     "kind": "phrase"
+    },
+    {
+     "text": "excluding",
+     "kind": "vocab"
+    },
+    {
+     "text": "released",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"We will never take those statistics as an opportunity to pat ourselves on the back; we have to take them as an invitation to do more,\" Mamdani said at a news conference Thursday.",
+   "p": 0,
+   "i": 65,
+   "zh": "「我們絕不會把這些統計數據當作自我讚許的機會；我們必須將其視為做得更多的邀請，」曼達尼在週四的記者會上表示。",
+   "grammar": "take A as B 表「把 A 視為 B」。",
+   "vocab": [
+    {
+     "term": "take ... as",
+     "zh": "把……視為、當作"
+    },
+    {
+     "term": "opportunity",
+     "zh": "機會、契機"
+    },
+    {
+     "term": "pat oneself on the back",
+     "zh": "自我讚許、沾沾自喜"
+    },
+    {
+     "term": "news conference",
+     "zh": "記者會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "take those statistics as",
+     "kind": "grammar"
+    },
+    {
+     "text": "pat ourselves on the back",
+     "kind": "phrase"
+    },
+    {
+     "text": "news conference",
+     "kind": "phrase"
+    },
+    {
+     "text": "statistics",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"So long as there's a New Yorker who's just trying to get home and they're not able to, that means that there's much more work to be done.\"",
+   "p": 0,
+   "i": 66,
+   "zh": "「只要還有一位紐約客只是想回家卻沒辦法做到，這就意味著還有更多工作要做。」",
+   "grammar": "So long as 表「只要」，引導條件子句。",
+   "vocab": [
+    {
+     "term": "so long as",
+     "zh": "只要（提出前提條件，合約或政策說明常用）"
+    },
+    {
+     "term": "be able to",
+     "zh": "能夠（做到某事）"
+    },
+    {
+     "term": "work to be done",
+     "zh": "待完成的工作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "So long as",
+     "kind": "grammar"
+    },
+    {
+     "text": "trying to",
+     "kind": "phrase"
+    },
+    {
+     "text": "able to",
+     "kind": "phrase"
+    },
+    {
+     "text": "much more",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "This story has been updated with additional information.",
+   "p": 0,
+   "i": 67,
+   "zh": "這則報導已更新並補充了更多資訊。",
+   "grammar": "has been updated 為現在完成被動式。",
+   "vocab": [
+    {
+     "term": "update",
+     "zh": "更新、提供最新資訊"
+    },
+    {
+     "term": "additional",
+     "zh": "額外的、附加的（財報附註或補充條款常用）"
+    },
+    {
+     "term": "information",
+     "zh": "資訊、情報"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has been updated",
+     "kind": "grammar"
+    },
+    {
+     "text": "additional",
+     "kind": "vocab"
+    },
+    {
+     "text": "information",
+     "kind": "vocab"
+    }
+   ]
+  }
+ ]
+}
