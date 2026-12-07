@@ -1,5 +1,16 @@
 [
  {
+  "id": "ep_f2821e66d0db",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "Topping off Week, Nonfarm Payrolls Seen at 88,000",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-04",
+  "provider": "openai",
+  "created": "2026-12-07T08:40:37+08:00",
+  "n": 76
+ },
+ {
   "id": "ep_c94a853236af",
   "source_id": "pod_295e359479fe",
   "kind": "audio",
@@ -9,17 +20,6 @@
   "provider": "openai",
   "created": "2026-12-07T08:11:03+08:00",
   "n": 336
- },
- {
-  "id": "ep_f2821e66d0db",
-  "source_id": "pod_2b0e1983838e",
-  "kind": "audio",
-  "title": "Topping off Week, Nonfarm Payrolls Seen at 88,000",
-  "show": "Schwab Market Update Audio",
-  "date": "2026-12-04",
-  "provider": "openai",
-  "created": "2026-12-07T06:05:13+08:00",
-  "n": 76
  },
  {
   "id": "ep_526969caf1ea",
