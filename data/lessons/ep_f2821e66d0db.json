@@ -6,7 +6,7 @@
  "show": "Schwab Market Update Audio",
  "date": "2026-12-04",
  "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
- "created": "2026-12-07T01:04:21+08:00",
+ "created": "2026-12-07T03:18:24+08:00",
  "notice": "有 4 批句子的 AI 解釋失敗，可重新處理。",
  "audio_url": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/1f1a857f-a9bc-44af-b63b-d1311d15b259/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=1f1a857f-a9bc-44af-b63b-d1311d15b259&feed=ehQdhOq1",
  "duration": 670.04,
@@ -24,9 +24,9 @@
    "keywords": []
   },
   {
-   "en": "I'm Colette O'Claire, and here's Schwab's early look at the markets for Friday, December 4th.",
+   "en": "I'm Colette O'Claire, and here's Schwab's early look at the markets for Friday, December 4.",
    "start": 17.94,
-   "end": 23.82,
+   "end": 23.52,
    "i": 2,
    "zh": "",
    "grammar": "",
@@ -35,7 +35,7 @@
   },
   {
    "en": "After spending Thursday wrestling with AI security concerns, the market turns its focus to old-fashioned U.S. jobs data this morning.",
-   "start": 24.38,
+   "start": 24.24,
    "end": 33.46,
    "i": 3,
    "zh": "",
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "en": "The November non-farm payrolls report is expected to show jobs growth of 88,000, according to consensus from Briefing.com, well below the 165,000 reported in October.",
+   "en": "The November non-farm payrolls report is expected to show jobs growth of 88,000, according to consensus from briefing.com, well below the 165,000 reported in October.",
    "start": 33.46,
    "end": 46.72,
    "i": 4,
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "en": "The jobs report follows yesterday's closely watched testimony by Nvidia CEO Jensen Huang to the Senate Banking Committee.",
+   "en": "The jobs report follows yesterday's closely watched testimony by Nvidia CEO Jensen Wang to the Senate Banking Committee.",
    "start": 47.7,
    "end": 55.5,
    "i": 5,
@@ -103,7 +103,7 @@
   },
   {
    "en": "This followed a sharp dive for cryptocurrency stocks in Bitcoin after the government and several large AI companies warned that AI could pose threats to encryption systems that protect digital information.",
-   "start": 55.5,
+   "start": 56.0,
    "end": 68.72,
    "i": 6,
    "zh": "",
@@ -139,7 +139,7 @@
   },
   {
    "en": "The U.S. government issued its own statement calling for increased coordination on cybersecurity between industry and government.",
-   "start": 69.72,
+   "start": 69.42,
    "end": 76.52,
    "i": 7,
    "zh": "",
@@ -149,7 +149,7 @@
   },
   {
    "en": "The warnings came after Amphropic announced that its AI technologies had discovered a weakness in a specialized form of encryption protecting data against attacks from quantum computers, the New York Times reported.",
-   "start": 76.52,
+   "start": 77.14,
    "end": 90.5,
    "i": 8,
    "zh": "",
@@ -169,7 +169,7 @@
   },
   {
    "en": "It's only theoretical because those computers don't exist yet.",
-   "start": 91.0,
+   "start": 91.12,
    "end": 94.84,
    "i": 9,
    "zh": "",
@@ -178,18 +178,28 @@
    "keywords": []
   },
   {
-   "en": "The government said there is not an immediate and widespread threat to cryptography protecting data and communications.",
+   "en": "The government said there is not an immediate and wide spread threat to cryptography protecting data and communications.",
    "start": 95.28,
-   "end": 101.26,
+   "end": 101.22,
    "i": 10,
    "zh": "",
    "grammar": "",
-   "vocab": [],
-   "keywords": []
+   "vocab": [
+    {
+     "term": "spread",
+     "zh": "利差"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spread",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "Bitcoin took the biggest hit among major cryptocurrencies following security warnings from the National Security Agency or NSA and major tech companies because 36% of its circulating supply is seen as highly vulnerable to quantum computing risk.",
-   "start": 101.26,
+   "start": 102.2,
    "end": 118.72,
    "i": 11,
    "zh": "",
@@ -208,9 +218,9 @@
    ]
   },
   {
-   "en": "Crypto-related stocks plunged and Bitcoin hit its lowest level in more than two years.",
-   "start": 119.1,
-   "end": 124.76,
+   "en": "Crypto related stocks plunged and Bitcoin hit its lowest level in more than two years.",
+   "start": 119.14,
+   "end": 124.74,
    "i": 12,
    "zh": "",
    "grammar": "",
@@ -244,9 +254,9 @@
    ]
   },
   {
-   "en": "Cybersecurity and quantum computing stocks leaped Thursday as the government and companies scrambled to understand the new AI warnings and possibly defend against risk.",
-   "start": 125.74,
-   "end": 136.62,
+   "en": "Cyber security and quantum computing stocks leaped Thursday as the government and companies scrambled to understand the new AI warnings and possibly defend against risk.",
+   "start": 125.52,
+   "end": 136.64,
    "i": 13,
    "zh": "",
    "grammar": "",
@@ -273,8 +283,8 @@
   },
   {
    "en": "All this led to initial risk off-trading Thursday as the double threat of the AI security warning and Huang's testimony hung over markets.",
-   "start": 137.4,
-   "end": 146.82,
+   "start": 137.45,
+   "end": 146.78,
    "i": 14,
    "zh": "",
    "grammar": "",
@@ -301,7 +311,7 @@
   },
   {
    "en": "That reversed over the course of the morning and the Philadelphia Semiconductor Index, a good barometer of investor risk tolerance, was up by midday.",
-   "start": 146.82,
+   "start": 147.16,
    "end": 156.64,
    "i": 15,
    "zh": "",
@@ -328,9 +338,9 @@
    ]
   },
   {
-   "en": "In his public testimony, Huang frequently seemed to frustrate senators from both parties who expressed surprise that he didn't appear to realize that Alice Huang of Megaspeed, whom Huang admitted having an intimate affair with, might have connections to the Chinese government.",
-   "start": 157.34,
-   "end": 174.52,
+   "en": "In his public testimony, Huang frequently seemed to frustrate senators from both parties who expressed surprise that he didn't appear to realize that Alice Huang of Megaspede, whom Huang admitted having an intimate affair with, might have connections to the Chinese government.",
+   "start": 157.3,
+   "end": 174.5,
    "i": 16,
    "zh": "",
    "grammar": "",
@@ -349,8 +359,8 @@
   },
   {
    "en": "The big deals of the hearing were Huang's admission that Nvidia chips were smuggled to China and that his legal team told him he didn't have to report his contact with Alice Huang, a clear violation of his security clearance.",
-   "start": 175.37,
-   "end": 189.2,
+   "start": 175.56,
+   "end": 189.18,
    "i": 17,
    "zh": "",
    "grammar": "",
@@ -368,9 +378,9 @@
    ]
   },
   {
-   "en": "Another key point was how long the relationship continued after warnings about Megaspeed.",
+   "en": "Another key point was how long the relationship continued after warnings about Megaspede.",
    "start": 189.56,
-   "end": 194.42,
+   "end": 194.38,
    "i": 18,
    "zh": "",
    "grammar": "",
@@ -378,9 +388,9 @@
    "keywords": []
   },
   {
-   "en": "Huang admitted he'd have to be more careful in the future and verify that he heard from both President Trump and Vice President Vance during the 11 days he spent between stepping down as CEO and being rehired last month.",
-   "start": 194.42,
-   "end": 207.9,
+   "en": "Huang admitted he'd have to be more careful in the future and verify that he heard from both President Trump and Vice President Vance during the 11 days he spent between stepping down a CEO and being rehired last month.",
+   "start": 195.1,
+   "end": 207.88,
    "i": 19,
    "zh": "",
    "grammar": "",
@@ -389,7 +399,7 @@
   },
   {
    "en": "Trump, he said, urged him to return.",
-   "start": 208.22,
+   "start": 208.2,
    "end": 210.6,
    "i": 20,
    "zh": "",
@@ -399,8 +409,8 @@
   },
   {
    "en": "Senators made clear the investigation isn't over.",
-   "start": 211.44,
-   "end": 214.7,
+   "start": 211.34,
+   "end": 214.68,
    "i": 21,
    "zh": "",
    "grammar": "",
@@ -408,9 +418,9 @@
    "keywords": []
   },
   {
-   "en": "The committee discussed subpoenas for the entire Nvidia board and Commerce Secretary Howard Lucknick is expected to testify December 17th.",
-   "start": 214.7,
-   "end": 223.7,
+   "en": "The committee discussed subpoenas for the entire Nvidia board and Commerce Secretary Howard Lucknick is expected to testify December 17.",
+   "start": 215.26,
+   "end": 223.6,
    "i": 22,
    "zh": "",
    "grammar": "",
@@ -419,8 +429,8 @@
   },
   {
    "en": "Nvidia shares fell during Huang's appearance, which analysts said seemed to raise questions about Huang's management and judgment.",
-   "start": 224.52,
-   "end": 231.42,
+   "start": 224.64,
+   "end": 231.4,
    "i": 23,
    "zh": "",
    "grammar": "",
@@ -447,7 +457,7 @@
   },
   {
    "en": "Shares finished off lows, down less than 1% for the day.",
-   "start": 231.42,
+   "start": 231.9,
    "end": 235.24,
    "i": 24,
    "zh": "",
@@ -467,8 +477,8 @@
   },
   {
    "en": "But the sector in general clawed back from early losses yesterday, including Nvidia competitors like Broadcom, advanced micro devices, and Intel.",
-   "start": 235.7,
-   "end": 245.2,
+   "start": 235.68,
+   "end": 245.22,
    "i": 25,
    "zh": "",
    "grammar": "",
@@ -487,7 +497,7 @@
   },
   {
    "en": "Taiwan semiconductor manufacturing, the world's largest chip maker, also rose.",
-   "start": 245.74,
+   "start": 245.22,
    "end": 250.74,
    "i": 26,
    "zh": "",
@@ -515,7 +525,7 @@
   },
   {
    "en": "Today, attention shifts at least briefly to the traditional economy.",
-   "start": 253.42,
+   "start": 253.4,
    "end": 257.46,
    "i": 27,
    "zh": "",
@@ -525,8 +535,8 @@
   },
   {
    "en": "Though the headline expectation is in the range needed to keep up with population growth, any upward revisions to prior reports could move the market.",
-   "start": 257.46,
-   "end": 266.42,
+   "start": 257.98,
+   "end": 266.4,
    "i": 28,
    "zh": "",
    "grammar": "",
@@ -534,8 +544,8 @@
    "keywords": []
   },
   {
-   "en": "If jobs growth again dramatically exceeds expectations and there aren't downward revisions to October, rate-high gods for 2027 could grow.",
-   "start": 266.92,
+   "en": "If jobs growth again dramatically exceeds expectations and there aren't downward revisions to October, rate high gods for 2027 could grow.",
+   "start": 266.9,
    "end": 276.5,
    "i": 29,
    "zh": "",
@@ -544,8 +554,8 @@
    "keywords": []
   },
   {
-   "en": "Elsewhere in the report, analysts look for unemployment to remain 4.1% and wages to rise 0.3% month-over-month, down from October 0.4% gain.",
-   "start": 276.5,
+   "en": "Elsewhere in the report, analysts look for unemployment to remain 4.1% and wages to rise 0.3% month over month, down from October 0.4% gain.",
+   "start": 277.28,
    "end": 288.22,
    "i": 30,
    "zh": "",
@@ -565,8 +575,8 @@
   },
   {
    "en": "The economy has delivered positive jobs growth the last three months and in seven of the last eight.",
-   "start": 288.72,
-   "end": 294.78,
+   "start": 288.7,
+   "end": 294.76,
    "i": 31,
    "zh": "",
    "grammar": "",
@@ -575,7 +585,7 @@
   },
   {
    "en": "Heading into the report, odds of a January rate hike reached 75% by late Thursday, according to the CME FedWatch tool.",
-   "start": 295.52,
+   "start": 295.5,
    "end": 303.14,
    "i": 32,
    "zh": "",
@@ -594,8 +604,8 @@
    ]
   },
   {
-   "en": "If that happens, following next week's expected rate hike when odds are 91%, it would mean three rate hikes in four meetings as policymakers grapple with swollen inflation.",
-   "start": 303.14,
+   "en": "If that happens, following next week's expected rate hike, when odds are 91%, it would mean three rate hikes in four meetings as policymakers grapple with swollen inflation.",
+   "start": 303.68,
    "end": 315.3,
    "i": 33,
    "zh": "",
@@ -622,9 +632,9 @@
    ]
   },
   {
-   "en": "Next Thursday's consumer price index or CPI for November comes in conveniently for the Fed just a day after its decision.",
-   "start": 316.1,
-   "end": 325.12,
+   "en": "Next Thursday's consumer price index or CPI for November comes inconveniently for the Fed just a day after its decision.",
+   "start": 316.14,
+   "end": 325.14,
    "i": 34,
    "zh": "",
    "grammar": "",
@@ -659,7 +669,7 @@
   },
   {
    "en": "The Fed meeting Wednesday includes updated economic and rate expectations from the central bank.",
-   "start": 325.12,
+   "start": 325.9,
    "end": 331.46,
    "i": 35,
    "zh": "",
@@ -679,7 +689,7 @@
   },
   {
    "en": "Though Fed Chairman Kevin Warsh isn't a fan of the dot plot that maps out individual policymakers' views of the future rate path, that aspect of the report will likely get a close look for any signs of any increase in the so-called terminal rate or highest level that rates might go in the current cycle.",
-   "start": 331.82,
+   "start": 331.84,
    "end": 351.4,
    "i": 36,
    "zh": "",
@@ -698,9 +708,9 @@
    ]
   },
   {
-   "en": "After the jobs report, investors received preliminary December University of Michigan consumer sentiment at 10am Eastern time today.",
-   "start": 352.52,
-   "end": 361.38,
+   "en": "After the jobs report, investors received preliminary December University of Michigan consumer sentiment at 10 a.m. Eastern time today.",
+   "start": 353.0,
+   "end": 361.36,
    "i": 37,
    "zh": "",
    "grammar": "",
@@ -726,9 +736,9 @@
    ]
   },
   {
-   "en": "The headline expectation is 52.1%, according to briefing.com consensus, up from the previous 51.5%.",
-   "start": 362.16,
-   "end": 370.4,
+   "en": "The headline expectation is 52.1% according to briefing.com consensus up from the previous 51.5%.",
+   "start": 362.14,
+   "end": 371.02,
    "i": 38,
    "zh": "",
    "grammar": "",
@@ -746,8 +756,8 @@
    ]
   },
   {
-   "en": "Long-run inflation expectations will be under a microscope after dipping to 3.3% in November from 3.4% in October.",
-   "start": 371.06,
+   "en": "Long run inflation expectations will be under a microscope after dipping to 3.3% in November from 3.4% in October.",
+   "start": 371.02,
    "end": 380.46,
    "i": 39,
    "zh": "",
@@ -766,8 +776,8 @@
    ]
   },
   {
-   "en": "Data on Thursday included a sharp rise in November job cuts to 75,321, according to challenger Gray and Christmas, a six-month high.",
-   "start": 381.72,
+   "en": "Data on Thursday included a sharp rise in November job cuts to 75,321 according to Challenger Gray and Christmas, a six-month high.",
+   "start": 381.58,
    "end": 391.48,
    "i": 40,
    "zh": "",
@@ -777,7 +787,7 @@
   },
   {
    "en": "Weekly initial jobless claims reported by the government, however, fell to a historic low of 181,000.",
-   "start": 391.92,
+   "start": 391.94,
    "end": 399.0,
    "i": 41,
    "zh": "",
@@ -796,8 +806,8 @@
    ]
   },
   {
-   "en": "November's layoffs reflected companies adjusting to higher costs in an uncertain economy, the challenger report said, and the headline number was up 71% from October and 6% from November a year ago.",
-   "start": 399.0,
+   "en": "November's layoffs reflected companies adjusting to higher costs in an uncertain economy, the Challenger report said, and the headline number was up 71% from October and 6% from November a year ago.",
+   "start": 399.72,
    "end": 413.48,
    "i": 42,
    "zh": "",
@@ -808,7 +818,7 @@
   {
    "en": "It's also 59% above the November average from 2015 to 2025.",
    "start": 414.12,
-   "end": 419.78,
+   "end": 419.8,
    "i": 43,
    "zh": "",
    "grammar": "",
@@ -816,8 +826,8 @@
    "keywords": []
   },
   {
-   "en": "AI accounted for 28% of the cuts, challenger said.",
-   "start": 419.78,
+   "en": "AI accounted for 28% of the cuts, Challenger said.",
+   "start": 420.64,
    "end": 424.3,
    "i": 44,
    "zh": "",
@@ -836,9 +846,9 @@
    ]
   },
   {
-   "en": "However, hiring plans also rose and job cuts year-to-date are well below last years.",
-   "start": 424.8,
-   "end": 430.8,
+   "en": "However, hiring plans also rose and job cuts year to date are well below last year's.",
+   "start": 424.78,
+   "end": 430.98,
    "i": 45,
    "zh": "",
    "grammar": "",
@@ -847,7 +857,7 @@
   },
   {
    "en": "Treasury yields rose again yesterday and could take cues from the jobs report.",
-   "start": 431.5,
+   "start": 431.68,
    "end": 436.26,
    "i": 46,
    "zh": "",
@@ -884,7 +894,7 @@
   {
    "en": "The AI security concerns initially pushed yields lower yesterday.",
    "start": 436.74,
-   "end": 440.68,
+   "end": 440.66,
    "i": 47,
    "zh": "",
    "grammar": "",
@@ -911,7 +921,7 @@
   },
   {
    "en": "The dollar index and gold both rose Thursday, putting the dollar at new 20-month highs as rate hikes seem to loom.",
-   "start": 441.36,
+   "start": 441.38,
    "end": 449.08,
    "i": 48,
    "zh": "",
@@ -946,9 +956,9 @@
    ]
   },
   {
-   "en": "Crude fell 3%, despite continued attacks on Gulf shipping.",
-   "start": 449.08,
-   "end": 453.84,
+   "en": "Crude fell 3% despite continued attacks on Gulf shipping.",
+   "start": 449.56,
+   "end": 453.86,
    "i": 49,
    "zh": "",
    "grammar": "",
@@ -966,9 +976,9 @@
    ]
   },
   {
-   "en": "U.S. supplies spiked this week.",
-   "start": 454.36,
-   "end": 456.22,
+   "en": "U.S. supplies spiked this week, a bearish development.",
+   "start": 454.46,
+   "end": 457.78,
    "i": 50,
    "zh": "",
    "grammar": "",
@@ -976,9 +986,9 @@
    "keywords": []
   },
   {
-   "en": "A bearish development.",
-   "start": 456.6,
-   "end": 457.8,
+   "en": "Market action Thursday saw the broader market pivot near unchanged.",
+   "start": 460.84,
+   "end": 464.62,
    "i": 51,
    "zh": "",
    "grammar": "",
@@ -986,20 +996,10 @@
    "keywords": []
   },
   {
-   "en": "Market action Thursday saw the broader market pivot near unchanged.",
-   "start": 460.52,
-   "end": 464.62,
-   "i": 52,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": []
-  },
-  {
-   "en": "The Dow Jones industrial average break a seven-day winning streak, and the tech heavy Nasdaq gain ground, despite negative focus on Nvidia.",
+   "en": "The Dow Jones industrial average break, a seven-day winning streak, and the tech-heavy Nasdaq gained ground despite negative focus on Nvidia.",
    "start": 464.98,
-   "end": 472.78,
-   "i": 53,
+   "end": 472.76,
+   "i": 52,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1024,10 +1024,10 @@
    ]
   },
   {
-   "en": "Six of 11 S&P 500 sectors Thursday, led by materials as mining stock, got a lift from rising gold.",
-   "start": 472.78,
-   "end": 480.48,
-   "i": 54,
+   "en": "Six of 11 S&P 500 sectors Thursday, led by materials as mining stock got a lift from rising gold.",
+   "start": 473.76,
+   "end": 480.5,
+   "i": 53,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1069,9 +1069,9 @@
   },
   {
    "en": "Infotech rose on the cybersecurity and chip market rally, while cyclical industrials and defensive real estate also outperformed.",
-   "start": 481.22,
+   "start": 481.18,
    "end": 489.14,
-   "i": 55,
+   "i": 54,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1097,9 +1097,9 @@
   },
   {
    "en": "Financials fell more than 1% and have been burdened by rate hike concerns, the blue wave election, and Thursday's Internet data security scare.",
-   "start": 489.72,
-   "end": 499.02,
-   "i": 56,
+   "start": 489.6,
+   "end": 499.0,
+   "i": 55,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1116,10 +1116,10 @@
    ]
   },
   {
-   "en": "Among individual Movers Thursday, chip and AI-related stocks, aside from Nvidia, were mainly resilient.",
-   "start": 499.02,
+   "en": "Among individual movers Thursday, chip and AI related stocks, aside from Nvidia, were mainly resilient.",
+   "start": 499.92,
    "end": 506.58,
-   "i": 57,
+   "i": 56,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1152,10 +1152,10 @@
    ]
   },
   {
-   "en": "Besides ones mentioned earlier, Texas Instruments rose 3.4%, and memory firms Sandisk, SK, Heinecks, and Micron all were moderately to sharply higher.",
-   "start": 507.12,
-   "end": 518.6,
-   "i": 58,
+   "en": "Besides ones mentioned earlier, Texas instruments rose 3.4% and memory firms Sandisk, SK, Hynex, and Micron all were moderately to sharply higher.",
+   "start": 507.06,
+   "end": 518.58,
+   "i": 57,
    "zh": "",
    "grammar": "",
    "vocab": [],
@@ -1163,9 +1163,9 @@
   },
   {
    "en": "This came after Sandisk said at an industry event Wednesday that data center demand remains robust.",
-   "start": 519.04,
-   "end": 525.72,
-   "i": 59,
+   "start": 519.02,
+   "end": 525.7,
+   "i": 58,
    "zh": "",
    "grammar": "",
    "vocab": [],
@@ -1173,9 +1173,9 @@
   },
   {
    "en": "Crypto-related stocks dove along with Bitcoin.",
-   "start": 526.58,
-   "end": 529.68,
-   "i": 60,
+   "start": 526.64,
+   "end": 529.7,
+   "i": 59,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1209,19 +1209,19 @@
   },
   {
    "en": "Strategy fell 15%, while Coinbase and Circle Internet Group each dropped 9%.",
-   "start": 530.32,
+   "start": 530.3,
    "end": 536.72,
-   "i": 61,
+   "i": 60,
    "zh": "",
    "grammar": "",
    "vocab": [],
    "keywords": []
   },
   {
-   "en": "Bitcoin fell almost 13% to more than two-year lows on AI security worries.",
+   "en": "Bitcoin fell almost 13%, to more than two-year lows on AI security worries.",
    "start": 536.72,
    "end": 542.5,
-   "i": 62,
+   "i": 61,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1246,20 +1246,20 @@
    ]
   },
   {
-   "en": "Cybersecurity firms, including Cloudflare, soared by 13%.",
-   "start": 543.66,
-   "end": 548.84,
-   "i": 63,
+   "en": "Cyber security firms, including Cloudflare, soared by 13%.",
+   "start": 543.26,
+   "end": 548.82,
+   "i": 62,
    "zh": "",
    "grammar": "",
    "vocab": [],
    "keywords": []
   },
   {
-   "en": "Besides Cloudflare, shares of CrowdStrike climbed 13% and Palo Alto Networks rose 14.5%.",
-   "start": 548.84,
-   "end": 557.32,
-   "i": 64,
+   "en": "Besides Cloudflare, shares of CrowdStrike climbed 13%, and Palo Alto Networks rose 14.5%.",
+   "start": 548.82,
+   "end": 556.66,
+   "i": 63,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1277,19 +1277,19 @@
   },
   {
    "en": "Zscaler also rose 14%.",
-   "start": 557.32,
-   "end": 560.5,
-   "i": 65,
+   "start": 557.28,
+   "end": 561.04,
+   "i": 64,
    "zh": "",
    "grammar": "",
    "vocab": [],
    "keywords": []
   },
   {
-   "en": "Quantum computing stocks, including IonQ, Rigetti Computing, and D-Wave Quantum, spiked double digits along with cybersecurity.",
-   "start": 561.28,
-   "end": 570.16,
-   "i": 66,
+   "en": "Quantum computing stocks, including IonQ, Rigetti Computing, and D-Wave Quantum spiked double digits along with cybersecurity.",
+   "start": 561.04,
+   "end": 570.22,
+   "i": 65,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1307,9 +1307,9 @@
   },
   {
    "en": "These were already up over the last few days based on Anthropics research, leading to ideas that AI advancements could accelerate the development of quantum algorithms.",
-   "start": 571.04,
-   "end": 580.84,
-   "i": 67,
+   "start": 571.08,
+   "end": 580.88,
+   "i": 66,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1327,19 +1327,19 @@
   },
   {
    "en": "IBM, which also has a quantum program, rose 6%.",
-   "start": 581.34,
-   "end": 585.5,
-   "i": 68,
+   "start": 581.4,
+   "end": 586.32,
+   "i": 67,
    "zh": "",
    "grammar": "",
    "vocab": [],
    "keywords": []
   },
   {
-   "en": "Hyperscaler names, including Amazon, Alphabet, and Meta, turned red Thursday, possibly as investors contemplated additional spending it might take for them to upgrade security in light of the day's AI news.",
-   "start": 586.94,
+   "en": "Hyperscalar names, including Amazon, Alphabet, and Meta, turned red Thursday, possibly as investors contemplated additional spending it might take for them to upgrade security in light of the day's AI news.",
+   "start": 586.32,
    "end": 600.42,
-   "i": 69,
+   "i": 68,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1364,10 +1364,10 @@
    ]
   },
   {
-   "en": "The Dow Jones industrial average fell 100.45 points Thursday or 0.20% to 51,156.87.",
-   "start": 603.06,
-   "end": 613.8,
-   "i": 70,
+   "en": "The Dow Jones industrial average fell 100.45 points Thursday, or 0.20%, to 51,156.87.",
+   "start": 603.22,
+   "end": 613.82,
+   "i": 69,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1384,10 +1384,10 @@
    ]
   },
   {
-   "en": "The S&P 500 index gained 4.72 points or 0.06% to 7,405.98 and the NASDAQ composite rose 84.01 points or 0.34% to 24,773.02.",
-   "start": 613.8,
+   "en": "The S&P 500 index gained 4.72 points, or 0.06%, to 7,405.98, and the NASDAQ composite rose 84.01 points, or 0.34%, to 24,773.02.",
+   "start": 614.39,
    "end": 633.9,
-   "i": 71,
+   "i": 70,
    "zh": "",
    "grammar": "",
    "vocab": [
@@ -1420,9 +1420,19 @@
    ]
   },
   {
-   "en": "And if you like what you've heard, please consider leaving us a rating or review.",
-   "start": 647.44,
-   "end": 652.34,
+   "en": "This has been the Schwab Market Update Podcast.",
+   "start": 636.28,
+   "end": 639.22,
+   "i": 71,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "To stay informed, visit Schwab.com-slash-market-update or follow for free in your favorite podcasting app.",
+   "start": 639.76,
+   "end": 647.92,
    "i": 72,
    "zh": "",
    "grammar": "",
@@ -1430,9 +1440,9 @@
    "keywords": []
   },
   {
-   "en": "It really helps new listeners find the show.",
-   "start": 652.76,
-   "end": 654.96,
+   "en": "And if you like what you've heard, please consider leaving us a rating or review.",
+   "start": 648.44,
+   "end": 652.32,
    "i": 73,
    "zh": "",
    "grammar": "",
@@ -1440,9 +1450,9 @@
    "keywords": []
   },
   {
-   "en": "Join us for another update Monday.",
-   "start": 655.42,
-   "end": 657.38,
+   "en": "It really helps new listeners find the show.",
+   "start": 652.78,
+   "end": 654.94,
    "i": 74,
    "zh": "",
    "grammar": "",
@@ -1450,10 +1460,20 @@
    "keywords": []
   },
   {
-   "en": "For important disclosures, see the show notes and Schwab.com slash Market Update podcast.",
+   "en": "Join us for another update Monday.",
+   "start": 655.46,
+   "end": 657.4,
+   "i": 75,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "For important disclosures, see the show notes and Schwab.com-slash-market-update podcast.",
    "start": 663.64,
    "end": 669.42,
-   "i": 75,
+   "i": 76,
    "zh": "",
    "grammar": "",
    "vocab": [],
