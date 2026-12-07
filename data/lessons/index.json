@@ -1,1 +1,35 @@
-[{"id": "ep_526969caf1ea", "source_id": "pod_2b0e1983838e", "kind": "audio", "title": "More Nvidia Testimony Ahead, Along with Jobs Data", "show": "Schwab Market Update Audio", "date": "2026-12-02", "provider": "sample", "created": "2026-12-07T05:26:50+08:00", "n": 78}, {"id": "ar_76f911344e86", "source_id": "ar_76f911344e86", "kind": "article", "title": "What the interrogation of Jensen Huang is really all about", "show": "", "date": "", "provider": "none", "created": "2026-12-07T05:21:38+08:00", "n": 45}]
+[
+ {
+  "id": "ep_f2821e66d0db",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "Topping off Week, Nonfarm Payrolls Seen at 88,000",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-04",
+  "provider": "openai",
+  "created": "2026-12-07T01:04:21+08:00",
+  "n": 75
+ },
+ {
+  "id": "ep_526969caf1ea",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "More Nvidia Testimony Ahead, Along with Jobs Data",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-02",
+  "provider": "sample",
+  "created": "2026-12-07T05:26:50+08:00",
+  "n": 78
+ },
+ {
+  "id": "ar_76f911344e86",
+  "source_id": "ar_76f911344e86",
+  "kind": "article",
+  "title": "What the interrogation of Jensen Huang is really all about",
+  "show": "",
+  "date": "",
+  "provider": "none",
+  "created": "2026-12-07T05:21:38+08:00",
+  "n": 45
+ }
+]
