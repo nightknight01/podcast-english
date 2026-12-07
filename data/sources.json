@@ -261,5 +261,259 @@
   "added": "2026-12-07T05:21:27+08:00",
   "words": 1185,
   "notice": ""
+ },
+ {
+  "id": "pod_295e359479fe",
+  "kind": "podcast",
+  "url": "https://podcasts.apple.com/tw/podcast/mad-money-w-jim-cramer/id147247199?i=1000805805364",
+  "title": "Mad Money w/ Jim Cramer",
+  "feed_url": "https://feeds.simplecast.com/TkQfZXMD",
+  "source_kind": "apple",
+  "image": "https://image.simplecastcdn.com/images/92728f12-3d53-46b8-9a33-60e9b83ad72d/0e4cf6e6-0eeb-460f-ae6f-4513cfbac98c/3000x3000/mad-money-podcast-cover-art-3000x3000-v04.jpg?aid=rss_feed",
+  "added": "2026-12-07T03:09:22+08:00",
+  "updated": "2026-12-07T03:09:22+08:00",
+  "focus_episode": "ep_c94a853236af",
+  "episodes": [
+   {
+    "id": "ep_c94a853236af",
+    "title": "Index Funds, Growth Stocks & Secular Winners",
+    "date": "2026-12-05",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/0f4d1e3a-586f-4ac9-a29f-5e0fd6188aa7/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=0f4d1e3a-586f-4ac9-a29f-5e0fd6188aa7&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_115a3c4defa8",
+    "title": "Investing Suitability: Jim Cramer on Risk, Age and Stock Picking",
+    "date": "2026-12-04",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/360d9a95-b390-40d5-b50b-11ea70243d49/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=360d9a95-b390-40d5-b50b-11ea70243d49&feed=TkQfZXMD",
+    "duration": 2603.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_c8f68ab660ad",
+    "title": "Warren Buffett Lessons, CrowdStrike & Snowflake Earnings",
+    "date": "2026-12-03",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/410481f8-3f0a-41c6-a365-285e75925041/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=410481f8-3f0a-41c6-a365-285e75925041&feed=TkQfZXMD",
+    "duration": 2613.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_2add24a62051",
+    "title": "AI Stocks, Dell’s Giving Tuesday Gift and 23-Hour Trading",
+    "date": "2026-12-02",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/dbeeb54d-4160-4628-8e71-a48d6a4abe7e/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=dbeeb54d-4160-4628-8e71-a48d6a4abe7e&feed=TkQfZXMD",
+    "duration": 1957.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_6f8a22820137",
+    "title": "Anthropic’s AI Signal, November Winners & Rubrik CEO Bipul Sinha",
+    "date": "2026-12-01",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/3cd16e76-bc5b-41ae-ab93-b5c2ed1f779f/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=3cd16e76-bc5b-41ae-ab93-b5c2ed1f779f&feed=TkQfZXMD",
+    "duration": 2662.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_ce8560de901f",
+    "title": "Cramer’s Mad-Nomics 101 for Smarter Investing",
+    "date": "2026-11-26",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/07e4c921-9820-41c4-b3b1-66ad28bbd7ac/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=07e4c921-9820-41c4-b3b1-66ad28bbd7ac&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_20e08898e7d3",
+    "title": "NVIDIA, AI Volatility, Agilent and Retail Earnings After the Sell-Off",
+    "date": "2026-11-25",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/31d4be89-e4d6-4926-82ce-a64f465e04dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=31d4be89-e4d6-4926-82ce-a64f465e04dd&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_875ae167f4bc",
+    "title": "NVIDIA’s CEO Return, CrowdStrike-Zscaler Deal & AI Storage Demand",
+    "date": "2026-11-24",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/35d5d263-6b6b-417f-885c-3ff01e578545/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=35d5d263-6b6b-417f-885c-3ff01e578545&feed=TkQfZXMD",
+    "duration": 2647.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_3bb4caaf3c8a",
+    "title": "Jim Cramer’s Sell-Off Survival Guide for Market Crashes",
+    "date": "2026-11-21",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/6ecad7d0-2d26-4492-b6f2-9dc18f9bec09/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=6ecad7d0-2d26-4492-b6f2-9dc18f9bec09&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_2a329da1635a",
+    "title": "Anthropic IPO, AI Stocks, Lumentum, Intuit & Gap",
+    "date": "2026-11-20",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/5eff4c69-6517-4194-bbcb-2220da745d7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=5eff4c69-6517-4194-bbcb-2220da745d7b&feed=TkQfZXMD",
+    "duration": 2662.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_289216f25a22",
+    "title": "NVIDIA, Anthropic IPO Hype, Microsoft AI and Palo Alto Cybersecurity",
+    "date": "2026-11-19",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e3c517c0-d9bc-4669-8f41-e56992bc99f9/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e3c517c0-d9bc-4669-8f41-e56992bc99f9&feed=TkQfZXMD",
+    "duration": 2663.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_1d67fb3f0955",
+    "title": "NVIDIA Earnings, Home Depot Results and the AI Sell-Off",
+    "date": "2026-11-18",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/a9b11e92-1b95-4106-8a6c-5d9b65ef29d9/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=a9b11e92-1b95-4106-8a6c-5d9b65ef29d9&feed=TkQfZXMD",
+    "duration": 2633.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_78325dc8277d",
+    "title": "NVIDIA Sell-Off, Anthropic IPO, Costco Special Dividend & Berkshire’s Run",
+    "date": "2026-11-17",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/101f7b17-83a8-44e8-bd2d-7bd598ae06f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=101f7b17-83a8-44e8-bd2d-7bd598ae06f0&feed=TkQfZXMD",
+    "duration": 2632.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_3561b94e4e7c",
+    "title": "Wall Street Jargon, Cyclicals, GARP & Corrections",
+    "date": "2026-11-14",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/0d66e7e9-cf47-4a2b-9d63-79da5422732d/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=0d66e7e9-cf47-4a2b-9d63-79da5422732d&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_2cf6117f069b",
+    "title": "NVIDIA Without Jensen, Anthropic IPO Risks & Moderna’s Cancer Vaccine",
+    "date": "2026-11-13",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/7990942b-1692-4f45-bb8e-78c21eec7bd2/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=7990942b-1692-4f45-bb8e-78c21eec7bd2&feed=TkQfZXMD",
+    "duration": 2663.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_f97f7237251a",
+    "title": "Mad Money w/ Jim Cramer 11/11/26",
+    "date": "2026-11-12",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/465dabf4-53b6-42da-ac46-487f4afb04fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=465dabf4-53b6-42da-ac46-487f4afb04fc&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_9c83bbb92caf",
+    "title": "CPI, NVIDIA, Anthropic IPO, T-Mobile & Block",
+    "date": "2026-11-11",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/752f427b-042b-42f3-a169-a7881fd24bc2/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=752f427b-042b-42f3-a169-a7881fd24bc2&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_db3e925e0ee2",
+    "title": "NVIDIA Risk, Anthropic IPO Test, and Texas Roadhouse Rally",
+    "date": "2026-11-10",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e8247d74-e6d3-4ea0-8787-ab83e1df2d5b/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e8247d74-e6d3-4ea0-8787-ab83e1df2d5b&feed=TkQfZXMD",
+    "duration": 2633.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_de49b55c7515",
+    "title": "Mad Money w/ Jim Cramer 11/6/26",
+    "date": "2026-11-07",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/eaa5f25b-2b0e-4c1b-a35c-d4269709cd68/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=eaa5f25b-2b0e-4c1b-a35c-d4269709cd68&feed=TkQfZXMD",
+    "duration": 2696.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_f922fa178409",
+    "title": "'Mad Money w/ Jim Cramer 11/5/26",
+    "date": "2026-11-06",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/b1a1a6f9-79e0-4d4d-9052-1c6496738406/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=b1a1a6f9-79e0-4d4d-9052-1c6496738406&feed=TkQfZXMD",
+    "duration": 2667.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_f7cde3663fbb",
+    "title": "Mad Money w/ Jim Cramer 11/4/26",
+    "date": "2026-11-05",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/10d85428-fa33-47fd-aacd-48ab20b3d311/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=10d85428-fa33-47fd-aacd-48ab20b3d311&feed=TkQfZXMD",
+    "duration": 2660.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_98a5afee8dd7",
+    "title": "Mad Money w/ Jim Cramer 11/3/26",
+    "date": "2026-11-04",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c27f387a-56c8-4fa2-b244-205cf72966aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c27f387a-56c8-4fa2-b244-205cf72966aa&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_c9f88e3cabd1",
+    "title": "Mad Money w/ Jim Cramer 11/2/26",
+    "date": "2026-11-03",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/2e6f4583-6af0-4097-8058-dbe53bec3966/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=2e6f4583-6af0-4097-8058-dbe53bec3966&feed=TkQfZXMD",
+    "duration": 2653.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_1a461c616cee",
+    "title": "Mad Money w/ Jim Cramer 10/30/26",
+    "date": "2026-10-31",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/61e573c4-41d8-4725-9656-0ee14df09be7/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=61e573c4-41d8-4725-9656-0ee14df09be7&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_6d074f81fd15",
+    "title": "Mad Money w/ Jim Cramer 10/29/26",
+    "date": "2026-10-29",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/867d2e1d-ab98-4933-b96b-2dfa85da2dfa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=867d2e1d-ab98-4933-b96b-2dfa85da2dfa&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_cb03d956d78b",
+    "title": "Mad Money w/ Jim Cramer 10/28/26",
+    "date": "2026-10-29",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/30d8c233-c538-48c4-bd1f-e05b52bdd92c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=30d8c233-c538-48c4-bd1f-e05b52bdd92c&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_8d980326e968",
+    "title": "Mad Money w/ Jim Cramer 10/27/26",
+    "date": "2026-10-27",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bace6196-eb5d-4c5f-8121-5f3eee8b9fba/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bace6196-eb5d-4c5f-8121-5f3eee8b9fba&feed=TkQfZXMD",
+    "duration": 2659.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_8f40cd4ba669",
+    "title": "Mad Money w/ Jim Cramer 10/26/26",
+    "date": "2026-10-26",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/460e454b-6cbe-48bb-b931-f65f8ff55534/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=460e454b-6cbe-48bb-b931-f65f8ff55534&feed=TkQfZXMD",
+    "duration": 2652.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_cb340a7982ec",
+    "title": "Mad Money w/ Jim Cramer 10/23/26",
+    "date": "2026-10-23",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c8439717-9a8d-45ee-b171-b18116083f67/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c8439717-9a8d-45ee-b171-b18116083f67&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
+   {
+    "id": "ep_8d9d358fc951",
+    "title": "Mad Money w/ Jim Cramer 10/22/26",
+    "date": "2026-10-22",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e80e140c-2da1-4697-827e-cd6c62351285/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e80e140c-2da1-4697-827e-cd6c62351285&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   }
+  ]
  }
 ]
