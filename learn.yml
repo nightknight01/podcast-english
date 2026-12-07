@@ -1,0 +1,99 @@
+# Podcast 英文：加入來源、處理「我要學」的那一集或文章、每天更新集數清單，然後更新網站。
+# 這個檔案要放在 .github/workflows/learn.yml
+name: Podcast 英文處理
+on:
+  issues:
+    types: [opened]          # App 按「加入」或「我要學」會開一則 issue，標題是 add: 網址 或 learn: 編號
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "要做什麼"
+        type: choice
+        options: [refresh, add, learn]
+        default: refresh
+      arg:
+        description: "add 填網址；learn 填編號（例如 ep_526969caf1ea）"
+        required: false
+        default: ""
+      force:
+        description: "已經處理過也重做一次（會再花一次 AI 費用）"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 22 * * *"     # 台北 06:00：只更新集數清單，不轉文字、不花 AI 費用
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: podcast-english
+  cancel-in-progress: false
+jobs:
+  run:
+    # 只接受 repo 擁有者開的 issue，避免別人開 issue 花你的運算或 AI 費用
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner &&
+       (startsWith(github.event.issue.title, 'add:') || startsWith(github.event.issue.title, 'learn:') || startsWith(github.event.issue.title, 'refresh')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy_retry.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: app.zip
+      - name: 語音模型快取
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+      - name: 解壓程式
+        run: |
+          unzip -q -o app.zip -d _build
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q -r _build/pipeline/ci/requirements.txt
+      - name: 處理
+        id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_COMMAND: ${{ inputs.command }}
+          INPUT_ARG: ${{ inputs.arg }}
+          INPUT_FORCE: ${{ inputs.force }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: bash _build/pipeline/ci/run_ci.sh
+      - name: 回覆並關閉 issue
+        if: github.event_name == 'issues' && always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          MSG="$(cat /tmp/el_result.txt 2>/dev/null || echo '處理失敗，請到 Actions 看紀錄。')"
+          gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body "$MSG（網站約 1 分鐘後更新，回 App 按「重新整理」）"
+          gh issue close "$NUM" --repo "$GITHUB_REPOSITORY"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/web
+      - name: 等待 Pages artifact 可讀
+        run: sleep 15
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: 重試前再等
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: 結果
+        run: |
+          echo "結果：$(cat /tmp/el_result.txt 2>/dev/null)"
+          test "${{ steps.run.outputs.code }}" != "3"
