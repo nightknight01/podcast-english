@@ -1,0 +1,1278 @@
+{
+ "id": "ar_c69c215b6ad5",
+ "source_id": "ar_c69c215b6ad5",
+ "kind": "article",
+ "title": "Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
+ "created": "2026-12-08T06:53:00+08:00",
+ "notice": "",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "The Kennedy Center Honors has a new home this year, two miles away from the storied performing arts center President Donald Trump has shuttered.",
+   "p": 0,
+   "i": 1,
+   "zh": "「甘迺迪中心榮譽獎」今年有了新場地，距離總統川普已關閉的那座歷史悠久表演藝術中心僅兩英里遠。",
+   "grammar": "現在完成式表已發生並持續影響至今",
+   "vocab": [
+    {
+     "term": "storied",
+     "zh": "歷史悠久且著名的"
+    },
+    {
+     "term": "performing arts center",
+     "zh": "表演藝術中心"
+    },
+    {
+     "term": "shuttered",
+     "zh": "關閉、歇業（常用於場館或企業）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "storied",
+     "kind": "vocab"
+    },
+    {
+     "text": "performing arts center",
+     "kind": "phrase"
+    },
+    {
+     "text": "has shuttered",
+     "kind": "grammar"
+    },
+    {
+     "text": "away from",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Instead of filling the glamorous Opera House with its iconic crystal chandelier, guests sipped champagne at round tables inside a sports arena, with the lights dimmed above the Washington Capitals' championship banners.",
+   "p": 0,
+   "i": 2,
+   "zh": "賓客今年不在掛有標誌性水晶吊燈的華麗歌劇院齊聚，而是在體育館內的圓桌旁啜飲香檳，華盛頓首都隊冠軍旗幟上方的燈光也隨之調暗。",
+   "grammar": "with + O + p.p. 表附帶狀況",
+   "vocab": [
+    {
+     "term": "Instead of",
+     "zh": "代替、而非"
+    },
+    {
+     "term": "glamorous",
+     "zh": "華麗迷人的"
+    },
+    {
+     "term": "iconic",
+     "zh": "具指標性的、標誌性的"
+    },
+    {
+     "term": "dimmed",
+     "zh": "調暗的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Instead of",
+     "kind": "phrase"
+    },
+    {
+     "text": "glamorous",
+     "kind": "vocab"
+    },
+    {
+     "text": "iconic",
+     "kind": "vocab"
+    },
+    {
+     "text": "with the lights dimmed",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The 49th annual event was held at Washington, DC's Capital One Arena — home to NBA and NHL teams — because of the president's planned renovations to the Kennedy Center that were, until last week, the subject of a months-long legal battle.",
+   "p": 0,
+   "i": 3,
+   "zh": "這場第 49 屆年度盛會改在華盛頓特區的第一資本體育館（NBA 與 NHL 球隊主場）舉行，原因是總統計畫翻修甘迺迪中心，而該計畫直到上週才剛結束長達數月的法律戰。",
+   "grammar": "because of + 名詞片語表原因",
+   "vocab": [
+    {
+     "term": "annual",
+     "zh": "年度的（常用於年報、年會）"
+    },
+    {
+     "term": "renovations",
+     "zh": "翻修、整修工程"
+    },
+    {
+     "term": "months-long",
+     "zh": "長達數月的"
+    },
+    {
+     "term": "legal battle",
+     "zh": "法律戰、訴訟糾紛"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "because of",
+     "kind": "grammar"
+    },
+    {
+     "text": "annual",
+     "kind": "vocab"
+    },
+    {
+     "text": "renovations",
+     "kind": "vocab"
+    },
+    {
+     "text": "legal battle",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"We're going to be starting construction in the not-too-distant future,\" Trump told reporters at the White House Monday, later saying on the red carpet that the renderings he posted over the weekend — which featured a dramatically reimagined exterior with Corinthian columns — were \"just a concept.\"",
+   "p": 0,
+   "i": 4,
+   "zh": "川普週一在白宮向記者表示：「我們將在不久的將來動工。」隨後他在紅毯上提到，自己週末發布、展現大幅改造科林斯柱式外觀的設計效果圖「僅是個概念」。",
+   "grammar": "逗號後接現在分詞表接續動作",
+   "vocab": [
+    {
+     "term": "construction",
+     "zh": "施工、建設工程"
+    },
+    {
+     "term": "not-too-distant future",
+     "zh": "不久的將來"
+    },
+    {
+     "term": "renderings",
+     "zh": "設計效果圖、算繪圖"
+    },
+    {
+     "term": "exterior",
+     "zh": "外觀、外部"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "construction",
+     "kind": "vocab"
+    },
+    {
+     "text": "not-too-distant future",
+     "kind": "phrase"
+    },
+    {
+     "text": "later saying",
+     "kind": "grammar"
+    },
+    {
+     "text": "renderings",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "US District Judge Christopher Cooper said last Friday that the administration could close the center for two years for major repairs, ruling that the center's board had done enough extensive planning and budgeting that the limited closure could proceed.",
+   "p": 0,
+   "i": 5,
+   "zh": "美國聯邦地區法官庫柏上週五裁定，政府可為進行重大修繕而關閉該中心兩年，並指出中心董事會已進行充分的規劃與預算編列，因此這項有限度的閉館得以推進。",
+   "grammar": "分詞構句 ruling that 表裁決內容",
+   "vocab": [
+    {
+     "term": "administration",
+     "zh": "行政當局、政府"
+    },
+    {
+     "term": "board",
+     "zh": "董事會、理事會"
+    },
+    {
+     "term": "budgeting",
+     "zh": "預算編列（財務管理核心）"
+    },
+    {
+     "term": "proceed",
+     "zh": "繼續進行、推進"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "administration",
+     "kind": "vocab"
+    },
+    {
+     "text": "ruling that",
+     "kind": "grammar"
+    },
+    {
+     "text": "board",
+     "kind": "fin"
+    },
+    {
+     "text": "budgeting",
+     "kind": "fin"
+    },
+    {
+     "text": "proceed",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The judge is not allowing changes to the Kennedy Center's name — although Trump has maintained that his administration deserves credit for its work on the performing arts center.",
+   "p": 0,
+   "i": 6,
+   "zh": "法官不允許更改甘迺迪中心的名稱，儘管川普堅稱其政府對這座表演藝術中心的付出應獲得肯定。",
+   "grammar": "although 引導讓步副詞子句",
+   "vocab": [
+    {
+     "term": "maintained",
+     "zh": "堅稱、主張"
+    },
+    {
+     "term": "deserves",
+     "zh": "應得、值得"
+    },
+    {
+     "term": "credit",
+     "zh": "功勞、肯定（財經亦指信用、授信）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "although",
+     "kind": "grammar"
+    },
+    {
+     "text": "maintained",
+     "kind": "vocab"
+    },
+    {
+     "text": "deserves credit",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And Monday's venue change for the awards — which the White House daily schedule called the \"Trump Kennedy Center Honors\" — underscored the dramatic ways Trump has already transformed the historic venue named for the 35th, not the 47th, president.",
+   "p": 0,
+   "i": 7,
+   "zh": "週一頒獎典禮更換場地——白宮每日行程表上稱之為「川普甘迺迪中心榮譽獎」——凸顯出川普已徹底改變這座以第 35 任而非第 47 任總統命名的歷史場館。",
+   "grammar": "過去分詞片語後位修飾名詞",
+   "vocab": [
+    {
+     "term": "venue",
+     "zh": "場地、舉辦地點"
+    },
+    {
+     "term": "underscored",
+     "zh": "凸顯、強調"
+    },
+    {
+     "term": "transformed",
+     "zh": "徹底改變、轉型"
+    },
+    {
+     "term": "historic",
+     "zh": "具歷史意義的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "venue",
+     "kind": "vocab"
+    },
+    {
+     "text": "underscored",
+     "kind": "vocab"
+    },
+    {
+     "text": "transformed",
+     "kind": "vocab"
+    },
+    {
+     "text": "named for",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Early in his second term, Trump gutted the board and installed handpicked loyalists who elected him chairman.",
+   "p": 0,
+   "i": 8,
+   "zh": "在第二任期初期，川普大幅改組董事會，並安插親手挑選的忠誠派，隨後由他們推選他出任董事長。",
+   "grammar": "who 引導關係子句修飾先行詞",
+   "vocab": [
+    {
+     "term": "term",
+     "zh": "任期（財經亦指期限、條款）"
+    },
+    {
+     "term": "gutted",
+     "zh": "徹底掏空、大幅裁撤重組"
+    },
+    {
+     "term": "installed",
+     "zh": "安插、任命"
+    },
+    {
+     "term": "chairman",
+     "zh": "董事長、主席"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "gutted",
+     "kind": "vocab"
+    },
+    {
+     "text": "installed",
+     "kind": "vocab"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    },
+    {
+     "text": "chairman",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "He's subsequently overseen major programmatic and leadership changes — and even a temporary renaming — that led to slumping ticket sales and major artists pulling out of planned appearances.",
+   "p": 0,
+   "i": 9,
+   "zh": "此後他主導了重大的節目與領導層變動，甚至一度暫時更名，導致票房大跌，知名藝術家也紛紛退出原定演出。",
+   "grammar": "that led to 引導子句說明後果",
+   "vocab": [
+    {
+     "term": "subsequently",
+     "zh": "隨後、接著"
+    },
+    {
+     "term": "overseen",
+     "zh": "監督、主導管理"
+    },
+    {
+     "term": "slumping",
+     "zh": "暴跌的、低迷的（常見於業績或銷量）"
+    },
+    {
+     "term": "pulling out of",
+     "zh": "退出、撤回（商業協議或活動）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "subsequently",
+     "kind": "vocab"
+    },
+    {
+     "text": "overseen",
+     "kind": "vocab"
+    },
+    {
+     "text": "that led to",
+     "kind": "grammar"
+    },
+    {
+     "text": "slumping",
+     "kind": "fin"
+    },
+    {
+     "text": "pulling out of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Some saw those cancellations as driving the desire to close, as a way of stanching the financial bleeding.",
+   "p": 0,
+   "i": 10,
+   "zh": "部分人士認為這些取消演出促使當局想閉館，藉此作為止住財務虧損出血的手段。",
+   "grammar": "see A as B 表「將 A 視為 B」",
+   "vocab": [
+    {
+     "term": "cancellations",
+     "zh": "取消、解約"
+    },
+    {
+     "term": "as a way of",
+     "zh": "作為……的方式"
+    },
+    {
+     "term": "stanching",
+     "zh": "止住、遏止（常用於止血或止損）"
+    },
+    {
+     "term": "financial bleeding",
+     "zh": "財務大失血、持續嚴重虧損"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "saw those cancellations as",
+     "kind": "grammar"
+    },
+    {
+     "text": "as a way of",
+     "kind": "phrase"
+    },
+    {
+     "text": "stanching",
+     "kind": "vocab"
+    },
+    {
+     "text": "financial bleeding",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "At the same time, signs of the building's disrepair, including damage to the foyer ceiling, spilled into view.",
+   "p": 0,
+   "i": 11,
+   "zh": "與此同時，這棟建築失修的跡象，包括門廳天花板的損壞，也隨之映入眼簾。",
+   "grammar": "including 為介系詞，引導補充說明前方名詞。",
+   "vocab": [
+    {
+     "term": "disrepair",
+     "zh": "失修、破損（商辦或不動產管理常用）"
+    },
+    {
+     "term": "foyer",
+     "zh": "門廳、大廳"
+    },
+    {
+     "term": "spill into view",
+     "zh": "顯露出來、映入眼簾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "At the same time",
+     "kind": "phrase"
+    },
+    {
+     "text": "disrepair",
+     "kind": "vocab"
+    },
+    {
+     "text": "including",
+     "kind": "grammar"
+    },
+    {
+     "text": "spilled into view",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And for honoree David Foster, the location of this year's awards didn't matter, especially if it meant the beloved performing arts center could be fixed up.",
+   "p": 0,
+   "i": 12,
+   "zh": "而對受獎人大衛·佛斯特而言，今年頒獎典禮的地點並不重要，尤其是如果這意味著這座備受喜愛的表演藝術中心能夠獲得整修。",
+   "grammar": "especially if 引導條件子句，強調假設情況。",
+   "vocab": [
+    {
+     "term": "honoree",
+     "zh": "受獎人、被表揚者"
+    },
+    {
+     "term": "fix up",
+     "zh": "整修、修繕（常用於資產翻新）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "honoree",
+     "kind": "vocab"
+    },
+    {
+     "text": "especially if",
+     "kind": "grammar"
+    },
+    {
+     "text": "fixed up",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"It's still this,\" the celebrated composer told reporters on the red carpet, holding up his golden Tiffany medal emblazoned with a rainbow Kennedy Center outline.",
+   "p": 0,
+   "i": 13,
+   "zh": "「它的意義依舊如此，」這位著名作曲家在紅毯上向記者說道，同時舉起他那面印有彩虹色甘迺迪中心輪廓的金色 Tiffany 獎章。",
+   "grammar": "holding up 為現在分詞片語，表伴隨動作。",
+   "vocab": [
+    {
+     "term": "celebrated",
+     "zh": "著名的、備受讚譽的"
+    },
+    {
+     "term": "hold up",
+     "zh": "舉起、高舉（財經語境亦指延誤或支撐）"
+    },
+    {
+     "term": "emblazoned with",
+     "zh": "飾有、印有醒目標誌的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "celebrated",
+     "kind": "vocab"
+    },
+    {
+     "text": "holding up",
+     "kind": "grammar"
+    },
+    {
+     "text": "emblazoned with",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "He added: \"Tomorrow, it will be this.",
+   "p": 0,
+   "i": 14,
+   "zh": "他補充道：「到了明天，它依然會是這樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "add",
+     "zh": "補充說明（簡報或訪談常見動詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "added",
+     "kind": "vocab"
+    },
+    {
+     "text": "Tomorrow",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Nobody will care where it was.",
+   "p": 0,
+   "i": 15,
+   "zh": "沒有人會在意典禮是在哪裡舉辦的。",
+   "grammar": "where 引導名詞子句，作為動詞 care 的受詞。",
+   "vocab": [
+    {
+     "term": "care",
+     "zh": "在意、關心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "care",
+     "kind": "vocab"
+    },
+    {
+     "text": "where",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Obviously, the Kennedy Center has great panache and style, but from what I hear, it really needed a retrofit.\"",
+   "p": 0,
+   "i": 16,
+   "zh": "顯然，甘迺迪中心極具派頭與格調，但就我所聽聞，它確實需要一番翻新改造。」",
+   "grammar": "from what I hear 表「就我所聽聞」。",
+   "vocab": [
+    {
+     "term": "panache",
+     "zh": "派頭、華麗氣派"
+    },
+    {
+     "term": "retrofit",
+     "zh": "翻新改造、設備升級（常見於ESG建築或工業升級投資）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Obviously",
+     "kind": "vocab"
+    },
+    {
+     "text": "panache",
+     "kind": "vocab"
+    },
+    {
+     "text": "from what I hear",
+     "kind": "grammar"
+    },
+    {
+     "text": "retrofit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Besides Foster, honorees include singer-songwriter Paul Anka, actor and director Andy Garcia, playwright David Mamet and country star Barbara Mandrell, who were determined by a committee including Trump, board members, artists and previous awardees.",
+   "p": 0,
+   "i": 17,
+   "zh": "除了佛斯特之外，受獎人還包括創作歌手保羅·安卡、演員兼導演安迪·賈西亞、劇作家大衛·馬梅特以及鄉村音樂巨星芭芭拉·曼德瑞爾，他們是由包含川普、董事會成員、藝術家與歷屆得主在內的委員會所評選出的。",
+   "grammar": "who 引導非限定關係子句，補充說明前述受獎人。",
+   "vocab": [
+    {
+     "term": "besides",
+     "zh": "除……之外（還有）"
+    },
+    {
+     "term": "committee",
+     "zh": "委員會（公司治理核心組織）"
+    },
+    {
+     "term": "board members",
+     "zh": "董事會成員（企業治理常用詞）"
+    },
+    {
+     "term": "awardee",
+     "zh": "得獎者、獲獎人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Besides",
+     "kind": "vocab"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    },
+    {
+     "text": "committee",
+     "kind": "vocab"
+    },
+    {
+     "text": "board members",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Last year, Trump inserted himself into the program, serving as host for the prerecorded telecast, where his remarks veered into partisan territory.",
+   "p": 0,
+   "i": 18,
+   "zh": "去年，川普親自介入節目安排，擔任這場預錄電視轉播的主持人，並在致詞時將話題轉向黨派立場領域。",
+   "grammar": "where 引導非限定子句，修飾前方名詞。",
+   "vocab": [
+    {
+     "term": "insert oneself into",
+     "zh": "介入、強行參與（業務或決策）"
+    },
+    {
+     "term": "prerecorded",
+     "zh": "預先錄製的"
+    },
+    {
+     "term": "veer into",
+     "zh": "轉向、偏離至（風險或特定領域）"
+    },
+    {
+     "term": "partisan",
+     "zh": "黨派偏見的、偏袒特定政黨的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inserted himself into",
+     "kind": "phrase"
+    },
+    {
+     "text": "serving as",
+     "kind": "phrase"
+    },
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "veered into",
+     "kind": "phrase"
+    },
+    {
+     "text": "partisan",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "But this year, the president skipped emcee duties, suggesting he wasn't in the mood amid the protracted legal battle.",
+   "p": 0,
+   "i": 19,
+   "zh": "但今年，總統略過了主持人職務，顯示他在這場曠日廢時的法律戰中無心主持。",
+   "grammar": "suggesting 為分詞構句，表暗示的結果。",
+   "vocab": [
+    {
+     "term": "skip",
+     "zh": "略過、缺席"
+    },
+    {
+     "term": "emcee",
+     "zh": "司儀、主持人"
+    },
+    {
+     "term": "in the mood",
+     "zh": "有興致、有心情"
+    },
+    {
+     "term": "protracted",
+     "zh": "拖延的、曠日廢時的（常見於併購或訴訟報導）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "emcee",
+     "kind": "vocab"
+    },
+    {
+     "text": "suggesting",
+     "kind": "grammar"
+    },
+    {
+     "text": "in the mood",
+     "kind": "phrase"
+    },
+    {
+     "text": "protracted",
+     "kind": "vocab"
+    },
+    {
+     "text": "legal battle",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Frankly, it was not until we won the case that I felt like hosting,\" he said on the red carpet.",
+   "p": 0,
+   "i": 20,
+   "zh": "「坦白說，直到我們贏得這場官司，我才有意願主持，」他在紅毯上表示。",
+   "grammar": "not until 搭配強調句，表「直到…才…」。",
+   "vocab": [
+    {
+     "term": "frankly",
+     "zh": "坦白說（商務簡報常見轉折副詞）"
+    },
+    {
+     "term": "win the case",
+     "zh": "贏得官司、勝訴（法務與合規常用）"
+    },
+    {
+     "term": "feel like",
+     "zh": "想要、有意願（後接動名詞）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Frankly",
+     "kind": "vocab"
+    },
+    {
+     "text": "it was not until",
+     "kind": "grammar"
+    },
+    {
+     "text": "won the case",
+     "kind": "phrase"
+    },
+    {
+     "text": "felt like",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The show went on, with a star-studded lineup of performers and presenters, including Garth Brooks, CeeLo Green, Rob Lowe and William H. Macy.",
+   "p": 0,
+   "i": 21,
+   "zh": "這場演出照常進行，表演者與頒獎人陣容星光熠熠，包括加斯·布魯克斯、希洛·格林、羅伯·勞與威廉·H·梅西。",
+   "grammar": "with + 受詞 + 介系詞片語表伴隨狀態，補充說明。",
+   "vocab": [
+    {
+     "term": "go on",
+     "zh": "繼續進行、照常舉辦"
+    },
+    {
+     "term": "star-studded",
+     "zh": "星光熠熠的、眾星雲集的"
+    },
+    {
+     "term": "lineup",
+     "zh": "陣容（財經上常指產品線或高階主管陣容）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "went on",
+     "kind": "phrase"
+    },
+    {
+     "text": "with a star-studded lineup",
+     "kind": "grammar"
+    },
+    {
+     "text": "star-studded",
+     "kind": "vocab"
+    },
+    {
+     "text": "lineup",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Trump took the stage before the beginning of the official program, touting the upcoming construction as he thanked his commerce secretary, Howard Lutnick, and donors in the crowd.",
+   "p": 0,
+   "i": 22,
+   "zh": "川普在正式節目開始前登台，一邊極力吹捧即將展開的工程，一邊感謝商務部長霍華德·盧特尼克及現場的捐款人。",
+   "grammar": "分詞構句 touting 表與主動作同時發生的伴隨動作。",
+   "vocab": [
+    {
+     "term": "take the stage",
+     "zh": "登台、站上舞台"
+    },
+    {
+     "term": "tout",
+     "zh": "吹捧、極力推銷（財經上常指吹捧股票或投資案）"
+    },
+    {
+     "term": "commerce secretary",
+     "zh": "商務部長"
+    },
+    {
+     "term": "donor",
+     "zh": "捐款人、贊助者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "took the stage",
+     "kind": "phrase"
+    },
+    {
+     "text": "touting",
+     "kind": "grammar"
+    },
+    {
+     "text": "commerce secretary",
+     "kind": "fin"
+    },
+    {
+     "text": "donors",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"We're fully financed, and many of you have put up money, but in addition to that, we're going to have $258 million and I'll tell you who led that charge; a man named Sen. Lindsey Graham,\" he said, referring to funding previously passed by Congress for the renovation, according to an audio recording obtained by CNN.",
+   "p": 0,
+   "i": 23,
+   "zh": "根據 CNN 取得的錄音，他表示：「我們的資金已完全到位，在座許多人都出了錢，但除此之外，我們還將有 2.58 億美元，我告訴各位是誰主導這筆款項，就是參議員林賽·格雷厄姆。」他指的是國會先前通過用於整修的資金。",
+   "grammar": "過去分詞片語 passed by 作後位修飾表被動。",
+   "vocab": [
+    {
+     "term": "fully financed",
+     "zh": "資金完全到位的、融資已全數到位的"
+    },
+    {
+     "term": "put up money",
+     "zh": "出資、出錢投資"
+    },
+    {
+     "term": "lead the charge",
+     "zh": "帶頭衝鋒、主導行動"
+    },
+    {
+     "term": "renovation",
+     "zh": "翻修、整修"
+    },
+    {
+     "term": "Congress",
+     "zh": "美國國會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Congress",
+     "kind": "fin"
+    },
+    {
+     "text": "fully financed",
+     "kind": "fin"
+    },
+    {
+     "text": "put up money",
+     "kind": "phrase"
+    },
+    {
+     "text": "led that charge",
+     "kind": "phrase"
+    },
+    {
+     "text": "passed by",
+     "kind": "grammar"
+    },
+    {
+     "text": "renovation",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The president also looked ahead to Democratic control of Congress: \"We're going to have a phenomenal two years — it's called the power of the veto.\"",
+   "p": 0,
+   "i": 24,
+   "zh": "總統也展望民主黨掌控國會的情景：「我們將迎來非常精彩的兩年——這就叫做否決權。」",
+   "grammar": "look ahead to + 名詞表展望未來情況。",
+   "vocab": [
+    {
+     "term": "look ahead to",
+     "zh": "展望、著眼於（財報常用於展望未來營運）"
+    },
+    {
+     "term": "phenomenal",
+     "zh": "非凡的、表現驚人的"
+    },
+    {
+     "term": "veto",
+     "zh": "否決權"
+    },
+    {
+     "term": "Congress",
+     "zh": "美國國會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Congress",
+     "kind": "fin"
+    },
+    {
+     "text": "looked ahead to",
+     "kind": "grammar"
+    },
+    {
+     "text": "phenomenal",
+     "kind": "vocab"
+    },
+    {
+     "text": "power of the veto",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The evening's entertainment otherwise remained largely apolitical, paying tribute to each honoree's career.",
+   "p": 0,
+   "i": 25,
+   "zh": "當晚的娛樂節目在其他方面大致維持非政治性，向每位受獎人的職業生涯致敬。",
+   "grammar": "現在分詞 paying tribute 補充說明伴隨動作。",
+   "vocab": [
+    {
+     "term": "otherwise",
+     "zh": "在其他方面、除此之外"
+    },
+    {
+     "term": "apolitical",
+     "zh": "非政治性的、不涉政治的"
+    },
+    {
+     "term": "pay tribute to",
+     "zh": "向……致敬"
+    },
+    {
+     "term": "honoree",
+     "zh": "受獎人、獲表揚者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "otherwise",
+     "kind": "vocab"
+    },
+    {
+     "text": "apolitical",
+     "kind": "vocab"
+    },
+    {
+     "text": "paying tribute",
+     "kind": "grammar"
+    },
+    {
+     "text": "career",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Lowe wove through the crowd with a fake saxophone, the Kennedy Center house orchestra played a medley that included a triumphant Whitney Houston crescendo, Jordan Lage performed an iconic scene from \"Glengarry Glen Ross,\" and Anka closed out the evening with his hit song, \"My Way,\" a favorite of the president's.",
+   "p": 0,
+   "i": 26,
+   "zh": "勞拿著假薩克斯風在人群中穿梭，甘迺迪中心駐館管弦樂團演奏了包含惠妮·休斯頓氣勢磅礴高潮段落的組曲，喬丹·拉格演出了《大亨遊戲》的經典橋段，安卡則以總統最愛的成名曲〈My Way〉為當晚畫下句點。",
+   "grammar": "雙重所有格 of + N's 表眾多最愛之一。",
+   "vocab": [
+    {
+     "term": "weave through",
+     "zh": "穿梭於"
+    },
+    {
+     "term": "medley",
+     "zh": "組曲、混合曲"
+    },
+    {
+     "term": "iconic",
+     "zh": "經典的、標誌性的"
+    },
+    {
+     "term": "close out",
+     "zh": "結束、收尾（金融上常指平倉或結帳）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wove through",
+     "kind": "phrase"
+    },
+    {
+     "text": "medley",
+     "kind": "vocab"
+    },
+    {
+     "text": "iconic",
+     "kind": "vocab"
+    },
+    {
+     "text": "closed out",
+     "kind": "phrase"
+    },
+    {
+     "text": "of the president's",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Comedian and on-again, off-again Trump dinner guest Bill Maher veered into politics as he honored Anka, joking that when the Beatles entered the scene, \"the whole way of doing things was just wiped out, like the Republicans this year in Texas.\"",
+   "p": 0,
+   "i": 27,
+   "zh": "喜劇演員兼時常受邀或冷落的川普晚宴賓客比爾·馬厄在向安卡致敬時把話題轉向政治，開玩笑說當披頭四登場時，「整套行事方式就這樣被徹底淘汰了，就像今年在德州的共和黨人一樣。」",
+   "grammar": "複合形容詞作前置修飾語，中間加連字號。",
+   "vocab": [
+    {
+     "term": "on-again, off-again",
+     "zh": "時斷時續的、反覆不定的"
+    },
+    {
+     "term": "veer into",
+     "zh": "突然轉向、偏離至"
+    },
+    {
+     "term": "wipe out",
+     "zh": "徹底消滅（財經上指虧損殆盡、抹去漲幅）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "on-again, off-again",
+     "kind": "grammar"
+    },
+    {
+     "text": "veered into",
+     "kind": "phrase"
+    },
+    {
+     "text": "wiped out",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Receiving some groans and muted laughter from the crowd, Maher hit back: \"Oh come on.",
+   "p": 0,
+   "i": 28,
+   "zh": "聽到台下傳來一些抱怨聲與壓抑的笑聲，馬厄反擊道：「拜託別這樣。",
+   "grammar": "句首現在分詞 Receiving 作時間或原因狀語。",
+   "vocab": [
+    {
+     "term": "groan",
+     "zh": "抱怨聲、嘆息聲"
+    },
+    {
+     "term": "muted",
+     "zh": "壓抑的、反應平淡的（市場常指交投或漲幅平淡）"
+    },
+    {
+     "term": "hit back",
+     "zh": "反擊、回嗆"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Receiving",
+     "kind": "grammar"
+    },
+    {
+     "text": "groans",
+     "kind": "vocab"
+    },
+    {
+     "text": "muted",
+     "kind": "vocab"
+    },
+    {
+     "text": "hit back",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "We have to laugh.\"",
+   "p": 0,
+   "i": 29,
+   "zh": "我們總得笑一笑吧。」",
+   "grammar": "have to + 原形動詞表客觀情勢下的必要性。",
+   "vocab": [
+    {
+     "term": "have to",
+     "zh": "必須、不得不"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have to",
+     "kind": "grammar"
+    },
+    {
+     "text": "laugh",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The Kennedy Center Honors airs December 27 on CBS and streams live on Paramount+.",
+   "p": 0,
+   "i": 30,
+   "zh": "甘迺迪中心榮譽獎將於 12 月 27 日在 CBS 播出，並在 Paramount+ 同步直播。",
+   "grammar": "現在簡單式 airs 與 streams 表既定排程。",
+   "vocab": [
+    {
+     "term": "air",
+     "zh": "播出、播放"
+    },
+    {
+     "term": "stream live",
+     "zh": "線上同步直播"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "airs",
+     "kind": "grammar"
+    },
+    {
+     "text": "streams live",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "CBS and CNN are both owned by Skydance.",
+   "p": 0,
+   "i": 31,
+   "zh": "CBS 和 CNN 皆為 Skydance 所擁有。",
+   "grammar": "be + p.p. + by 表「被…擁有」的被動語態。",
+   "vocab": [
+    {
+     "term": "owned",
+     "zh": "擁有的（常用於企業股權或資產持有）"
+    },
+    {
+     "term": "both",
+     "zh": "兩者都"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "are both owned by",
+     "kind": "grammar"
+    },
+    {
+     "text": "owned",
+     "kind": "vocab"
+    },
+    {
+     "text": "both",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "This story has been updated with additional details.",
+   "p": 0,
+   "i": 32,
+   "zh": "這則報導已更新並補充更多細節。",
+   "grammar": "現在完成被動式 has been + p.p.，表已完成。",
+   "vocab": [
+    {
+     "term": "story",
+     "zh": "新聞報導、財經消息"
+    },
+    {
+     "term": "updated",
+     "zh": "更新的（常用於新聞或財報資訊修訂）"
+    },
+    {
+     "term": "additional",
+     "zh": "額外的、補充的"
+    },
+    {
+     "term": "details",
+     "zh": "細節、詳情"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has been updated",
+     "kind": "grammar"
+    },
+    {
+     "text": "story",
+     "kind": "vocab"
+    },
+    {
+     "text": "additional details",
+     "kind": "phrase"
+    },
+    {
+     "text": "additional",
+     "kind": "vocab"
+    },
+    {
+     "text": "details",
+     "kind": "vocab"
+    }
+   ]
+  }
+ ]
+}
