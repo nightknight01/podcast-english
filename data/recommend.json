@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-08T07:26:51+08:00",
+ "updated": "2026-12-08T08:42:18+08:00",
  "source": "lite.cnn.com",
  "items": [
+  {
+   "url": "https://lite.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+   "title": "Suspects, aged 13 and 17, now face murder charges in death of Brooklyn immigrant chef",
+   "summary": "Two boys with criminal histories, 13 and 17, face second-degree murder charges in the fatal beating of a Chinese chef on a New York City subway – an attack that has sparked growing outrage,…",
+   "tag": "頭條",
+   "section": "us"
+  },
+  {
+   "url": "https://lite.cnn.com/2026/12/07/europe/belgium-prison-escape-clothes-swap-intl-hnk",
+   "title": "Woman convicted of killing her husband escapes jail after swapping clothes with daughter during prison visit",
+   "summary": "A woman serving a 30-year sentence for murdering her husband has escaped prison in Belgium after she swapped clothes with her visiting teenage daughter and walked out of the facility.",
+   "tag": "頭條",
+   "section": "europe"
+  },
+  {
+   "url": "https://lite.cnn.com/2026/12/08/asia/trump-tower-vietnam-hanoi-intl-hnk",
+   "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+   "summary": "Vietnam has unveiled plans for an 86-story, $918 million Trump Tower in Hanoi, which would be the tallest building in the communist-run country's capital.",
+   "tag": "頭條",
+   "section": "asia"
+  },
   {
    "url": "https://lite.cnn.com/2026/12/04/us/police-chief-killed-minnesota",
    "title": "Off-duty Minnesota police chief killed in a community still reeling from last year’s school shooting",
@@ -31,13 +52,6 @@
    "section": "us"
   },
   {
-   "url": "https://lite.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-   "title": "Suspects, aged 13 and 17, now face murder charges in death of Brooklyn immigrant chef",
-   "summary": "Two boys with criminal histories, 13 and 17, face second-degree murder charges in the fatal beating of a Chinese chef on a New York City subway.",
-   "tag": "頭條",
-   "section": "us"
-  },
-  {
    "url": "https://lite.cnn.com/2026/12/07/asia/search-for-flight-mh370-resumes-intl-hnk",
    "title": "Flight MH370 vanished 12 years ago. The search has just resumed",
    "summary": "The search has resumed for the wreckage of Malaysia Airlines flight MH370, which vanished 12 years ago with 239 people on board, authorities said on Monday.",
@@ -50,20 +64,6 @@
    "summary": "The United States is experiencing its worst year for measles in decades, but there's been disagreement about exactly how deadly outbreaks have been.",
    "tag": "頭條",
    "section": "health"
-  },
-  {
-   "url": "https://lite.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
-   "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
-   "summary": "NASA has released the very first images from its powerful new Nancy Grace Roman Space Telescope, revealing panoramic, unprecedented views of the universe.",
-   "tag": "頭條",
-   "section": "science"
-  },
-  {
-   "url": "https://lite.cnn.com/2026/12/07/europe/belgium-prison-escape-clothes-swap-intl-hnk",
-   "title": "Belgian woman convicted of killing her husband escapes jail after swapping clothes with daughter",
-   "summary": "Belgian police said a search was underway Monday for a convicted murderer who escaped from a prison just outside of Brussels over the weekend by swapping places with her daughter.",
-   "tag": "頭條",
-   "section": "europe"
   },
   {
    "url": "https://lite.cnn.com/2026/12/07/business/tesla-and-spacex-merger",

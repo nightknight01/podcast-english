@@ -17,7 +17,7 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/92728f12-3d53-46b8-9a33-60e9b83ad72d/0e4cf6e6-0eeb-460f-ae6f-4513cfbac98c/3000x3000/mad-money-podcast-cover-art-3000x3000-v04.jpg?aid=rss_feed",
   "added": "2026-12-07T03:09:22+08:00",
-  "updated": "2026-12-08T07:26:47+08:00",
+  "updated": "2026-12-08T08:42:14+08:00",
   "focus_episode": "ep_c94a853236af",
   "episodes": [
    {
@@ -271,9 +271,17 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
   "added": "2026-12-07T05:21:00+08:00",
-  "updated": "2026-12-08T07:26:48+08:00",
+  "updated": "2026-12-08T08:42:16+08:00",
   "focus_episode": "ep_a1a2fd97d73f",
   "episodes": [
+   {
+    "id": "ep_bafd9f03e60f",
+    "title": "Fed Gathers After Another AI Slide Kicks off Week",
+    "date": "2026-12-08",
+    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ca22574f-2381-4b6b-a92f-c2b68fc40f28/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ca22574f-2381-4b6b-a92f-c2b68fc40f28&feed=ehQdhOq1",
+    "duration": 611.0,
+    "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+   },
    {
     "id": "ep_a1a2fd97d73f",
     "title": "Fed Meeting, Inflation Data On Deck Amid Volatility",
@@ -505,14 +513,6 @@
     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9&feed=ehQdhOq1",
     "duration": 673.0,
     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
-   },
-   {
-    "id": "ep_c09ea261cbb6",
-    "title": "Market Licks Wounds After Carnage in Tech, Yields",
-    "date": "2026-10-23",
-    "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f38ad12a-f095-469f-8bc4-165ad93adda0/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f38ad12a-f095-469f-8bc4-165ad93adda0&feed=ehQdhOq1",
-    "duration": 738.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
    }
   ]
  },
@@ -534,7 +534,7 @@
   "source_kind": "apple",
   "image": "https://i1.sndcdn.com/avatars-000727225738-e76pke-original.jpg",
   "added": "2026-12-08T06:49:30+08:00",
-  "updated": "2026-12-08T07:26:49+08:00",
+  "updated": "2026-12-08T08:42:17+08:00",
   "focus_episode": "ep_620dbd3fc347",
   "episodes": [
    {
