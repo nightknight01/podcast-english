@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:49:17+08:00",
+ "updated": "2026-12-08T16:46:51+08:00",
  "shows": [
   {
    "id": "mad-money",
@@ -12,12 +12,22 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/4d/57/e84d5746-50da-fb14-22a7-c5b218b9596a/mza_2643393047694258872.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_c9702a65af4e",
+     "title": "Retirement Investing: 401(k), IRA, Roth IRA and 529 Plans",
+     "date": "2026-12-08",
+     "duration": 2661.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/1df2d194-a5b6-4a6e-a9f1-157086371d1c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=1df2d194-a5b6-4a6e-a9f1-157086371d1c&feed=TkQfZXMD",
+     "link": "https://www.cnbc.com",
+     "apple": ""
+    },
+    {
      "id": "ep_c94a853236af",
      "title": "Index Funds, Growth Stocks & Secular Winners",
      "date": "2026-12-05",
      "duration": 2661.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/0f4d1e3a-586f-4ac9-a29f-5e0fd6188aa7/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=0f4d1e3a-586f-4ac9-a29f-5e0fd6188aa7&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/index-funds-growth-stocks-secular-winners/id147247199?i=1000805805364&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/index-funds-growth-stocks-secular-winners/id147247199?i=1000805805364&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/index-funds-growth-stocks-secular-winners/id147247199?i=1000805805364&uo=4"
     },
     {
      "id": "ep_115a3c4defa8",
@@ -25,7 +35,8 @@
      "date": "2026-12-04",
      "duration": 2603.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/360d9a95-b390-40d5-b50b-11ea70243d49/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=360d9a95-b390-40d5-b50b-11ea70243d49&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/investing-suitability-jim-cramer-on-risk-age-and/id147247199?i=1000805717311&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/investing-suitability-jim-cramer-on-risk-age-and/id147247199?i=1000805717311&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/investing-suitability-jim-cramer-on-risk-age-and/id147247199?i=1000805717311&uo=4"
     },
     {
      "id": "ep_c8f68ab660ad",
@@ -33,7 +44,8 @@
      "date": "2026-12-03",
      "duration": 2613.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/410481f8-3f0a-41c6-a365-285e75925041/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=410481f8-3f0a-41c6-a365-285e75925041&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/warren-buffett-lessons-crowdstrike-snowflake-earnings/id147247199?i=1000805372296&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/warren-buffett-lessons-crowdstrike-snowflake-earnings/id147247199?i=1000805372296&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/warren-buffett-lessons-crowdstrike-snowflake-earnings/id147247199?i=1000805372296&uo=4"
     },
     {
      "id": "ep_2add24a62051",
@@ -41,7 +53,8 @@
      "date": "2026-12-02",
      "duration": 1957.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/dbeeb54d-4160-4628-8e71-a48d6a4abe7e/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=dbeeb54d-4160-4628-8e71-a48d6a4abe7e&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/ai-stocks-dells-giving-tuesday-gift-and-23-hour-trading/id147247199?i=1000805263245&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ai-stocks-dells-giving-tuesday-gift-and-23-hour-trading/id147247199?i=1000805263245&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-stocks-dells-giving-tuesday-gift-and-23-hour-trading/id147247199?i=1000805263245&uo=4"
     },
     {
      "id": "ep_6f8a22820137",
@@ -49,7 +62,8 @@
      "date": "2026-12-01",
      "duration": 2662.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/3cd16e76-bc5b-41ae-ab93-b5c2ed1f779f/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=3cd16e76-bc5b-41ae-ab93-b5c2ed1f779f&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/anthropics-ai-signal-november-winners-rubrik-ceo-bipul/id147247199?i=1000805096232&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/anthropics-ai-signal-november-winners-rubrik-ceo-bipul/id147247199?i=1000805096232&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/anthropics-ai-signal-november-winners-rubrik-ceo-bipul/id147247199?i=1000805096232&uo=4"
     },
     {
      "id": "ep_ce8560de901f",
@@ -57,7 +71,8 @@
      "date": "2026-11-26",
      "duration": 2661.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/07e4c921-9820-41c4-b3b1-66ad28bbd7ac/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=07e4c921-9820-41c4-b3b1-66ad28bbd7ac&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/cramers-mad-nomics-101-for-smarter-investing/id147247199?i=1000804226651&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/cramers-mad-nomics-101-for-smarter-investing/id147247199?i=1000804226651&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cramers-mad-nomics-101-for-smarter-investing/id147247199?i=1000804226651&uo=4"
     },
     {
      "id": "ep_20e08898e7d3",
@@ -65,7 +80,8 @@
      "date": "2026-11-25",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/31d4be89-e4d6-4926-82ce-a64f465e04dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=31d4be89-e4d6-4926-82ce-a64f465e04dd&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264&uo=4"
     },
     {
      "id": "ep_875ae167f4bc",
@@ -73,7 +89,8 @@
      "date": "2026-11-24",
      "duration": 2647.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/35d5d263-6b6b-417f-885c-3ff01e578545/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=35d5d263-6b6b-417f-885c-3ff01e578545&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-ceo-return-crowdstrike-zscaler-deal-ai-storage/id147247199?i=1000803708964&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidias-ceo-return-crowdstrike-zscaler-deal-ai-storage/id147247199?i=1000803708964&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-ceo-return-crowdstrike-zscaler-deal-ai-storage/id147247199?i=1000803708964&uo=4"
     },
     {
      "id": "ep_3bb4caaf3c8a",
@@ -81,7 +98,8 @@
      "date": "2026-11-21",
      "duration": 2661.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/6ecad7d0-2d26-4492-b6f2-9dc18f9bec09/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=6ecad7d0-2d26-4492-b6f2-9dc18f9bec09&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/jim-cramers-sell-off-survival-guide-for-market-crashes/id147247199?i=1000803235596&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/jim-cramers-sell-off-survival-guide-for-market-crashes/id147247199?i=1000803235596&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/jim-cramers-sell-off-survival-guide-for-market-crashes/id147247199?i=1000803235596&uo=4"
     },
     {
      "id": "ep_2a329da1635a",
@@ -89,7 +107,8 @@
      "date": "2026-11-20",
      "duration": 2662.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/5eff4c69-6517-4194-bbcb-2220da745d7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=5eff4c69-6517-4194-bbcb-2220da745d7b&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/anthropic-ipo-ai-stocks-lumentum-intuit-gap/id147247199?i=1000803050903&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/anthropic-ipo-ai-stocks-lumentum-intuit-gap/id147247199?i=1000803050903&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/anthropic-ipo-ai-stocks-lumentum-intuit-gap/id147247199?i=1000803050903&uo=4"
     },
     {
      "id": "ep_289216f25a22",
@@ -97,7 +116,8 @@
      "date": "2026-11-19",
      "duration": 2663.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e3c517c0-d9bc-4669-8f41-e56992bc99f9/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e3c517c0-d9bc-4669-8f41-e56992bc99f9&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-anthropic-ipo-hype-microsoft-ai-and-palo-alto/id147247199?i=1000802847988&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-anthropic-ipo-hype-microsoft-ai-and-palo-alto/id147247199?i=1000802847988&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-anthropic-ipo-hype-microsoft-ai-and-palo-alto/id147247199?i=1000802847988&uo=4"
     },
     {
      "id": "ep_1d67fb3f0955",
@@ -105,7 +125,8 @@
      "date": "2026-11-18",
      "duration": 2633.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/a9b11e92-1b95-4106-8a6c-5d9b65ef29d9/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=a9b11e92-1b95-4106-8a6c-5d9b65ef29d9&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-earnings-home-depot-results-and-the-ai-sell-off/id147247199?i=1000802611913&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-earnings-home-depot-results-and-the-ai-sell-off/id147247199?i=1000802611913&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-earnings-home-depot-results-and-the-ai-sell-off/id147247199?i=1000802611913&uo=4"
     },
     {
      "id": "ep_78325dc8277d",
@@ -113,7 +134,8 @@
      "date": "2026-11-17",
      "duration": 2632.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/101f7b17-83a8-44e8-bd2d-7bd598ae06f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=101f7b17-83a8-44e8-bd2d-7bd598ae06f0&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-sell-off-anthropic-ipo-costco-special-dividend/id147247199?i=1000802383820&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-sell-off-anthropic-ipo-costco-special-dividend/id147247199?i=1000802383820&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-sell-off-anthropic-ipo-costco-special-dividend/id147247199?i=1000802383820&uo=4"
     },
     {
      "id": "ep_3561b94e4e7c",
@@ -121,7 +143,8 @@
      "date": "2026-11-14",
      "duration": 2661.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/0d66e7e9-cf47-4a2b-9d63-79da5422732d/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=0d66e7e9-cf47-4a2b-9d63-79da5422732d&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/wall-street-jargon-cyclicals-garp-corrections/id147247199?i=1000801826028&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/wall-street-jargon-cyclicals-garp-corrections/id147247199?i=1000801826028&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/wall-street-jargon-cyclicals-garp-corrections/id147247199?i=1000801826028&uo=4"
     },
     {
      "id": "ep_2cf6117f069b",
@@ -129,7 +152,8 @@
      "date": "2026-11-13",
      "duration": 2663.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/7990942b-1692-4f45-bb8e-78c21eec7bd2/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=7990942b-1692-4f45-bb8e-78c21eec7bd2&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-without-jensen-anthropic-ipo-risks-modernas/id147247199?i=1000801640889&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-without-jensen-anthropic-ipo-risks-modernas/id147247199?i=1000801640889&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-without-jensen-anthropic-ipo-risks-modernas/id147247199?i=1000801640889&uo=4"
     },
     {
      "id": "ep_f97f7237251a",
@@ -137,7 +161,8 @@
      "date": "2026-11-12",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/465dabf4-53b6-42da-ac46-487f4afb04fc/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=465dabf4-53b6-42da-ac46-487f4afb04fc&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-11-26/id147247199?i=1000801352316&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-11-26/id147247199?i=1000801352316&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-11-26/id147247199?i=1000801352316&uo=4"
     },
     {
      "id": "ep_9c83bbb92caf",
@@ -145,7 +170,8 @@
      "date": "2026-11-11",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/752f427b-042b-42f3-a169-a7881fd24bc2/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=752f427b-042b-42f3-a169-a7881fd24bc2&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/cpi-nvidia-anthropic-ipo-t-mobile-block/id147247199?i=1000801131648&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/cpi-nvidia-anthropic-ipo-t-mobile-block/id147247199?i=1000801131648&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cpi-nvidia-anthropic-ipo-t-mobile-block/id147247199?i=1000801131648&uo=4"
     },
     {
      "id": "ep_db3e925e0ee2",
@@ -153,7 +179,8 @@
      "date": "2026-11-10",
      "duration": 2633.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e8247d74-e6d3-4ea0-8787-ab83e1df2d5b/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e8247d74-e6d3-4ea0-8787-ab83e1df2d5b&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-risk-anthropic-ipo-test-and-texas-roadhouse-rally/id147247199?i=1000800917393&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-risk-anthropic-ipo-test-and-texas-roadhouse-rally/id147247199?i=1000800917393&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-risk-anthropic-ipo-test-and-texas-roadhouse-rally/id147247199?i=1000800917393&uo=4"
     },
     {
      "id": "ep_de49b55c7515",
@@ -161,7 +188,8 @@
      "date": "2026-11-07",
      "duration": 2696.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/eaa5f25b-2b0e-4c1b-a35c-d4269709cd68/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=eaa5f25b-2b0e-4c1b-a35c-d4269709cd68&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-6-26/id147247199?i=1000800326593&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-6-26/id147247199?i=1000800326593&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-6-26/id147247199?i=1000800326593&uo=4"
     },
     {
      "id": "ep_f922fa178409",
@@ -169,7 +197,8 @@
      "date": "2026-11-06",
      "duration": 2667.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/b1a1a6f9-79e0-4d4d-9052-1c6496738406/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=b1a1a6f9-79e0-4d4d-9052-1c6496738406&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-5-26/id147247199?i=1000800165263&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-5-26/id147247199?i=1000800165263&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-5-26/id147247199?i=1000800165263&uo=4"
     },
     {
      "id": "ep_f7cde3663fbb",
@@ -177,7 +206,8 @@
      "date": "2026-11-05",
      "duration": 2660.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/10d85428-fa33-47fd-aacd-48ab20b3d311/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=10d85428-fa33-47fd-aacd-48ab20b3d311&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-4-26/id147247199?i=1000799934364&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-4-26/id147247199?i=1000799934364&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-4-26/id147247199?i=1000799934364&uo=4"
     },
     {
      "id": "ep_98a5afee8dd7",
@@ -185,7 +215,8 @@
      "date": "2026-11-04",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c27f387a-56c8-4fa2-b244-205cf72966aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c27f387a-56c8-4fa2-b244-205cf72966aa&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-3-26/id147247199?i=1000799719745&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-3-26/id147247199?i=1000799719745&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-3-26/id147247199?i=1000799719745&uo=4"
     },
     {
      "id": "ep_c9f88e3cabd1",
@@ -193,7 +224,8 @@
      "date": "2026-11-03",
      "duration": 2653.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/2e6f4583-6af0-4097-8058-dbe53bec3966/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=2e6f4583-6af0-4097-8058-dbe53bec3966&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-2-26/id147247199?i=1000799502837&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-2-26/id147247199?i=1000799502837&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-11-2-26/id147247199?i=1000799502837&uo=4"
     },
     {
      "id": "ep_1a461c616cee",
@@ -201,7 +233,8 @@
      "date": "2026-10-31",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/61e573c4-41d8-4725-9656-0ee14df09be7/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=61e573c4-41d8-4725-9656-0ee14df09be7&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-30-26/id147247199?i=1000798990731&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-30-26/id147247199?i=1000798990731&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-30-26/id147247199?i=1000798990731&uo=4"
     },
     {
      "id": "ep_6d074f81fd15",
@@ -209,7 +242,8 @@
      "date": "2026-10-29",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/867d2e1d-ab98-4933-b96b-2dfa85da2dfa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=867d2e1d-ab98-4933-b96b-2dfa85da2dfa&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4"
     },
     {
      "id": "ep_cb03d956d78b",
@@ -217,7 +251,8 @@
      "date": "2026-10-29",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/30d8c233-c538-48c4-bd1f-e05b52bdd92c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=30d8c233-c538-48c4-bd1f-e05b52bdd92c&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4"
     },
     {
      "id": "ep_8d980326e968",
@@ -225,7 +260,8 @@
      "date": "2026-10-27",
      "duration": 2659.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bace6196-eb5d-4c5f-8121-5f3eee8b9fba/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bace6196-eb5d-4c5f-8121-5f3eee8b9fba&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-27-26/id147247199?i=1000798436776&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-27-26/id147247199?i=1000798436776&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-27-26/id147247199?i=1000798436776&uo=4"
     },
     {
      "id": "ep_8f40cd4ba669",
@@ -233,7 +269,8 @@
      "date": "2026-10-26",
      "duration": 2652.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/460e454b-6cbe-48bb-b931-f65f8ff55534/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=460e454b-6cbe-48bb-b931-f65f8ff55534&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4"
     },
     {
      "id": "ep_cb340a7982ec",
@@ -241,15 +278,8 @@
      "date": "2026-10-23",
      "duration": 2661.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c8439717-9a8d-45ee-b171-b18116083f67/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c8439717-9a8d-45ee-b171-b18116083f67&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4"
-    },
-    {
-     "id": "ep_8d9d358fc951",
-     "title": "Mad Money w/ Jim Cramer 10/22/26",
-     "date": "2026-10-22",
-     "duration": 2661.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/e80e140c-2da1-4697-827e-cd6c62351285/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=e80e140c-2da1-4697-827e-cd6c62351285&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-22-26/id147247199?i=1000797692907&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4"
     }
    ]
   },
@@ -269,7 +299,8 @@
      "date": "2026-12-08",
      "duration": 611.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ca22574f-2381-4b6b-a92f-c2b68fc40f28/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ca22574f-2381-4b6b-a92f-c2b68fc40f28&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-gathers-after-another-ai-slide-kicks-off-week/id1421968445?i=1000806332805&uo=4"
     },
     {
      "id": "ep_a1a2fd97d73f",
@@ -277,7 +308,8 @@
      "date": "2026-12-07",
      "duration": 665.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4f1ab564-c264-40dc-9223-d1a90330ab6c/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4f1ab564-c264-40dc-9223-d1a90330ab6c&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-meeting-inflation-data-on-deck-amid-volatility/id1421968445?i=1000806130874&uo=4"
     },
     {
      "id": "ep_f2821e66d0db",
@@ -285,7 +317,8 @@
      "date": "2026-12-04",
      "duration": 670.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/1f1a857f-a9bc-44af-b63b-d1311d15b259/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=1f1a857f-a9bc-44af-b63b-d1311d15b259&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/topping-off-week-nonfarm-payrolls-seen-at-88-000/id1421968445?i=1000805645632&uo=4"
     },
     {
      "id": "ep_198baffd7cbb",
@@ -293,7 +326,8 @@
      "date": "2026-12-03",
      "duration": 621.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a1fda432-301c-49d8-bb30-654fd278ee0e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a1fda432-301c-49d8-bb30-654fd278ee0e&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/huang-to-testify-in-public-with-jobs-data-looming/id1421968445?i=1000805430774&uo=4"
     },
     {
      "id": "ep_526969caf1ea",
@@ -301,7 +335,8 @@
      "date": "2026-12-02",
      "duration": 626.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4a400224-2a4c-46b5-afe7-1d0c9887eff8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4a400224-2a4c-46b5-afe7-1d0c9887eff8&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/more-nvidia-testimony-ahead-along-with-jobs-data/id1421968445?i=1000805214425&uo=4"
     },
     {
      "id": "ep_592ce9e5d44e",
@@ -309,7 +344,8 @@
      "date": "2026-12-01",
      "duration": 622.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a9955a99-d7ad-4e1c-99cf-47fe1aaa90b1&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-in-spotlight-at-capitol-after-chips-rally/id1421968445?i=1000805013494&uo=4"
     },
     {
      "id": "ep_1d9ae17f8f71",
@@ -317,7 +353,8 @@
      "date": "2026-11-30",
      "duration": 507.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/7f94bb9c-4152-4cdd-b428-05a3cbe4060a/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=7f94bb9c-4152-4cdd-b428-05a3cbe4060a&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/another-test-for-wall-street-after-wild-november/id1421968445?i=1000804819423&uo=4"
     },
     {
      "id": "ep_e0b4590e3eda",
@@ -325,7 +362,8 @@
      "date": "2026-11-27",
      "duration": 581.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72b114c6-211d-4833-a0b7-4fb0096cc7ab/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72b114c6-211d-4833-a0b7-4fb0096cc7ab&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/no-holiday-from-volatility-for-wall-street/id1421968445?i=1000804334739&uo=4"
     },
     {
      "id": "ep_b8fdb72b69bd",
@@ -333,7 +371,8 @@
      "date": "2026-11-25",
      "duration": 660.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/c445dc5e-1f83-4515-aec0-44c49d972543/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=c445dc5e-1f83-4515-aec0-44c49d972543&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/inflation-gdp-dominate-markets-pre-holiday-menu/id1421968445?i=1000803936470&uo=4"
     },
     {
      "id": "ep_d48240c817fd",
@@ -341,7 +380,8 @@
      "date": "2026-11-23",
      "duration": 806.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/3e26d934-bde6-45a5-a232-7c3801a5bbd8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=3e26d934-bde6-45a5-a232-7c3801a5bbd8&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/after-sell-off-price-data-and-tech-earnings-loom/id1421968445?i=1000803552789&uo=4"
     },
     {
      "id": "ep_5230ce0b7f49",
@@ -349,7 +389,8 @@
      "date": "2026-11-20",
      "duration": 649.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/97a3dff7-620f-4189-bb08-19ce59ca2762/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=97a3dff7-620f-4189-bb08-19ce59ca2762&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/sentiment-fed-speakers-in-focus-as-markets-wobble/id1421968445?i=1000803076700&uo=4"
     },
     {
      "id": "ep_22df5eafad38",
@@ -357,7 +398,8 @@
      "date": "2026-11-19",
      "duration": 646.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/00f5984d-5eeb-4539-9633-57bf6c2a7613/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=00f5984d-5eeb-4539-9633-57bf6c2a7613&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/walmart-anthropic-in-focus-after-nasdaq-rebounds/id1421968445?i=1000802882970&uo=4"
     },
     {
      "id": "ep_c485b1ae4de8",
@@ -365,7 +407,8 @@
      "date": "2026-11-18",
      "duration": 705.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/f54abacf-4c7c-464b-911f-00bf0bef88a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=f54abacf-4c7c-464b-911f-00bf0bef88a2&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-results-q4-outlook-initially-impress/id1421968445?i=1000802654216&uo=4"
     },
     {
      "id": "ep_d17aee50e140",
@@ -373,7 +416,8 @@
      "date": "2026-11-17",
      "duration": 689.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5514d6b-2f9c-4448-ade5-2e35b3b45872/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5514d6b-2f9c-4448-ade5-2e35b3b45872&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/all-eyes-on-nvidia-amid-market-volatility/id1421968445?i=1000802426707&uo=4"
     },
     {
      "id": "ep_5e092b869b17",
@@ -381,7 +425,8 @@
      "date": "2026-11-16",
      "duration": 687.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/196b5d65-8cde-4cfb-b4ef-1dff55e6b491/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=196b5d65-8cde-4cfb-b4ef-1dff55e6b491&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/critical-week-brings-nvidia-retail-sales-warsh/id1421968445?i=1000802203778&uo=4"
     },
     {
      "id": "ep_1f03c2425eaa",
@@ -389,7 +434,8 @@
      "date": "2026-11-13",
      "duration": 695.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/bc89f0a9-c49e-41c5-bb3c-65cd947e9369/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=bc89f0a9-c49e-41c5-bb3c-65cd947e9369&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/ppi-ahead-as-market-grapples-with-nvidia-fallout/id1421968445?i=1000801687205&uo=4"
     },
     {
      "id": "ep_a1f5a9260972",
@@ -397,7 +443,8 @@
      "date": "2026-11-12",
      "duration": 656.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/10eff052-02ed-4de0-8e83-89d87e86c4c8/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=10eff052-02ed-4de0-8e83-89d87e86c4c8&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/after-tech-led-rally-more-ai-related-results-loom/id1421968445?i=1000801395133&uo=4"
     },
     {
      "id": "ep_5a73aad933de",
@@ -405,7 +452,8 @@
      "date": "2026-11-11",
      "duration": 666.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/e89341bd-5c41-498d-98dd-2cdfb0a6b006/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=e89341bd-5c41-498d-98dd-2cdfb0a6b006&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/with-bonds-closed-investors-mull-earnings-cpi/id1421968445?i=1000801165325&uo=4"
     },
     {
      "id": "ep_f77cf830b2da",
@@ -413,7 +461,8 @@
      "date": "2026-11-10",
      "duration": 623.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4d9d9320-07da-4340-b96a-c4ba8a6fae5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4d9d9320-07da-4340-b96a-c4ba8a6fae5e&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/cpi-next-with-big-implications-for-rates-market/id1421968445?i=1000800953926&uo=4"
     },
     {
      "id": "ep_e6ec06fedbb4",
@@ -421,7 +470,8 @@
      "date": "2026-11-09",
      "duration": 672.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/9907cde5-e5be-4515-bdb6-644cbe04661e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=9907cde5-e5be-4515-bdb6-644cbe04661e&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/after-sell-off-investors-brace-for-inflation-data/id1421968445?i=1000800726005&uo=4"
     },
     {
      "id": "ep_06515dec5bc5",
@@ -429,7 +479,8 @@
      "date": "2026-11-06",
      "duration": 681.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/d7d4c26b-e632-43fb-8879-772da5f08dae/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=d7d4c26b-e632-43fb-8879-772da5f08dae&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/jobs-report-on-deck-after-tech-led-market-carnage/id1421968445?i=1000800207888&uo=4"
     },
     {
      "id": "ep_ee3dd36cb72b",
@@ -437,7 +488,8 @@
      "date": "2026-11-05",
      "duration": 779.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/a5eb5d09-062f-42af-b10c-b4fa9c4742b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=a5eb5d09-062f-42af-b10c-b4fa9c4742b5&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/after-rally-on-election-rout-key-jobs-data-looms/id1421968445?i=1000799985253&uo=4"
     },
     {
      "id": "ep_d9e0d1bf3452",
@@ -445,7 +497,8 @@
      "date": "2026-11-04",
      "duration": 625.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/961ca216-5777-4d8a-b1a3-72cb4bdb2379/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=961ca216-5777-4d8a-b1a3-72cb4bdb2379&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/election-top-of-mind-but-amd-ai-results-impress/id1421968445?i=1000799767638&uo=4"
     },
     {
      "id": "ep_489459f3b523",
@@ -453,7 +506,8 @@
      "date": "2026-11-03",
      "duration": 667.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/138f5ada-115a-4a30-a43b-4507ed2e33cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=138f5ada-115a-4a30-a43b-4507ed2e33cd&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/vote-looms-with-tech-in-retreat-apple-in-focus/id1421968445?i=1000799568459&uo=4"
     },
     {
      "id": "ep_6b191f5867e3",
@@ -461,7 +515,8 @@
      "date": "2026-11-02",
      "duration": 722.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/72f47ddc-4fbd-4279-befe-ebce9ab793c6/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=72f47ddc-4fbd-4279-befe-ebce9ab793c6&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/apple-earnings-jobs-data-in-focus-after-tech-rout/id1421968445?i=1000799366991&uo=4"
     },
     {
      "id": "ep_04f26278a67c",
@@ -469,7 +524,8 @@
      "date": "2026-10-30",
      "duration": 702.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/63ee7a2c-62ae-489c-b41b-54ea4412f2a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=63ee7a2c-62ae-489c-b41b-54ea4412f2a9&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/more-misery-for-tech-as-amazon-intel-disappoint/id1421968445?i=1000798850157&uo=4"
     },
     {
      "id": "ep_2cdfdfed3548",
@@ -477,7 +533,8 @@
      "date": "2026-10-29",
      "duration": 690.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/21443096-e133-439b-9e42-4dc1712b5623/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=21443096-e133-439b-9e42-4dc1712b5623&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/market-mulls-alphabet-microsoft-fed-before-pce/id1421968445?i=1000798660217&uo=4"
     },
     {
      "id": "ep_6dbf3745ac8b",
@@ -485,7 +542,8 @@
      "date": "2026-10-28",
      "duration": 662.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/216d4512-20f2-494c-80e7-5758da2d9ce4/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=216d4512-20f2-494c-80e7-5758da2d9ce4&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-decision-microsoft-and-alphabet-results-ahead/id1421968445?i=1000798479851&uo=4"
     },
     {
      "id": "ep_a7ec90a5f525",
@@ -493,7 +551,8 @@
      "date": "2026-10-27",
      "duration": 656.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/003c1607-d2c7-4a09-be9d-5ed02bdcdc33/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=003c1607-d2c7-4a09-be9d-5ed02bdcdc33&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/earnings-calendar-accelerates-fed-meeting-begins/id1421968445?i=1000798310204&uo=4"
     },
     {
      "id": "ep_fc08f24c309d",
@@ -501,7 +560,8 @@
      "date": "2026-10-26",
      "duration": 673.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=cbb0dd49-fa42-4c7b-ad4a-51729dfcbdf9&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast"
+     "link": "https://www.schwab.com/learn/story/mondays-schwab-market-update-podcast",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-meeting-mega-cap-earnings-next-after-losses/id1421968445?i=1000798125252&uo=4"
     }
    ]
   },
@@ -516,12 +576,31 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_c05d269ee524",
+     "title": "Fed Outlook, AI Regulation, Nvidia Scrutiny and Housing Pressure",
+     "date": "2026-12-08",
+     "duration": 2531.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/06b11e7e-0a6e-472d-9f92-6cd2de8c8af7/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=06b11e7e-0a6e-472d-9f92-6cd2de8c8af7&feed=GcylmXl7",
+     "link": "https://www.cnbc.com",
+     "apple": ""
+    },
+    {
+     "id": "ep_c28aecaa5e6e",
+     "title": "NVIDIA Scrutiny, Microsoft's AI Safety Message and a \"Toll\" on Homebuilders",
+     "date": "2026-12-08",
+     "duration": 2564.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/536a37e4-7c80-4cf9-a3ba-987754c9602f/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=536a37e4-7c80-4cf9-a3ba-987754c9602f&feed=GcylmXl7",
+     "link": "https://www.cnbc.com",
+     "apple": ""
+    },
+    {
      "id": "ep_2a38c63b04b9",
      "title": "Tesla-SpaceX Merger Talks Terminated, Venture Capitalist Sarah Guo & Williams CEO on New Power Deal",
      "date": "2026-12-07",
      "duration": 2606.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/aac52b67-b235-4003-b101-06821805d091/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=aac52b67-b235-4003-b101-06821805d091&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-merger-talks-terminated-venture-capitalist/id1475116211?i=1000806222677&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-merger-talks-terminated-venture-capitalist/id1475116211?i=1000806222677&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/tesla-spacex-merger-talks-terminated-venture-capitalist/id1475116211?i=1000806222677&uo=4"
     },
     {
      "id": "ep_3dfe155cc792",
@@ -529,7 +608,8 @@
      "date": "2026-12-07",
      "duration": 2561.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b6d734a2-1100-48a1-90d4-7085488c9092/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b6d734a2-1100-48a1-90d4-7085488c9092&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-talks-end-hugging-face-ceo-on-jensen-huang/id1475116211?i=1000806206614&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-talks-end-hugging-face-ceo-on-jensen-huang/id1475116211?i=1000806206614&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/tesla-spacex-talks-end-hugging-face-ceo-on-jensen-huang/id1475116211?i=1000806206614&uo=4"
     },
     {
      "id": "ep_3e08f89bc357",
@@ -537,7 +617,8 @@
      "date": "2026-12-07",
      "duration": 2537.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/3abe8ac4-b688-468c-90c4-7570196f75a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=3abe8ac4-b688-468c-90c4-7570196f75a9&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-deal-talks-collapse-as-nvidia-and-ai/id1475116211?i=1000806197624&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/tesla-spacex-deal-talks-collapse-as-nvidia-and-ai/id1475116211?i=1000806197624&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/tesla-spacex-deal-talks-collapse-as-nvidia-and-ai/id1475116211?i=1000806197624&uo=4"
     },
     {
      "id": "ep_5891a1a97340",
@@ -545,7 +626,8 @@
      "date": "2026-12-04",
      "duration": 2648.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/65db9b62-4a28-4200-915d-1fa258e69ffb/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=65db9b62-4a28-4200-915d-1fa258e69ffb&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ibm-ceo-on-encryption-warnings-ai-trade-wobbles-tesla/id1475116211?i=1000805745897&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ibm-ceo-on-encryption-warnings-ai-trade-wobbles-tesla/id1475116211?i=1000805745897&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ibm-ceo-on-encryption-warnings-ai-trade-wobbles-tesla/id1475116211?i=1000805745897&uo=4"
     },
     {
      "id": "ep_8c1a1ce1ba03",
@@ -553,7 +635,8 @@
      "date": "2026-12-04",
      "duration": 2598.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/698b0413-a940-4da1-aa49-526d88b6ec01/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=698b0413-a940-4da1-aa49-526d88b6ec01&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/jobs-shock-ai-security-warnings-and-nvidia-pressure/id1475116211?i=1000805734589&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/jobs-shock-ai-security-warnings-and-nvidia-pressure/id1475116211?i=1000805734589&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/jobs-shock-ai-security-warnings-and-nvidia-pressure/id1475116211?i=1000805734589&uo=4"
     },
     {
      "id": "ep_a670faf6247c",
@@ -561,7 +644,8 @@
      "date": "2026-12-04",
      "duration": 2532.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/689f444f-58df-42f6-8a51-c4b3295933ec/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=689f444f-58df-42f6-8a51-c4b3295933ec&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/jobs-shock-reports-on-openai-slowdown-and-nvidia/id1475116211?i=1000805726944&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/jobs-shock-reports-on-openai-slowdown-and-nvidia/id1475116211?i=1000805726944&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/jobs-shock-reports-on-openai-slowdown-and-nvidia/id1475116211?i=1000805726944&uo=4"
     },
     {
      "id": "ep_a0fc539e6001",
@@ -569,7 +653,8 @@
      "date": "2026-12-03",
      "duration": 3814.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/e5edae52-a52d-4260-9816-933333d96daa/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=e5edae52-a52d-4260-9816-933333d96daa&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-before-the-senate/id1475116211?i=1000805515055&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-before-the-senate/id1475116211?i=1000805515055&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-before-the-senate/id1475116211?i=1000805515055&uo=4"
     },
     {
      "id": "ep_48bf8a05ef2d",
@@ -577,7 +662,8 @@
      "date": "2026-12-03",
      "duration": 3419.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/964fe17a-5c56-4653-ba5b-a6794cc7e34d/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=964fe17a-5c56-4653-ba5b-a6794cc7e34d&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/id1475116211?i=1000805503064&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/id1475116211?i=1000805503064&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/id1475116211?i=1000805503064&uo=4"
     },
     {
      "id": "ep_95d439d46157",
@@ -585,7 +671,8 @@
      "date": "2026-12-03",
      "duration": 3018.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/351905d0-fd40-47a2-8963-d72f63012e98/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=351905d0-fd40-47a2-8963-d72f63012e98&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-huang-heads-to-the-hill-bitcoin-slide-and/id1475116211?i=1000805494991&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidias-huang-heads-to-the-hill-bitcoin-slide-and/id1475116211?i=1000805494991&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-huang-heads-to-the-hill-bitcoin-slide-and/id1475116211?i=1000805494991&uo=4"
     },
     {
      "id": "ep_ab41cd056f56",
@@ -593,7 +680,8 @@
      "date": "2026-12-02",
      "duration": 2525.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/38b7b584-9e7a-4666-9899-45a5bf684f00/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=38b7b584-9e7a-4666-9899-45a5bf684f00&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-cerebras-ceo-on-nvidia-partnership/id1475116211?i=1000805311316&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-cerebras-ceo-on-nvidia-partnership/id1475116211?i=1000805311316&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-cerebras-ceo-on-nvidia-partnership/id1475116211?i=1000805311316&uo=4"
     },
     {
      "id": "ep_f9e21b24b72c",
@@ -601,7 +689,8 @@
      "date": "2026-12-02",
      "duration": 3192.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/a9dc8433-976c-4ddb-a165-d0d11dffd13d/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=a9dc8433-976c-4ddb-a165-d0d11dffd13d&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/jensen-huangs-surprise-appearance-at-gtc-warren-buffetts/id1475116211?i=1000805300741&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/jensen-huangs-surprise-appearance-at-gtc-warren-buffetts/id1475116211?i=1000805300741&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/jensen-huangs-surprise-appearance-at-gtc-warren-buffetts/id1475116211?i=1000805300741&uo=4"
     },
     {
      "id": "ep_4fe8d5d9babc",
@@ -609,7 +698,8 @@
      "date": "2026-12-02",
      "duration": 2580.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/2301c7e9-13ab-4c90-ad55-9e7e5b83e1f6/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=2301c7e9-13ab-4c90-ad55-9e7e5b83e1f6&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-nvidia-testimony-and-ai/id1475116211?i=1000805292573&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-nvidia-testimony-and-ai/id1475116211?i=1000805292573&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/remembering-warren-buffett-nvidia-testimony-and-ai/id1475116211?i=1000805292573&uo=4"
     },
     {
      "id": "ep_e53852dbcbd4",
@@ -617,7 +707,8 @@
      "date": "2026-12-01",
      "duration": 157.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/0f6d084a-28c6-45c4-a21a-fbcaf0ddb5de/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=0f6d084a-28c6-45c4-a21a-fbcaf0ddb5de&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-pharmaceutical/id1475116211?i=1000805122374&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-pharmaceutical/id1475116211?i=1000805122374&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-pharmaceutical/id1475116211?i=1000805122374&uo=4"
     },
     {
      "id": "ep_e90c5436fee9",
@@ -625,7 +716,8 @@
      "date": "2026-12-01",
      "duration": 2810.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b8c3067d-3e49-41a5-9878-1aba64d6ba1f/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b8c3067d-3e49-41a5-9878-1aba64d6ba1f&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/affirm-ceo-max-levchin-aws-re-invent-announcements/id1475116211?i=1000805100597&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/affirm-ceo-max-levchin-aws-re-invent-announcements/id1475116211?i=1000805100597&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/affirm-ceo-max-levchin-aws-re-invent-announcements/id1475116211?i=1000805100597&uo=4"
     },
     {
      "id": "ep_7697d1865aef",
@@ -633,7 +725,8 @@
      "date": "2026-12-01",
      "duration": 2547.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/a0faf44a-19a7-45e5-a61e-5c97863d2bf3/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=a0faf44a-19a7-45e5-a61e-5c97863d2bf3&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidia-hearing-underway-ai-chip-risks-and-the-market-reset/id1475116211?i=1000805090906&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidia-hearing-underway-ai-chip-risks-and-the-market-reset/id1475116211?i=1000805090906&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidia-hearing-underway-ai-chip-risks-and-the-market-reset/id1475116211?i=1000805090906&uo=4"
     },
     {
      "id": "ep_256c974ae426",
@@ -641,7 +734,8 @@
      "date": "2026-12-01",
      "duration": 2921.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/84c39a9c-5b2e-475a-8aca-c889f4eea8a1/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=84c39a9c-5b2e-475a-8aca-c889f4eea8a1&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-huang-on-capitol-hill-the-ai-trade-and/id1475116211?i=1000805078819&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidias-huang-on-capitol-hill-the-ai-trade-and/id1475116211?i=1000805078819&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-huang-on-capitol-hill-the-ai-trade-and/id1475116211?i=1000805078819&uo=4"
     },
     {
      "id": "ep_60aba5a89ccd",
@@ -649,7 +743,8 @@
      "date": "2026-11-30",
      "duration": 2619.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/6d3ee561-9dec-49ed-8589-c6a3786b41c7/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=6d3ee561-9dec-49ed-8589-c6a3786b41c7&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-big-week-ai-trade-risks-2027-market-outlook/id1475116211?i=1000804906753&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidias-big-week-ai-trade-risks-2027-market-outlook/id1475116211?i=1000804906753&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-big-week-ai-trade-risks-2027-market-outlook/id1475116211?i=1000804906753&uo=4"
     },
     {
      "id": "ep_56eb49fdf0f1",
@@ -657,7 +752,8 @@
      "date": "2026-11-30",
      "duration": 2532.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/74fa1e74-156c-41e4-b48f-523db3daa88c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=74fa1e74-156c-41e4-b48f-523db3daa88c&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4"
     },
     {
      "id": "ep_de8b5771ed07",
@@ -665,7 +761,8 @@
      "date": "2026-11-30",
      "duration": 2541.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b806248e-a292-4272-82a7-85197bbbf6fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b806248e-a292-4272-82a7-85197bbbf6fe&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/anthropics-new-ai-message-nvidias-big-week-and-the/id1475116211?i=1000804882520&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/anthropics-new-ai-message-nvidias-big-week-and-the/id1475116211?i=1000804882520&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/anthropics-new-ai-message-nvidias-big-week-and-the/id1475116211?i=1000804882520&uo=4"
     },
     {
      "id": "ep_6cb81b832c67",
@@ -673,7 +770,8 @@
      "date": "2026-11-27",
      "duration": 2544.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/8a8e0d06-4d2f-4f3b-98dd-4ccba5539a93/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=8a8e0d06-4d2f-4f3b-98dd-4ccba5539a93&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4"
     },
     {
      "id": "ep_46b85c1f5476",
@@ -681,7 +779,8 @@
      "date": "2026-11-27",
      "duration": 2538.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/c59e8618-3aaa-4eee-8a68-f16229bb64ca/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=c59e8618-3aaa-4eee-8a68-f16229bb64ca&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/fcc-chairman-brendan-carr-nvidia-scrutiny-in-focus/id1475116211?i=1000804421071&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/fcc-chairman-brendan-carr-nvidia-scrutiny-in-focus/id1475116211?i=1000804421071&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/fcc-chairman-brendan-carr-nvidia-scrutiny-in-focus/id1475116211?i=1000804421071&uo=4"
     },
     {
      "id": "ep_b73f54bca45d",
@@ -689,7 +788,8 @@
      "date": "2026-11-27",
      "duration": 2748.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/1f4c01e8-adf3-4104-a927-4ae4e9d45ac1/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=1f4c01e8-adf3-4104-a927-4ae4e9d45ac1&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ai-stocks-nvidia-scrutiny-spacex-strategy-and-the/id1475116211?i=1000804409251&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ai-stocks-nvidia-scrutiny-spacex-strategy-and-the/id1475116211?i=1000804409251&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-stocks-nvidia-scrutiny-spacex-strategy-and-the/id1475116211?i=1000804409251&uo=4"
     },
     {
      "id": "ep_58e5d69eb80d",
@@ -697,7 +797,8 @@
      "date": "2026-11-25",
      "duration": 2621.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/2578da3d-ffd1-474b-aef0-356b6f1f183a/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=2578da3d-ffd1-474b-aef0-356b6f1f183a&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ai-sell-off-deepens-nvidia-dell-the-broader-tech-trade/id1475116211?i=1000804035664&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ai-sell-off-deepens-nvidia-dell-the-broader-tech-trade/id1475116211?i=1000804035664&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-sell-off-deepens-nvidia-dell-the-broader-tech-trade/id1475116211?i=1000804035664&uo=4"
     },
     {
      "id": "ep_f388db965452",
@@ -705,7 +806,8 @@
      "date": "2026-11-25",
      "duration": 3241.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/2af806e3-3ffa-46a3-ad09-6fa75b9cf010/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=2af806e3-3ffa-46a3-ad09-6fa75b9cf010&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tech-sell-off-intensifies-nvidia-under-pressure-ai/id1475116211?i=1000804033615&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/tech-sell-off-intensifies-nvidia-under-pressure-ai/id1475116211?i=1000804033615&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/tech-sell-off-intensifies-nvidia-under-pressure-ai/id1475116211?i=1000804033615&uo=4"
     },
     {
      "id": "ep_7892a83e1eb2",
@@ -713,7 +815,8 @@
      "date": "2026-11-25",
      "duration": 2562.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/62fff4bd-1647-4153-9146-baa0a99620b7/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=62fff4bd-1647-4153-9146-baa0a99620b7&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ai-trade-sell-off-nvidia-and-anthropic-slide-u-s/id1475116211?i=1000804020394&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/ai-trade-sell-off-nvidia-and-anthropic-slide-u-s/id1475116211?i=1000804020394&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-trade-sell-off-nvidia-and-anthropic-slide-u-s/id1475116211?i=1000804020394&uo=4"
     },
     {
      "id": "ep_70d8084b0d8d",
@@ -721,7 +824,8 @@
      "date": "2026-11-24",
      "duration": 2626.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/37618d21-35b3-40d2-b2b6-ee984c0c99bb/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=37618d21-35b3-40d2-b2b6-ee984c0c99bb&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-jensen-huang-returns-former-cia-director-leon/id1475116211?i=1000803851567&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/nvidias-jensen-huang-returns-former-cia-director-leon/id1475116211?i=1000803851567&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nvidias-jensen-huang-returns-former-cia-director-leon/id1475116211?i=1000803851567&uo=4"
     },
     {
      "id": "ep_6ee5ad42a78c",
@@ -729,7 +833,8 @@
      "date": "2026-11-24",
      "duration": 183.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/d5c5ad0f-f464-4a6f-930b-90c4e5ded9ee/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=d5c5ad0f-f464-4a6f-930b-90c4e5ded9ee&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-boeing-11-24-26/id1475116211?i=1000803844545&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-boeing-11-24-26/id1475116211?i=1000803844545&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cnbc-investing-club-cramers-morning-take-on-boeing-11-24-26/id1475116211?i=1000803844545&uo=4"
     },
     {
      "id": "ep_7e5739d72164",
@@ -737,23 +842,8 @@
      "date": "2026-11-24",
      "duration": 2727.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/87108de0-d9df-4ea3-8102-39143cbf7470/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=87108de0-d9df-4ea3-8102-39143cbf7470&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/california-ag-on-nvidia-china-probe-hpe-ceo-on-earnings/id1475116211?i=1000803828912&uo=4"
-    },
-    {
-     "id": "ep_b29d3280f52a",
-     "title": "Huang's Return to Nvidia, Anthropic Falls Below IPO Price and AI Trade Pulls Back",
-     "date": "2026-11-24",
-     "duration": 2573.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/033f541b-146d-4fef-9efe-ceed78f134b4/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=033f541b-146d-4fef-9efe-ceed78f134b4&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/huangs-return-to-nvidia-anthropic-falls-below-ipo-price/id1475116211?i=1000803820743&uo=4"
-    },
-    {
-     "id": "ep_c00a0d751d41",
-     "title": "NVIDIA’s Jensen Huang Returns: Trump, AI Rally and Governance Fallout",
-     "date": "2026-11-23",
-     "duration": 3275.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/23287276-8fea-46fd-b129-f7ef5ace08d5/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=23287276-8fea-46fd-b129-f7ef5ace08d5&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/nvidias-jensen-huang-returns-trump-ai-rally-and/id1475116211?i=1000803634179&uo=4"
+     "link": "https://podcasts.apple.com/us/podcast/california-ag-on-nvidia-china-probe-hpe-ceo-on-earnings/id1475116211?i=1000803828912&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/california-ag-on-nvidia-china-probe-hpe-ceo-on-earnings/id1475116211?i=1000803828912&uo=4"
     }
    ]
   }
