@@ -524,5 +524,259 @@
   "added": "2026-12-07T16:51:42+08:00",
   "words": 1371,
   "notice": ""
+ },
+ {
+  "id": "pod_f7d1ad17be58",
+  "kind": "podcast",
+  "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306?i=1000806285155",
+  "title": "游庭皓的財經皓角",
+  "feed_url": "https://feeds.soundcloud.com/users/soundcloud:users:735679489/sounds.rss",
+  "source_kind": "apple",
+  "image": "https://i1.sndcdn.com/avatars-000727225738-e76pke-original.jpg",
+  "added": "2026-12-08T06:49:30+08:00",
+  "updated": "2026-12-08T06:49:30+08:00",
+  "focus_episode": "ep_620dbd3fc347",
+  "episodes": [
+   {
+    "id": "ep_620dbd3fc347",
+    "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
+    "date": "2026-12-08",
+    "audio": "https://feeds.soundcloud.com/stream/2452066080-l9j0totnyhgh-2026-12-8.mp3",
+    "duration": 2162.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-8"
+   },
+   {
+    "id": "ep_b1f2521ee44a",
+    "title": "2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】",
+    "date": "2026-12-07",
+    "audio": "https://feeds.soundcloud.com/stream/2451317637-l9j0totnyhgh-2026-12-7.mp3",
+    "duration": 1964.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-7"
+   },
+   {
+    "id": "ep_cc474ab462c7",
+    "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+    "date": "2026-12-04",
+    "audio": "https://feeds.soundcloud.com/stream/2449791912-l9j0totnyhgh-2026-12-4.mp3",
+    "duration": 2149.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-4"
+   },
+   {
+    "id": "ep_c0f69ccd9f2d",
+    "title": "2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】",
+    "date": "2026-12-03",
+    "audio": "https://feeds.soundcloud.com/stream/2449054404-l9j0totnyhgh-2026-12-3-ai.mp3",
+    "duration": 2025.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-3-ai"
+   },
+   {
+    "id": "ep_93bb3e89b1f8",
+    "title": "2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】",
+    "date": "2026-12-02",
+    "audio": "https://feeds.soundcloud.com/stream/2448478410-l9j0totnyhgh-2026-12-2-ai.mp3",
+    "duration": 1918.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-2-ai"
+   },
+   {
+    "id": "ep_7918a049ed1b",
+    "title": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+    "date": "2026-12-01",
+    "audio": "https://feeds.soundcloud.com/stream/2447845545-l9j0totnyhgh-2026-12-1-12-ai.mp3",
+    "duration": 1880.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-1-12-ai"
+   },
+   {
+    "id": "ep_05e0ec336390",
+    "title": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
+    "date": "2026-11-30",
+    "audio": "https://feeds.soundcloud.com/stream/2447131083-l9j0totnyhgh-2026-11-30.mp3",
+    "duration": 1800.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-30"
+   },
+   {
+    "id": "ep_830684acef2b",
+    "title": "2026/11/27(五)外資大賣3.4兆選後大盤 還護得住嗎? 華爾街多空論戰 抄底還是逃命？【早晨財經速解讀】",
+    "date": "2026-11-27",
+    "audio": "https://feeds.soundcloud.com/stream/2445628833-l9j0totnyhgh-2026-11-27-3-4.mp3",
+    "duration": 2161.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-27-3-4"
+   },
+   {
+    "id": "ep_c493d9fccba0",
+    "title": "2026/11/26(四)急漲急跌!多空大屠殺?外資提款無底洞 國家隊能守住台股嗎?【早晨財經速解讀】",
+    "date": "2026-11-26",
+    "audio": "https://feeds.soundcloud.com/stream/2444878947-l9j0totnyhgh-2026-11-26.mp3",
+    "duration": 1929.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-26"
+   },
+   {
+    "id": "ep_3237218e1eb0",
+    "title": "2026/11/25(三)反彈乏力 關稅帝君回來了?股市暴漲暴跌時代!牛市修正還是泡沫破裂？【早晨財經速解讀】",
+    "date": "2026-11-25",
+    "audio": "https://feeds.soundcloud.com/stream/2444273298-l9j0totnyhgh-2026-11-25.mp3",
+    "duration": 2055.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-25"
+   },
+   {
+    "id": "ep_3ca2ee8ad427",
+    "title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
+    "date": "2026-11-24",
+    "audio": "https://feeds.soundcloud.com/stream/2443663962-l9j0totnyhgh-2026-11-24-31.mp3",
+    "duration": 1879.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-24-31"
+   },
+   {
+    "id": "ep_7adf49361379",
+    "title": "2026/11/23(一)融資斷頭大逃殺 政府全面救市!誰能解決 流動性問題?【早晨財經速解讀】",
+    "date": "2026-11-23",
+    "audio": "https://feeds.soundcloud.com/stream/2442947520-l9j0totnyhgh-2026-11-23.mp3",
+    "duration": 2002.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-23"
+   },
+   {
+    "id": "ep_9b672fb85fb2",
+    "title": "2026/11/20(五)四大指數年線全失守 ANT吃飽 美股全倒?台股禁空令 擋得住賣壓?【早晨財經速解讀】",
+    "date": "2026-11-20",
+    "audio": "https://feeds.soundcloud.com/stream/2441513526-l9j0totnyhgh-2026-11-20-ant.mp3",
+    "duration": 2044.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-20-ant"
+   },
+   {
+    "id": "ep_bd8986933ca0",
+    "title": "2026/11/19(四)AI股災遇上 史上最大IPO?輝達對中政策轉彎 美股這波 夠恐慌了嗎?【早晨財經速解讀】",
+    "date": "2026-11-19",
+    "audio": "https://feeds.soundcloud.com/stream/2440843368-l9j0totnyhgh-2026-11-19-ai-ipo.mp3",
+    "duration": 1963.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-19-ai-ipo"
+   },
+   {
+    "id": "ep_f2bbe5ffd8b1",
+    "title": "2026/11/18(三)輝達財報炸裂 老黃回鍋夢碎?新CEO如何面對 晶片禁令與融資風暴?【早晨財經速解讀】",
+    "date": "2026-11-18",
+    "audio": "https://feeds.soundcloud.com/stream/2440294203-l9j0totnyhgh-2026-11-18-ceo.mp3",
+    "duration": 2035.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-18-ceo"
+   },
+   {
+    "id": "ep_89c6a82e4421",
+    "title": "2026/11/17(二)費半重挫5.2%美股還有 多少壞消息?投信轉賣第四法人鬆了?【早晨財經速解讀】",
+    "date": "2026-11-17",
+    "audio": "https://feeds.soundcloud.com/stream/2439693045-l9j0totnyhgh-2026-11-17-5-2.mp3",
+    "duration": 1816.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-17-5-2"
+   },
+   {
+    "id": "ep_4fc9fa5b3393",
+    "title": "2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】",
+    "date": "2026-11-16",
+    "audio": "https://feeds.soundcloud.com/stream/2438934672-l9j0totnyhgh-2026-11-16.mp3",
+    "duration": 2073.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-16"
+   },
+   {
+    "id": "ep_0173eed5b860",
+    "title": "2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】",
+    "date": "2026-11-13",
+    "audio": "https://feeds.soundcloud.com/stream/2437188945-l9j0totnyhgh-2026-11-13.mp3",
+    "duration": 2234.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-13"
+   },
+   {
+    "id": "ep_0d6865e473cf",
+    "title": "2026/11/12(四)利空連環爆 輝達盤後重挫7% 老黃再爆桃花劫!股市V轉 該追股票嗎?【早晨財經速解讀】",
+    "date": "2026-11-12",
+    "audio": "https://feeds.soundcloud.com/stream/2436414129-l9j0totnyhgh-2026-11-12-7-v.mp3",
+    "duration": 1964.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-12-7-v"
+   },
+   {
+    "id": "ep_8a13d8920db3",
+    "title": "2026/11/11(三)輝達跌不停 美股被拖垮?通膨炸鍋!12月升息避不了?【早晨財經速解讀】",
+    "date": "2026-11-11",
+    "audio": "https://feeds.soundcloud.com/stream/2435858556-l9j0totnyhgh-2026-11-11-12r.mp3",
+    "duration": 1965.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-11-12r"
+   },
+   {
+    "id": "ep_39cfb0a0d37f",
+    "title": "2026/11/10(二)美股大反彈!現在該加碼 還是停損?輝達小M頭 棒打AI多頭?【早晨財經速解讀】",
+    "date": "2026-11-10",
+    "audio": "https://feeds.soundcloud.com/stream/2435290512-l9j0totnyhgh-2026-11-10-m-ai.mp3",
+    "duration": 1883.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-10-m-ai"
+   },
+   {
+    "id": "ep_c0d41284b3e6",
+    "title": "2026/11/9(一)黑天鵝?輝達間諜案 國安調查全面轉向?國安基金來了台股四萬點防線 守得住嗎?【早晨財經速解讀】",
+    "date": "2026-11-09",
+    "audio": "https://feeds.soundcloud.com/stream/2434627578-l9j0totnyhgh-2026-11-9.mp3",
+    "duration": 1848.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-9"
+   },
+   {
+    "id": "ep_d39a219f44b9",
+    "title": "2026/11/6(五)AI監管風暴 費半血崩12% 煞車壞了?台股斷頭潮 槓桿大清洗!【早晨財經速解讀】",
+    "date": "2026-11-06",
+    "audio": "https://feeds.soundcloud.com/stream/2433099774-l9j0totnyhgh-2026-11-6-ai-12.mp3",
+    "duration": 1897.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-6-ai-12"
+   },
+   {
+    "id": "ep_b37430f07020",
+    "title": "2026/11/5(四)川普大潰敗 藍潮反撲!為什麼選完 費半還在跌?現在該停損 還是加碼?【早晨財經速解讀】",
+    "date": "2026-11-05",
+    "audio": "https://feeds.soundcloud.com/stream/2432375685-l9j0totnyhgh-2026-11-5.mp3",
+    "duration": 2129.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-5"
+   },
+   {
+    "id": "ep_0472d5171879",
+    "title": "2026/11/4(三)這波融資 殺夠了嗎?晶片股反攻 現在該停損 還是加碼?【早晨財經速解讀】",
+    "date": "2026-11-04",
+    "audio": "https://feeds.soundcloud.com/stream/2431834893-l9j0totnyhgh-2026-11-4.mp3",
+    "duration": 1967.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-4"
+   },
+   {
+    "id": "ep_b7996961d9bc",
+    "title": "2026/11/3(二)蘋果重奪市值第一 AI生產力革命是真是假 美股跌出買點了嗎?【早晨財經速解讀】",
+    "date": "2026-11-03",
+    "audio": "https://feeds.soundcloud.com/stream/2431190226-l9j0totnyhgh-2026-11-3-ai.mp3",
+    "duration": 1810.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-3-ai"
+   },
+   {
+    "id": "ep_0fb3808b93d7",
+    "title": "2026/11/2(一)費半暴跌7% 台股成下張骨牌?跳樓大拍賣 今天撿股票?【早晨財經速解讀】",
+    "date": "2026-11-02",
+    "audio": "https://feeds.soundcloud.com/stream/2430510882-l9j0totnyhgh-2026-11-2-7.mp3",
+    "duration": 1799.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-11-2-7"
+   },
+   {
+    "id": "ep_ca206a0a93fe",
+    "title": "2026/10/30(五)Alphabet狂瀉12% Marvell暴跌逾13% 英特爾暴跌20% 美股到底 跌完了沒有?【早晨財經速解讀】",
+    "date": "2026-10-30",
+    "audio": "https://feeds.soundcloud.com/stream/2428998408-l9j0totnyhgh-2026-10-30-alphabet-12-marvell.mp3",
+    "duration": 2153.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-10-30-alphabet-12-marvell"
+   },
+   {
+    "id": "ep_d4f23d69c1a8",
+    "title": "2026/10/29(四)微軟噴谷歌崩 巨頭撐得住?聯準會攤牌 升息還沒完?【早晨財經速解讀】",
+    "date": "2026-10-29",
+    "audio": "https://feeds.soundcloud.com/stream/2428181679-l9j0totnyhgh-2026-10-29.mp3",
+    "duration": 1997.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-10-29"
+   },
+   {
+    "id": "ep_496a046dd672",
+    "title": "2026/10/28(三)川普選情告急!美股將迎政治變局?Anthropic IPO行情 美股買點到了?【早晨財經速解讀】",
+    "date": "2026-10-28",
+    "audio": "https://feeds.soundcloud.com/stream/2427272874-l9j0totnyhgh-2026-10-28-anthropic-ipo.mp3",
+    "duration": 1830.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-10-28-anthropic-ipo"
+   }
+  ]
  }
 ]
