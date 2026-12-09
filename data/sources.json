@@ -17,7 +17,7 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/92728f12-3d53-46b8-9a33-60e9b83ad72d/0e4cf6e6-0eeb-460f-ae6f-4513cfbac98c/3000x3000/mad-money-podcast-cover-art-3000x3000-v04.jpg?aid=rss_feed",
   "added": "2026-12-07T03:09:22+08:00",
-  "updated": "2026-12-08T16:46:48+08:00",
+  "updated": "2026-12-09T00:15:53+08:00",
   "focus_episode": "ep_c94a853236af",
   "episodes": [
    {
@@ -26,7 +26,8 @@
     "date": "2026-12-08",
     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/1df2d194-a5b6-4a6e-a9f1-157086371d1c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=1df2d194-a5b6-4a6e-a9f1-157086371d1c&feed=TkQfZXMD",
     "duration": 2661.0,
-    "link": "https://www.cnbc.com"
+    "link": "https://podcasts.apple.com/us/podcast/retirement-investing-401-k-ira-roth-ira-and-529-plans/id147247199?i=1000806403866&uo=4",
+    "apple": "https://podcasts.apple.com/us/podcast/retirement-investing-401-k-ira-roth-ira-and-529-plans/id147247199?i=1000806403866&uo=4"
    },
    {
     "id": "ep_c94a853236af",
@@ -300,7 +301,7 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
   "added": "2026-12-07T05:21:00+08:00",
-  "updated": "2026-12-08T16:46:48+08:00",
+  "updated": "2026-12-09T00:15:54+08:00",
   "focus_episode": "ep_a1a2fd97d73f",
   "episodes": [
    {
@@ -593,7 +594,7 @@
   "source_kind": "apple",
   "image": "https://i1.sndcdn.com/avatars-000727225738-e76pke-original.jpg",
   "added": "2026-12-08T06:49:30+08:00",
-  "updated": "2026-12-08T16:46:49+08:00",
+  "updated": "2026-12-09T00:15:55+08:00",
   "focus_episode": "ep_620dbd3fc347",
   "episodes": [
    {
