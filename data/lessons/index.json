@@ -1,5 +1,33 @@
 [
  {
+  "id": "ar_e93540a92240",
+  "source_id": "ar_e93540a92240",
+  "kind": "article",
+  "title": "What counts as a measles death? State officials' update urges CDC to accept their total",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-09T00:53:55+08:00",
+  "n": 46,
+  "usage": {
+   "requests": 2,
+   "prompt_tokens": 2238,
+   "completion_tokens": 9354,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 2,
+     "prompt_tokens": 2238,
+     "completion_tokens": 9354,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ar_e5d243f5be88",
   "source_id": "ar_e5d243f5be88",
   "kind": "article",
