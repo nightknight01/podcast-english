@@ -1,0 +1,948 @@
+{
+ "id": "ar_07ab6c203b79",
+ "source_id": "ar_07ab6c203b79",
+ "kind": "article",
+ "title": "How cashmere went from department store luxury to a $45 big-box staple",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/08/business/cashmere-trend-target-walmart",
+ "apple": "",
+ "created": "2026-12-09T00:49:49+08:00",
+ "notice": "",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Cashmere, long a staple of high-end retailers, is becoming the latest item in the big-box bargain battle.",
+   "p": 0,
+   "i": 1,
+   "zh": "喀什米爾羊毛長期以來一直是高檔零售商的基本商品，如今正成為大型賣場低價大戰中的最新商品。",
+   "grammar": "long a staple of... is becoming...",
+   "vocab": [
+    {
+     "term": "cashmere",
+     "zh": "喀什米爾羊毛（高檔紡織原料）"
+    },
+    {
+     "term": "staple",
+     "zh": "基本商品、主食"
+    },
+    {
+     "term": "big-box",
+     "zh": "大型量販店的"
+    },
+    {
+     "term": "bargain battle",
+     "zh": "特價戰、殺價競爭"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "staple",
+     "kind": "vocab"
+    },
+    {
+     "text": "big-box",
+     "kind": "vocab"
+    },
+    {
+     "text": "bargain battle",
+     "kind": "phrase"
+    },
+    {
+     "text": "long a staple of",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Holiday shoppers are still spending, but with consumer sentiment hovering near historic lows, they're hunting for deals.",
+   "p": 0,
+   "i": 2,
+   "zh": "假期購物者仍在消費，但由於消費者信心徘徊在歷史低點附近，他們正四處尋找優惠。",
+   "grammar": "with consumer sentiment hovering near...",
+   "vocab": [
+    {
+     "term": "consumer sentiment",
+     "zh": "消費者信心（經濟指標）"
+    },
+    {
+     "term": "hover",
+     "zh": "徘徊、盤旋"
+    },
+    {
+     "term": "historic low",
+     "zh": "歷史低點"
+    },
+    {
+     "term": "hunt for deals",
+     "zh": "尋找便宜貨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consumer sentiment",
+     "kind": "fin"
+    },
+    {
+     "text": "hovering",
+     "kind": "vocab"
+    },
+    {
+     "text": "historic lows",
+     "kind": "phrase"
+    },
+    {
+     "text": "with consumer sentiment hovering near",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Enter cashmere: a cozy fiber that once meant shelling out hundreds of dollars but is now being sold at cut-throat prices.",
+   "p": 0,
+   "i": 3,
+   "zh": "喀什米爾登場：這種舒適的纖維曾意味著得花上數百美元，但現在正以殺戮般的低價出售。",
+   "grammar": "Enter...: a cozy fiber that...",
+   "vocab": [
+    {
+     "term": "shell out",
+     "zh": "掏錢、付大筆錢"
+    },
+    {
+     "term": "cut-throat",
+     "zh": "殘酷的、競爭激烈的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Enter cashmere",
+     "kind": "phrase"
+    },
+    {
+     "text": "shelling out",
+     "kind": "phrase"
+    },
+    {
+     "text": "cut-throat prices",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The chic fabric is available for less than $50 at big-box retailers and is the centerpiece of Walmart and Target's holiday shopping strategy of marking down affordable luxury items to spur sales from cash-strapped consumers.",
+   "p": 0,
+   "i": 4,
+   "zh": "這種別緻的布料在大型賣場可以不到 50 美元的價格買到，並且是沃爾瑪與目標百貨假期購物策略的核心，該策略是透過調降平價奢侈品的價格，來刺激手頭拮据的消費者的買氣。",
+   "grammar": "marking down... to spur...",
+   "vocab": [
+    {
+     "term": "chic",
+     "zh": "別緻的、時髦的"
+    },
+    {
+     "term": "centerpiece",
+     "zh": "核心、最重要的部分"
+    },
+    {
+     "term": "mark down",
+     "zh": "標價調降、打折"
+    },
+    {
+     "term": "cash-strapped",
+     "zh": "資金短缺的、手頭緊的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "centerpiece",
+     "kind": "vocab"
+    },
+    {
+     "text": "marking down",
+     "kind": "phrase"
+    },
+    {
+     "text": "cash-strapped",
+     "kind": "vocab"
+    },
+    {
+     "text": "affordable luxury",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Target expanded its cashmere collection for women this year, ranging from $25 for a beanie to $45 for sweaters, and available in 20 colors.",
+   "p": 0,
+   "i": 5,
+   "zh": "目標百貨今年擴大了其女性喀什米爾系列，價格從毛帽的 25 美元到毛衣的 45 美元不等，並提供 20 種顏色。",
+   "grammar": "ranging from... to..., and available in...",
+   "vocab": [
+    {
+     "term": "collection",
+     "zh": "系列商品"
+    },
+    {
+     "term": "beanie",
+     "zh": "無邊束口毛帽"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "collection",
+     "kind": "vocab"
+    },
+    {
+     "text": "beanie",
+     "kind": "vocab"
+    },
+    {
+     "text": "ranging from",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Meanwhile, Walmart unveiled a $45 cashmere sweater for women and a $59 version for men.",
+   "p": 0,
+   "i": 6,
+   "zh": "同時，沃爾瑪推出了售價 45 美元的女性喀什米爾毛衣以及 59 美元的男性版本。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "unveil",
+     "zh": "推出、發表"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "unveiled",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Both are selling the items under their revamped private labels.",
+   "p": 0,
+   "i": 7,
+   "zh": "雙方皆在其改造後的自有品牌下銷售這些商品。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "revamp",
+     "zh": "改造、改版"
+    },
+    {
+     "term": "private label",
+     "zh": "自有品牌"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revamped",
+     "kind": "vocab"
+    },
+    {
+     "text": "private labels",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Target is on a multiyear mission under CEO Michael Fiddelke to bring back its stylish \"Tar-zhay\" roots, which includes more emphasis on apparel.",
+   "p": 0,
+   "i": 8,
+   "zh": "在執行長麥可・費德爾克（Michael Fiddelke）的領導下，目標百貨正進行一項為期多年的任務，旨在找回其時髦的「Tar-zhay」根基，其中包含更強調服飾類別。",
+   "grammar": "which includes...",
+   "vocab": [
+    {
+     "term": "multiyear",
+     "zh": "多年的"
+    },
+    {
+     "term": "apparel",
+     "zh": "服飾、成衣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "multiyear mission",
+     "kind": "phrase"
+    },
+    {
+     "text": "apparel",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Walmart is selling its cashmere under Free Assembly, a label celebrity designer Brandon Maxwell has overseen as creative director since 2021.",
+   "p": 0,
+   "i": 9,
+   "zh": "沃爾瑪正在其「Free Assembly」品牌下銷售其喀什米爾產品，該品牌自 2021 年起由名人設計師布蘭登・麥斯威爾（Brandon Maxwell）擔任創意總監並負責監督。",
+   "grammar": "a label [that] ... has overseen...",
+   "vocab": [
+    {
+     "term": "creative director",
+     "zh": "創意總監"
+    },
+    {
+     "term": "oversee",
+     "zh": "監督、管理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "overseen",
+     "kind": "vocab"
+    },
+    {
+     "text": "creative director",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "For a luxe item like cashmere, an affordable sweater \"offers a form of accessible indulgence that feels premium while still delivering a clear value proposition,\" according to Numerator analyst Shawn Paustian, especially since the firm's research shows the cost for everyday items has risen roughly 35% since 2018.",
+   "p": 0,
+   "i": 10,
+   "zh": "根據 Numerator 分析師尚恩・鮑斯蒂安（Shawn Paustian）的說法，對於像喀什米爾這樣的奢侈品而言，平價毛衣「提供了一種可及的縱容形式，感覺高級同時又能傳遞清晰的價值主張」，特別是在該公司的研究顯示日常用品成本自 2018 年以來已經上漲了大約 35%。",
+   "grammar": "...according to..., especially since...",
+   "vocab": [
+    {
+     "term": "indulgence",
+     "zh": "縱容、享受"
+    },
+    {
+     "term": "value proposition",
+     "zh": "價值主張"
+    },
+    {
+     "term": "everyday items",
+     "zh": "日常用品"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "accessible indulgence",
+     "kind": "phrase"
+    },
+    {
+     "text": "value proposition",
+     "kind": "fin"
+    },
+    {
+     "text": "especially since",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Plus, the big-box retailers expanding their apparel selections attract younger and wealthier shoppers, particularly in a category that's long been dominated by department stores, specialty retailers or growing upstarts like Quince that have cornered the $50 price point for cashmere, said Dana Telsey, CEO of Telsey Advisory Group.",
+   "p": 0,
+   "i": 11,
+   "zh": "Telsey Advisory Group 執行長達娜・特爾西（Dana Telsey）表示，再加上大型賣場擴大其服飾選擇，吸引了更年輕且更富裕的購物者，特別是在一個長期由百貨公司、專賣店或如 Quince 等已攻佔喀什米爾 50 美元價位的新興起步公司所主導的類別中。",
+   "grammar": "Plus, the big-box retailers expanding... attract...",
+   "vocab": [
+    {
+     "term": "upstart",
+     "zh": "新興企業、暴發戶"
+    },
+    {
+     "term": "price point",
+     "zh": "價位點"
+    },
+    {
+     "term": "corner",
+     "zh": "壟斷、佔據（市場）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "upstarts",
+     "kind": "vocab"
+    },
+    {
+     "text": "price point",
+     "kind": "fin"
+    },
+    {
+     "text": "cornered",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Walmart and Target are getting \"involved in fashion in a better way and showcase value,\" she told CNN, adding that items like cashmere sweaters are a \"very giftable item\" for the winter.",
+   "p": 0,
+   "i": 12,
+   "zh": "她告訴 CNN，沃爾瑪和目標百貨正在「以更好的方式涉足時尚並展現價值」，並補充說像喀什米爾毛衣這樣的商品是冬天的「絕佳送禮選擇」。",
+   "grammar": "...adding that...",
+   "vocab": [
+    {
+     "term": "showcase",
+     "zh": "展現、展示"
+    },
+    {
+     "term": "giftable",
+     "zh": "適合送禮的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "showcase",
+     "kind": "vocab"
+    },
+    {
+     "text": "giftable item",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Cashmere continues to be popular: Online purchases were up 14% year-over-year in November, according to data provided to CNN from Salesforce.",
+   "p": 0,
+   "i": 13,
+   "zh": "喀什米爾依然很受歡迎：根據 Salesforce 提供給 CNN 的數據，11 月份的線上購買量較去年同期成長了 14%。",
+   "grammar": "...according to data provided to...",
+   "vocab": [
+    {
+     "term": "year-over-year",
+     "zh": "年增率、與去年同期相比"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "year-over-year",
+     "kind": "fin"
+    },
+    {
+     "text": "online purchases",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "'Luxe-for-less' lineup The holidays are crucial for retailers: The National Retail Federation forecasts that retail sales will jump 4% this year to more than $1 trillion.",
+   "p": 0,
+   "i": 14,
+   "zh": "「平價奢華」陣容：假期對零售商至關重要：全美零售聯盟（National Retail Federation）預測今年零售銷售額將跳增 4%，達到逾 1 兆美元。",
+   "grammar": "The holidays are crucial...: The... forecasts that...",
+   "vocab": [
+    {
+     "term": "forecast",
+     "zh": "預測"
+    },
+    {
+     "term": "retail sales",
+     "zh": "零售額"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "retail sales",
+     "kind": "fin"
+    },
+    {
+     "text": "forecasts",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "November and December account for roughly 19% of annual retail sales.",
+   "p": 0,
+   "i": 15,
+   "zh": "11 月和 12 月約佔全年零售額的 19%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "account for",
+     "zh": "佔（比例）"
+    },
+    {
+     "term": "annual",
+     "zh": "年度的"
+    },
+    {
+     "term": "retail sales",
+     "zh": "零售銷售"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "retail sales",
+     "kind": "fin"
+    },
+    {
+     "text": "account for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "For Target, this time of year is especially important because the holidays make up about one-third of its full-year sales.",
+   "p": 0,
+   "i": 16,
+   "zh": "對目標百貨而言，這段期間特別重要，因為假期佔了其全營收大約三分之一。",
+   "grammar": "...because the holidays make up...",
+   "vocab": [
+    {
+     "term": "make up",
+     "zh": "組成、佔"
+    },
+    {
+     "term": "full-year",
+     "zh": "全年"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make up",
+     "kind": "phrase"
+    },
+    {
+     "text": "full-year sales",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The retailer is entering this holiday shopping season with some wind at its back.",
+   "p": 0,
+   "i": 17,
+   "zh": "這家零售商進入本季購物季時，背後帶有一股順風（形勢有利）。",
+   "grammar": "entering... with some wind at its back",
+   "vocab": [
+    {
+     "term": "wind at one's back",
+     "zh": "順風、處於有利形勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "with some wind at its back",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Overall sales in its most recent quarter jumped 7%, a notable reversal from the roughly 3% drop from the same quarter the year prior.",
+   "p": 0,
+   "i": 18,
+   "zh": "其最近一季的整體銷售額跳增 7%，這與去年同期大約 3% 的跌幅形成了顯著的逆轉。",
+   "grammar": "...a notable reversal from...",
+   "vocab": [
+    {
+     "term": "reversal",
+     "zh": "反轉、逆轉"
+    },
+    {
+     "term": "prior",
+     "zh": "先前的"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "reversal",
+     "kind": "vocab"
+    },
+    {
+     "text": "the year prior",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But apparel was a sore spot, with sales dropping nearly 4%.",
+   "p": 0,
+   "i": 19,
+   "zh": "但服飾是個痛處，銷售額下滑了將近 4%。",
+   "grammar": "with sales dropping...",
+   "vocab": [
+    {
+     "term": "sore spot",
+     "zh": "痛處、弱點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sore spot",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Target hopes to boost its turnaround by focusing on what it calls \"luxe-for-less gifting,\" with gifts for $5 or less and competitive pricing on revamped home and apparel lines, including the $45 cashmere sweaters and faux fur throws for $30.",
+   "p": 0,
+   "i": 20,
+   "zh": "目標百貨希望透過聚焦其所謂的「平價送禮」來推動業務轉機，推出 5 美元或以下的禮品，以及改造後的家居與服飾系列的競爭性定價，包括 45 美元的喀什米爾毛衣和 30 美元的人造毛皮毯。",
+   "grammar": "...focusing on what it calls...",
+   "vocab": [
+    {
+     "term": "turnaround",
+     "zh": "好轉、轉機"
+    },
+    {
+     "term": "competitive pricing",
+     "zh": "競爭性定價"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "turnaround",
+     "kind": "vocab"
+    },
+    {
+     "text": "competitive pricing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"As (consumers) think about their dollars and wanting to make sure they're spending their dollars behind something that is more of a true elevated wardrobe essential,\" said Gena Fox, senior vice president of design for Target.",
+   "p": 0,
+   "i": 21,
+   "zh": "目標百貨設計資深副總裁珍娜・福克斯（Gena Fox）表示：「當（消費者）考慮他們的錢，並希望確保他們把錢花在更像是真正提升版衣櫃必備品的事物上時...」",
+   "grammar": "As (consumers) think about... said Gena Fox...",
+   "vocab": [
+    {
+     "term": "wardrobe essential",
+     "zh": "衣櫃必備單品"
+    },
+    {
+     "term": "elevated",
+     "zh": "升級版的、精緻的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wardrobe essential",
+     "kind": "phrase"
+    },
+    {
+     "text": "elevated",
+     "kind": "vocab"
+    },
+    {
+     "text": "As",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The aim of the $45 price tag for cashmere sweaters is to find that \"wow price point that is going to stop consumers in their tracks and get them to say, 'This is an incredible item that I can't believe I found at Target,'\" she said.",
+   "p": 0,
+   "i": 22,
+   "zh": "她表示，喀什米爾毛衣 45 美元定價的目的，是為了找到那個「能讓消費者駐足驚嘆，並讓他們說：『這是在目標百貨找到讓人難以置信的商品』的驚喜價位點」。",
+   "grammar": "...is to find that... that is going to...",
+   "vocab": [
+    {
+     "term": "stop in one's tracks",
+     "zh": "讓人停下腳步、驚呆"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stop consumers in their tracks",
+     "kind": "phrase"
+    },
+    {
+     "text": "price point",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "So far, Fox said that Target is \"really pleased\" with cashmere sales and believes it will continue attracting new customers and building loyalty for its private labels.",
+   "p": 0,
+   "i": 23,
+   "zh": "福克斯表示，到目前為止，目標百貨對喀什米爾的銷售「非常滿意」，並相信它將繼續吸引新客戶並建立對其自有品牌的忠誠度。",
+   "grammar": "...and believes it will continue...",
+   "vocab": [
+    {
+     "term": "brand loyalty",
+     "zh": "品牌忠誠度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "really pleased",
+     "kind": "phrase"
+    },
+    {
+     "text": "loyalty",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "For Walmart, holiday sales accounted for about 27% of annual revenue last year, and the company is increasingly investing in its owned labels.",
+   "p": 0,
+   "i": 24,
+   "zh": "對沃爾瑪而言，去年假期銷售約佔其年度營收的 27%，該公司正日益加大對其自有品牌的投資。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "revenue",
+     "zh": "營收、收入"
+    },
+    {
+     "term": "owned label",
+     "zh": "自有品牌"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "owned labels",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "In the most recent quarter, a greater share of shoppers bought Walmart's private brands.",
+   "p": 0,
+   "i": 25,
+   "zh": "在最近一季中，更高比例的購物者購買了沃爾瑪的自有品牌。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a greater share of",
+     "zh": "更高比例的"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "a greater share of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Walmart's Free Assembly collection is now the \"fastest-growing apparel brand by household penetration,\" attracting more than 12 million new shoppers over the past year, according to Numerator.",
+   "p": 0,
+   "i": 26,
+   "zh": "根據 Numerator 的數據，沃爾瑪的 Free Assembly 系列現在是「按家庭滲透率計算成長最快的服飾品牌」，在過去一年中吸引了超過 1200 萬名新購物者。",
+   "grammar": "...according to Numerator.",
+   "vocab": [
+    {
+     "term": "household penetration",
+     "zh": "家庭滲透率（市場指標）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "household penetration",
+     "kind": "fin"
+    },
+    {
+     "text": "fastest-growing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Paustian said that more than a quarter of Free Assembly buyers say the label has made Walmart a \"legitimate alternative\" to buying clothes from traditional rivals.",
+   "p": 0,
+   "i": 27,
+   "zh": "鮑斯蒂安表示，超過四分之一的 Free Assembly 買家表示，該品牌已使沃爾瑪成為向傳統競爭對手買衣服的「合法替代選擇」。",
+   "grammar": "...say that the label has made...",
+   "vocab": [
+    {
+     "term": "legitimate",
+     "zh": "合法的、合理的、真正的"
+    },
+    {
+     "term": "rival",
+     "zh": "競爭對手"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "legitimate alternative",
+     "kind": "phrase"
+    },
+    {
+     "text": "rivals",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "More than half of shoppers think Walmart's quality matches or beats that of Gap, Old Navy and H&M.",
+   "p": 0,
+   "i": 28,
+   "zh": "超過一半的購物者認為沃爾瑪的品質匹配或超越了 Gap、Old Navy 和 H&M。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "match or beat",
+     "zh": "匹敵或超越"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "matches or beats",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Also, affordable cashmere can lead to repeat shoppers, since a \"premium-feeling product at an accessible price gives shoppers a reason to visit Target, explore the broader collection and potentially add other items to their baskets,\" he said.",
+   "p": 0,
+   "i": 29,
+   "zh": "此外，平價喀什米爾可以帶來回頭客，因為「具高級感的產品加上親民的價格，給了購物者造訪目標百貨、探索更廣泛系列並可能將其他商品加入購物籃的理由」，他說。",
+   "grammar": "...since a ... gives shoppers a reason to...",
+   "vocab": [
+    {
+     "term": "repeat shopper",
+     "zh": "回頭客、常客"
+    },
+    {
+     "term": "basket",
+     "zh": "購物籃（零售指標）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "repeat shoppers",
+     "kind": "phrase"
+    },
+    {
+     "text": "baskets",
+     "kind": "vocab"
+    },
+    {
+     "text": "since",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Both Target and Walmart label their products as \"100% cashmere,\" but Telsey demurred when asked how the actual quality compares to pricier offerings.",
+   "p": 0,
+   "i": 30,
+   "zh": "目標百貨和沃爾瑪都將其產品標示為「100% 喀什米爾」，但當被問及實際品質與較貴的產品如何比較時，特爾西則面露保留。",
+   "grammar": "...when asked how...",
+   "vocab": [
+    {
+     "term": "demur",
+     "zh": "表示異議、面露保留、猶豫"
+    },
+    {
+     "term": "pricier",
+     "zh": "更貴的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "demurred",
+     "kind": "vocab"
+    },
+    {
+     "text": "pricier offerings",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"It's about value,\" she said.",
+   "p": 0,
+   "i": 31,
+   "zh": "「這跟價值有關，」她說。",
+   "grammar": "It's about... 用來表達「這是有關於…… / 重點在於……」。",
+   "vocab": [
+    {
+     "term": "value",
+     "zh": "價值（指商品或投資帶來的效益）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "It's about",
+     "kind": "grammar"
+    },
+    {
+     "text": "value",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"It's about the price you're paying and the value that you're getting.\"",
+   "p": 0,
+   "i": 32,
+   "zh": "「這取決於你付出的價格，以及你所獲得的價值。」",
+   "grammar": "使用關係代間句 you're paying 與 that you're getting 修飾前面的 price 與 value。",
+   "vocab": [
+    {
+     "term": "price",
+     "zh": "價格、成本"
+    },
+    {
+     "term": "value",
+     "zh": "價值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "price",
+     "kind": "vocab"
+    },
+    {
+     "text": "value",
+     "kind": "vocab"
+    },
+    {
+     "text": "you're paying",
+     "kind": "phrase"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 2,
+  "prompt_tokens": 1615,
+  "completion_tokens": 6274,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 2,
+    "prompt_tokens": 1615,
+    "completion_tokens": 6274,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

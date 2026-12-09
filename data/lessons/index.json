@@ -1,5 +1,33 @@
 [
  {
+  "id": "ar_07ab6c203b79",
+  "source_id": "ar_07ab6c203b79",
+  "kind": "article",
+  "title": "How cashmere went from department store luxury to a $45 big-box staple",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-09T00:49:49+08:00",
+  "n": 32,
+  "usage": {
+   "requests": 2,
+   "prompt_tokens": 1615,
+   "completion_tokens": 6274,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 2,
+     "prompt_tokens": 1615,
+     "completion_tokens": 6274,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ar_e9329b16e3a8",
   "source_id": "ar_e9329b16e3a8",
   "kind": "article",
