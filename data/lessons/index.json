@@ -1,5 +1,34 @@
 [
  {
+  "id": "ep_bafd9f03e60f",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "Fed Gathers After Another AI Slide Kicks off Week",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-08",
+  "provider": "openai",
+  "created": "2026-12-09T00:58:16+08:00",
+  "n": 71,
+  "usage": {
+   "requests": 6,
+   "prompt_tokens": 6546,
+   "completion_tokens": 32473,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 6,
+     "prompt_tokens": 6546,
+     "completion_tokens": 32473,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  },
+  "ai_pending": 30
+ },
+ {
   "id": "ep_c9702a65af4e",
   "source_id": "pod_295e359479fe",
   "kind": "audio",
@@ -53,34 +82,6 @@
      "requests": 20,
      "prompt_tokens": 18609,
      "completion_tokens": 79270,
-     "reasoning_tokens": 0
-    }
-   },
-   "model": "gemini-4-hydrogen",
-   "free": true,
-   "est_usd": 0.0
-  }
- },
- {
-  "id": "ep_bafd9f03e60f",
-  "source_id": "pod_2b0e1983838e",
-  "kind": "audio",
-  "title": "Fed Gathers After Another AI Slide Kicks off Week",
-  "show": "Schwab Market Update Audio",
-  "date": "2026-12-08",
-  "provider": "openai",
-  "created": "2026-12-09T00:58:16+08:00",
-  "n": 71,
-  "usage": {
-   "requests": 4,
-   "prompt_tokens": 4052,
-   "completion_tokens": 20244,
-   "reasoning_tokens": 0,
-   "models": {
-    "gemini-3.5-flash-lite": {
-     "requests": 4,
-     "prompt_tokens": 4052,
-     "completion_tokens": 20244,
      "reasoning_tokens": 0
     }
    },
