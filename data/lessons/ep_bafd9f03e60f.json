@@ -1,0 +1,2352 @@
+{
+ "id": "ep_bafd9f03e60f",
+ "source_id": "pod_2b0e1983838e",
+ "kind": "audio",
+ "title": "Fed Gathers After Another AI Slide Kicks off Week",
+ "show": "Schwab Market Update Audio",
+ "date": "2026-12-08",
+ "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
+ "apple": "https://podcasts.apple.com/us/podcast/fed-gathers-after-another-ai-slide-kicks-off-week/id1421968445?i=1000806332805&uo=4",
+ "created": "2026-12-09T00:58:16+08:00",
+ "notice": "有 1 批句子的 AI 解釋失敗，可重新處理。",
+ "audio_url": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ca22574f-2381-4b6b-a92f-c2b68fc40f28/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ca22574f-2381-4b6b-a92f-c2b68fc40f28&feed=ehQdhOq1",
+ "duration": 611.63,
+ "asr_model": "faster-whisper small cpu int8",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Welcome to the Schwab Market Update podcast where we prepare you for each trading day with a recap of recent news and a look at what's ahead.",
+   "start": 5.2,
+   "end": 13.86,
+   "i": 1,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I'm Keith Lansford and here is Schwab's early look at the markets for Tuesday, December 8th.",
+   "start": 17.16,
+   "end": 23.7,
+   "i": 2,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "The countdown to Wednesday's Federal Reserve decision begins as policymakers gathered today in Washington, D.C. where they're expected to raise rates tomorrow for the second time this year.",
+   "start": 24.26,
+   "end": 35.7,
+   "i": 3,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Federal Reserve",
+     "zh": "聯準會（美國央行）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Federal Reserve",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "As of late Monday, odds of a 25 basis point rate hike were 100% according to the CME Fed Watch Tool.",
+   "start": 35.7,
+   "end": 42.94,
+   "i": 4,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "rate hike",
+     "zh": "升息"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rate hike",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "However, there's little chance of a more dramatic 50 basis point hike, possibly due to last week's soft jobs data that reframed the labor picture.",
+   "start": 43.46,
+   "end": 52.12,
+   "i": 5,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "The Fed is mainly concerned about inflation, though several more monthly jobs reports like last Friday's 6000 November decline might turn some hawks more dovish.",
+   "start": 53.0,
+   "end": 64.06,
+   "i": 6,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "dovish",
+     "zh": "鴿派（偏寬鬆）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "dovish",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The Fed gets fresh consumer price index or CPI data for November on Thursday, inconveniently a day after tomorrow's 2 p.m. Eastern time decision.",
+   "start": 64.06,
+   "end": 73.92,
+   "i": 7,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    },
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "CPI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Inflation has stayed above the Fed's 2% target for 68 months, most recently rising 0.4% in October on a month-over-month basis.",
+   "start": 74.98,
+   "end": 84.5,
+   "i": 8,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Annual data wasn't available last time due to the 2025 government shutdown, but consensus for Thursday's November annual rise is 3.7%.",
+   "start": 84.5,
+   "end": 95.06,
+   "i": 9,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consensus",
+     "zh": "市場共識"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consensus",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The core monthly rate, which excludes food and energy, is seen up 0.2%, while monthly CPI could be flat due in part to November's drop in crude prices.",
+   "start": 95.06,
+   "end": 105.9,
+   "i": 10,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    },
+    {
+     "term": "crude",
+     "zh": "原油"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "crude",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It would likely take flatter core inflation over several months for the Fed to feel more comfortable about the price picture.",
+   "start": 106.65,
+   "end": 113.92,
+   "i": 11,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Core CPI is seen up 2.9% in November.",
+   "start": 114.56,
+   "end": 117.72,
+   "i": 12,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The current Fed funds range is between 3.75% and 4%, and futures trading suggests high odds of rates jumping to 4.5% or higher by the middle of 2027.",
+   "start": 118.78,
+   "end": 130.98,
+   "i": 13,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "futures",
+     "zh": "期貨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "futures",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That said, long-term rate forecasting isn't necessarily correct.",
+   "start": 131.82,
+   "end": 135.9,
+   "i": 14,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "On the data front, watch today for the updated third quarter productivity estimate and unit labor costs due at 8.30 a.m. Eastern time.",
+   "start": 137.0,
+   "end": 145.08,
+   "i": 15,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The last productivity estimate was 3.6%, and consensus is for no change.",
+   "start": 145.56,
+   "end": 151.18,
+   "i": 16,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consensus",
+     "zh": "市場共識"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consensus",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The week began on the wrong foot for investors who woke Monday to news that Tesla and SpaceX had ended their merger talks.",
+   "start": 155.2,
+   "end": 162.9,
+   "i": 17,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "investors",
+     "zh": "投資人"
+    },
+    {
+     "term": "merger",
+     "zh": "合併"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "merger",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Tesla, which was up almost 16% this quarter on excitement about what would have been the largest merger in history, dropped almost 11% while SpaceX fell 2.8% after initially edging up.",
+   "start": 162.9,
+   "end": 177.4,
+   "i": 18,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "quarter",
+     "zh": "季度"
+    },
+    {
+     "term": "merger",
+     "zh": "合併"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "merger",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The failure reflected valuation concerns, Tesla said in a filing.",
+   "start": 178.2,
+   "end": 182.08,
+   "i": 19,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "valuation",
+     "zh": "估值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "valuation",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Shares of Tesla are among the most highly valued in the S&P 500, making it a big bite for even a company as large as SpaceX to chew.",
+   "start": 182.76,
+   "end": 191.0,
+   "i": 20,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "shares",
+     "zh": "股票"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia also remains a mouthful for investors ahead of CEO Jensen Huang's appearance Thursday at a closed door meeting of the House Intelligence Committee.",
+   "start": 191.98,
+   "end": 201.98,
+   "i": 21,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Shares of the embattled AI chip giant fell 6% Monday, to nearly the lows reached during Huang's brief departure last month after Nvidia delayed its 10-Q filing due to material weaknesses.",
+   "start": 202.52,
+   "end": 215.58,
+   "i": 22,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "shares",
+     "zh": "股票"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "chip",
+     "zh": "晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "chip",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The company didn't suggest the financial numbers would be changed, however, any admission that Nvidia violated accounting standards would reopen the audit process, the Wall Street Journal noted.",
+   "start": 215.58,
+   "end": 227.6,
+   "i": 23,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "CEO Huang's relationship with an alleged Chinese spy at Singapore-based Megaspeed is in the spotlight as investors await the 10-Q, now expected tomorrow.",
+   "start": 228.62,
+   "end": 239.56,
+   "i": 24,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The most positive possible outcome might be if the 10-Q is only updated to include what the market already knows about executive misbehavior.",
+   "start": 239.56,
+   "end": 248.82,
+   "i": 25,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "More alarming would be anything raising doubt about how Nvidia arrived at previous numbers that helped send shares on an epic rally between 2022 and early this year.",
+   "start": 249.66,
+   "end": 260.38,
+   "i": 26,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "shares",
+     "zh": "股票"
+    },
+    {
+     "term": "rally",
+     "zh": "上漲、反彈"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "rally",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Broadcom's results late tomorrow could provide new insight on chips and AI.",
+   "start": 261.76,
+   "end": 266.12,
+   "i": 27,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "chips",
+     "zh": "晶片"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chips",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Before the 10-Q delay, Nvidia reported strong demand and forecasted even stronger sales, so Broadcom could be under pressure to deliver similar.",
+   "start": 266.68,
+   "end": 275.74,
+   "i": 28,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Broadcom and other Nvidia competitors would potentially gain if Nvidia keeps struggling, but it's been a choppy ride so far that could reflect market fundamentals well beyond Nvidia's governance issues.",
+   "start": 276.64,
+   "end": 289.14,
+   "i": 29,
+   "zh": "",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Last Friday's Wall Street Journal report that open AI revenue growth missed internal targets cast a shadow over AI in general.",
+   "start": 289.14,
+   "end": 297.8,
+   "i": 30,
+   "zh": "",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Whether open AI's lackluster revenue growth is company-specific or has a broader AI implications remains to be seen, said Nathan Peterson, director of derivatives research and strategy at the Schwab Center for Financial Research, or SCIFR, noting that the AI build-out is critical to earnings,",
+   "start": 298.8,
+   "end": 316.38,
+   "i": 31,
+   "zh": "嘉信金融研究中心（SCIFR）衍生性商品研究與策略主任納坦·彼得森表示，OpenAI 營收成長疲弱究竟是該公司特有的問題，還是對整個 AI 產業有更廣泛的影響，還有待觀察。他並指出，AI 基礎設施建設對企業獲利、整體經濟和投資人情緒至關重要。",
+   "grammar": "使用 \"Whether ... remains to be seen\" 表達某事尚不明朗、有待觀察。",
+   "vocab": [
+    {
+     "term": "lackluster",
+     "zh": "表現不佳的、黯淡的（財經語境指營收或成長乏力）"
+    },
+    {
+     "term": "derivatives",
+     "zh": "衍生性金融商品"
+    },
+    {
+     "term": "build-out",
+     "zh": "基礎設施建設、擴建"
+    },
+    {
+     "term": "investor sentiment",
+     "zh": "投資人情緒"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "Whether",
+     "kind": "grammar"
+    },
+    {
+     "text": "lackluster revenue growth",
+     "kind": "fin"
+    },
+    {
+     "text": "remains to be seen",
+     "kind": "phrase"
+    },
+    {
+     "text": "derivatives research",
+     "kind": "fin"
+    },
+    {
+     "text": "AI build-out",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "the economy and investor sentiment.",
+   "start": 316.78,
+   "end": 318.78,
+   "i": 32,
+   "zh": "以及整體經濟與投資人情緒。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "the economy",
+     "kind": "phrase"
+    },
+    {
+     "text": "investor sentiment",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Before Broadcom tomorrow, investors await smaller names today, including AutoZone this morning and Synopsys and Lululemon this afternoon.",
+   "start": 319.76,
+   "end": 328.2,
+   "i": 33,
+   "zh": "在博通（Broadcom）明天公布財報之前，投資人今天先關注規模較小的公司，包括今早的 AutoZone 以及今天下午的思佳訊（Synopsys）和露露檸檬（Lululemon）。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "await",
+     "zh": "等待、期待（財報等數據）"
+    },
+    {
+     "term": "smaller names",
+     "zh": "中小市值公司（股市用語）"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "investors await",
+     "kind": "phrase"
+    },
+    {
+     "text": "smaller names",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Treasury yield stabilized around 5% for the 10-year note on Monday near the middle of the recent range.",
+   "start": 329.6,
+   "end": 335.74,
+   "i": 34,
+   "zh": "美國 10 年期公債殖利率周一穩定在 5% 左右，處於近期區間的中間位置。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Treasury yield",
+     "zh": "美國公債殖利率"
+    },
+    {
+     "term": "stabilized",
+     "zh": "趨於穩定"
+    },
+    {
+     "term": "10-year note",
+     "zh": "10 年期美國公債"
+    },
+    {
+     "term": "Treasury",
+     "zh": "美國公債"
+    },
+    {
+     "term": "yield",
+     "zh": "殖利率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Treasury",
+     "kind": "fin"
+    },
+    {
+     "text": "yield",
+     "kind": "fin"
+    },
+    {
+     "text": "10-year",
+     "kind": "fin"
+    },
+    {
+     "text": "Treasury yield",
+     "kind": "fin"
+    },
+    {
+     "text": "stabilized",
+     "kind": "vocab"
+    },
+    {
+     "text": "10-year note",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "A three-year auction for $58 billion Monday drew great demand, according to Briefing.com.",
+   "start": 336.38,
+   "end": 342.32,
+   "i": 35,
+   "zh": "根據 Briefing.com 的報導，周一規模達 580 億美元的三年期公債標售吸引了強勁的需求。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "auction",
+     "zh": "（公債）標售"
+    },
+    {
+     "term": "drew great demand",
+     "zh": "吸引強勁需求"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "auction",
+     "kind": "fin"
+    },
+    {
+     "text": "drew great demand",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "A 10-year auction runs later today with results before the close.",
+   "start": 342.32,
+   "end": 346.72,
+   "i": 36,
+   "zh": "10 年期公債標售將於今日稍後舉行，結果會在收盤前公布。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "runs",
+     "zh": "（此處指標售活動）進行、開跑"
+    },
+    {
+     "term": "before the close",
+     "zh": "收盤前"
+    },
+    {
+     "term": "10-year",
+     "zh": "十年期（公債）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "10-year",
+     "kind": "fin"
+    },
+    {
+     "text": "auction",
+     "kind": "fin"
+    },
+    {
+     "text": "before the close",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The New York Fed reported Monday that inflation expectations fell in November bullish for bonds.",
+   "start": 347.62,
+   "end": 353.14,
+   "i": 37,
+   "zh": "紐約聯準銀行周一報告指出，11 月通膨預期下降，這對債券市場是利多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inflation expectations",
+     "zh": "通膨預期"
+    },
+    {
+     "term": "bullish",
+     "zh": "看漲的、利多的"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation expectations",
+     "kind": "fin"
+    },
+    {
+     "text": "bullish for bonds",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The dollar index fell from 20-month highs Monday providing relief for multinational stocks dependent on exports.",
+   "start": 354.66,
+   "end": 361.34,
+   "i": 38,
+   "zh": "美元指數周一從 20 個月高點回落，為依賴出口的跨國企業股票提供喘息空間。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dollar index",
+     "zh": "美元指數"
+    },
+    {
+     "term": "providing relief",
+     "zh": "提供緩解、喘息機會"
+    },
+    {
+     "term": "multinational stocks",
+     "zh": "跨國企業股票"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "dollar index",
+     "kind": "fin"
+    },
+    {
+     "text": "providing relief",
+     "kind": "phrase"
+    },
+    {
+     "text": "multinational stocks",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "A strong dollar makes U.S. products more expensive overseas.",
+   "start": 362.18,
+   "end": 365.6,
+   "i": 39,
+   "zh": "美元走強使得美國產品在海外變得更加昂貴。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "strong dollar",
+     "zh": "美元走強"
+    },
+    {
+     "term": "overseas",
+     "zh": "海外"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "strong dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "more expensive",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Major indexes plunged again Monday with no respite for the bruised and battered AI sector.",
+   "start": 366.64,
+   "end": 372.86,
+   "i": 40,
+   "zh": "主要指數周一再度暴跌，飽受打擊的 AI 類股絲毫沒有喘息的機會。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "plunged",
+     "zh": "暴跌、重挫"
+    },
+    {
+     "term": "respite",
+     "zh": "暫緩、喘息"
+    },
+    {
+     "term": "bruised and battered",
+     "zh": "飽受摧殘的、重傷的"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "sector",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "sector",
+     "kind": "fin"
+    },
+    {
+     "text": "plunged",
+     "kind": "vocab"
+    },
+    {
+     "text": "respite",
+     "kind": "vocab"
+    },
+    {
+     "text": "AI sector",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "A report from Bloomberg that so-called neoclouds could spend 40% less than previously forecast through 2030 due to data center construction slowdowns led to fresh tech selling.",
+   "start": 373.34,
+   "end": 384.92,
+   "i": 41,
+   "zh": "彭博社報導指出，由於資料中心建設放緩，所謂的「新雲端」（neoclouds）公司到 2030 年的支出可能比先前預測少 40%，這導致了新一波的科技股拋售潮。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "neoclouds",
+     "zh": "新興雲端服務商（AI 時代專門提供算力的雲端公司）"
+    },
+    {
+     "term": "forecast",
+     "zh": "預測"
+    },
+    {
+     "term": "tech selling",
+     "zh": "科技股拋售"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "forecast",
+     "kind": "fin"
+    },
+    {
+     "text": "neoclouds",
+     "kind": "fin"
+    },
+    {
+     "text": "construction slowdowns",
+     "kind": "phrase"
+    },
+    {
+     "text": "tech selling",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Just one of 11 S&P 500 sectors rose Monday.",
+   "start": 384.92,
+   "end": 389.3,
+   "i": 42,
+   "zh": "標普 500 指數的 11 個產業中，周一僅有 1 個產業收高。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "S&P 500 sectors",
+     "zh": "標普 500 次產業"
+    },
+    {
+     "term": "rose",
+     "zh": "上漲"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    },
+    {
+     "term": "sectors",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500 sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Communication services climbed 1.6% thanks to strength in meta-platforms and alphabet.",
+   "start": 389.82,
+   "end": 395.5,
+   "i": 43,
+   "zh": "受惠於 Meta Platforms 與 Alphabet 的強勢表現，通訊服務類股攀升了 1.6%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Communication services",
+     "zh": "通訊服務類股"
+    },
+    {
+     "term": "thanks to",
+     "zh": "多虧、由於"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Communication services",
+     "kind": "fin"
+    },
+    {
+     "text": "thanks to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Key cyclical sectors including materials, infotec, discretionary and industrials all fell 1.7% or more, reversal from recent Mondays where the market started out positively.",
+   "start": 396.4,
+   "end": 407.8,
+   "i": 44,
+   "zh": "包括原物料、資訊科技、非必需消費品與工業等關鍵景氣循環股全數下跌 1.7% 或更多，這與近期市場以正面姿態開局的周一形成反轉。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cyclical sectors",
+     "zh": "景氣循環類股"
+    },
+    {
+     "term": "reversal",
+     "zh": "反轉、逆轉"
+    },
+    {
+     "term": "sectors",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "cyclical sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "discretionary",
+     "kind": "fin"
+    },
+    {
+     "text": "reversal",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Sector-wise, defensive ones like real estate, healthcare, staples and utilities have led over the last month.",
+   "start": 408.82,
+   "end": 415.62,
+   "i": 45,
+   "zh": "以產業來看，過去一個月由房地產、醫療保健、必需消費品和公用事業等防禦型類股領漲。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Sector-wise",
+     "zh": "以產業區分來看"
+    },
+    {
+     "term": "defensive ones",
+     "zh": "防禦型類股"
+    },
+    {
+     "term": "staples",
+     "zh": "必需消費品類股"
+    },
+    {
+     "term": "sector",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sector",
+     "kind": "fin"
+    },
+    {
+     "text": "Sector-wise",
+     "kind": "vocab"
+    },
+    {
+     "text": "defensive ones",
+     "kind": "fin"
+    },
+    {
+     "text": "staples",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Breath is improved but not in sectors like tech and communication services where better breath might have a greater impact on the indexes.",
+   "start": 416.16,
+   "end": 424.06,
+   "i": 46,
+   "zh": "市場廣度有所改善，但在科技與通訊服務等類股中則不然，在這些類股中，較佳的市場廣度可能對大盤指數產生更大的影響。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Breath",
+     "zh": "（應為 Market breadth 之誤植）市場廣度（指上漲與下跌家數的比例）"
+    },
+    {
+     "term": "greater impact",
+     "zh": "更大的影響"
+    },
+    {
+     "term": "sectors",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "Breath",
+     "kind": "vocab"
+    },
+    {
+     "text": "communication services",
+     "kind": "fin"
+    },
+    {
+     "text": "indexes",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Technically, last week saw a chart breakdown that carried the S&P 500 index back below its 200-day moving average of 7367.",
+   "start": 425.14,
+   "end": 434.82,
+   "i": 47,
+   "zh": "從技術面來看，上周出現了圖表破位（chart breakdown），導致標普 500 指數跌回其 7367 點的 200 日移動平均線以下。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Technically",
+     "zh": "從技術面來看"
+    },
+    {
+     "term": "chart breakdown",
+     "zh": "技術線型破位、跌破支撐"
+    },
+    {
+     "term": "moving average",
+     "zh": "移動平均線（均線）"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "200-day moving average",
+     "kind": "fin"
+    },
+    {
+     "text": "Technically",
+     "kind": "vocab"
+    },
+    {
+     "text": "chart breakdown",
+     "kind": "fin"
+    },
+    {
+     "text": "moving average",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It had clawed its way above the 200-day earlier this month.",
+   "start": 435.32,
+   "end": 438.46,
+   "i": 48,
+   "zh": "該指數在本月稍早曾艱難地爬升至 200 日均線上方。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "clawed its way",
+     "zh": "艱難地向上爬升"
+    },
+    {
+     "term": "earlier this month",
+     "zh": "本月稍早"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "clawed its way",
+     "kind": "phrase"
+    },
+    {
+     "text": "200-day",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Sentiment-wise, the trend continues to be investors selling rallies.",
+   "start": 439.3,
+   "end": 443.52,
+   "i": 49,
+   "zh": "從市場情緒來看，投資人「逢高拋售」的趨勢仍在持續。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Sentiment-wise",
+     "zh": "從市場情緒來看"
+    },
+    {
+     "term": "selling rallies",
+     "zh": "逢高出脫、逢反彈賣出"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "Sentiment-wise",
+     "kind": "vocab"
+    },
+    {
+     "text": "selling rallies",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "There's still a chance the November 20th low below 7000 could be tested.",
+   "start": 444.26,
+   "end": 449.06,
+   "i": 50,
+   "zh": "11 月 20 日低於 7000 點的低點仍有可能再次遭到測試。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tested",
+     "zh": "（技術分析中指價格回測支撐）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "low",
+     "kind": "vocab"
+    },
+    {
+     "text": "tested",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Chip and AI-related stocks got crushed again Monday, hurt by NVIDIA and Micron.",
+   "start": 450.34,
+   "end": 456.06,
+   "i": 51,
+   "zh": "受到輝達（Nvidia）與美光（Micron）的拖累，晶片與 AI 相關股票周一再度遭到血洗。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "got crushed",
+     "zh": "遭到重挫、大跌"
+    },
+    {
+     "term": "hurt by",
+     "zh": "受傷於、受...拖累"
+    },
+    {
+     "term": "chip",
+     "zh": "晶片"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chip",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "AI-related stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "got crushed",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Micron fell nearly 7% after Bernstein downgraded its shares to market perform from market outperform and ideas that industry product prices could normalize by 2028.",
+   "start": 456.48,
+   "end": 468.16,
+   "i": 52,
+   "zh": "美光下跌近 7%，此前伯恩斯坦（Bernstein）將其評級從「跑贏大盤」調降至「與大盤持平」，且市場認為產業產品價格可能在 2028 年前正常化。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "downgraded",
+     "zh": "調降評級"
+    },
+    {
+     "term": "market perform",
+     "zh": "與大盤持平（評級）"
+    },
+    {
+     "term": "market outperform",
+     "zh": "跑贏大盤（評級）"
+    },
+    {
+     "term": "normalize",
+     "zh": "正常化"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "downgraded",
+     "kind": "fin"
+    },
+    {
+     "text": "market perform",
+     "kind": "fin"
+    },
+    {
+     "text": "market outperform",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Other memory shares also lost ground, especially Sandisk down 11.6%.",
+   "start": 469.18,
+   "end": 475.06,
+   "i": 53,
+   "zh": "其他記憶體股票也紛紛失守，特別是新帝（SanDisk）大跌 11.6%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "memory shares",
+     "zh": "記憶體股票"
+    },
+    {
+     "term": "lost ground",
+     "zh": "失守、下跌"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "memory shares",
+     "kind": "fin"
+    },
+    {
+     "text": "lost ground",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Anthropic plunged 8% amid general negative sentiment across AI.",
+   "start": 476.5,
+   "end": 480.88,
+   "i": 54,
+   "zh": "在整體 AI 悲觀情緒籠罩下，Anthropic 暴跌 8%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "plunged",
+     "zh": "暴跌"
+    },
+    {
+     "term": "negative sentiment",
+     "zh": "悲觀情緒、負面氛圍"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "plunged",
+     "kind": "vocab"
+    },
+    {
+     "text": "negative sentiment",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Other AI-related stocks, following sharply Monday, included Applied Digital, GE Vernova, Dell and Supermicrocomputer.",
+   "start": 481.62,
+   "end": 489.48,
+   "i": 55,
+   "zh": "其他隨之在周一急跌的 AI 相關股票包括 Applied Digital、GE Vernova、戴爾（Dell）和美超微（Supermicro）。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "following sharply",
+     "zh": "（應為 falling sharply 之誤植）急跌"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "AI-related stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "following sharply",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Despite AI and Tesla weakness, some magnificent 7-stocks rose, including Apple, Alphabet, Meta-platforms, Microsoft and Amazon, as could reflect flight-to-perceived safety or possibly a slightly lower dollar after recent 20-month highs.",
+   "start": 490.4,
+   "end": 508.3,
+   "i": 56,
+   "zh": "儘管 AI 與特斯拉表現疲弱，部分「美股七雄」（Magnificent 7）股票仍逆勢上漲，包括蘋果、Alphabet、Meta Platforms、微軟和亞馬遜，這可能反映了資金尋求避風港（flight-to-safety）的心理，或者是美元在創下 20 個月高點後微幅走軟。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "magnificent 7-stocks",
+     "zh": "科技巨頭七雄（美股七大科技股）"
+    },
+    {
+     "term": "flight-to-safety",
+     "zh": "資金避險、尋求安全資產"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "magnificent 7-stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "flight-to-perceived safety",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Meta-Israeli partly reflected the launch of its Muse AI Assistant in the European Union.",
+   "start": 509.24,
+   "end": 514.78,
+   "i": 57,
+   "zh": "Meta 部分反映了其在歐盟推出 Muse AI 助理的消息。（註：Meta-Israeli 應為原文辨識錯誤，此處指 Meta）",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "partly reflected",
+     "zh": "部分反映了..."
+    },
+    {
+     "term": "launch",
+     "zh": "推出、發表"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "reflected",
+     "kind": "vocab"
+    },
+    {
+     "text": "launch",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Bitcoin fell another 2% Monday after hitting a nearly three-year low of $41,000 Saturday as risk-off sentiment dominated, and AI security risk warnings continued.",
+   "start": 515.92,
+   "end": 528.1,
+   "i": 58,
+   "zh": "比特幣周一再跌 2%，此前周六觸及 41,000 美元的近三年低點，主因是「風險趨避」（risk-off）情緒主導市場，且 AI 安全風險警告持續發酵。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "risk-off sentiment",
+     "zh": "風險趨避情緒"
+    },
+    {
+     "term": "three-year low",
+     "zh": "三年低點"
+    },
+    {
+     "term": "Bitcoin",
+     "zh": "比特幣"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Bitcoin",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "risk-off sentiment",
+     "kind": "fin"
+    },
+    {
+     "text": "low",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "However, crypto-related shares improved Monday as Bitcoin came off lows during the session.",
+   "start": 528.96,
+   "end": 534.38,
+   "i": 59,
+   "zh": "不過，隨著比特幣在盤中脫離低點，加密貨幣相關股票周一有所回升。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "crypto-related shares",
+     "zh": "加密貨幣相關股票"
+    },
+    {
+     "term": "came off lows",
+     "zh": "脫離低點"
+    },
+    {
+     "term": "crypto",
+     "zh": "加密貨幣"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    },
+    {
+     "term": "Bitcoin",
+     "zh": "比特幣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crypto",
+     "kind": "fin"
+    },
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "Bitcoin",
+     "kind": "fin"
+    },
+    {
+     "text": "crypto-related shares",
+     "kind": "fin"
+    },
+    {
+     "text": "came off lows",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Crude fell 1.9% back toward last month's lows.",
+   "start": 535.44,
+   "end": 539.32,
+   "i": 60,
+   "zh": "原油價格下跌 1.9%，跌回上個月的低點附近。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Crude",
+     "zh": "原油"
+    },
+    {
+     "term": "lows",
+     "zh": "低點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crude",
+     "kind": "fin"
+    },
+    {
+     "text": "lows",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "U.S. supply data this week could help determine next moves.",
+   "start": 539.86,
+   "end": 543.44,
+   "i": 61,
+   "zh": "本週美國的供給數據有助於決定接下來的走勢。",
+   "grammar": "could help determine 原形動詞表示助益",
+   "vocab": [
+    {
+     "term": "supply data",
+     "zh": "供給數據"
+    },
+    {
+     "term": "determine",
+     "zh": "決定、影響"
+    },
+    {
+     "term": "next moves",
+     "zh": "下一步動作、後續走勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "supply data",
+     "kind": "fin"
+    },
+    {
+     "text": "could help",
+     "kind": "grammar"
+    },
+    {
+     "text": "determine",
+     "kind": "vocab"
+    },
+    {
+     "text": "next moves",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The Dow Jones industrial average slid 340.18 points Monday, or 0.67%, to 50,420.61.",
+   "start": 546.88,
+   "end": 556.26,
+   "i": 62,
+   "zh": "道瓊工業指數週一滑落 340.18 點，跌幅 0.67%，收在 50,420.61 點。",
+   "grammar": "數字, or 百分比, to 點數 表示變動與收盤價",
+   "vocab": [
+    {
+     "term": "Dow Jones industrial average",
+     "zh": "道瓊工業平均指數"
+    },
+    {
+     "term": "slid",
+     "zh": "下跌、滑落"
+    },
+    {
+     "term": "points",
+     "zh": "點（股市指數單位）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Dow Jones industrial average",
+     "kind": "fin"
+    },
+    {
+     "text": "slid",
+     "kind": "vocab"
+    },
+    {
+     "text": "or 0.67%",
+     "kind": "phrase"
+    },
+    {
+     "text": "to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The S&P 500 index dropped 74.53 points, or 1.02%, to 7,222.54.",
+   "start": 556.88,
+   "end": 565.4,
+   "i": 63,
+   "zh": "標普 500 指數下挫 74.53 點，跌幅 1.02%，收在 7,222.54 點。",
+   "grammar": "主詞 + 過去式動詞 + 數字 points, or 百分比, to 數字",
+   "vocab": [
+    {
+     "term": "S&P 500 index",
+     "zh": "標準普爾 500 指數"
+    },
+    {
+     "term": "dropped",
+     "zh": "下跌"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500 index",
+     "kind": "fin"
+    },
+    {
+     "text": "dropped",
+     "kind": "vocab"
+    },
+    {
+     "text": "or 1.02%",
+     "kind": "phrase"
+    },
+    {
+     "text": "to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "And the NASDAQ composite fell 360.74 points, or 1.49%, to 23,826.04.",
+   "start": 566.16,
+   "end": 575.18,
+   "i": 64,
+   "zh": "而那斯達克綜合指數下跌 360.74 點，跌幅 1.49%，收在 23,826.04 點。",
+   "grammar": "複合形容詞與指數收盤點數表達法",
+   "vocab": [
+    {
+     "term": "NASDAQ composite",
+     "zh": "那斯達克綜合指數"
+    },
+    {
+     "term": "fell",
+     "zh": "下跌"
+    },
+    {
+     "term": "Nasdaq",
+     "zh": "那斯達克"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Nasdaq",
+     "kind": "fin"
+    },
+    {
+     "text": "NASDAQ composite",
+     "kind": "fin"
+    },
+    {
+     "text": "fell",
+     "kind": "vocab"
+    },
+    {
+     "text": "or 1.49%",
+     "kind": "phrase"
+    },
+    {
+     "text": "to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "This has been the Schwab Market Update Podcast.",
+   "start": 576.68,
+   "end": 579.46,
+   "i": 65,
+   "zh": "以上是嘉信理財市場更新節目。",
+   "grammar": "現在完成式表示持續到現在的狀態",
+   "vocab": [
+    {
+     "term": "Market Update",
+     "zh": "市場快訊、市場更新"
+    },
+    {
+     "term": "Podcast",
+     "zh": "播客節目"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has been",
+     "kind": "grammar"
+    },
+    {
+     "text": "Market Update",
+     "kind": "phrase"
+    },
+    {
+     "text": "Podcast",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "To stay informed, visit www.schwab.com.",
+   "start": 580.88,
+   "end": 585.64,
+   "i": 66,
+   "zh": "欲掌握最新資訊，請訪問 www.schwab.com。",
+   "grammar": "不定詞片語 To stay informed 表目的",
+   "vocab": [
+    {
+     "term": "stay informed",
+     "zh": "保持獲得資訊、掌握動態"
+    },
+    {
+     "term": "visit",
+     "zh": "造訪、瀏覽"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "To stay informed",
+     "kind": "grammar"
+    },
+    {
+     "text": "stay informed",
+     "kind": "phrase"
+    },
+    {
+     "text": "visit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Or follow us for free in your favorite podcasting app.",
+   "start": 587.06,
+   "end": 590.64,
+   "i": 67,
+   "zh": "或者在您喜愛的播客應用程式中免費追蹤我們。",
+   "grammar": "祈使句開頭配合地方副詞片語",
+   "vocab": [
+    {
+     "term": "follow",
+     "zh": "追蹤、關注"
+    },
+    {
+     "term": "podcasting app",
+     "zh": "播客應用程式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "follow us",
+     "kind": "phrase"
+    },
+    {
+     "text": "for free",
+     "kind": "phrase"
+    },
+    {
+     "text": "podcasting app",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And if you like what you've heard, please consider leaving us a rating or a review.",
+   "start": 591.14,
+   "end": 594.9,
+   "i": 68,
+   "zh": "如果您喜歡我們節目的內容，請考慮為我們留下評分或評論。",
+   "grammar": "consider 後接動名詞ing",
+   "vocab": [
+    {
+     "term": "rating",
+     "zh": "評分"
+    },
+    {
+     "term": "review",
+     "zh": "評論"
+    },
+    {
+     "term": "consider",
+     "zh": "考慮"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what you've heard",
+     "kind": "phrase"
+    },
+    {
+     "text": "consider",
+     "kind": "vocab"
+    },
+    {
+     "text": "leaving us a rating",
+     "kind": "phrase"
+    },
+    {
+     "text": "rating or a review",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "It really helps new listeners find the show.",
+   "start": 595.32,
+   "end": 597.26,
+   "i": 69,
+   "zh": "這真的有助於新聽眾找到這個節目。",
+   "grammar": "help + 受格 + 原形動詞（省去to）",
+   "vocab": [
+    {
+     "term": "listeners",
+     "zh": "聽眾"
+    },
+    {
+     "term": "find the show",
+     "zh": "找到節目"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "It really helps",
+     "kind": "grammar"
+    },
+    {
+     "text": "new listeners",
+     "kind": "phrase"
+    },
+    {
+     "text": "find the show",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Join us for another update tomorrow.",
+   "start": 597.82,
+   "end": 599.72,
+   "i": 70,
+   "zh": "明天請繼續收聽我們的另一個市場更新。",
+   "grammar": "祈使句開頭邀請參與",
+   "vocab": [
+    {
+     "term": "update",
+     "zh": "更新資訊、最新播報"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Join us",
+     "kind": "phrase"
+    },
+    {
+     "text": "another update",
+     "kind": "phrase"
+    },
+    {
+     "text": "tomorrow",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "For important disclosures, see the show notes and www.schwab.com.",
+   "start": 599.72,
+   "end": 609.31,
+   "i": 71,
+   "zh": "有關重要的免責聲明，請參閱節目資訊欄與 www.schwab.com。",
+   "grammar": "介系詞片語 For... 表關於",
+   "vocab": [
+    {
+     "term": "disclosures",
+     "zh": "揭露事項、免責聲明"
+    },
+    {
+     "term": "show notes",
+     "zh": "節目資訊欄、節目筆記"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "For",
+     "kind": "grammar"
+    },
+    {
+     "text": "important disclosures",
+     "kind": "fin"
+    },
+    {
+     "text": "show notes",
+     "kind": "phrase"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 4,
+  "prompt_tokens": 4052,
+  "completion_tokens": 20244,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 4,
+    "prompt_tokens": 4052,
+    "completion_tokens": 20244,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
