@@ -913,5 +913,31 @@
   "added": "2026-12-09T00:53:55+08:00",
   "words": 1326,
   "notice": ""
+ },
+ {
+  "id": "pe_156100f01d06",
+  "kind": "podcast",
+  "url": "https://podcasts.apple.com/tw/podcast/squawk-on-the-street/id1475116211",
+  "title": "NVIDIA Chip Diversion Probe, Goldman Sachs CFO & Investors Adding to Alternatives",
+  "show": "Squawk on the Street",
+  "feed_url": "https://feeds.simplecast.com/GcylmXl7",
+  "source_kind": "apple",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg",
+  "added": "2026-12-09T01:01:22+08:00",
+  "updated": "2026-12-09T01:01:22+08:00",
+  "focus_episode": "ep_156100f01d06",
+  "episodes": [
+   {
+    "id": "ep_156100f01d06",
+    "title": "NVIDIA Chip Diversion Probe, Goldman Sachs CFO & Investors Adding to Alternatives",
+    "date": "2026-12-08",
+    "duration": 2633.0,
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/0b869ac9-9f25-4e55-9743-342ca682418c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=0b869ac9-9f25-4e55-9743-342ca682418c&feed=GcylmXl7",
+    "link": "https://podcasts.apple.com/us/podcast/nvidia-chip-diversion-probe-goldman-sachs-cfo-investors/id1475116211?i=1000806439860&uo=4",
+    "apple": "https://podcasts.apple.com/us/podcast/nvidia-chip-diversion-probe-goldman-sachs-cfo-investors/id1475116211?i=1000806439860&uo=4"
+   }
+  ],
+  "rec_show": "squawk",
+  "auto": false
  }
 ]
