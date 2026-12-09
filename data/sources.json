@@ -17,9 +17,17 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/92728f12-3d53-46b8-9a33-60e9b83ad72d/0e4cf6e6-0eeb-460f-ae6f-4513cfbac98c/3000x3000/mad-money-podcast-cover-art-3000x3000-v04.jpg?aid=rss_feed",
   "added": "2026-12-07T03:09:22+08:00",
-  "updated": "2026-12-09T00:15:53+08:00",
+  "updated": "2026-12-09T01:44:27+08:00",
   "focus_episode": "ep_c94a853236af",
   "episodes": [
+   {
+    "id": "ep_cb2214362f22",
+    "title": "Cramer’s CEO Exclusives with Marvell Technology, Affirm & KeyCorp",
+    "date": "2026-12-09",
+    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bd2b8353-d7a6-4da0-9952-38a991dbc3aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bd2b8353-d7a6-4da0-9952-38a991dbc3aa&feed=TkQfZXMD",
+    "duration": 2661.0,
+    "link": "https://www.cnbc.com"
+   },
    {
     "id": "ep_c9702a65af4e",
     "title": "Retirement Investing: 401(k), IRA, Roth IRA and 529 Plans",
@@ -280,15 +288,6 @@
     "duration": 2652.0,
     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4",
     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4"
-   },
-   {
-    "id": "ep_cb340a7982ec",
-    "title": "Mad Money w/ Jim Cramer 10/23/26",
-    "date": "2026-10-23",
-    "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c8439717-9a8d-45ee-b171-b18116083f67/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c8439717-9a8d-45ee-b171-b18116083f67&feed=TkQfZXMD",
-    "duration": 2661.0,
-    "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4",
-    "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4"
    }
   ]
  },
@@ -301,7 +300,7 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
   "added": "2026-12-07T05:21:00+08:00",
-  "updated": "2026-12-09T00:15:54+08:00",
+  "updated": "2026-12-09T01:44:29+08:00",
   "focus_episode": "ep_a1a2fd97d73f",
   "episodes": [
    {
@@ -594,9 +593,17 @@
   "source_kind": "apple",
   "image": "https://i1.sndcdn.com/avatars-000727225738-e76pke-original.jpg",
   "added": "2026-12-08T06:49:30+08:00",
-  "updated": "2026-12-09T00:15:55+08:00",
+  "updated": "2026-12-09T01:44:31+08:00",
   "focus_episode": "ep_620dbd3fc347",
   "episodes": [
+   {
+    "id": "ep_2394084995f2",
+    "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+    "date": "2026-12-09",
+    "audio": "https://feeds.soundcloud.com/stream/2452940589-l9j0totnyhgh-2026-12-9.mp3",
+    "duration": 1923.0,
+    "link": "https://soundcloud.com/l9j0totnyhgh/2026-12-9"
+   },
    {
     "id": "ep_620dbd3fc347",
     "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
@@ -857,15 +864,6 @@
     "duration": 1997.0,
     "link": "https://soundcloud.com/l9j0totnyhgh/2026-10-29",
     "apple": "https://podcasts.apple.com/us/podcast/2026-10-29-%E5%9B%9B-%E5%BE%AE%E8%BB%9F%E5%99%B4%E8%B0%B7%E6%AD%8C%E5%B4%A9-%E5%B7%A8%E9%A0%AD%E6%92%90%E5%BE%97%E4%BD%8F-%E8%81%AF%E6%BA%96%E6%9C%83%E6%94%A4%E7%89%8C-%E5%8D%87%E6%81%AF%E9%82%84%E6%B2%92%E5%AE%8C-%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80/id1488295306?i=1000798622445&uo=4"
-   },
-   {
-    "id": "ep_496a046dd672",
-    "title": "2026/10/28(三)川普選情告急!美股將迎政治變局?Anthropic IPO行情 美股買點到了?【早晨財經速解讀】",
-    "date": "2026-10-28",
-    "audio": "https://feeds.soundcloud.com/stream/2427272874-l9j0totnyhgh-2026-10-28-anthropic-ipo.mp3",
-    "duration": 1830.0,
-    "link": "https://soundcloud.com/l9j0totnyhgh/2026-10-28-anthropic-ipo",
-    "apple": "https://podcasts.apple.com/us/podcast/2026-10-28-%E4%B8%89-%E5%B7%9D%E6%99%AE%E9%81%B8%E6%83%85%E5%91%8A%E6%80%A5-%E7%BE%8E%E8%82%A1%E5%B0%87%E8%BF%8E%E6%94%BF%E6%B2%BB%E8%AE%8A%E5%B1%80-anthropic-ipo%E8%A1%8C%E6%83%85-%E7%BE%8E%E8%82%A1%E8%B2%B7%E9%BB%9E%E5%88%B0%E4%BA%86-%E6%97%A9%E6%99%A8%E8%B2%A1%E7%B6%93%E9%80%9F%E8%A7%A3%E8%AE%80/id1488295306?i=1000798447205&uo=4"
    }
   ]
  },

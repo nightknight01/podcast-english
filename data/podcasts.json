@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:15:57+08:00",
+ "updated": "2026-12-09T01:44:34+08:00",
  "shows": [
   {
    "id": "mad-money",
@@ -11,6 +11,15 @@
    "feed_url": "https://feeds.simplecast.com/TkQfZXMD",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/4d/57/e84d5746-50da-fb14-22a7-c5b218b9596a/mza_2643393047694258872.jpg/600x600bb.jpg",
    "episodes": [
+    {
+     "id": "ep_cb2214362f22",
+     "title": "Cramer’s CEO Exclusives with Marvell Technology, Affirm & KeyCorp",
+     "date": "2026-12-09",
+     "duration": 2661.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bd2b8353-d7a6-4da0-9952-38a991dbc3aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bd2b8353-d7a6-4da0-9952-38a991dbc3aa&feed=TkQfZXMD",
+     "link": "https://www.cnbc.com",
+     "apple": ""
+    },
     {
      "id": "ep_c9702a65af4e",
      "title": "Retirement Investing: 401(k), IRA, Roth IRA and 529 Plans",
@@ -271,15 +280,6 @@
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/460e454b-6cbe-48bb-b931-f65f8ff55534/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=460e454b-6cbe-48bb-b931-f65f8ff55534&feed=TkQfZXMD",
      "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-26-26/id147247199?i=1000798267942&uo=4"
-    },
-    {
-     "id": "ep_cb340a7982ec",
-     "title": "Mad Money w/ Jim Cramer 10/23/26",
-     "date": "2026-10-23",
-     "duration": 2661.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/c8439717-9a8d-45ee-b171-b18116083f67/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=c8439717-9a8d-45ee-b171-b18116083f67&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-23-26/id147247199?i=1000797857007&uo=4"
     }
    ]
   },
