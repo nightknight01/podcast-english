@@ -20,7 +20,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "0 22 * * *"     # 台北 06:00：只更新集數清單，不轉文字、不花 AI 費用
+    - cron: "17 20 * * *"     # 台北 06:00：只更新集數清單，不轉文字、不花 AI 費用
 permissions:
   contents: write
   issues: write
