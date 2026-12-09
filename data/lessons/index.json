@@ -203,34 +203,6 @@
   }
  },
  {
-  "id": "ep_620dbd3fc347",
-  "source_id": "pod_f7d1ad17be58",
-  "kind": "audio",
-  "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
-  "show": "游庭皓的財經皓角",
-  "date": "2026-12-08",
-  "provider": "openai",
-  "created": "2026-12-08T09:03:11+08:00",
-  "n": 134,
-  "usage": {
-   "requests": 6,
-   "prompt_tokens": 16789,
-   "completion_tokens": 13063,
-   "reasoning_tokens": 0,
-   "models": {
-    "gemini-4-hydrogen": {
-     "requests": 6,
-     "prompt_tokens": 16789,
-     "completion_tokens": 13063,
-     "reasoning_tokens": 0
-    }
-   },
-   "model": "gemini-4-hydrogen",
-   "free": true,
-   "est_usd": 0.0
-  }
- },
- {
   "id": "ar_c69c215b6ad5",
   "source_id": "ar_c69c215b6ad5",
   "kind": "article",
