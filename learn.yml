@@ -1,15 +1,26 @@
-# Podcast 英文：加入來源、處理「我要學」的那一集或文章、每天更新集數清單，然後更新網站。
+# 句火：加入來源、處理 issue 指定的那一集或文章、每天自動更新清單並做好今日 4 篇＋Podcast 推薦課程，然後更新網站。
 # 這個檔案要放在 .github/workflows/learn.yml
+#
+# 排程（GitHub 用 UTC；台北 = UTC+8）
+#   17 16 * * *  = 台北 00:17  主排程：daily（更新清單＋做今日 4 篇 CNN＋3 個 Podcast 推薦節目各最新一集＋補做待補句子）
+#   17 19 * * *  = 台北 03:17  補做排程：一樣跑 daily。同一天主排程已跑過時，只補主排程選的那 7 項和待補句子，不重新抓清單，
+#                              所以中間出的新集數／新文章不會多花一次 AI（記在 data/daily_plan.json）。主排程沒跑時，它就當主排程。
+#   :17 是為了避開整點（:00）GitHub 排程最擠的時間；GitHub 仍不保證準時。
+#
+# Podcast 推薦 更新頻率（天），依 2026-11-09～12-09 的 RSS 統計：
+#   MAD Money w/ Jim Cramer   ：約 1 天（平日），週末 2–3 天；台北 08:00–12:00 出新集 → 半夜跑拿到的是前一天早上那集（晚一天，Jay 同意）
+#   Schwab Market Update Audio：約 1 天（平日），週末 3 天；台北 16:00 出新集
+#   Squawk on the Street      ：一天 2–4 集，週末 3 天；台北 23:36–04:00 出，當天最後一集約 04:00 前
 name: Podcast 英文處理
 on:
   issues:
-    types: [opened]          # App 按「加入」或「我要學」會開一則 issue，標題是 add: 網址 或 learn: 編號
+    types: [opened]          # 標題是 add: 網址、learn: 編號 或 refresh:
   workflow_dispatch:
     inputs:
       command:
-        description: "要做什麼"
+        description: "要做什麼（daily＝補跑一次每日更新：清單＋今日 4 篇＋Podcast 推薦＋待補句子）"
         type: choice
-        options: [refresh, add, learn]
+        options: [refresh, add, learn, daily]
         default: refresh
       arg:
         description: "add 填網址；learn 填編號（例如 ep_526969caf1ea）"
@@ -20,7 +31,8 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "0 22 * * *"     # 台北 06:00：只更新集數清單，不轉文字、不花 AI 費用
+    - cron: "17 16 * * *"     # 台北 00:17 主排程：daily
+    - cron: "17 19 * * *"     # 台北 03:17 補做排程：daily（只補今天主排程選的項目）
 permissions:
   contents: write
   issues: write
@@ -28,7 +40,7 @@ permissions:
   id-token: write
 concurrency:
   group: podcast-english
-  cancel-in-progress: false
+  cancel-in-progress: false   # 注意：同一時間只保留一個「等待中」的 run，再來的會把等待中的取消。從外面補做時要一個跑完再開下一個。
 jobs:
   run:
     # 只接受 repo 擁有者開的 issue，避免別人開 issue 花你的運算或 AI 費用
