@@ -1,0 +1,792 @@
+{
+ "id": "ar_e9329b16e3a8",
+ "source_id": "ar_e9329b16e3a8",
+ "kind": "article",
+ "title": "North Korea: Kim Jong Un turns to crowdfunding to build his warships",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk",
+ "apple": "",
+ "created": "2026-12-09T00:17:20+08:00",
+ "notice": "",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "North Korea has been crowdfunding donations to finance the construction of warships, a state television broadcast revealed, as strongman leader Kim Jong Un continues his push to transform Pyongyang's navy.",
+   "p": 0,
+   "i": 1,
+   "zh": "一家官媒電視廣播透露，北韓正透過群眾募資來籌措建造軍艦的資金，此時強人領導人金正恩正持續推動改造平壤的海軍。",
+   "grammar": "as 引導子句表示「隨著…」",
+   "vocab": [
+    {
+     "term": "crowdfunding",
+     "zh": "群眾募資"
+    },
+    {
+     "term": "warships",
+     "zh": "軍艦"
+    },
+    {
+     "term": "strongman",
+     "zh": "強人、獨裁者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crowdfunding",
+     "kind": "vocab"
+    },
+    {
+     "text": "warships",
+     "kind": "vocab"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The heavily sanctioned and reclusive nation has gone to extreme lengths to fund Kim's growing military and nuclear ambitions –– including through cyberattacks and cryptocurrency theft that US officials and analysts say have netted the impoverished state billions of dollars in violation of international law.",
+   "p": 0,
+   "i": 2,
+   "zh": "這個飽受制裁且封閉的國家採取了極端手段來資助金正恩不斷擴大的軍事與核武野心——包括透過美國官員和分析人士所說已為這個貧困國家帶來數十億美元收益、且違反國際法的網路攻擊與加密貨幣竊盜。",
+   "grammar": "including through... 用以補充說明極端手段的具體做法",
+   "vocab": [
+    {
+     "term": "sanctioned",
+     "zh": "受制裁的"
+    },
+    {
+     "term": "reclusive",
+     "zh": "隱遁的、與世隔絕的"
+    },
+    {
+     "term": "cryptocurrency theft",
+     "zh": "加密貨幣竊盜"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "sanctioned",
+     "kind": "vocab"
+    },
+    {
+     "text": "cryptocurrency theft",
+     "kind": "fin"
+    },
+    {
+     "text": "including through",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "It's also been asking its people for cash.",
+   "p": 0,
+   "i": 3,
+   "zh": "它也一直向人民要錢。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cash",
+     "zh": "現金"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cash",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Video shown on state-run KCTV last week showed families making donations to state projects, including warships, through a smartphone app.",
+   "p": 0,
+   "i": 4,
+   "zh": "上週在國營的朝鮮中央電視台（KCTV）播出的影片顯示，各家庭正透過一款智慧型手機應用程式，為包括軍艦在內的國家專案進行捐款。",
+   "grammar": "過去分詞片語 shown on... 用來修飾 Video",
+   "vocab": [
+    {
+     "term": "state-run",
+     "zh": "國營的"
+    },
+    {
+     "term": "smartphone app",
+     "zh": "智慧型手機應用程式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "state-run",
+     "kind": "vocab"
+    },
+    {
+     "text": "smartphone app",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "One clip showing a smartly dressed little girl effortlessly using the app while sitting on her mother's lap.",
+   "p": 0,
+   "i": 5,
+   "zh": "其中一個片段顯示，一個打扮時髦的小女孩坐在母親的膝蓋上，毫不費力地操作著該應用程式。",
+   "grammar": "使用現在分詞片語 showing... 來補充說明 One clip 的內容",
+   "vocab": [
+    {
+     "term": "smartly dressed",
+     "zh": "衣著體面的、打扮時髦的"
+    },
+    {
+     "term": "effortlessly",
+     "zh": "毫不費力地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "effortlessly",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "North Korean propaganda regularly calls on citizens to support and build up the state, couching the regime's need for cash as a patriotic exercise.",
+   "p": 0,
+   "i": 6,
+   "zh": "北韓官媒定期呼籲公民支持並建設國家，將政權對資金的需求包裝成一項愛國行動。",
+   "grammar": "分詞構句 couching... 表伴隨狀況或結果",
+   "vocab": [
+    {
+     "term": "propaganda",
+     "zh": "宣傳"
+    },
+    {
+     "term": "patriotic",
+     "zh": "愛國的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "propaganda",
+     "kind": "vocab"
+    },
+    {
+     "text": "patriotic",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In addition to funding the country's defense development, citizens can use the app to donate to other infrastructure and education projects, including sports, railways and rural construction, according to KCTV.",
+   "p": 0,
+   "i": 7,
+   "zh": "據KCTV報導，除了資助國家的國防發展外，公民還可以使用該應用程式捐款給其他基礎設施和教育專案，包括體育、鐵路和農村建設。",
+   "grammar": "According to... 用於引述來源",
+   "vocab": [
+    {
+     "term": "infrastructure",
+     "zh": "基礎設施"
+    },
+    {
+     "term": "defense development",
+     "zh": "國防發展"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "infrastructure",
+     "kind": "vocab"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"The education funding project using electronic payment methods have been actively underway since 2024,\" Park Yong Sin, head of the project, told KCTV.",
+   "p": 0,
+   "i": 8,
+   "zh": "該專案負責人朴永信告訴KCTV：「使用電子支付方式的教育資金籌措專案自2024年以來一直在積極進行中。」",
+   "grammar": "have been actively underway 形容持續進行的狀態",
+   "vocab": [
+    {
+     "term": "electronic payment",
+     "zh": "電子支付"
+    },
+    {
+     "term": "underway",
+     "zh": "進行中的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "electronic payment",
+     "kind": "phrase"
+    },
+    {
+     "text": "underway",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "A clip of a smartphone screen showed how many people had donated (2,500) alongside comments from donors.",
+   "p": 0,
+   "i": 9,
+   "zh": "智慧型手機螢幕的一個片段顯示了有多少人捐款（2,500人），並附帶了捐款者的評論。",
+   "grammar": "alongside... 表示「與…同時／並存」",
+   "vocab": [
+    {
+     "term": "donated",
+     "zh": "捐贈"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "alongside",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "One woman interviewed by KCTV said she was donating to fund school meals.",
+   "p": 0,
+   "i": 10,
+   "zh": "一名接受KCTV採訪的婦女表示，她正在捐款以資助學校營養午餐。",
+   "grammar": "過去分詞 interviewed by... 作後置定名詞片語修飾 woman",
+   "vocab": [
+    {
+     "term": "school meals",
+     "zh": "學校營養午餐"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "school meals",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "CNN could not verify the veracity of the report.",
+   "p": 0,
+   "i": 11,
+   "zh": "CNN無法核實該報導的真實性。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "verify",
+     "zh": "核實、查證"
+    },
+    {
+     "term": "veracity",
+     "zh": "真實性"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "verify",
+     "kind": "vocab"
+    },
+    {
+     "text": "veracity",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"The Kim regime's call for digital donations to build warships is part patriotic propaganda campaign, part revenue generation by a state that lacks a modern tax system,\" said Leif-Eric Easley, a professor at Ewha University in Seoul.",
+   "p": 0,
+   "i": 12,
+   "zh": "首爾梨花女子大學教授李雷夫（Leif-Eric Easley）表示：「金氏政權號召數位捐款來建造軍艦，部分是愛國宣傳運動，部分則是一個缺乏現代稅收制度的國家在進行營收創造。」",
+   "grammar": "part... part... 結構表示「既是…又是…」",
+   "vocab": [
+    {
+     "term": "revenue generation",
+     "zh": "營收創造、創收"
+    },
+    {
+     "term": "tax system",
+     "zh": "稅收制度"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue generation",
+     "kind": "fin"
+    },
+    {
+     "text": "tax system",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Communist North Korea officially abolished its public tax system in 1974, but analysts say citizens are expected to make regular contributions to the local government, companies or schools, in the form of money, essential goods or labor.",
+   "p": 0,
+   "i": 13,
+   "zh": "共產主義北韓於1974年正式廢除公共稅收制度，但分析人士表示，預期公民仍須以金錢、必需品或勞動力的形式，向地方政府、企業或學校定期繳納貢獻。",
+   "grammar": "are expected to... 表示「被期望／理應」",
+   "vocab": [
+    {
+     "term": "abolished",
+     "zh": "廢除"
+    },
+    {
+     "term": "essential goods",
+     "zh": "必需品"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "abolished",
+     "kind": "vocab"
+    },
+    {
+     "text": "essential goods",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"But the North Korean people face more serious forms of extraction.",
+   "p": 0,
+   "i": 14,
+   "zh": "「但北韓人民面臨更嚴重的剝削形式。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "extraction",
+     "zh": "剝削、榨取"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "extraction",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The state coerces people to work in mines, on construction sites, and on farms, while entrepreneurs often pay bribes to operate their businesses,\" Easley said.",
+   "p": 0,
+   "i": 15,
+   "zh": "Easley說：『國家強迫人民在礦場、工地和農場工作，而企業家則經常支付賄賂來營運他們的生意。』",
+   "grammar": "while 引落對比狀況",
+   "vocab": [
+    {
+     "term": "coerces",
+     "zh": "強迫、脅迫"
+    },
+    {
+     "term": "bribes",
+     "zh": "賄賂"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "coerces",
+     "kind": "vocab"
+    },
+    {
+     "text": "bribes",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Growing smartphone use Secretive North Korea is well known for extreme censorship and tightly controlling the daily lives of its citizens to the extent where most have no access to the outside world.",
+   "p": 0,
+   "i": 16,
+   "zh": "智慧型手機使用率上升 戒備森嚴的北韓以極端審查和嚴格控制公民日常生活聞名，甚至到了大多數人無法接觸外部世界的程度。",
+   "grammar": "to the extent where... 表示「到了…的地步」",
+   "vocab": [
+    {
+     "term": "censorship",
+     "zh": "審查制度"
+    },
+    {
+     "term": "secretive",
+     "zh": "祕密主義的、神秘的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "censorship",
+     "kind": "vocab"
+    },
+    {
+     "text": "secretive",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "But a 2024 report from the Korea Institute for National Unification, based in South Korea, suggests that more than 6 million individuals in the country – around 22% of the population – owned a phone in 2020, using data from the International Telecommunications Union.",
+   "p": 0,
+   "i": 17,
+   "zh": "但總部位於南韓的韓國統一研究院2024年的一份報告顯示，利用國際電信聯盟（ITU）的數據，該國有超過600萬人（約佔人口的22%）在2020年擁有一支手機。",
+   "grammar": "利用分詞片語 based in... 修飾韓國統一研究院",
+   "vocab": [
+    {
+     "term": "population",
+     "zh": "人口"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "population",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The market \"has progressed significantly over the last few years,\" with at least 24 different smartphone brands and hundreds of domestic apps available, said a May report from NK Tech Lab But smartphone use remains heavily regulated, monitored and restricted.",
+   "p": 0,
+   "i": 18,
+   "zh": "NK科技實驗室（NK Tech Lab）5月份的一份報告指出，該市場「在過去幾年中取得了顯著進展」，擁有至少24個不同的智慧型手機品牌和數百個國內應用程式。但智慧型手機的使用仍然受到嚴格監管、監控和限制。",
+   "grammar": "over the last few years 搭配完成式表示過去到現在的持續",
+   "vocab": [
+    {
+     "term": "progressed",
+     "zh": "進步、發展"
+    },
+    {
+     "term": "regulated",
+     "zh": "受管制的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "progressed",
+     "kind": "vocab"
+    },
+    {
+     "text": "regulated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"Smartphones are usually tools of individual empowerment and social networking, but Pyongyang uses them as instruments of economic manipulation and social control,\" said Easley.",
+   "p": 0,
+   "i": 19,
+   "zh": "Easley表示：「智慧型手機通常是個人賦權和社交網路的工具，但平壤卻將它們用作經濟操縱和社會控制的工具。」",
+   "grammar": "use sth as sth 將某物用作某物",
+   "vocab": [
+    {
+     "term": "empowerment",
+     "zh": "賦權"
+    },
+    {
+     "term": "manipulation",
+     "zh": "操縱"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "empowerment",
+     "kind": "vocab"
+    },
+    {
+     "text": "manipulation",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Kim's naval ambitions Kim has made upgrading the country's naval capabilities a national priority.",
+   "p": 0,
+   "i": 20,
+   "zh": "金正恩的海軍野心 金正恩已將提升該國的海軍能力列為國家首要任務。",
+   "grammar": "make sth a national priority 將某事列為國家優先要務",
+   "vocab": [
+    {
+     "term": "naval",
+     "zh": "海軍的"
+    },
+    {
+     "term": "capabilities",
+     "zh": "能力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "naval",
+     "kind": "vocab"
+    },
+    {
+     "text": "capabilities",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The North Korean naval fleet has long been eclipsed by South Korean and United States naval forces, which have modern warships and submarines with sophisticated electronics and powerful missile launch capabilities.",
+   "p": 0,
+   "i": 21,
+   "zh": "北韓海軍艦隊長期以來一直被南韓和美國海軍力量所掩蓋，後者擁有現代化軍艦和潛艦，配備精密的電子設備和強大的飛彈發射能力。",
+   "grammar": "關係代間代名詞 which 引導非限定子句修飾 naval forces",
+   "vocab": [
+    {
+     "term": "fleet",
+     "zh": "艦隊"
+    },
+    {
+     "term": "submarines",
+     "zh": "潛艦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fleet",
+     "kind": "vocab"
+    },
+    {
+     "text": "submarines",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Kim's aim is to transform Pyongyang's navy into a \"nuclear armed force\" to deter its adversaries.",
+   "p": 0,
+   "i": 22,
+   "zh": "金正恩的目標是將平壤的海軍轉變為「核武部隊」以威懾其對手。",
+   "grammar": "to deter... 表目的之不定詞片語",
+   "vocab": [
+    {
+     "term": "deter",
+     "zh": "威懾、嚇阻"
+    },
+    {
+     "term": "adversaries",
+     "zh": "對手、敵方"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deter",
+     "kind": "vocab"
+    },
+    {
+     "text": "adversaries",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "New naval bases are being constructed on the country's east coast to host an expanding fleet, Kim said in September, according to state media KCNA.",
+   "p": 0,
+   "i": 23,
+   "zh": "據官媒朝中社（KCNA）報導，金正恩9月表示，該國東海岸正在建造新的海軍基地以容納不斷擴大的艦隊。",
+   "grammar": "according to 常用於新聞報導引述消息來源",
+   "vocab": [
+    {
+     "term": "naval bases",
+     "zh": "海軍基地"
+    },
+    {
+     "term": "east coast",
+     "zh": "東海岸"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "naval bases",
+     "kind": "phrase"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"North Korea is building up its navy, financing weapons programs with stolen cryptocurrency, and procuring dual-use components through networks in China.",
+   "p": 0,
+   "i": 24,
+   "zh": "Easley說：「北韓正在建立海軍，用竊取的加密貨幣資助武器計畫，並透過中國的網路採購軍民兩用零組件。」",
+   "grammar": "現在分詞短語 financing... 與 procuring... 表示伴隨發生的動作",
+   "vocab": [
+    {
+     "term": "procuring",
+     "zh": "採購、取得"
+    },
+    {
+     "term": "dual-use components",
+     "zh": "軍民兩用零組件"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "procuring",
+     "kind": "vocab"
+    },
+    {
+     "text": "dual-use components",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It has also received Russian military technology in violation of UN sanctions in return for supporting Putin's war on Ukraine,\" said Easley.",
+   "p": 0,
+   "i": 25,
+   "zh": "它還獲得了俄羅斯軍事技術，此舉違反了聯合國制裁，作為支持普丁對烏克蘭戰爭的回報。",
+   "grammar": "in return for... 表示「作為…的回報」",
+   "vocab": [
+    {
+     "term": "military technology",
+     "zh": "軍事技術"
+    },
+    {
+     "term": "sanctions",
+     "zh": "制裁"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sanctions",
+     "kind": "vocab"
+    },
+    {
+     "text": "in return for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Earlier this year, the country commissioned its second modern guided-missile destroyer — the vessel had previously capsized upon launch — with Kim saying at the time that it represented a new chapter in North Korea's military history and that its navy has \"put an end to over 70 years of its stagnation.\"",
+   "p": 0,
+   "i": 26,
+   "zh": "今年稍早，該國服役了第二艘現代化飛彈驅逐艦——該艦先前在下水時曾發生傾覆——金正恩當時表示，這代表了北韓軍事史上的新篇章，其海軍已「結束了長達70多年的停滯狀態」。",
+   "grammar": "had previously capsized 用過去完成式表示過去某動作之前發生的事",
+   "vocab": [
+    {
+     "term": "guided-missile destroyer",
+     "zh": "導彈驅逐艦"
+    },
+    {
+     "term": "capsized",
+     "zh": "傾覆、翻船"
+    },
+    {
+     "term": "stagnation",
+     "zh": "停滯"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guided-missile destroyer",
+     "kind": "fin"
+    },
+    {
+     "text": "capsized",
+     "kind": "vocab"
+    },
+    {
+     "text": "stagnation",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Kim has called for North Korean shipyards to turn out two new surface ships a year, including cruisers double the size of the new destroyer.",
+   "p": 0,
+   "i": 27,
+   "zh": "金正恩已呼籲北韓造船廠每年建造兩艘新的水面艦艇，其中包括尺寸是這艘新驅逐艦兩倍的巡洋艦。",
+   "grammar": "call for sb to do sth 呼籲某人做某事",
+   "vocab": [
+    {
+     "term": "shipyards",
+     "zh": "造船廠"
+    },
+    {
+     "term": "cruisers",
+     "zh": "巡洋艦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shipyards",
+     "kind": "vocab"
+    },
+    {
+     "text": "cruisers",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "North Korea has also claimed to be building a large nuclear-powered attack submarine, equal in size to the US Navy's attack subs.",
+   "p": 0,
+   "i": 28,
+   "zh": "北韓還聲稱正在建造一艘大型核動力攻擊潛艦，其大小與美國海軍的攻擊潛艦相當。",
+   "grammar": "claim to be doing sth 聲稱正在做某事",
+   "vocab": [
+    {
+     "term": "nuclear-powered",
+     "zh": "核動力的"
+    },
+    {
+     "term": "attack submarine",
+     "zh": "攻擊潛艦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nuclear-powered",
+     "kind": "vocab"
+    },
+    {
+     "text": "attack submarine",
+     "kind": "fin"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 1,
+  "prompt_tokens": 1232,
+  "completion_tokens": 5276,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 1,
+    "prompt_tokens": 1232,
+    "completion_tokens": 5276,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
