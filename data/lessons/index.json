@@ -1,5 +1,39 @@
 [
  {
+  "id": "ep_c9702a65af4e",
+  "source_id": "pod_295e359479fe",
+  "kind": "audio",
+  "title": "Retirement Investing: 401(k), IRA, Roth IRA and 529 Plans",
+  "show": "Mad Money w/ Jim Cramer",
+  "date": "2026-12-08",
+  "provider": "openai",
+  "created": "2026-12-09T01:28:27+08:00",
+  "n": 318,
+  "usage": {
+   "requests": 11,
+   "prompt_tokens": 15037,
+   "completion_tokens": 53256,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-4-hydrogen": {
+     "requests": 3,
+     "prompt_tokens": 3116,
+     "completion_tokens": 8363,
+     "reasoning_tokens": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "requests": 8,
+     "prompt_tokens": 11921,
+     "completion_tokens": 44893,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ep_156100f01d06",
   "source_id": "pe_156100f01d06",
   "kind": "audio",
