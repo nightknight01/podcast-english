@@ -1,0 +1,873 @@
+{
+ "id": "ar_e5d243f5be88",
+ "source_id": "ar_e5d243f5be88",
+ "kind": "article",
+ "title": "China's Tianwen-2 scoops up sample from Earth's 'quasi-moon'",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/08/science/tianwen-2-asteroid-kamooalewa-sample",
+ "apple": "",
+ "created": "2026-12-09T00:52:15+08:00",
+ "notice": "",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "China has released footage of its Tianwen-2 spacecraft collecting a rock sample from the surface of a near-Earth asteroid, becoming only the third country to complete such a difficult maneuver.",
+   "p": 0,
+   "i": 1,
+   "zh": "中國已發布其「天問二號」探測器從近地小行星表面採集岩石樣本的畫面，成為第三個完成如此高難度操作的國家。",
+   "grammar": "使用分詞構句表達伴隨結果，並用不定詞片語作後位修飾。",
+   "vocab": [
+    {
+     "term": "spacecraft",
+     "zh": "太空船、探測器"
+    },
+    {
+     "term": "asteroid",
+     "zh": "小行星"
+    },
+    {
+     "term": "maneuver",
+     "zh": "操縱、操作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spacecraft",
+     "kind": "vocab"
+    },
+    {
+     "text": "asteroid",
+     "kind": "fin"
+    },
+    {
+     "text": "maneuver",
+     "kind": "vocab"
+    },
+    {
+     "text": "becoming only the third country to complete",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Scientists think the asteroid, called Kamoʻoalewa or 2016 HO3, may be a chunk that chipped off the moon and now travels around the sun on a similar path to Earth's, making it a \"quasi-satellite.\"",
+   "p": 0,
+   "i": 2,
+   "zh": "科學家認為這顆名為「卡莫歐阿萊瓦」（Kamoʻoalewa，或譯2016 HO3）的小行星，可能是一塊從月球剝落、如今沿著與地球相似軌道繞行太陽的碎塊，使其成為一「準衛星」。",
+   "grammar": "運用分詞構句與受詞補語表達狀態變化。",
+   "vocab": [
+    {
+     "term": "chunk",
+     "zh": "大塊、厚塊"
+    },
+    {
+     "term": "quasi-satellite",
+     "zh": "準衛星"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chunk",
+     "kind": "vocab"
+    },
+    {
+     "text": "quasi-satellite",
+     "kind": "fin"
+    },
+    {
+     "text": "making it a",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Kamoʻoalewa, which measures between 150 and 190 feet (46 and 58 meters) in diameter, is the smallest celestial body ever visited by a spacecraft.",
+   "p": 0,
+   "i": 3,
+   "zh": "直徑介於 150 至 190 英尺（46 至 58 公尺）之間的卡莫歐阿萊瓦，是太空船造訪過最小的天體。",
+   "grammar": "使用最高級配合現在分詞進行修飾。",
+   "vocab": [
+    {
+     "term": "diameter",
+     "zh": "直徑"
+    },
+    {
+     "term": "celestial body",
+     "zh": "天體"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "diameter",
+     "kind": "vocab"
+    },
+    {
+     "text": "celestial body",
+     "kind": "fin"
+    },
+    {
+     "text": "ever visited by a spacecraft",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "It also rotates, which makes sampling the asteroid a challenging technical endeavor, China's National Space Administration, CNSA, said in a statement.",
+   "p": 0,
+   "i": 4,
+   "zh": "中國國家航天局（CNSA）在聲明中表示，它還會旋轉，這使得對小行星進行採樣成為一項極具挑戰性的技術任務。",
+   "grammar": "以非限定關代子句補充說明整件事。",
+   "vocab": [
+    {
+     "term": "endeavor",
+     "zh": "努力、嘗試、任務"
+    },
+    {
+     "term": "sampling",
+     "zh": "採樣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "endeavor",
+     "kind": "vocab"
+    },
+    {
+     "text": "sampling",
+     "kind": "fin"
+    },
+    {
+     "text": "which makes",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"To address this, the mission team adopted an approach of 'flying, surveying, designing and deciding in parallel,'\" the agency said.",
+   "p": 0,
+   "i": 5,
+   "zh": "該機構表示：「為了解決這個問題，任務團隊採取了『飛行、勘測、設計與決策並行』的方法。」",
+   "grammar": "以不定詞片語表達目的。",
+   "vocab": [
+    {
+     "term": "mission team",
+     "zh": "任務團隊"
+    },
+    {
+     "term": "in parallel",
+     "zh": "平行地、同時進行"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "To address this",
+     "kind": "grammar"
+    },
+    {
+     "text": "in parallel",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Tianwen-2 \"made high-precision contact\" with the designated area on Kamoʻoalewa on Saturday after syncing with the asteroid's rotation from 30 meters (about 98 feet) above.",
+   "p": 0,
+   "i": 6,
+   "zh": "在距離卡莫歐阿萊瓦上方 30 公尺（約 98 英尺）同步其旋轉後，天問二號於週六與該小行星上的指定區域「進行了高精度接觸」。",
+   "grammar": "使用時間介系詞與分詞片語引導背景。",
+   "vocab": [
+    {
+     "term": "high-precision",
+     "zh": "高精度的"
+    },
+    {
+     "term": "syncing",
+     "zh": "同步"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "high-precision",
+     "kind": "vocab"
+    },
+    {
+     "text": "syncing with",
+     "kind": "phrase"
+    },
+    {
+     "text": "after syncing with",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Video showed a mechanical arm with a nozzle reach toward the space rock's craggy surface.",
+   "p": 0,
+   "i": 7,
+   "zh": "影片顯示，裝有噴嘴的機械臂朝著這顆太空岩石崎嶇不平的表面伸去。",
+   "grammar": "使用感官動詞後接原形動詞表達動作過程。",
+   "vocab": [
+    {
+     "term": "nozzle",
+     "zh": "噴嘴"
+    },
+    {
+     "term": "craggy",
+     "zh": "崎嶇的、岩石密布的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nozzle",
+     "kind": "vocab"
+    },
+    {
+     "text": "craggy",
+     "kind": "vocab"
+    },
+    {
+     "text": "reach toward",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Missions to small bodies such as asteroids and comets, especially those which require the spacecraft to get very close to or touch the object, are challenging \"in a ton of different ways,\" said Teddy Kareta, an assistant professor in the Department of Astrophysics and Planetary Science at Villanova University in Pennsylvania.",
+   "p": 0,
+   "i": 8,
+   "zh": "賓州維拉諾瓦大學天體物理學與行星科學系助理教授泰迪·卡雷塔（Teddy Kareta）表示，針對小行星和彗星等小天體的任務，特別是那些需要探測器非常靠近或觸碰目標的任務，在「極其多的方面」都充滿挑戰。",
+   "grammar": "插入語與複雜的形容詞子句修飾主詞。",
+   "vocab": [
+    {
+     "term": "comet",
+     "zh": "彗星"
+    },
+    {
+     "term": "assistant professor",
+     "zh": "助理教授"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "comet",
+     "kind": "fin"
+    },
+    {
+     "text": "assistant professor",
+     "kind": "phrase"
+    },
+    {
+     "text": "such as",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Before the CNSA got there, they didn't know the shape of the asteroid beyond the roughest of details,\" he said in an email.",
+   "p": 0,
+   "i": 9,
+   "zh": "他在一封電子郵件中表示：「在 CNSA 到達那裡之前，除了最粗略的細節之外，他們對小行星的形狀一無所知。」",
+   "grammar": "使用否定副詞與介系詞片語。",
+   "vocab": [
+    {
+     "term": "beyond",
+     "zh": "超出、除了..."
+    },
+    {
+     "term": "roughest of details",
+     "zh": "最粗略的細節"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "beyond",
+     "kind": "vocab"
+    },
+    {
+     "text": "they didn't know",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"There's no easy way to grab a piece of these little cosmic time capsules that litter the solar system.\"",
+   "p": 0,
+   "i": 10,
+   "zh": "「要抓取散落在他太陽系各處的這些小小宇宙時間膠囊的碎片，可沒有輕鬆的方法。」",
+   "grammar": "虛主詞 There is 句型搭配不定詞片語。",
+   "vocab": [
+    {
+     "term": "cosmic time capsules",
+     "zh": "宇宙時間膠囊"
+    },
+    {
+     "term": "litter",
+     "zh": "散落、亂丟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cosmic time capsules",
+     "kind": "fin"
+    },
+    {
+     "text": "litter",
+     "kind": "vocab"
+    },
+    {
+     "text": "There's no easy way to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "China's mission launched on May 29, 2025, when a Long March 3B rocket carrying the probe blasted off from the Xichang Satellite Launch Center in the country's Sichuan province.",
+   "p": 0,
+   "i": 11,
+   "zh": "中國的探測任務於 2025 年 5 月 29 日發射，當時一枚攜帶探測器的長征三號乙運載火箭從該國四川省的西昌衛星發射中心升空。",
+   "grammar": "以關代副詞 when 引領子句補充時間背景。",
+   "vocab": [
+    {
+     "term": "probe",
+     "zh": "探測器"
+    },
+    {
+     "term": "blasted off",
+     "zh": "發射升空"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "probe",
+     "kind": "fin"
+    },
+    {
+     "text": "blasted off",
+     "kind": "phrase"
+    },
+    {
+     "text": "when",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "While the feat marks the first time China has sampled an asteroid, the nation has previously conducted successful sampling missions on the lunar surface in 2020 and 2024, including the first-ever soil samples from the far side of the moon.",
+   "p": 0,
+   "i": 12,
+   "zh": "雖然這一壯舉標誌著中國首次對小行星進行採樣，但該國此前已於 2020 年和 2024 年在月球表面成功執行過採樣任務，包括人類歷史上首次從月球背面採集土壤樣本。",
+   "grammar": "使用讓步副詞子句 While 搭配完成式。",
+   "vocab": [
+    {
+     "term": "feat",
+     "zh": "壯舉"
+    },
+    {
+     "term": "far side of the moon",
+     "zh": "月球背面"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "feat",
+     "kind": "vocab"
+    },
+    {
+     "text": "far side of the moon",
+     "kind": "fin"
+    },
+    {
+     "text": "While",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Japan and the US have previously brought asteroid samples to Earth: NASA's OSIRIS-REx mission visited the asteroid Bennu, returning a sample collected from its surface to Earth in September 2023.",
+   "p": 0,
+   "i": 13,
+   "zh": "日本和美國先前曾將小行星樣本帶回地球：NASA 的「歐西里斯-雷克斯」（OSIRIS-REx）任務造訪了貝努小行星（Bennu），並於 2023 年 9 月將從其表面採集的樣本帶回地球。",
+   "grammar": "使用冒號補充說明前句。",
+   "vocab": [
+    {
+     "term": "returning a sample",
+     "zh": "帶回樣本"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "returning a sample",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And Japan's Hayabusa2 mission returned a sample from an asteroid known as Ryugu in 2020.",
+   "p": 0,
+   "i": 14,
+   "zh": "而日本的「隼鳥2號」（Hayabusa2）任務則在 2020 年從一顆名為「龍宮」（Ryugu）的小行星帶回了樣本。",
+   "grammar": "簡單的對等連接詞句型。",
+   "vocab": [
+    {
+     "term": "known as",
+     "zh": "被稱為..."
+    }
+   ],
+   "keywords": [
+    {
+     "text": "known as",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Unraveling asteroid mysteries The latest achievement adds to a landmark year for China's space program.",
+   "p": 0,
+   "i": 15,
+   "zh": "解開小行星之謎：最新成就不僅為中國太空計畫寫下具有里程碑意義的一年。",
+   "grammar": "動名詞片語置於句首作主詞。",
+   "vocab": [
+    {
+     "term": "Unraveling",
+     "zh": "解開、釐清"
+    },
+    {
+     "term": "landmark year",
+     "zh": "具有里程碑意義的一年"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Unraveling",
+     "kind": "vocab"
+    },
+    {
+     "text": "landmark year",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The country hosted the first foreign astronaut on its Tiangong space station in 2026 and demonstrated a breakthrough in reusable rocketry.",
+   "p": 0,
+   "i": 16,
+   "zh": "該國於 2026 年在其「天宮」太空站接待了首位外籍太空人，並展示了可重複使用火箭技術的突破。",
+   "grammar": "並列過去式動詞敘述多項成就。",
+   "vocab": [
+    {
+     "term": "breakthrough",
+     "zh": "突破"
+    },
+    {
+     "term": "reusable rocketry",
+     "zh": "可重複使用火箭技術"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "breakthrough",
+     "kind": "vocab"
+    },
+    {
+     "text": "reusable rocketry",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "A capsule is set to return China's sample from Kamoʻoalewa to Earth in 2027.",
+   "p": 0,
+   "i": 17,
+   "zh": "一個返回艙預計將在 2027 年把中國從卡莫歐阿萊瓦採集的樣本帶回地球。",
+   "grammar": "使用被動語態與 be set to 表達預定計畫。",
+   "vocab": [
+    {
+     "term": "capsule",
+     "zh": "返回艙、膠囊"
+    },
+    {
+     "term": "is set to",
+     "zh": "預定要..."
+    }
+   ],
+   "keywords": [
+    {
+     "text": "capsule",
+     "kind": "vocab"
+    },
+    {
+     "text": "is set to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Tianwen-2's journey is expected to continue beyond Kamoʻoalewa to perform a flyby of an unusual object called main belt comet 311P/Pan-STARRS.",
+   "p": 0,
+   "i": 18,
+   "zh": "天問二號的旅程預計將在卡莫歐阿萊瓦之後繼續，對一顆名為主帶彗星 311P/Pan-STARRS 的異常天體執行飛越任務。",
+   "grammar": "使用被動語態與不定詞片語。",
+   "vocab": [
+    {
+     "term": "flyby",
+     "zh": "飛越"
+    },
+    {
+     "term": "main belt comet",
+     "zh": "主帶彗星"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "flyby",
+     "kind": "fin"
+    },
+    {
+     "text": "main belt comet",
+     "kind": "fin"
+    },
+    {
+     "text": "is expected to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Sometimes referred to as an active asteroid, the object orbits between Mars and Jupiter and produces dusty, comet-like tails.",
+   "p": 0,
+   "i": 19,
+   "zh": "該天體有時被稱為活躍小行星，其軌道位於火星和木星之間，並會產生類似彗星的塵埃尾巴。",
+   "grammar": "省略主詞與 be 動詞的分詞構句簡化。",
+   "vocab": [
+    {
+     "term": "active asteroid",
+     "zh": "活躍小行星"
+    },
+    {
+     "term": "orbits",
+     "zh": "運行軌道、繞行"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "active asteroid",
+     "kind": "fin"
+    },
+    {
+     "text": "Sometimes referred to as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Astronomers first discovered Kamoʻoalewa in 2016 using the Panoramic Survey Telescope and Rapid Response System, or Pan-STARRS, telescope in Hawaii.",
+   "p": 0,
+   "i": 20,
+   "zh": "天文學家於 2016 年首次使用夏威夷的泛星計畫（Pan-STARRS）望遠鏡發現了卡莫歐阿萊瓦。",
+   "grammar": "使用現在分詞片語修飾望遠鏡名稱。",
+   "vocab": [
+    {
+     "term": "Panoramic Survey Telescope",
+     "zh": "泛星望遠鏡"
+    },
+    {
+     "term": "Rapid Response System",
+     "zh": "快速反應系統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Panoramic Survey Telescope",
+     "kind": "phrase"
+    },
+    {
+     "text": "using",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "A study published in November 2021 suggested that the Ferris wheel-size asteroid may be a massive boulder ejected from the moon by an impact.",
+   "p": 0,
+   "i": 21,
+   "zh": "2021 年 11 月發表的一項研究表明，這顆摩天輪大小的小行星可能是由撞擊從月球上噴射出的巨大巨石。",
+   "grammar": "過去分詞片語作後位修飾。",
+   "vocab": [
+    {
+     "term": "boulder",
+     "zh": "巨石"
+    },
+    {
+     "term": "ejected"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "boulder",
+     "kind": "vocab"
+    },
+    {
+     "text": "ejected from",
+     "kind": "phrase"
+    },
+    {
+     "text": "published in",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"Kamo'oalewa is, genuinely, one of the more interesting asteroids in the inner solar system,\" Kareta said.",
+   "p": 0,
+   "i": 22,
+   "zh": "卡雷塔表示：「卡莫歐阿萊瓦確實是內太陽系中最有趣的小行星之一。」",
+   "grammar": "使用最高級配合複數名詞。",
+   "vocab": [
+    {
+     "term": "genuinely",
+     "zh": "真誠地、確實地"
+    },
+    {
+     "term": "inner solar system",
+     "zh": "內太陽系"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "genuinely",
+     "kind": "vocab"
+    },
+    {
+     "text": "inner solar system",
+     "kind": "fin"
+    },
+    {
+     "text": "one of the more interesting",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"It's faint, which has made understanding its composition and properties with even large telescopes quite challenging.\"",
+   "p": 0,
+   "i": 23,
+   "zh": "「它很黯淡，這使得即便使用大型望遠鏡，要理解其組成和特性也相當具挑戰性。」",
+   "grammar": "以非限定關代 which 指代前句狀況。",
+   "vocab": [
+    {
+     "term": "faint",
+     "zh": "微弱的、黯淡的"
+    },
+    {
+     "term": "composition",
+     "zh": "組成、成分"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "faint",
+     "kind": "vocab"
+    },
+    {
+     "text": "composition",
+     "kind": "vocab"
+    },
+    {
+     "text": "which has made",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Studying and sampling Kamoʻoalewa could help astronomers determine whether the space rock actually originated from the moon, or if it just reflects light similarly.",
+   "p": 0,
+   "i": 24,
+   "zh": "研究和採樣卡莫歐阿萊瓦有助於天文學家確定這塊太空岩石是否真源自月球，或者它只是反射了相似的光。",
+   "grammar": "使用是否（whether... or...）引導間接問句。",
+   "vocab": [
+    {
+     "term": "originated from",
+     "zh": "源自..."
+    },
+    {
+     "term": "reflects light",
+     "zh": "反射光線"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "originated from",
+     "kind": "phrase"
+    },
+    {
+     "text": "whether",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The mission could also glean new information on asteroids that can cause damage if they were to﻿ strike Earth.",
+   "p": 0,
+   "i": 25,
+   "zh": "該任務還可以收集關於小行星的新資訊，這些小行星若撞擊地球可能會造成破壞。",
+   "grammar": "使用假設語氣與關代子句修飾小行星。",
+   "vocab": [
+    {
+     "term": "glean",
+     "zh": "點滴搜集、獲取"
+    },
+    {
+     "term": "strike",
+     "zh": "打擊、撞擊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "glean",
+     "kind": "vocab"
+    },
+    {
+     "text": "strike",
+     "kind": "vocab"
+    },
+    {
+     "text": "if they were to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Kamoʻoalewa is comparable in size to the object that scientists believe devastated Tunguska in Siberia over a century ago.",
+   "p": 0,
+   "i": 26,
+   "zh": "卡莫歐阿萊瓦的大小與科學家認為在一個多世紀前摧毀西伯利亞通古斯（Tunguska）的物體相當。",
+   "grammar": "使用形容詞比較結構 comparable in size to。",
+   "vocab": [
+    {
+     "term": "comparable",
+     "zh": "可比較的、相當的"
+    },
+    {
+     "term": "devastated",
+     "zh": "毀壞、摧毀"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "comparable in size to",
+     "kind": "phrase"
+    },
+    {
+     "text": "devastated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "A roughly 98-foot-wide (30-meter-wide) asteroid struck the Podkamennaya Tunguska River in a remote Siberian forest of Russia in 1908, according to The Planetary Society.",
+   "p": 0,
+   "i": 27,
+   "zh": "根據行星學會（The Planetary Society）的說法，1908 年，一顆寬約 98 英尺（30 公尺）的小行星撞擊了俄羅斯偏遠西伯利亞森林中的波德卡梅納亞通古斯河。",
+   "grammar": "使用複合形容詞與介系詞片語表達根據。",
+   "vocab": [
+    {
+     "term": "roughly"
+    },
+    {
+     "term": "remote",
+     "zh": "偏遠的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "roughly",
+     "kind": "vocab"
+    },
+    {
+     "text": "remote",
+     "kind": "vocab"
+    },
+    {
+     "text": "according to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The event leveled trees and destroyed forests across 830 square miles (2,150 square kilometers).",
+   "p": 0,
+   "i": 28,
+   "zh": "該事件夷平了樹木，並摧毀了橫跨 830 平方英里（2,150 平方公里）的森林。",
+   "grammar": "簡單的主動語態敘述事件。",
+   "vocab": [
+    {
+     "term": "leveled",
+     "zh": "夷平"
+    },
+    {
+     "term": "square miles",
+     "zh": "平方英里"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "leveled",
+     "kind": "vocab"
+    },
+    {
+     "text": "square miles",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The name Kamoʻoalewa comes from a Hawaiian creation chant that alludes to an offspring traveling on its own.",
+   "p": 0,
+   "i": 29,
+   "zh": "「卡莫歐阿萊瓦」這個名字源自夏威夷的一首創世聖歌，該聖歌暗示著一個自行旅行的後代。",
+   "grammar": "使用現在分詞片語作後位修飾。",
+   "vocab": [
+    {
+     "term": "creation chant",
+     "zh": "創世聖歌"
+    },
+    {
+     "term": "alludes to",
+     "zh": "暗指、影射"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "creation chant",
+     "kind": "phrase"
+    },
+    {
+     "text": "alludes to",
+     "kind": "phrase"
+    },
+    {
+     "text": "that alludes to",
+     "kind": "grammar"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 1,
+  "prompt_tokens": 1314,
+  "completion_tokens": 6040,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 1,
+    "prompt_tokens": 1314,
+    "completion_tokens": 6040,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
