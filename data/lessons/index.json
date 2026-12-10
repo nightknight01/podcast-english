@@ -1,5 +1,39 @@
 [
  {
+  "id": "ep_b9a1ff6976db",
+  "source_id": "pod_295e359479fe",
+  "kind": "audio",
+  "title": "Cramer’s Exclusive with Tapestry & Simon Property Group, plus Fed Hike Reaction",
+  "show": "Mad Money w/ Jim Cramer",
+  "date": "2026-12-10",
+  "provider": "openai",
+  "created": "2026-12-10T00:41:17+08:00",
+  "n": 691,
+  "usage": {
+   "requests": 24,
+   "prompt_tokens": 21850,
+   "completion_tokens": 69379,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-4-hydrogen": {
+     "requests": 16,
+     "prompt_tokens": 15437,
+     "completion_tokens": 41030,
+     "reasoning_tokens": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "requests": 8,
+     "prompt_tokens": 6413,
+     "completion_tokens": 28349,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ep_d22c5b177bf9",
   "source_id": "pe_d22c5b177bf9",
   "kind": "audio",
@@ -54,41 +88,6 @@
    "free": true,
    "est_usd": 0.0
   }
- },
- {
-  "id": "ep_b9a1ff6976db",
-  "source_id": "pod_295e359479fe",
-  "kind": "audio",
-  "title": "Cramer’s Exclusive with Tapestry & Simon Property Group, plus Fed Hike Reaction",
-  "show": "Mad Money w/ Jim Cramer",
-  "date": "2026-12-10",
-  "provider": "openai",
-  "created": "2026-12-10T00:41:17+08:00",
-  "n": 691,
-  "usage": {
-   "requests": 23,
-   "prompt_tokens": 20999,
-   "completion_tokens": 66978,
-   "reasoning_tokens": 0,
-   "models": {
-    "gemini-4-hydrogen": {
-     "requests": 15,
-     "prompt_tokens": 14586,
-     "completion_tokens": 38629,
-     "reasoning_tokens": 0
-    },
-    "gemini-3.5-flash-lite": {
-     "requests": 8,
-     "prompt_tokens": 6413,
-     "completion_tokens": 28349,
-     "reasoning_tokens": 0
-    }
-   },
-   "model": "gemini-4-hydrogen",
-   "free": true,
-   "est_usd": 0.0
-  },
-  "ai_pending": 30
  },
  {
   "id": "ar_2e9728fd9da4",

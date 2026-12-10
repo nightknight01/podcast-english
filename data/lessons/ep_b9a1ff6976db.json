@@ -8,7 +8,7 @@
  "link": "https://www.cnbc.com",
  "apple": "",
  "created": "2026-12-10T00:41:17+08:00",
- "notice": "有 1 批句子的 AI 解釋失敗，可重新處理。 AI 免費額度用完：還有 30 句沒有翻譯與解釋，已標記為待補，額度恢復後的每日更新會自動接著做。",
+ "notice": "",
  "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/42995b26-e879-4f19-9c56-4ace83386952/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=42995b26-e879-4f19-9c56-4ace83386952&feed=TkQfZXMD",
  "duration": 2912.29,
  "asr_model": "faster-whisper small cpu int8",
@@ -6322,64 +6322,157 @@
    "start": 756.95,
    "end": 759.43,
    "i": 211,
-   "zh": "",
+   "zh": "價值、安全、時機。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "Value",
+     "zh": "價值"
+    },
+    {
+     "term": "safety",
+     "zh": "安全性"
+    },
+    {
+     "term": "timing",
+     "zh": "進出場時機"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Value",
+     "kind": "fin"
+    },
+    {
+     "text": "safety",
+     "kind": "vocab"
+    },
+    {
+     "text": "timing",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "You decide what matters most.",
    "start": 759.91,
    "end": 761.19,
    "i": 212,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "由你決定什麼最重要。",
+   "grammar": "what 領銜名詞子句作受詞",
+   "vocab": [
+    {
+     "term": "decide",
+     "zh": "決定"
+    },
+    {
+     "term": "matter",
+     "zh": "重要"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what matters most",
+     "kind": "grammar"
+    },
+    {
+     "text": "decide",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Stop overthinking what to buy and sell.",
    "start": 761.63,
    "end": 763.59,
    "i": 213,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "別再過度煩惱該買什麼、賣什麼了。",
+   "grammar": "stop + V-ing 表示停止做某事",
+   "vocab": [
+    {
+     "term": "overthink",
+     "zh": "過度思考"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Stop overthinking",
+     "kind": "grammar"
+    },
+    {
+     "text": "what to buy and sell",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Go to vectorvest.com slash mad.",
    "start": 763.93,
    "end": 765.91,
    "i": 214,
-   "zh": "",
+   "zh": "請造訪 vectorvest.com/mad。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "slash",
+     "zh": "斜線"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Go to",
+     "kind": "phrase"
+    },
+    {
+     "text": "slash",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Get 30 days for just 99 cents.",
    "start": 766.21,
    "end": 768.67,
    "i": 215,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "只要 99 美分即可體驗 30 天。",
+   "grammar": "for + 價格 表示以某價格購買",
+   "vocab": [
+    {
+     "term": "cents",
+     "zh": "美分"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "for just 99 cents",
+     "kind": "grammar"
+    },
+    {
+     "text": "Get 30 days",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Vector vest provides stock analysis tools not personalized investment advice.",
    "start": 769.25,
    "end": 772.49,
    "i": 216,
-   "zh": "",
-   "grammar": "",
+   "zh": "VectorVest 提供的是股票分析工具，而非個人化投資建議。",
+   "grammar": "A not B 對比結構，表示「是 A 而非 B」",
    "vocab": [
+    {
+     "term": "stock analysis",
+     "zh": "股票分析"
+    },
+    {
+     "term": "personalized",
+     "zh": "個人化的"
+    },
+    {
+     "term": "investment advice",
+     "zh": "投資建議"
+    },
     {
      "term": "stock",
      "zh": "股票"
@@ -6389,40 +6482,85 @@
     {
      "text": "stock",
      "kind": "fin"
+    },
+    {
+     "text": "stock analysis tools",
+     "kind": "fin"
+    },
+    {
+     "text": "not",
+     "kind": "grammar"
+    },
+    {
+     "text": "personalized investment advice",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Terms at vectorvest.com.",
    "start": 772.65,
    "end": 773.85,
    "i": 217,
-   "zh": "",
+   "zh": "相關條款請見 vectorvest.com。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "Terms",
+     "zh": "條款"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Terms",
+     "kind": "fin"
+    },
+    {
+     "text": "at vectorvest.com",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "This podcast is brought to you by Give Directly.",
    "start": 774.01,
    "end": 776.85,
    "i": 218,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "本播客節目由 Give Directly 贊助播出。",
+   "grammar": "be brought to you by 表示由某方贊助",
+   "vocab": [
+    {
+     "term": "podcast",
+     "zh": "播客"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "is brought to you by",
+     "kind": "grammar"
+    },
+    {
+     "text": "podcast",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "A non-profit that lets you send cash to families in extreme poverty across Africa.",
    "start": 777.05,
    "end": 781.55,
    "i": 219,
-   "zh": "",
-   "grammar": "",
+   "zh": "這是一個非營利組織，讓你能夠將現金寄給非洲極端貧困的家庭。",
+   "grammar": "that 引導關係子句修飾先行詞",
    "vocab": [
+    {
+     "term": "non-profit",
+     "zh": "非營利組織"
+    },
+    {
+     "term": "extreme poverty",
+     "zh": "極端貧困"
+    },
     {
      "term": "profit",
      "zh": "獲利"
@@ -6432,51 +6570,117 @@
     {
      "text": "profit",
      "kind": "fin"
+    },
+    {
+     "text": "non-profit",
+     "kind": "fin"
+    },
+    {
+     "text": "that lets you",
+     "kind": "grammar"
+    },
+    {
+     "text": "extreme poverty",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Backed by more than 200 studies.",
    "start": 781.87,
    "end": 783.77,
    "i": 220,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "獲得超過 200 項研究的支持。",
+   "grammar": "過去分詞 Backed 開頭表示被動",
+   "vocab": [
+    {
+     "term": "Backed by",
+     "zh": "由……支持"
+    },
+    {
+     "term": "studies",
+     "zh": "研究"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Backed by",
+     "kind": "grammar"
+    },
+    {
+     "text": "more than 200 studies",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "The cash helps neighbors too.",
    "start": 784.33,
    "end": 785.79,
    "i": 221,
-   "zh": "",
+   "zh": "這些現金也能幫助鄰居。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "cash",
+     "zh": "現金"
+    },
+    {
+     "term": "neighbors",
+     "zh": "鄰居"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "The cash",
+     "kind": "fin"
+    },
+    {
+     "text": "helps neighbors",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Because it gets spent at local businesses.",
    "start": 785.79,
    "end": 787.99,
    "i": 222,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "因為這些錢會花在當地的商家上。",
+   "grammar": "get + 過去分詞 表被動語態",
+   "vocab": [
+    {
+     "term": "local businesses",
+     "zh": "當地商家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "gets spent",
+     "kind": "grammar"
+    },
+    {
+     "text": "local businesses",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "In Kenya, every dollar delivered grew the local economy by $2.50.",
    "start": 788.51,
    "end": 792.85,
    "i": 223,
-   "zh": "",
-   "grammar": "",
+   "zh": "在肯亞，每送出 1 美元就能為當地經濟帶來 2.50 美元的成長。",
+   "grammar": "grew ... by + 數字 表示成長了多少",
    "vocab": [
+    {
+     "term": "delivered",
+     "zh": "送達的"
+    },
+    {
+     "term": "local economy",
+     "zh": "當地經濟"
+    },
     {
      "term": "dollar",
      "zh": "美元"
@@ -6486,61 +6690,117 @@
     {
      "text": "dollar",
      "kind": "fin"
+    },
+    {
+     "text": "every dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "grew the local economy by",
+     "kind": "grammar"
+    },
+    {
+     "text": "local economy",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "With no significant inflation.",
    "start": 793.45,
    "end": 794.99,
    "i": 224,
-   "zh": "",
+   "zh": "且沒有造成顯著的通貨膨脹。",
    "grammar": "",
    "vocab": [
     {
+     "term": "significant",
+     "zh": "顯著的"
+    },
+    {
      "term": "inflation",
-     "zh": "通膨"
+     "zh": "通貨膨脹"
     }
    ],
    "keywords": [
     {
      "text": "inflation",
      "kind": "fin"
+    },
+    {
+     "text": "significant",
+     "kind": "vocab"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Read the research at givedirectly.org slash CNBC.",
    "start": 795.51,
    "end": 799.03,
    "i": 225,
-   "zh": "",
+   "zh": "請至 givedirectly.org/CNBC 閱讀這項研究。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "research",
+     "zh": "研究"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Read the research",
+     "kind": "phrase"
+    },
+    {
+     "text": "slash",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Perversal.",
    "start": 807.44,
    "end": 808.04,
    "i": 226,
-   "zh": "",
+   "zh": "逆轉（原音應為 Reversal）。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "Perversal",
+     "zh": "應為 Reversal，逆轉"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Perversal",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I used to be a constructive advocate of AI guardrails and nothing more because I don't want us to fall behind the Chinese.",
    "start": 808.62,
    "end": 814.84,
    "i": 227,
-   "zh": "",
-   "grammar": "",
+   "zh": "我過去曾是 AI 護欄的建設性倡導者，僅此而已，因為我不希望我們落後中國。",
+   "grammar": "used to be 表示過去曾經是",
    "vocab": [
+    {
+     "term": "constructive",
+     "zh": "建設性的"
+    },
+    {
+     "term": "advocate",
+     "zh": "倡導者"
+    },
+    {
+     "term": "guardrails",
+     "zh": "護欄/安全規範"
+    },
+    {
+     "term": "fall behind",
+     "zh": "落後"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -6550,18 +6810,45 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "used to be",
+     "kind": "grammar"
+    },
+    {
+     "text": "constructive advocate",
+     "kind": "phrase"
+    },
+    {
+     "text": "AI guardrails",
+     "kind": "phrase"
+    },
+    {
+     "text": "fall behind",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Now I feel like someone who wants barbed wire and claim were mined to protect us from those nasty AI attackers.",
    "start": 815.56,
    "end": 822.36,
    "i": 228,
-   "zh": "",
-   "grammar": "",
+   "zh": "現在我覺得自己像個想要用帶刺鐵絲網和地雷來保護我們免受那些惡劣 AI 攻擊者侵害的人。",
+   "grammar": "who 引導關係子句修飾 someone",
    "vocab": [
+    {
+     "term": "barbed wire",
+     "zh": "帶刺鐵絲網"
+    },
+    {
+     "term": "protect ... from",
+     "zh": "保護……免受"
+    },
+    {
+     "term": "nasty",
+     "zh": "惡劣的"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -6571,141 +6858,356 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "who wants",
+     "kind": "grammar"
+    },
+    {
+     "text": "barbed wire",
+     "kind": "phrase"
+    },
+    {
+     "text": "protect us from",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "And you know how it happened?",
    "start": 822.36,
    "end": 823.94,
    "i": 229,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "你知道這是怎麼發生的嗎？",
+   "grammar": "how 引導名詞子句作受詞",
+   "vocab": [
+    {
+     "term": "happen",
+     "zh": "發生"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "how it happened",
+     "kind": "grammar"
+    },
+    {
+     "text": "you know",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "P-256, that's hell.",
    "start": 825.6,
    "end": 827.22,
    "i": 230,
-   "zh": "",
+   "zh": "P-256，這簡直是場災難。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "P-256",
+     "zh": "一種加密演算法標準"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "P-256",
+     "kind": "vocab"
+    },
+    {
+     "text": "that's hell",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Ever heard of it?",
    "start": 827.38,
    "end": 827.94,
    "i": 231,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "聽過它嗎？",
+   "grammar": "省略 Have you 的現在完成式問句",
+   "vocab": [
+    {
+     "term": "hear of",
+     "zh": "聽說過"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Ever heard of",
+     "kind": "grammar"
+    },
+    {
+     "text": "it",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I didn't think so.",
    "start": 828.54,
    "end": 829.28,
    "i": 232,
-   "zh": "",
+   "zh": "我想也是（你沒聽過）。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "think so",
+     "zh": "這麼認為"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "didn't",
+     "kind": "vocab"
+    },
+    {
+     "text": "think so",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "But P-256 appears to be a major reason by the National Security Administration put out an advisory this week advocating a quick move to what's known as post-quantum cryptography.",
    "start": 829.64,
    "end": 840.52,
    "i": 233,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但 P-256 似乎是美國國家安全局本週發布建議、主張快速轉向「後量子密碼學」的主要原因。",
+   "grammar": "appears to be 表示「似乎是」",
+   "vocab": [
+    {
+     "term": "advisory",
+     "zh": "建議/警告"
+    },
+    {
+     "term": "advocating",
+     "zh": "主張/提倡"
+    },
+    {
+     "term": "post-quantum cryptography",
+     "zh": "後量子密碼學"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "appears to be",
+     "kind": "grammar"
+    },
+    {
+     "text": "put out an advisory",
+     "kind": "phrase"
+    },
+    {
+     "text": "post-quantum cryptography",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "That's encryption designed to hold up against powerful quantum computers.",
    "start": 841.06,
    "end": 844.48,
    "i": 234,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "那是一種專為抵禦強大量子電腦而設計的加密技術。",
+   "grammar": "過去分詞片語 designed to 修飾 encryption",
+   "vocab": [
+    {
+     "term": "encryption",
+     "zh": "加密"
+    },
+    {
+     "term": "hold up against",
+     "zh": "抵禦"
+    },
+    {
+     "term": "quantum computers",
+     "zh": "量子電腦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "encryption",
+     "kind": "vocab"
+    },
+    {
+     "text": "designed to",
+     "kind": "grammar"
+    },
+    {
+     "text": "hold up against",
+     "kind": "phrase"
+    },
+    {
+     "text": "quantum computers",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "It's less penetrable and less hackable than anything protected by P-256.",
    "start": 844.68,
    "end": 848.88,
    "i": 235,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "它比任何受 P-256 保護的東西更難被滲透，也更難被駭客入侵。",
+   "grammar": "less + 形容詞 + than 表示「不如……那麼……」",
+   "vocab": [
+    {
+     "term": "penetrable",
+     "zh": "可滲透的"
+    },
+    {
+     "term": "hackable",
+     "zh": "可被駭入的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "less penetrable and less hackable than",
+     "kind": "grammar"
+    },
+    {
+     "text": "protected by",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "We thought we had some time to move to these tougher protection standards.",
    "start": 849.16,
    "end": 851.62,
    "i": 236,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們原以為還有時間可以轉向這些更嚴格的保護標準。",
+   "grammar": "We thought 表示「我們原以為」（與事實相反）",
+   "vocab": [
+    {
+     "term": "tougher",
+     "zh": "更嚴格的"
+    },
+    {
+     "term": "protection standards",
+     "zh": "保護標準"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "We thought",
+     "kind": "grammar"
+    },
+    {
+     "text": "protection standards",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Well, we were wrong.",
    "start": 851.62,
    "end": 853.66,
    "i": 237,
-   "zh": "",
+   "zh": "嗯，我們錯了。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "wrong",
+     "zh": "錯誤的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "were",
+     "kind": "vocab"
+    },
+    {
+     "text": "wrong",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "What does P-256 do?",
    "start": 855.32,
    "end": 857.5,
    "i": 238,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "P-256 的作用是什麼？",
+   "grammar": "What does ... do? 詢問某物的功能",
+   "vocab": [
+    {
+     "term": "P-256",
+     "zh": "一種橢圓曲線加密演算法"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "What does",
+     "kind": "grammar"
+    },
+    {
+     "text": "P-256",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Well, it's kind of a math used by digital signatures which proves that something online is genuine.",
    "start": 857.8,
    "end": 863.4,
    "i": 239,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "嗯，它是一種用於數位簽章的數學演算法，用來證明線上的某樣東西是真實的。",
+   "grammar": "which 引導非限定關係子句補充說明",
+   "vocab": [
+    {
+     "term": "digital signatures",
+     "zh": "數位簽章"
+    },
+    {
+     "term": "genuine",
+     "zh": "真實的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "digital signatures",
+     "kind": "fin"
+    },
+    {
+     "text": "which proves",
+     "kind": "grammar"
+    },
+    {
+     "text": "genuine",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "It's one of the most popular forms of cryptography in the world.",
    "start": 863.86,
    "end": 867.54,
    "i": 240,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "它是世界上最受歡迎的密碼學形式之一。",
+   "grammar": "one of the + 最高級 + 複數名詞",
+   "vocab": [
+    {
+     "term": "popular",
+     "zh": "受歡迎的"
+    },
+    {
+     "term": "cryptography",
+     "zh": "密碼學"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "one of the most popular forms",
+     "kind": "grammar"
+    },
+    {
+     "text": "cryptography",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "But last week we learned that advanced models from both anthropic and open AI may have found a way in.",
@@ -18881,17 +19383,16 @@
    ]
   }
  ],
- "ai_pending": 30,
  "usage": {
-  "requests": 23,
-  "prompt_tokens": 20999,
-  "completion_tokens": 66978,
+  "requests": 24,
+  "prompt_tokens": 21850,
+  "completion_tokens": 69379,
   "reasoning_tokens": 0,
   "models": {
    "gemini-4-hydrogen": {
-    "requests": 15,
-    "prompt_tokens": 14586,
-    "completion_tokens": 38629,
+    "requests": 16,
+    "prompt_tokens": 15437,
+    "completion_tokens": 41030,
     "reasoning_tokens": 0
    },
    "gemini-3.5-flash-lite": {
