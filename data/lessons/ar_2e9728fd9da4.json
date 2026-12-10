@@ -1,0 +1,1059 @@
+{
+ "id": "ar_2e9728fd9da4",
+ "source_id": "ar_2e9728fd9da4",
+ "kind": "article",
+ "title": "As measles cases rise in the US, pediatricians' group recommends early MMR doses for more infants",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/09/health/measles-mmr-pediatricians-infants-recommendation",
+ "apple": "",
+ "created": "2026-12-10T00:30:41+08:00",
+ "notice": "",
+ "topic": "生活",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "With measles cases rising across the US, the American Academy of Pediatrics is now recommending that more infants should be vaccinated as young as 6 months of age.",
+   "p": 0,
+   "i": 1,
+   "zh": "隨著美國各地麻疹病例增加，美國兒科學會現在建議，應為更多僅 6 個月大的嬰兒接種疫苗。",
+   "grammar": "is now recommending that more infants should be vaccinated",
+   "vocab": [
+    {
+     "term": "measles",
+     "zh": "麻疹（疾病名）"
+    },
+    {
+     "term": "vaccinated",
+     "zh": "接種疫苗"
+    },
+    {
+     "term": "infants",
+     "zh": "嬰兒"
+    },
+    {
+     "term": "pediatrics",
+     "zh": "兒科學"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "measles",
+     "kind": "vocab"
+    },
+    {
+     "text": "vaccinated",
+     "kind": "vocab"
+    },
+    {
+     "text": "is now recommending that",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The measles-mumps-rubella (MMR) vaccine is routinely recommended for children starting at age 1, with the first dose given between 12 months and 15 months and the second between ages 4 and 6.",
+   "p": 0,
+   "i": 2,
+   "zh": "麻疹、腮腺炎、德國麻疹（MMR）疫苗通常建議兒童從 1 歲開始接種，第一劑在 12 個月到 15 個月之間給予，第二劑在 4 歲到 6 歲之間。",
+   "grammar": "is routinely recommended for children starting at age 1",
+   "vocab": [
+    {
+     "term": "routinely",
+     "zh": "例行地、常規地"
+    },
+    {
+     "term": "dose",
+     "zh": "劑（疫苗或藥物）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "routinely recommended",
+     "kind": "phrase"
+    },
+    {
+     "text": "dose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "An early \"dose zero\" has been available for children starting at 6 months if they were at heightened risk of exposure to measles, typically due to international travel.",
+   "p": 0,
+   "i": 3,
+   "zh": "如果兒童面臨較高的麻疹暴露風險（通常是由於國際旅行），從 6 個月大開始就可以接種提早的「第零劑」。",
+   "grammar": "if they were at heightened risk",
+   "vocab": [
+    {
+     "term": "heightened risk",
+     "zh": "升高風險"
+    },
+    {
+     "term": "exposure",
+     "zh": "接觸、暴露"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "heightened risk",
+     "kind": "phrase"
+    },
+    {
+     "text": "if they were at",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "But the new recommendations also capture the heightened risk within the United States.",
+   "p": 0,
+   "i": 4,
+   "zh": "但這項新建議也涵蓋了美國國內升高的風險。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "capture",
+     "zh": "捕捉、涵蓋"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "capture",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "AAP now says children ages 6 months through 11 months may get a \"dose zero\" of MMR if they're traveling internationally, living in or traveling to areas with measles outbreaks, or traveling in the US on long-distance public transit or within areas of high measles transmission.",
+   "p": 0,
+   "i": 5,
+   "zh": "美國兒科學會現在表示，6 個月到 11 個月大的兒童如果正在進行國際旅行、住在或前往麻疹疫情爆發地區，或在美國搭乘長途大眾運輸工具或在高麻疹傳播地區旅行，可以接種 MMR 的「第零劑」。",
+   "grammar": "may get a \"dose zero\" of MMR if they're traveling",
+   "vocab": [
+    {
+     "term": "outbreaks",
+     "zh": "疫情爆發"
+    },
+    {
+     "term": "transmission",
+     "zh": "傳播"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "outbreaks",
+     "kind": "fin"
+    },
+    {
+     "text": "transmission",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "For children in these situations, the routine schedule could also be condensed so the second routine dose may be as early as 28 days after the first, instead of waiting four to six years after the first birthday.",
+   "p": 0,
+   "i": 6,
+   "zh": "對於處於這些情況的兒童，常規接種時程也可以縮短，因此第二劑常規劑量最早可在第一劑後 28 天接種，而不必等到一歲生日後的四到六年。",
+   "grammar": "so the second routine dose may be as early as",
+   "vocab": [
+    {
+     "term": "condensed",
+     "zh": "縮短、濃縮"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "condensed",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Two routine doses of the MMR vaccine are 97% effective against measles.",
+   "p": 0,
+   "i": 7,
+   "zh": "兩劑常規的 MMR 疫苗對麻疹的保護力達 97%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "effective",
+     "zh": "有效的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "effective",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"For decades, vaccines have protected children in the United States from measles,\" AAP President Dr. Andrew Racine said in a statement.",
+   "p": 0,
+   "i": 8,
+   "zh": "美國兒科學會會長安德魯·拉辛醫生在聲明中表示：「幾十年來，疫苗一直保護美國兒童免受麻疹侵害。」",
+   "grammar": "have protected children... from measles",
+   "vocab": [
+    {
+     "term": "statement",
+     "zh": "聲明"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have protected",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"The return of widespread transmission means we must take additional steps to protect those who are most vulnerable.",
+   "p": 0,
+   "i": 9,
+   "zh": "「廣泛傳播的捲土重來意味著我們必須採取額外措施，來保護那些最脆弱的人。」",
+   "grammar": "means we must take additional steps",
+   "vocab": [
+    {
+     "term": "vulnerable",
+     "zh": "脆弱的、易受傷害的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "vulnerable",
+     "kind": "vocab"
+    },
+    {
+     "text": "means we must",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The AAP's updated guidance reflects the realities families are facing today and our commitment to providing pediatricians with the best available evidence to keep children healthy.\"",
+   "p": 0,
+   "i": 10,
+   "zh": "美國兒科學會更新的指引反映了家庭今天所面臨的現實，以及我們致力於為兒科醫生提供最佳可用證據以保持兒童健康的承諾。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "guidance",
+     "zh": "指引、指導"
+    },
+    {
+     "term": "commitment",
+     "zh": "承諾、投入"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "commitment",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "This updated guidance is a \"big deal,\" Racine said at a briefing Wednesday.",
+   "p": 0,
+   "i": 11,
+   "zh": "拉辛在週三的簡報會上表示，這項更新的指引是一件「大事」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "briefing",
+     "zh": "簡報會"
+    },
+    {
+     "term": "guidance",
+     "zh": "財測"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "briefing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"This is not something that we undertook lightly, but we find ourselves in a situation where the predicate for this decision left us no other choice but to do this,\" he said.",
+   "p": 0,
+   "i": 12,
+   "zh": "他說：「這不是我們輕率承擔的事，但我們發現自己處於這樣一種情況：做出這個決定的前提讓我們別無選擇，只能這麼做。」",
+   "grammar": "where the predicate for this decision left us no other choice",
+   "vocab": [
+    {
+     "term": "predicate",
+     "zh": "前提、基底"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "left us no other choice",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Measles case counts in the US are higher than they've been in more than three decades.",
+   "p": 0,
+   "i": 13,
+   "zh": "美國的麻疹病例數高於三十多年來的任何時候。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "case counts",
+     "zh": "病例統計數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "case counts",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The US Centers for Disease Control and Prevention has reported nearly 7,000 cases this year, and experts say that there are probably thousands more.",
+   "p": 0,
+   "i": 14,
+   "zh": "美國疾病管制與預防中心報告今年已近 7,000 例病例，專家表示可能還有數千例。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "experts",
+     "zh": "專家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "experts",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "About 1 in 5 cases have been in children, CDC data shows, and the vast majority have been among those who are unvaccinated.",
+   "p": 0,
+   "i": 15,
+   "zh": "疾管中心數據顯示，約五分之一的病例發生在兒童身上，絕大多數發生在未接種疫苗的人群中。",
+   "grammar": "have been among those who are unvaccinated",
+   "vocab": [
+    {
+     "term": "unvaccinated",
+     "zh": "未接種疫苗的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "unvaccinated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "States have reported at least 17 measles-associated deaths, including at least nine children.",
+   "p": 0,
+   "i": 16,
+   "zh": "各州已報告至少 17 起與麻疹相關的死亡病例，其中包括至少 9 名兒童。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "associated",
+     "zh": "相關的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "associated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Pediatricians have been hearing from families with questions about how to keep their children safe amid historic measles transmission, and the AAP is filling in gaps with the guidance that the federal government hasn't, Racine said.",
+   "p": 0,
+   "i": 17,
+   "zh": "拉辛表示，兒科醫生不斷接到家庭的電話，詢問如何在歷史性的麻疹傳播中保障孩子安全，而美國兒科學會正在用聯邦政府尚未提供的指引來填補空白。",
+   "grammar": "is filling in gaps with the guidance that",
+   "vocab": [
+    {
+     "term": "filling in gaps",
+     "zh": "填補空白、補足缺口"
+    },
+    {
+     "term": "guidance",
+     "zh": "財測"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "filling in gaps",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"We're hearing from them in our exam rooms.",
+   "p": 0,
+   "i": 18,
+   "zh": "「我們在診室裡聽到他們的聲音。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "exam rooms",
+     "zh": "診室、檢查室"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exam rooms",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "We're hearing from them in the emergency departments of this country.",
+   "p": 0,
+   "i": 19,
+   "zh": "「我們在這個國家的急診室裡聽到他們的聲音。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "emergency departments",
+     "zh": "急診室"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "emergency departments",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "We're hearing from them at the bedsides, within the hospitals.",
+   "p": 0,
+   "i": 20,
+   "zh": "「我們在醫院的病床邊聽到他們的聲音。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bedsides",
+     "zh": "病床邊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bedsides",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "We're hearing from them in frantic phone calls in the middle of the night when people are trying to make plans and they don't know what to do and how to protect their children,\" he said.",
+   "p": 0,
+   "i": 21,
+   "zh": "「我們在半夜抓狂的電話中聽到他們的聲音，當時人們正試著做出計劃，卻不知道該做什麼以及如何保護他們的孩子，」他說。",
+   "grammar": "when people are trying to make plans",
+   "vocab": [
+    {
+     "term": "frantic",
+     "zh": "抓狂的、慌亂的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "frantic",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"This is an unfortunate consequence of decisions that have been made at the highest levels of government in this country.\"",
+   "p": 0,
+   "i": 22,
+   "zh": "「這是該國最高層級政府所做決策的不幸後果。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consequence",
+     "zh": "後果"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consequence",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Childhood vaccination rates in the US have been falling for years, and a record share of kindergartners had an exemption for a required vaccination last school year.",
+   "p": 0,
+   "i": 23,
+   "zh": "美國的兒童疫苗接種率多年來一直在下降，上學年幼兒園學童獲得規定疫苗豁免的比例創下歷史新高。",
+   "grammar": "have been falling for years",
+   "vocab": [
+    {
+     "term": "exemption",
+     "zh": "豁免"
+    },
+    {
+     "term": "kindergartners",
+     "zh": "幼兒園學童"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exemption",
+     "kind": "vocab"
+    },
+    {
+     "text": "have been falling",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "MMR coverage for kindergartners has been below the 95% threshold needed to prevent outbreaks since the Covid-19 pandemic.",
+   "p": 0,
+   "i": 24,
+   "zh": "自新冠疫情以來，幼兒園學童的 MMR 覆蓋率一直低於預防疫情爆發所需的 95% 門檻。",
+   "grammar": "has been below the 95% threshold needed",
+   "vocab": [
+    {
+     "term": "threshold",
+     "zh": "門檻"
+    },
+    {
+     "term": "coverage",
+     "zh": "覆蓋率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "threshold",
+     "kind": "fin"
+    },
+    {
+     "text": "coverage",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "In November, ongoing outbreaks led the Pan American Health Organization to declare that the US had lost its status as a country that had eliminated measles, a public health achievement it had held for a quarter century.",
+   "p": 0,
+   "i": 25,
+   "zh": "在 11 月，持續的疫情爆發導致泛美衛生組織宣布，美國已失去其作為一個消除麻疹國家的地位，這是它保持了四分之一個世紀的公共衛生成就。",
+   "grammar": "had lost its status as a country",
+   "vocab": [
+    {
+     "term": "eliminated",
+     "zh": "消除、根除"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "eliminated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "AAP has provided vaccine recommendations and published a vaccine schedule throughout its nearly century-long history.",
+   "p": 0,
+   "i": 26,
+   "zh": "美國兒科學在其近一個世紀的歷史中，一直提供疫苗建議並發布疫苗接種時程。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "schedule",
+     "zh": "時程表、接種計畫"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "schedule",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Earlier this year, sweeping changes to the federal vaccine schedule under US Department of Health and Human Services Secretary Robert F. Kennedy Jr. led the AAP to break from federal recommendations – but guidance on MMR vaccination has generally stayed aligned.",
+   "p": 0,
+   "i": 27,
+   "zh": "今年稍早，美國衛生及公共服務部部長小羅勃·甘迺迪領導下對聯邦疫苗時程進行的大幅變動，導致美國兒科學會打破聯邦建議——但關於 MMR 接種的指引大體上仍保持一致。",
+   "grammar": "led the AAP to break from federal recommendations",
+   "vocab": [
+    {
+     "term": "sweeping changes",
+     "zh": "大幅變動、全面性改變"
+    },
+    {
+     "term": "aligned",
+     "zh": "一致的、對齊的"
+    },
+    {
+     "term": "guidance",
+     "zh": "財測"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "sweeping changes",
+     "kind": "phrase"
+    },
+    {
+     "text": "aligned",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "On Friday, the CDC published a health alert about measles in the US.",
+   "p": 0,
+   "i": 28,
+   "zh": "週五，疾管中心發布了一份關於美國麻疹的健康警報。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "health alert",
+     "zh": "健康警報"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "health alert",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"In our December 4 health advisory, CDC reaffirmed the routine two-dose MMR schedule and urged families to get up to date before holiday travel and gatherings,\" an HHS spokesperson told CNN in an email.",
+   "p": 0,
+   "i": 29,
+   "zh": "衛生及公共服務部發言人在一封電郵中告訴 CNN：「在我們 12 月 4 日的健康諮詢中，疾管中心重申了例行的兩劑 MMR 接種時程，並敦促家庭在假期旅行和聚會前更新疫苗接種狀態。」",
+   "grammar": "reaffirmed the routine two-dose MMR schedule",
+   "vocab": [
+    {
+     "term": "reaffirmed",
+     "zh": "重申"
+    },
+    {
+     "term": "advisory",
+     "zh": "諮詢、公告"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reaffirmed",
+     "kind": "vocab"
+    },
+    {
+     "text": "advisory",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"CDC recommends an early dose for infants ages 6–11 months who travel internationally or who live in or visit a U.S. outbreak area where the health department recommends an early dose.\"",
+   "p": 0,
+   "i": 30,
+   "zh": "「疾管中心建議，對於進行國際旅行或生活在或訪問美國疫情爆發地區（當地衛生部門建議提早接種）的 6-11 個月大嬰兒，應接種早期劑量。」",
+   "grammar": "recommends an early dose for infants ages 6–11 months who",
+   "vocab": [
+    {
+     "term": "health department",
+     "zh": "衛生部門"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "health department",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "An independent vaccine advisory committee that has historically guided federal vaccine recommendations has been under review by federal courts since Kennedy moved to replace its members, and the HHS spokesperson said that questions about the routine MMR schedule will be referred to the committee once it reconvenes.",
+   "p": 0,
+   "i": 31,
+   "zh": "一個歷史上指導聯邦疫苗建議的獨立疫苗諮詢委員會，自甘迺迪採取行動替換其成員以來，一直受到聯邦法院的審查；HHS發言人表示，關於常規MMR時程的問題，將在該委員會重新召集後提交給它處理。",
+   "grammar": "使用完成式被動語態 has been under review 表達持續至今的狀態。",
+   "vocab": [
+    {
+     "term": "advisory committee",
+     "zh": "諮詢委員會"
+    },
+    {
+     "term": "federal court",
+     "zh": "聯邦法院"
+    },
+    {
+     "term": "MMR schedule",
+     "zh": "MMR疫苗接種時程"
+    },
+    {
+     "term": "reconvene",
+     "zh": "重新召集"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advisory committee",
+     "kind": "phrase"
+    },
+    {
+     "text": "has been under review",
+     "kind": "grammar"
+    },
+    {
+     "text": "federal courts",
+     "kind": "phrase"
+    },
+    {
+     "text": "MMR schedule",
+     "kind": "fin"
+    },
+    {
+     "text": "reconvenes",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Some states with large outbreaks — including Pennsylvania and Wisconsin — have recommended an early MMR dose for people living in or traveling to areas with increased risk, but no states have issued a universal recommendation for an early dose.",
+   "p": 0,
+   "i": 32,
+   "zh": "一些有大規模疫情的州——包括賓夕法尼亞州和威斯康辛州——已建議居住在風險增加地區或前往該地區的人提早接種一劑MMR疫苗，但沒有任何州發布全面提早接種的建議。",
+   "grammar": "利用包括破折號插入語來補充說明具體的州名。",
+   "vocab": [
+    {
+     "term": "outbreak",
+     "zh": "疫情爆發"
+    },
+    {
+     "term": "universal recommendation",
+     "zh": "全面性建議"
+    },
+    {
+     "term": "increased risk",
+     "zh": "風險增加"
+    },
+    {
+     "term": "early dose",
+     "zh": "提前劑量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "outbreaks",
+     "kind": "vocab"
+    },
+    {
+     "text": "universal recommendation",
+     "kind": "fin"
+    },
+    {
+     "text": "increased risk",
+     "kind": "phrase"
+    },
+    {
+     "text": "early dose",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "There are tradeoffs to early MMR vaccination: Children who receive an MMR vaccine before their first birthday may not have an optimal long-term immune response to the vaccine, even after later MMR doses, AAP says.",
+   "p": 0,
+   "i": 33,
+   "zh": "提早接種MMR疫苗有利有弊：美國兒科學會表示，在一歲生日前接種MMR疫苗的兒童，即使後來再接種MMR疫苗，對該疫苗的長期免疫反應可能也不是最佳的。",
+   "grammar": "使用 even if 引出讓步子句，強調即使有後續補打也可能產生的影響。",
+   "vocab": [
+    {
+     "term": "tradeoff",
+     "zh": "權衡取捨"
+    },
+    {
+     "term": "immune response",
+     "zh": "免疫反應"
+    },
+    {
+     "term": "optimal",
+     "zh": "最佳的"
+    },
+    {
+     "term": "first birthday",
+     "zh": "一歲生日"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tradeoffs",
+     "kind": "vocab"
+    },
+    {
+     "text": "immune response",
+     "kind": "fin"
+    },
+    {
+     "text": "optimal",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The group recommends that parents discuss risk factors with their pediatrician to determine whether an early dose will benefit them.",
+   "p": 0,
+   "i": 34,
+   "zh": "該組織建議家長與小兒科醫師討論風險因素，以決定提早接種是否對他們有益。",
+   "grammar": "使用 whehter 子句作為 determine 的受詞，表達是否...",
+   "vocab": [
+    {
+     "term": "risk factor",
+     "zh": "風險因素"
+    },
+    {
+     "term": "pediatrician",
+     "zh": "小兒科醫師"
+    },
+    {
+     "term": "benefit",
+     "zh": "對...有益"
+    },
+    {
+     "term": "determine",
+     "zh": "決定"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "risk factors",
+     "kind": "phrase"
+    },
+    {
+     "text": "pediatrician",
+     "kind": "vocab"
+    },
+    {
+     "text": "whether",
+     "kind": "grammar"
+    },
+    {
+     "text": "benefit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Children who receive an early \"dose zero\" will still need the two routine doses of MMR vaccine to be considered fully vaccinated.",
+   "p": 0,
+   "i": 35,
+   "zh": "接種過早期「第零劑」的兒童，仍然需要接種兩劑常規的MMR疫苗，才能被認為是完全接種。",
+   "grammar": "使用不定詞片語 to be considered 作為目的或結果的修飾。",
+   "vocab": [
+    {
+     "term": "dose zero",
+     "zh": "第零劑（非正規時程的額外劑量）"
+    },
+    {
+     "term": "routine dose",
+     "zh": "常規劑量"
+    },
+    {
+     "term": "fully vaccinated",
+     "zh": "完全接種疫苗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dose zero",
+     "kind": "phrase"
+    },
+    {
+     "text": "routine doses",
+     "kind": "phrase"
+    },
+    {
+     "text": "fully vaccinated",
+     "kind": "phrase"
+    },
+    {
+     "text": "to be considered",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The new recommendations from AAP also include guidance to protect infants too young to be vaccinated.",
+   "p": 0,
+   "i": 36,
+   "zh": "美國兒科學會的新建議也包括保護年紀太小而無法接種疫苗的嬰兒的指引。",
+   "grammar": "利用分詞構句或後置形容詞片語 too young to be vaccinated 修飾 infants。",
+   "vocab": [
+    {
+     "term": "guidance",
+     "zh": "指引、指導"
+    },
+    {
+     "term": "protect",
+     "zh": "保護"
+    },
+    {
+     "term": "infant",
+     "zh": "嬰兒"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "too young to be vaccinated",
+     "kind": "grammar"
+    },
+    {
+     "text": "infants",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Families can form a protective \"cocoon\" by ensuring household members and frequent visitors are fully vaccinated.",
+   "p": 0,
+   "i": 37,
+   "zh": "家庭可以透過確保同住成員和頻繁訪客都完全接種疫苗，來形成一個保護性的「繭」。",
+   "grammar": "透過 by ensuring... 表達達成特定目的的方式或手段。",
+   "vocab": [
+    {
+     "term": "cocoon",
+     "zh": "繭（防疫上的保護圈概念）"
+    },
+    {
+     "term": "household member",
+     "zh": "同住家人"
+    },
+    {
+     "term": "frequent visitor",
+     "zh": "經常來訪者"
+    },
+    {
+     "term": "ensure",
+     "zh": "確保"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cocoon",
+     "kind": "vocab"
+    },
+    {
+     "text": "by ensuring",
+     "kind": "grammar"
+    },
+    {
+     "text": "household members",
+     "kind": "phrase"
+    },
+    {
+     "text": "fully vaccinated",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And those in outbreak areas may also consider limiting crowded indoor gatherings and nonessential travel to limit high-risk exposure.",
+   "p": 0,
+   "i": 38,
+   "zh": "而那些在疫情爆發地區的人，也可能會考慮限制擁擠的室內聚會和非必要的旅行，以限制高風險的接觸。",
+   "grammar": "使用不定詞片語 to limit 表達目的。",
+   "vocab": [
+    {
+     "term": "outbreak area",
+     "zh": "疫情爆發地區"
+    },
+    {
+     "term": "indoor gathering",
+     "zh": "室內聚會"
+    },
+    {
+     "term": "nonessential travel",
+     "zh": "非必要旅行"
+    },
+    {
+     "term": "high-risk exposure",
+     "zh": "高風險接觸"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "outbreak areas",
+     "kind": "phrase"
+    },
+    {
+     "text": "indoor gatherings",
+     "kind": "phrase"
+    },
+    {
+     "text": "nonessential travel",
+     "kind": "fin"
+    },
+    {
+     "text": "to limit",
+     "kind": "grammar"
+    },
+    {
+     "text": "high-risk exposure",
+     "kind": "phrase"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 2,
+  "prompt_tokens": 1739,
+  "completion_tokens": 6836,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 2,
+    "prompt_tokens": 1739,
+    "completion_tokens": 6836,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

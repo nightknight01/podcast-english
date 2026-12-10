@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-10",
+ "created": "2026-12-10T00:28:46+08:00",
+ "articles": [
+  {
+   "url": "https://lite.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+   "title": "New York beefs up subway security after killing of Chinese chef Jacky Liang"
+  },
+  {
+   "url": "https://lite.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
+   "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC"
+  },
+  {
+   "url": "https://lite.cnn.com/2026/12/09/science/neanderthal-gene-schizophrenia-protection",
+   "title": "Neanderthal gene variant discovery reveals ‘a surprising signal’ for schizophrenia"
+  },
+  {
+   "url": "https://lite.cnn.com/2026/12/09/health/measles-mmr-pediatricians-infants-recommendation",
+   "title": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants"
+  }
+ ],
+ "podcasts": [
+  {
+   "show": "mad-money",
+   "name": "MAD Money w/ Jim Cramer",
+   "id": "ep_b9a1ff6976db",
+   "title": "Cramer’s Exclusive with Tapestry & Simon Property Group, plus Fed Hike Reaction"
+  },
+  {
+   "show": "schwab",
+   "name": "Schwab Market Update Audio",
+   "id": "ep_fc1ed4e61662",
+   "title": "Fed Rate Hike Seen, Followed by Broadcom Earnings"
+  },
+  {
+   "show": "squawk",
+   "name": "Squawk on the Street",
+   "id": "ep_d22c5b177bf9",
+   "title": "AI Cryptography Risks, Oracle Debate and \"Fed for Thought\""
+  }
+ ]
+}

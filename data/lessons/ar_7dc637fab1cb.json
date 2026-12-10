@@ -1,0 +1,802 @@
+{
+ "id": "ar_7dc637fab1cb",
+ "source_id": "ar_7dc637fab1cb",
+ "kind": "article",
+ "title": "Nvidia cuts Jensen Huang's salary to $1 and files delayed financial statement with SEC",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
+ "apple": "",
+ "created": "2026-12-10T00:28:59+08:00",
+ "notice": "",
+ "topic": "財經",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Nvidia said Wednesday that it reduced CEO Jensen Huang's annual salary to $1 and filed its latest quarterly financial statement, which was delayed five days.",
+   "p": 0,
+   "i": 1,
+   "zh": "輝達週三表示，已將執行長黃仁勳的年薪降至 1 美元，並提交了延遲五天的最新季度財務報表。",
+   "grammar": "使用分詞構句與關代子句補充說明財報狀態。",
+   "vocab": [
+    {
+     "term": "annual salary",
+     "zh": "年薪"
+    },
+    {
+     "term": "quarterly financial statement",
+     "zh": "季度財務報表"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "annual salary",
+     "kind": "phrase"
+    },
+    {
+     "text": "quarterly financial statement",
+     "kind": "fin"
+    },
+    {
+     "text": "which was delayed",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The quarterly financial statement, known as a 10Q, includes details on a company's income, assets and liabilities as well as risks that investors should be aware of.",
+   "p": 0,
+   "i": 2,
+   "zh": "這份被稱為 10-Q 的季度財報，包含了公司收入、資產、負債的細節，以及投資人應注意的風險。",
+   "grammar": "善用 known as 做為過去分詞片語修飾名詞。",
+   "vocab": [
+    {
+     "term": "10-Q",
+     "zh": "10-Q 季報（美國證券交易委員會規定提交的季報）"
+    },
+    {
+     "term": "assets and liabilities",
+     "zh": "資產與負債"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "assets and liabilities",
+     "kind": "fin"
+    },
+    {
+     "text": "known as",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia's 10Q is under the spotlight as the scandal around Huang continues to engulf the company.",
+   "p": 0,
+   "i": 3,
+   "zh": "隨著圍繞黃仁勳的醜聞持續吞噬這家公司，輝達的 10-Q 備受矚目。",
+   "grammar": "運用 under the spotlight 形容備受關注。",
+   "vocab": [
+    {
+     "term": "under the spotlight",
+     "zh": "備受矚目"
+    },
+    {
+     "term": "engulf",
+     "zh": "吞沒、席捲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "under the spotlight",
+     "kind": "phrase"
+    },
+    {
+     "text": "engulf",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The company initially delayed the filing Friday, as it reviewed \"material weakness\" in internal controls over personal relationships and the impact on its financial reporting, as well as re-evaluated \"certain shipments\" to Taiwan for compliance with US laws.",
+   "p": 0,
+   "i": 4,
+   "zh": "該公司最初於週五延遲提交，因為它審查了有關個人關係的內部控制中的「重大缺失」及其對財務報告的影響，並重新評估了對台灣「特定出貨量」以符合美國法律。",
+   "grammar": "使用 as 引導原因子句，並包夾引號內的專業術語。",
+   "vocab": [
+    {
+     "term": "material weakness",
+     "zh": "重大缺失（會計用語）"
+    },
+    {
+     "term": "internal controls",
+     "zh": "內部控制"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "material weakness",
+     "kind": "fin"
+    },
+    {
+     "text": "internal controls",
+     "kind": "fin"
+    },
+    {
+     "text": "compliance",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In a separate filing, Nvidia said Huang forfeited unvested stock awards worth $189 million when he resigned as CEO, and upon his return, his annual salary was cut to $1.",
+   "p": 0,
+   "i": 5,
+   "zh": "在另一份文件中，輝達表示黃仁勳在辭去執行長時放棄了價值 1.89 億美元的未解禁股票獎勵，而在他回任後，年薪被砍至 1 美元。",
+   "grammar": "透過對等連接詞 and 連接兩個完整的子句。",
+   "vocab": [
+    {
+     "term": "unvested stock awards",
+     "zh": "未解禁股票獎勵"
+    },
+    {
+     "term": "forfeit",
+     "zh": "沒收、放棄"
+    },
+    {
+     "term": "stock",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stock",
+     "kind": "fin"
+    },
+    {
+     "text": "unvested stock awards",
+     "kind": "fin"
+    },
+    {
+     "text": "forfeited",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Huang agreed not to receive further equity awards through the next fiscal year which ends in January 2028, according to the filing.",
+   "p": 0,
+   "i": 6,
+   "zh": "根據該文件，黃仁勳同意在直到 2028 年 1 月結束的下個財年之前，不再接受進一步的股權獎勵。",
+   "grammar": "利用 according to 引述文件來源。",
+   "vocab": [
+    {
+     "term": "equity awards",
+     "zh": "股權獎勵"
+    },
+    {
+     "term": "fiscal year",
+     "zh": "財年"
+    },
+    {
+     "term": "fiscal",
+     "zh": "財政的、會計年度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fiscal",
+     "kind": "fin"
+    },
+    {
+     "text": "equity awards",
+     "kind": "fin"
+    },
+    {
+     "text": "fiscal year",
+     "kind": "fin"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Huang's net worth remains at $111 billion, according to the Bloomberg Billionaires Index.",
+   "p": 0,
+   "i": 7,
+   "zh": "根據彭博億萬富翁指數，黃仁勳的身家淨值仍維持在 1,110 億美元。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "net worth",
+     "zh": "淨資產、身家"
+    },
+    {
+     "term": "Bloomberg Billionaires Index",
+     "zh": "彭博億萬富翁指數"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "net worth",
+     "kind": "phrase"
+    },
+    {
+     "text": "Bloomberg Billionaires Index",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The submission of the 10Q on Wednesday eased investors' nerves over the delay.",
+   "p": 0,
+   "i": 8,
+   "zh": "週三提交 10-Q 緩解了投資人對延遲提交的緊張情緒。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "submission",
+     "zh": "提交"
+    },
+    {
+     "term": "ease nerves",
+     "zh": "緩解緊張情緒"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "submission",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia shares rose more than 2% in after-hours trading.",
+   "p": 0,
+   "i": 9,
+   "zh": "輝達股價在盤後交易中漲幅超過 2%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "after-hours trading",
+     "zh": "盤後交易"
+    },
+    {
+     "term": "shares rose",
+     "zh": "股價上漲"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "after-hours trading",
+     "kind": "fin"
+    },
+    {
+     "text": "shares rose",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But Nvidia's 10Q was riddled with both current and future potential landmines for investors.",
+   "p": 0,
+   "i": 10,
+   "zh": "但輝達的 10-Q 充滿了對投資人而言、當前及未來潛在地雷。",
+   "grammar": "使用 be riddled with 形容充滿（負面事物）。",
+   "vocab": [
+    {
+     "term": "riddled with",
+     "zh": "充滿著（問題等）"
+    },
+    {
+     "term": "landmines",
+     "zh": "地雷（比喻隱患）"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "riddled with",
+     "kind": "phrase"
+    },
+    {
+     "text": "landmines",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The company acknowledged a slew of investor lawsuits that variously accuse it and its board of breaching fiduciary duty, or failing to act with investors' best interests in mind.",
+   "p": 0,
+   "i": 11,
+   "zh": "該公司承認了一連串投資人訴訟，這些訴訟以各種方式指控它及其董事會違反信託義務，或未能以符合投資人最佳利益的方式行事。",
+   "grammar": "使用關係代間詞 that 修飾 a slew of investor lawsuits。",
+   "vocab": [
+    {
+     "term": "slew",
+     "zh": "大量、許多"
+    },
+    {
+     "term": "fiduciary duty",
+     "zh": "信託義務"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "slew",
+     "kind": "vocab"
+    },
+    {
+     "text": "fiduciary duty",
+     "kind": "fin"
+    },
+    {
+     "text": "breaching",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Those accusations stem from Huang's relationships with both Nvidia's employees and with Alice Huang, the former CEO of Nvidia customer Megaspeed, who some US officials fear may have been a potential Chinese intelligence asset.",
+   "p": 0,
+   "i": 12,
+   "zh": "這些指控源於黃仁勳與輝達員工以及輝達客戶 Megaspeed 前執行長愛麗絲·黃（Alice Huang）的關係，一些美國官員擔心後者可能是潛在的中國情報資產。",
+   "grammar": "使用 stem from 表明根源。",
+   "vocab": [
+    {
+     "term": "stem from",
+     "zh": "源自於"
+    },
+    {
+     "term": "intelligence asset",
+     "zh": "情報資產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stem from",
+     "kind": "phrase"
+    },
+    {
+     "text": "intelligence asset",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Huang and Nvidia's general counsel, Tim Teter, were grilled by lawmakers on Capitol Hill last week over the company's sales to Megaspeed, and whether Huang was aware of Nvidia's semiconductor chips falling into the hands of blacklisted companies or entities linked to China.",
+   "p": 0,
+   "i": 13,
+   "zh": "黃仁勳和輝達總法律顧問蒂姆·泰特（Tim Teter）上週在國會山莊就該公司對 Megaspeed 的銷售情況，以及黃是否知道輝達半導體晶片落入被列入黑名單的公司或與中國有關聯的實體手中，遭到議員的嚴厲質詢。",
+   "grammar": "被動語態 be grilled by 用於描述嚴厲盤問。",
+   "vocab": [
+    {
+     "term": "general counsel",
+     "zh": "總法律顧問"
+    },
+    {
+     "term": "grilled",
+     "zh": "嚴厲質詢"
+    },
+    {
+     "term": "semiconductor",
+     "zh": "半導體"
+    },
+    {
+     "term": "chips",
+     "zh": "晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "semiconductor",
+     "kind": "fin"
+    },
+    {
+     "text": "chips",
+     "kind": "fin"
+    },
+    {
+     "text": "general counsel",
+     "kind": "phrase"
+    },
+    {
+     "text": "grilled",
+     "kind": "vocab"
+    },
+    {
+     "text": "blacklisted",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia also disclosed in its 10Q that it is reviewing shipments it made to a customer in Taiwan \"to ensure compliance with U.S. export rules and regulations,\" though it did not name the customer.",
+   "p": 0,
+   "i": 14,
+   "zh": "輝達還在其 10-Q 中透露，它正在審查其對台灣某個客戶的出貨量，「以確保遵守美國出口規則和條例」，儘管它沒有指明該客戶的名字。",
+   "grammar": "利用 though 引導讓步子句。",
+   "vocab": [
+    {
+     "term": "disclose",
+     "zh": "揭露"
+    },
+    {
+     "term": "export rules and regulations",
+     "zh": "出口規則與條例"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "disclosed",
+     "kind": "vocab"
+    },
+    {
+     "text": "export rules and regulations",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material,\" Nvidia added.",
+   "p": 0,
+   "i": 15,
+   "zh": "輝達補充說：「我們認為與此出口管制合規問題相關的潛在罰款和處罰是合理可能的，並且可能是重大的。」",
+   "grammar": "直接引語搭配主動語態動詞。",
+   "vocab": [
+    {
+     "term": "fines and penalties",
+     "zh": "罰款與處罰"
+    },
+    {
+     "term": "export control",
+     "zh": "出口管制"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fines and penalties",
+     "kind": "fin"
+    },
+    {
+     "text": "export control",
+     "kind": "fin"
+    },
+    {
+     "text": "reasonably possible",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Revenue from Taiwan hit $30.3 billion for the three months ending October 25, accounting for roughly 26% of the company's revenue in that time period, according to SEC filings.",
+   "p": 0,
+   "i": 16,
+   "zh": "根據 SEC 文件，截至 10 月 25 日的三個月內，來自台灣的營收達到 303 億美元，約佔該公司同期營收的 26%。",
+   "grammar": "使用分詞 accounting for 表示佔比。",
+   "vocab": [
+    {
+     "term": "accounting for",
+     "zh": "佔（比例）"
+    },
+    {
+     "term": "SEC filings",
+     "zh": "美國證券交易委員會文件"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "accounting for",
+     "kind": "phrase"
+    },
+    {
+     "text": "SEC filings",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The company also confirmed that the SEC, Justice Department, Commerce Department and \"multiple state authorities\" are investigating matters related the company.",
+   "p": 0,
+   "i": 17,
+   "zh": "該公司還證實，美國證券交易委員會、司法部、商務部和「多個州級機關」正在調查與該公司相關的事項。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Justice Department",
+     "zh": "司法部"
+    },
+    {
+     "term": "state authorities",
+     "zh": "州主管機關"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Justice Department",
+     "kind": "phrase"
+    },
+    {
+     "text": "state authorities",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Any \"unfavorable\" outcomes in lawsuits or probes could have a \"material adverse impact\" on the company's operating results and finances, Nvidia wrote in the filing.",
+   "p": 0,
+   "i": 18,
+   "zh": "輝達在文件中寫道，訴訟或調查中的任何「不利」結果都可能對公司的營運結果和財務狀況產生「重大的不利影響」。",
+   "grammar": "modal verb could 表達可能性。",
+   "vocab": [
+    {
+     "term": "unfavorable outcomes",
+     "zh": "不利結果"
+    },
+    {
+     "term": "material adverse impact",
+     "zh": "重大不利影響（財報免責聲明常用語）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "material adverse impact",
+     "kind": "fin"
+    },
+    {
+     "text": "operating results",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It's rare for a company the size of Nvidia to delay its its 10Q.",
+   "p": 0,
+   "i": 19,
+   "zh": "像輝達這樣規模的公司延遲提交 10-Q 是很罕見的。",
+   "grammar": "使用虛主詞 It 搭配不定詞。",
+   "vocab": [
+    {
+     "term": "delay",
+     "zh": "延遲"
+    },
+    {
+     "term": "rare",
+     "zh": "罕見的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "It's rare for",
+     "kind": "grammar"
+    },
+    {
+     "text": "delay",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The last time Nvidia filed to extend the submission window for its 10Q was two decades ago, according to SEC filings.",
+   "p": 0,
+   "i": 20,
+   "zh": "根據 SEC 文件，輝達上次申請延長 10-Q 提交期限是在二十年前。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "extend",
+     "zh": "延長"
+    },
+    {
+     "term": "submission window",
+     "zh": "提交期限窗口"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "extend",
+     "kind": "vocab"
+    },
+    {
+     "text": "submission window",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Nvidia finally filing its 10-Q removes a significant near-term overhang, but it does not put the underlying concerns to bed,\" said Ken Mahoney, president and CEO at Mahoney Asset Management.",
+   "p": 0,
+   "i": 21,
+   "zh": "馬霍尼資產管理公司總裁兼執行長肯·馬霍尼表示：「輝達最終提交 10-Q 消除了顯著的近期懸念，但它並沒有讓潛在的疑慮平息。」",
+   "grammar": "對等連接詞 but 連接轉折語氣。",
+   "vocab": [
+    {
+     "term": "near-term overhang",
+     "zh": "近期懸念、短期壓力"
+    },
+    {
+     "term": "put to bed",
+     "zh": "平息、解決"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "near-term overhang",
+     "kind": "fin"
+    },
+    {
+     "text": "put the underlying concerns to bed",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"None of this indicates accounting irregularities at the moment, but investors are reasonably going to continue scrutinizing Nvidia's financial relationships, revenue sustainability and role in financing the AI ecosystem,\" Mahoney said.",
+   "p": 0,
+   "i": 22,
+   "zh": "馬霍尼表示：「目前這些都未顯示有會計違規行為，但投資人合理地會繼續審視輝達的財務關係、營收永續性以及在融資 AI 生態系統中的角色。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "accounting irregularities",
+     "zh": "會計違規"
+    },
+    {
+     "term": "revenue sustainability",
+     "zh": "營收永續性"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "accounting irregularities",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue sustainability",
+     "kind": "fin"
+    },
+    {
+     "text": "AI ecosystem",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia shares fell five days in a row before Wednesday, and have erased much of their gains since Huang was reinstated as CEO on November 23.",
+   "p": 0,
+   "i": 23,
+   "zh": "輝達股價在週三之前連續五天下跌，並且自 11 月 23 日黃仁勳恢復擔任執行長以來，已經抹去了大部分的漲幅。",
+   "grammar": "使用完成式 have erased 表持續至今的影響。",
+   "vocab": [
+    {
+     "term": "in a row",
+     "zh": "連續"
+    },
+    {
+     "term": "erase gains",
+     "zh": "抹去漲幅"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "in a row",
+     "kind": "phrase"
+    },
+    {
+     "text": "erased",
+     "kind": "vocab"
+    },
+    {
+     "text": "reinstated",
+     "kind": "vocab"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 1,
+  "prompt_tokens": 1062,
+  "completion_tokens": 3832,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 1,
+    "prompt_tokens": 1062,
+    "completion_tokens": 3832,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

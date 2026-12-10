@@ -1,5 +1,183 @@
 [
  {
+  "id": "ep_d22c5b177bf9",
+  "source_id": "pe_d22c5b177bf9",
+  "kind": "audio",
+  "title": "AI Cryptography Risks, Oracle Debate and \"Fed for Thought\"",
+  "show": "Squawk on the Street",
+  "date": "2026-12-09",
+  "provider": "openai",
+  "created": "2026-12-10T01:08:53+08:00",
+  "n": 975,
+  "usage": {
+   "requests": 42,
+   "prompt_tokens": 29003,
+   "completion_tokens": 128556,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 42,
+     "prompt_tokens": 29003,
+     "completion_tokens": 128556,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ep_fc1ed4e61662",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "Fed Rate Hike Seen, Followed by Broadcom Earnings",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-09",
+  "provider": "openai",
+  "created": "2026-12-10T00:56:31+08:00",
+  "n": 78,
+  "usage": {
+   "requests": 3,
+   "prompt_tokens": 2946,
+   "completion_tokens": 15946,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 3,
+     "prompt_tokens": 2946,
+     "completion_tokens": 15946,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ep_b9a1ff6976db",
+  "source_id": "pod_295e359479fe",
+  "kind": "audio",
+  "title": "Cramer’s Exclusive with Tapestry & Simon Property Group, plus Fed Hike Reaction",
+  "show": "Mad Money w/ Jim Cramer",
+  "date": "2026-12-10",
+  "provider": "openai",
+  "created": "2026-12-10T00:41:17+08:00",
+  "n": 691,
+  "usage": {
+   "requests": 23,
+   "prompt_tokens": 20999,
+   "completion_tokens": 66978,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-4-hydrogen": {
+     "requests": 15,
+     "prompt_tokens": 14586,
+     "completion_tokens": 38629,
+     "reasoning_tokens": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "requests": 8,
+     "prompt_tokens": 6413,
+     "completion_tokens": 28349,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  },
+  "ai_pending": 30
+ },
+ {
+  "id": "ar_2e9728fd9da4",
+  "source_id": "ar_2e9728fd9da4",
+  "kind": "article",
+  "title": "As measles cases rise in the US, pediatricians' group recommends early MMR doses for more infants",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T00:30:41+08:00",
+  "n": 38,
+  "topic": "生活",
+  "usage": {
+   "requests": 2,
+   "prompt_tokens": 1739,
+   "completion_tokens": 6836,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 2,
+     "prompt_tokens": 1739,
+     "completion_tokens": 6836,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_b8ea121a15e1",
+  "source_id": "ar_b8ea121a15e1",
+  "kind": "article",
+  "title": "Gene variant from Neanderthals may protect against schizophrenia",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T00:30:15+08:00",
+  "n": 42,
+  "topic": "科技",
+  "usage": {
+   "requests": 3,
+   "prompt_tokens": 2721,
+   "completion_tokens": 10852,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 3,
+     "prompt_tokens": 2721,
+     "completion_tokens": 10852,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_7dc637fab1cb",
+  "source_id": "ar_7dc637fab1cb",
+  "kind": "article",
+  "title": "Nvidia cuts Jensen Huang's salary to $1 and files delayed financial statement with SEC",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T00:28:59+08:00",
+  "n": 23,
+  "topic": "財經",
+  "usage": {
+   "requests": 1,
+   "prompt_tokens": 1062,
+   "completion_tokens": 3832,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 1,
+     "prompt_tokens": 1062,
+     "completion_tokens": 3832,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ep_bafd9f03e60f",
   "source_id": "pod_2b0e1983838e",
   "kind": "audio",
@@ -10,23 +188,22 @@
   "created": "2026-12-09T00:58:16+08:00",
   "n": 71,
   "usage": {
-   "requests": 6,
-   "prompt_tokens": 6546,
-   "completion_tokens": 32473,
+   "requests": 7,
+   "prompt_tokens": 7793,
+   "completion_tokens": 38189,
    "reasoning_tokens": 0,
    "models": {
     "gemini-3.5-flash-lite": {
-     "requests": 6,
-     "prompt_tokens": 6546,
-     "completion_tokens": 32473,
+     "requests": 7,
+     "prompt_tokens": 7793,
+     "completion_tokens": 38189,
      "reasoning_tokens": 0
     }
    },
    "model": "gemini-4-hydrogen",
    "free": true,
    "est_usd": 0.0
-  },
-  "ai_pending": 30
+  }
  },
  {
   "id": "ep_c9702a65af4e",

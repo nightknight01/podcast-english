@@ -1,0 +1,1230 @@
+{
+ "id": "ar_b8ea121a15e1",
+ "source_id": "ar_b8ea121a15e1",
+ "kind": "article",
+ "title": "Gene variant from Neanderthals may protect against schizophrenia",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/09/science/neanderthal-gene-schizophrenia-protection",
+ "apple": "",
+ "created": "2026-12-10T00:30:15+08:00",
+ "notice": "",
+ "topic": "科技",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Our genomes contain Neanderthal genes, a souvenir from when the long-extinct relative interbred with modern human ancestors about 50,000 years ago.",
+   "p": 0,
+   "i": 1,
+   "zh": "我們的基因組包含尼安德塔人基因，這是大約 5 萬年前這種早已滅絕的親緣物種與現代人類祖先雜交留下的紀念品。",
+   "grammar": "a souvenir from when... 用以補充說明前述名詞",
+   "vocab": [
+    {
+     "term": "genome",
+     "zh": "基因組"
+    },
+    {
+     "term": "interbreed",
+     "zh": "雜交、異種交配"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "genomes",
+     "kind": "vocab"
+    },
+    {
+     "text": "interbred",
+     "kind": "vocab"
+    },
+    {
+     "text": "from when",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Not all humans have the same amount of this DNA, but new research suggests people who carry a Neanderthal variant of a gene called DAAM1 may gain a surprising benefit — protection against developing schizophrenia.",
+   "p": 0,
+   "i": 2,
+   "zh": "並非所有人類都有相同數量的這類 DNA，但新研究表明，帶有稱為 DAAM1 基因之尼安德塔人變異體的民眾可能會獲得一項驚人的好處——預防思覺失調症的發生。",
+   "grammar": "Not all... 部分否定用法",
+   "vocab": [
+    {
+     "term": "variant",
+     "zh": "變異體、變異株"
+    },
+    {
+     "term": "schizophrenia",
+     "zh": "思覺失調症"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Not all",
+     "kind": "grammar"
+    },
+    {
+     "text": "variant",
+     "kind": "vocab"
+    },
+    {
+     "text": "schizophrenia",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The genetic variant may also reduce the volume of the occipital lobe, a brain section at the back of the skull that processes visual information, by 0.05 cubic inches (0.85 cubic centimeters) per copy of the variant.",
+   "p": 0,
+   "i": 3,
+   "zh": "這種基因變異也可能使枕葉（位於頭骨後方、處理視覺資訊的大腦區域）的外層體積，每帶有一個變異體就減少 0.05 立方英寸（0.85 立方公分）。",
+   "grammar": "per... 表示「每……」",
+   "vocab": [
+    {
+     "term": "occipital lobe",
+     "zh": "枕葉"
+    },
+    {
+     "term": "cubic inches",
+     "zh": "立方英寸"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "occipital lobe",
+     "kind": "fin"
+    },
+    {
+     "text": "per",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "A thinner outer layer in the occipital lobe has been associated with reduced performance on some cognitive tasks, and a smaller occipital lobe at birth may affect visual processing.",
+   "p": 0,
+   "i": 4,
+   "zh": "枕葉外層較薄與某些認知任務表現下降有關，而在出生時較小的枕葉可能會影響視覺處理。",
+   "grammar": "be associated with... 與……有關",
+   "vocab": [
+    {
+     "term": "cognitive",
+     "zh": "認知的"
+    },
+    {
+     "term": "visual processing",
+     "zh": "視覺處理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cognitive",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "However, the gene variant is not associated with a reduction in cognitive ability, researchers reported November 16 in the journal Proceedings of the National Academy of Sciences.",
+   "p": 0,
+   "i": 5,
+   "zh": "然而，研究人員 11 月 16 日在《美國國家科學院院刊》上報導指出，該基因變異與認知能力的降低無關。",
+   "grammar": "過去分詞片語作後位修飾",
+   "vocab": [
+    {
+     "term": "reduction",
+     "zh": "減少、降低"
+    },
+    {
+     "term": "journal",
+     "zh": "學術期刊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reduction",
+     "kind": "vocab"
+    },
+    {
+     "text": "journal",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Study coauthors Drs.",
+   "p": 0,
+   "i": 6,
+   "zh": "研究共同作者。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "coauthor",
+     "zh": "共同作者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "coauthors",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Hugo Zeberg and Svante Pääbo were interested in the DAAM1 gene for its involvement in early brain development and its association with brain anatomy.",
+   "p": 0,
+   "i": 7,
+   "zh": "雨果・齊柏格（Hugo Zeberg）和斯萬特・帕博（Svante Pääbo）對 DAAM1 基因感興趣，是因為它參與了早期大腦發育並與大腦解剖結構有關。",
+   "grammar": "be interested in... for... 因為……而對……感興趣",
+   "vocab": [
+    {
+     "term": "involvement",
+     "zh": "參與"
+    },
+    {
+     "term": "anatomy",
+     "zh": "解剖學、解剖結構"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "involvement",
+     "kind": "vocab"
+    },
+    {
+     "text": "anatomy",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Pääbo, director of the Max Planck Institute for Evolutionary Anthropology in Germany, received the 2022 Nobel Prize in physiology or medicine for developing techniques that could extract and analyze DNA from Neanderthal bones that were about 40,000 years old — research that paved the way for genetics studies such as the recent paper.",
+   "p": 0,
+   "i": 8,
+   "zh": "德國馬克斯普朗克演化人類學研究所所長帕博因開發出能從大約 4 萬年前的尼安德塔人骨骼中提取和分析 DNA 的技術，榮獲 2022 年諾貝爾生理學或醫學獎——這項研究為近期論文等遺傳學研究鋪平了道路。",
+   "grammar": "pave the way for... 為……鋪路",
+   "vocab": [
+    {
+     "term": "extract",
+     "zh": "提取"
+    },
+    {
+     "term": "pave the way",
+     "zh": "鋪平道路、為……創造條件"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "extract",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "When he and Zeberg, a senior lecturer at Karolinska Institute in Sweden, searched for DAAM1 in human genomes stored in genetic databases, they noted an interesting geographic pattern in the carriers of one variant: It did not appear in people whose ancestry could be traced to Africa, south of the Sahara Desert.",
+   "p": 0,
+   "i": 9,
+   "zh": "當他與瑞典卡洛琳斯卡學院的高級講師齊柏格在存儲於基因資料庫的人類基因組中搜尋 DAAM1 時，他們注意到其中一種變異體的帶原者有一個有趣的地理模式：它沒有出現在祖先可追溯至撒哈拉沙漠以南非洲的人群中。",
+   "grammar": "whose 所有格關代用法",
+   "vocab": [
+    {
+     "term": "database",
+     "zh": "資料庫"
+    },
+    {
+     "term": "ancestry",
+     "zh": "祖先、血統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "database",
+     "kind": "vocab"
+    },
+    {
+     "text": "whose",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The variant's distribution today was significant, lead study author Zeberg told CNN, because Neanderthals evolved outside of Africa and only lived in Europe and parts of Western and Central Asia.",
+   "p": 0,
+   "i": 10,
+   "zh": "首席研究作者齊柏格告訴 CNN，該變異體當前的分佈意義重大，因為尼安德塔人是在非洲以外演化，且僅生活在歐洲以及西亞和中亞的部分地區。",
+   "grammar": "because 引發原因副詞子句",
+   "vocab": [
+    {
+     "term": "distribution",
+     "zh": "分佈"
+    },
+    {
+     "term": "evolve",
+     "zh": "演化、進化"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "distribution",
+     "kind": "vocab"
+    },
+    {
+     "text": "because",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"It had this pattern that suggested Neanderthal origin,\" he said.",
+   "p": 0,
+   "i": 11,
+   "zh": "「它呈現出這種暗示尼安德塔人起源的模式，」他說。",
+   "grammar": "suggesting... 分詞片語作修飾",
+   "vocab": [
+    {
+     "term": "origin",
+     "zh": "起源"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "origin",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Then, when the team followed up by looking for the variant in Neanderthal genomes, they found a match.",
+   "p": 0,
+   "i": 12,
+   "zh": "隨後，當團隊透過在尼安德塔人基因組中尋找該變異體進行後續追蹤時，他們找到了匹配的結果。",
+   "grammar": "follow up by... 透過……進行後續追蹤",
+   "vocab": [
+    {
+     "term": "follow up",
+     "zh": "後續追蹤"
+    },
+    {
+     "term": "match",
+     "zh": "相配、相符"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "followed up",
+     "kind": "phrase"
+    },
+    {
+     "text": "match",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "'A surprising signal' The next step was to see if there were other patterns in human genetic databases that could connect the DAAM1 variant to brain function, Zeberg explained.",
+   "p": 0,
+   "i": 13,
+   "zh": "「一個驚人的信號」齊柏格解釋說，下一步是看看人類基因資料庫中是否有其他模式能將 DAAM1 變異體與大腦功能連結起來。",
+   "grammar": "see if... 查看是否……",
+   "vocab": [
+    {
+     "term": "signal",
+     "zh": "信號"
+    },
+    {
+     "term": "brain function",
+     "zh": "大腦功能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "signal",
+     "kind": "vocab"
+    },
+    {
+     "text": "if",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "In a database belonging to a consortium that evaluated genetic data for associations with brain disorders, the researchers found \"a surprising signal\" for schizophrenia.",
+   "p": 0,
+   "i": 14,
+   "zh": "在一個屬於某個評估大腦障礙相關遺傳數據的聯盟資料庫中，研究人員發現了一個針對思覺失調症的「驚人信號」。",
+   "grammar": "belonging to... 分詞片語修飾資料庫",
+   "vocab": [
+    {
+     "term": "consortium",
+     "zh": "聯盟、財團"
+    },
+    {
+     "term": "disorder",
+     "zh": "失調、障礙"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consortium",
+     "kind": "vocab"
+    },
+    {
+     "text": "disorder",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Possessing two copies of the Neanderthal variant would lower a person's risk for the disorder by 10%.",
+   "p": 0,
+   "i": 15,
+   "zh": "擁有兩個尼安德塔人變異體複本會使一個人罹患該障礙的風險降低 10%。",
+   "grammar": "possessing... 動名詞片語作主詞",
+   "vocab": [
+    {
+     "term": "possess",
+     "zh": "擁有"
+    },
+    {
+     "term": "risk",
+     "zh": "風險"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Possessing",
+     "kind": "grammar"
+    },
+    {
+     "text": "risk",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"​​This is an exciting paper,\" said Dr. Karen Berman, a senior investigator and chief of the Clinical and Translational Neuroscience Section at the National Institutes of Mental Health in Maryland.",
+   "p": 0,
+   "i": 16,
+   "zh": "「這是一篇令人興奮的論文，」馬里蘭州國家心理健康研究所的高級研究員兼臨床與轉譯神經科學科主任凱倫・伯曼（Karen Berman）博士說。",
+   "grammar": "同位語用法介紹人物職稱",
+   "vocab": [
+    {
+     "term": "investigator",
+     "zh": "研究員、調查者"
+    },
+    {
+     "term": "translational",
+     "zh": "轉譯的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investigator",
+     "kind": "vocab"
+    },
+    {
+     "text": "translational",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Berman, who was not involved in the new research, was senior author of an earlier study that found carrying more Neanderthal DNA was associated with less severe symptoms in people with schizophrenia.",
+   "p": 0,
+   "i": 17,
+   "zh": "沒有參與這項新研究的伯曼是一項早期研究的資深作者，該研究發現攜帶更多尼安德塔人 DNA 與思覺失調症患者較輕微的症狀有關。",
+   "grammar": "who引導的非限定關係代名詞子句",
+   "vocab": [
+    {
+     "term": "symptom",
+     "zh": "症狀"
+    },
+    {
+     "term": "severe",
+     "zh": "嚴重的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "symptoms",
+     "kind": "vocab"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"For a number of years, the superb, brilliant work of Svante Pääbo and his colleagues has truly revolutionized not only our ability to analyze ancient DNA, but also to understand how this ancient DNA resonates in our present genetic underpinnings,\" Berman told CNN in an email.",
+   "p": 0,
+   "i": 18,
+   "zh": "「多年來，斯萬特・帕博及其同僚卓越、輝煌的工作，真正徹底改變了我們分析古代 DNA 的能力，以及我們理解這種古代 DNA 如何在我们當前的遺傳基礎中產生共鳴的能力，」伯曼在一封電子郵件中告訴 CNN。",
+   "grammar": "not only... but also... 不僅……而且……",
+   "vocab": [
+    {
+     "term": "revolutionize",
+     "zh": "徹底改革"
+    },
+    {
+     "term": "underpinnings",
+     "zh": "基礎、支撐"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revolutionized",
+     "kind": "vocab"
+    },
+    {
+     "text": "not only",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Interpreting ancient DNA is vital for piecing together our evolutionary origins, \"along with what makes us who and what we are,\" she said.",
+   "p": 0,
+   "i": 19,
+   "zh": "解讀古代 DNA 對於拼湊我們的演化起源至關重要，「連同是什麼造就了我們以及我們是誰，」她說。",
+   "grammar": "be vital for... 對……至關重要",
+   "vocab": [
+    {
+     "term": "vital",
+     "zh": "極其重要的、至關重要的"
+    },
+    {
+     "term": "evolutionary",
+     "zh": "演化的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "vital",
+     "kind": "vocab"
+    },
+    {
+     "text": "evolutionary",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Close cousins Modern humans (Homo sapiens) and Neanderthals (Homo neanderthalensis) are so closely related that for about 6,000 years when the two species overlapped and mingled outside of Africa, they interbred and produced fertile offspring.",
+   "p": 0,
+   "i": 20,
+   "zh": "近親 現代人（智人）與尼安德塔人（尼安德塔人）的親緣關係如此緊密，以至於在大約 6 千年的時間裡，當這兩個物種在非洲以外重疊並交融時，他們進行了雜交並產下了具有生育能力的後代。",
+   "grammar": "so... that... 如此……以至於……",
+   "vocab": [
+    {
+     "term": "species",
+     "zh": "物種"
+    },
+    {
+     "term": "offspring",
+     "zh": "後代"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "so",
+     "kind": "grammar"
+    },
+    {
+     "text": "offspring",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Neanderthals went extinct about 40,000 years ago, but their DNA lives on; in most people of non-African descent, about 2% of their genome has Neanderthal origins.",
+   "p": 0,
+   "i": 21,
+   "zh": "尼安德塔人大約在 4 萬年前滅絕，但他們的 DNA 依然存續；在大多數非非洲血統的人當中，其基因組大約有 2% 具有尼安德塔人起源。",
+   "grammar": "live on 存續、繼續存在",
+   "vocab": [
+    {
+     "term": "extinct",
+     "zh": "滅絕的"
+    },
+    {
+     "term": "descent",
+     "zh": "血統、根源"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "extinct",
+     "kind": "vocab"
+    },
+    {
+     "text": "descent",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In some individuals, about 4% of their DNA is Neanderthal.",
+   "p": 0,
+   "i": 22,
+   "zh": "在某些個體中，大約 4% 的 DNA 是尼安德塔人的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "individual",
+     "zh": "個人、個體"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "individuals",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Recovering ancient genetic information is challenging as DNA degrades over time.",
+   "p": 0,
+   "i": 23,
+   "zh": "由於 DNA 會隨著時間降解，恢復古代遺傳資訊充滿挑戰。",
+   "grammar": "as引導原因副詞子句",
+   "vocab": [
+    {
+     "term": "degrade",
+     "zh": "降解、退化"
+    },
+    {
+     "term": "challenging",
+     "zh": "具挑戰性的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "degrades",
+     "kind": "vocab"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "But in 2008, Pääbo alongside a team of scientists published the first mitochondrial reconstruction of a Neanderthal genome.",
+   "p": 0,
+   "i": 24,
+   "zh": "但在 2008 年，帕博與科學家團隊一同發布了尼安德塔人基因組的第一個粒線體重建。",
+   "grammar": "alongside 與……一起",
+   "vocab": [
+    {
+     "term": "mitochondrial",
+     "zh": "粒線體的"
+    },
+    {
+     "term": "reconstruction",
+     "zh": "重建"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mitochondrial",
+     "kind": "vocab"
+    },
+    {
+     "text": "reconstruction",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Then in 2009, Pääbo's lab sequenced the first complete Neanderthal genome.",
+   "p": 0,
+   "i": 25,
+   "zh": "接著在 2009 年，帕博的實驗室完成了第一個完整尼安德塔人基因組的定序。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sequence",
+     "zh": "定序"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sequenced",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "More Neanderthal genomes have since been sequenced based on Pääbo's foundational work, but the real key to detecting Neanderthal gene variants in humans was the creation of large-scale biobanks — vast databases of human genetic information — over the past decade, Zeberg said.",
+   "p": 0,
+   "i": 26,
+   "zh": "齊柏格表示，在此之後，基於帕博的基礎性工作，更多的尼安德塔人基因組已被定序，但探測人類中尼安德塔人基因變異的真正關鍵，是過去十年中大型生物銀行（人類遺傳資訊的龐大資料庫）的建立。",
+   "grammar": "over the past decade 過去十年來（常搭配現在完成式或過去完成式）",
+   "vocab": [
+    {
+     "term": "biobank",
+     "zh": "生物銀行"
+    },
+    {
+     "term": "foundational",
+     "zh": "基礎的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "biobanks",
+     "kind": "fin"
+    },
+    {
+     "text": "over the past decade",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"We can query easily half a million people or a million people,\" he said.",
+   "p": 0,
+   "i": 27,
+   "zh": "「我們可以輕鬆查詢五十萬人或一百萬人，」他說。",
+   "grammar": "easily 輕鬆地、輕易地",
+   "vocab": [
+    {
+     "term": "query",
+     "zh": "查詢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "query",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"That has really changed things.\"",
+   "p": 0,
+   "i": 28,
+   "zh": "「這真的改變了情況。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "changed things",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "For Dr. Terence Capellini, chair of Harvard University's department of human evolutionary biology, the new findings about the DAAM1 variant reflect a genetic legacy of interbreeding with Neanderthals \"that can help us or haunt us,\" he told CNN in an email.",
+   "p": 0,
+   "i": 29,
+   "zh": "對於哈佛大學人類演化生物學系主任特倫斯・卡佩利尼（Terence Capellini）博士而言，關於 DAAM1 變異體的新發現反映了與尼安德塔人雜交的遺傳遺產，「它既能幫助我們，也能困擾我們，」他在給 CNN 的電子郵件中表示。",
+   "grammar": "that引導形容詞子句修飾 legacy",
+   "vocab": [
+    {
+     "term": "legacy",
+     "zh": "遺產、後果"
+    },
+    {
+     "term": "haunt",
+     "zh": "縈繞、使困擾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "legacy",
+     "kind": "vocab"
+    },
+    {
+     "text": "that",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "While DAAM1 and other Neanderthal variants provide protection, not all are beneficial, he explained.",
+   "p": 0,
+   "i": 30,
+   "zh": "他解釋說，雖然 DAAM1 和其他尼安德塔人變異體提供了保護，但並非所有變異體都是有益的。",
+   "grammar": "While引導讓步子句",
+   "vocab": [
+    {
+     "term": "beneficial",
+     "zh": "有益的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "beneficial",
+     "kind": "vocab"
+    },
+    {
+     "text": "While",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Previous research found a Neanderthal variant of a progesterone receptor associated with an increase in fertility and protection against miscarriages in women.",
+   "p": 0,
+   "i": 31,
+   "zh": "先前的研究發現，尼安德塔人的黃體素受體變異與女性生育率提升及預防流產有關。",
+   "grammar": "使用過去分詞片語當後位修飾語，修飾前面的名詞。",
+   "vocab": [
+    {
+     "term": "progesterone receptor",
+     "zh": "黃體素受體（醫學與生化學語境）"
+    },
+    {
+     "term": "fertility",
+     "zh": "生育率（生物與人口經濟學語境）"
+    },
+    {
+     "term": "miscarriages",
+     "zh": "流產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Previous research",
+     "kind": "phrase"
+    },
+    {
+     "text": "progesterone receptor",
+     "kind": "fin"
+    },
+    {
+     "text": "fertility",
+     "kind": "vocab"
+    },
+    {
+     "text": "miscarriages",
+     "kind": "vocab"
+    },
+    {
+     "text": "associated with",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Meanwhile, another Neanderthal variant on chromosome 3 — which holds genes that play a part in our immune system's response to infection — has been linked to an increased risk of serious illness from COVID-19 but also reduces the bearer's risk of contracting HIV by about 27%, Zeberg reported in 2022.",
+   "p": 0,
+   "i": 32,
+   "zh": "同時，澤貝爾格在 2022 年報導指出，染色體 3 上的另一個尼安德塔人變異——其包含在我們免疫系統對感染反應中扮演角色的基因——與感染新冠肺炎導致重症的高風險有關，但也使帶原者感染 HIV 的風險降低了約 27%。",
+   "grammar": "運用夾在破折號中間的關係子句補充說明基因功能。",
+   "vocab": [
+    {
+     "term": "chromosome",
+     "zh": "染色體"
+    },
+    {
+     "term": "immune system",
+     "zh": "免疫系統"
+    },
+    {
+     "term": "contracting",
+     "zh": "感染（疾病）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Meanwhile",
+     "kind": "vocab"
+    },
+    {
+     "text": "chromosome 3",
+     "kind": "fin"
+    },
+    {
+     "text": "immune system",
+     "kind": "fin"
+    },
+    {
+     "text": "linked to",
+     "kind": "phrase"
+    },
+    {
+     "text": "contracting HIV",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"It's a mixed bag,\" Zeberg added.",
+   "p": 0,
+   "i": 33,
+   "zh": "「這是個好壞參半的情況，」澤貝爾格補充道。",
+   "grammar": "使用慣用語表達優缺點並存的情況。",
+   "vocab": [
+    {
+     "term": "mixed bag",
+     "zh": "有好有壞的情況、雜陳"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mixed bag",
+     "kind": "phrase"
+    },
+    {
+     "text": "added",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Neanderthal DNA can \"both be good and bad.\"",
+   "p": 0,
+   "i": 34,
+   "zh": "尼安德塔人的 DNA「既有好處也有壞處。」",
+   "grammar": "使用 both... and... 結構連接兩個形容詞。",
+   "vocab": [
+    {
+     "term": "DNA",
+     "zh": "去氧核醣核酸"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "DNA",
+     "kind": "fin"
+    },
+    {
+     "text": "both be good and bad",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Capellini, who was not involved in the new research, has also explored gene transfer from Neanderthals to humans, investigating the function of genetic variants that Homo sapiens inherited from Neanderthal ancestors.",
+   "p": 0,
+   "i": 35,
+   "zh": "未參與這項新研究的卡佩利尼也一直在探索從尼安德塔人到人類的基因轉移，並調查智人從尼安德塔人祖先那裡繼承的基因變異功能。",
+   "grammar": "使用現在分詞片語表示附帶的動作或結果。",
+   "vocab": [
+    {
+     "term": "gene transfer",
+     "zh": "基因轉移"
+    },
+    {
+     "term": "Homo sapiens",
+     "zh": "智人（學術與生物學語境）"
+    },
+    {
+     "term": "genetic variants",
+     "zh": "基因變異"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "gene transfer",
+     "kind": "fin"
+    },
+    {
+     "text": "Homo sapiens",
+     "kind": "fin"
+    },
+    {
+     "text": "investigating",
+     "kind": "vocab"
+    },
+    {
+     "text": "inherited from",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "One lingering piece of the puzzle, he said, is that even though this data reveals clues about our own evolutionary history, it presents only a partial picture of how gene variants shaped Neanderthal anatomy and cognition.",
+   "p": 0,
+   "i": 36,
+   "zh": "他說，拼圖中揮之不去的一個部分是，儘管這些數據揭示了我們自身演化史的線索，但它只呈現了基因變異如何塑造尼安德塔人解剖學與認知的局部畫面。",
+   "grammar": "使用 even though 引導讓步子句。",
+   "vocab": [
+    {
+     "term": "lingering",
+     "zh": "揮之不去的、殘存的"
+    },
+    {
+     "term": "evolutionary history",
+     "zh": "演化史"
+    },
+    {
+     "term": "anatomy",
+     "zh": "解剖學"
+    },
+    {
+     "term": "cognition",
+     "zh": "認知"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "lingering piece of the puzzle",
+     "kind": "phrase"
+    },
+    {
+     "text": "even though",
+     "kind": "grammar"
+    },
+    {
+     "text": "evolutionary history",
+     "kind": "fin"
+    },
+    {
+     "text": "anatomy and cognition",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "While modern humans and Neanderthals are close relatives, genetic variants that Homo sapiens received from Neanderthals and which are now incorporated into the human genome — a process called introgression — may have functioned differently in the Neanderthal genome.",
+   "p": 0,
+   "i": 37,
+   "zh": "雖然現代人與尼安德塔人是近親，但智人從尼安德塔人接收並現在被納入人類基因組的基因變異——這個過程稱為基因滲入——在尼安德塔人的基因組中可能發揮不同的功能。",
+   "grammar": "運用插入句說明專有名詞的定義。",
+   "vocab": [
+    {
+     "term": "genome",
+     "zh": "基因組"
+    },
+    {
+     "term": "introgression",
+     "zh": "基因滲入（生物學專有名詞）"
+    },
+    {
+     "term": "functioned",
+     "zh": "發揮功能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "While",
+     "kind": "grammar"
+    },
+    {
+     "text": "human genome",
+     "kind": "fin"
+    },
+    {
+     "text": "introgression",
+     "kind": "fin"
+    },
+    {
+     "text": "close relatives",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Still, identifying how these genes such as DAAM1 behave in humans is a significant discovery, he added.",
+   "p": 0,
+   "i": 38,
+   "zh": "不過他補充說，識別像是 DAAM1 這類基因如何在人類體內表現，仍是一項重大的發現。",
+   "grammar": "使用動名词片語當作主詞。",
+   "vocab": [
+    {
+     "term": "identify",
+     "zh": "識別、確認"
+    },
+    {
+     "term": "behave",
+     "zh": "表現、作用（生物學語境）"
+    },
+    {
+     "term": "significant discovery",
+     "zh": "重大發現"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Still",
+     "kind": "vocab"
+    },
+    {
+     "text": "identifying",
+     "kind": "vocab"
+    },
+    {
+     "text": "DAAM1",
+     "kind": "fin"
+    },
+    {
+     "text": "significant discovery",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"There hasn't been much comprehensive work on the testing of all the introgressed variants present in modern humans,\" Capellini said, \"but the author's identification of one such variant impacting brain folding, size, and schizophrenia risk is meaningful.\"",
+   "p": 0,
+   "i": 39,
+   "zh": "卡佩利尼表示：「對於測試現代人身上存在的所有基因滲入變異，還沒有進行過太多全面的工作，但作者識別出其中一個影響大腦摺疊、大小與思覺失調症風險的變異是具有意義的。」",
+   "grammar": "運用對等連接詞 but 連接兩個對比的子句。",
+   "vocab": [
+    {
+     "term": "comprehensive work",
+     "zh": "全面性的研究工作"
+    },
+    {
+     "term": "introgressed",
+     "zh": "滲入的（基因）"
+    },
+    {
+     "term": "brain folding",
+     "zh": "大腦摺疊"
+    },
+    {
+     "term": "schizophrenia",
+     "zh": "思覺失調症（醫學與心理學語境）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "comprehensive work",
+     "kind": "phrase"
+    },
+    {
+     "text": "introgressed variants",
+     "kind": "fin"
+    },
+    {
+     "text": "brain folding",
+     "kind": "fin"
+    },
+    {
+     "text": "schizophrenia risk",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "With an estimated 4 million genetic variants in the human genome, Neanderthals are just one source of the genetic variations humans carry in their DNA.",
+   "p": 0,
+   "i": 40,
+   "zh": "人類基因組中估計有 400 萬個基因變異，尼安德塔人只是人類 DNA 中所攜帶基因變異的來源之一。",
+   "grammar": "使用分詞構句作為句首的背景描述。",
+   "vocab": [
+    {
+     "term": "estimated",
+     "zh": "估計的"
+    },
+    {
+     "term": "genetic variations",
+     "zh": "基因變異"
+    },
+    {
+     "term": "source",
+     "zh": "來源"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "estimated",
+     "kind": "vocab"
+    },
+    {
+     "text": "human genome",
+     "kind": "fin"
+    },
+    {
+     "text": "genetic variations",
+     "kind": "fin"
+    },
+    {
+     "text": "DNA",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "But there's always a possibility a human trait might have originated from our extinct Neanderthal relatives, according to Zeberg.",
+   "p": 0,
+   "i": 41,
+   "zh": "但根據澤貝爾格的說法，人類的某種特徵可能源自我們已滅絕的尼安德塔人親戚，這種可能性一直都存在。",
+   "grammar": "使用虛主詞 there is 句型表達可能性的存在。",
+   "vocab": [
+    {
+     "term": "possibility",
+     "zh": "可能性"
+    },
+    {
+     "term": "trait",
+     "zh": "特徵、特性"
+    },
+    {
+     "term": "originated from",
+     "zh": "源自於"
+    },
+    {
+     "term": "extinct",
+     "zh": "已滅絕的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "possibility",
+     "kind": "vocab"
+    },
+    {
+     "text": "trait",
+     "kind": "vocab"
+    },
+    {
+     "text": "originated from",
+     "kind": "phrase"
+    },
+    {
+     "text": "extinct",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"We are still affected by what took place 47,000 years ago.\"",
+   "p": 0,
+   "i": 42,
+   "zh": "「我們仍然受到 47,000 年前所發生事情的影響。」",
+   "grammar": "使用關係代名詞 what 引導名詞子句當作介詞的受詞。",
+   "vocab": [
+    {
+     "term": "affected",
+     "zh": "受影響的"
+    },
+    {
+     "term": "took place",
+     "zh": "發生"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "affected by",
+     "kind": "phrase"
+    },
+    {
+     "text": "what took place",
+     "kind": "grammar"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 3,
+  "prompt_tokens": 2721,
+  "completion_tokens": 10852,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 3,
+    "prompt_tokens": 2721,
+    "completion_tokens": 10852,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
