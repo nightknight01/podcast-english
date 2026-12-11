@@ -1,0 +1,3049 @@
+{
+ "id": "ep_39128d5ac104",
+ "source_id": "pod_2b0e1983838e",
+ "kind": "audio",
+ "title": "CPI Next After Fed's Hawkish Tone, Broadcom Mulled",
+ "show": "Schwab Market Update Audio",
+ "date": "2026-12-10",
+ "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+ "apple": "",
+ "created": "2026-12-10T23:42:40+08:00",
+ "notice": "",
+ "audio_url": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ac8285ef-293e-4e93-bcb7-40dd5c26048e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ac8285ef-293e-4e93-bcb7-40dd5c26048e&feed=ehQdhOq1",
+ "duration": 644.75,
+ "asr_model": "faster-whisper small cpu int8",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Welcome to the Schwab Market Update Podcast where we prepare you for each trading day with a recap of recent news and a look at what's ahead.",
+   "start": 5.2,
+   "end": 13.86,
+   "i": 1,
+   "zh": "歡迎收聽嘉信市場動態Podcast，我們在此為您準備每個交易日的近期新聞回顧與未來展望。",
+   "grammar": "where引導關代子句修飾Podcast",
+   "vocab": [
+    {
+     "term": "trading day",
+     "zh": "交易日"
+    },
+    {
+     "term": "recap",
+     "zh": "重點回顧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "trading day",
+     "kind": "fin"
+    },
+    {
+     "text": "recap",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "I'm Keith Lansford and here is Schwab's early look at the markets for Thursday, December 10th.",
+   "start": 17.13,
+   "end": 23.61,
+   "i": 2,
+   "zh": "我是 Keith Lansford，以下是嘉信對 12 月 10 日星期四市場的早期看法。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "early look",
+     "zh": "早期市場展望"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "early look",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Still digesting Wednesday's Federal Reserve Rate Hike and TIDER Policy Guidance, Investor's Brace for today's November Consumer Price Index or CPI.",
+   "start": 24.01,
+   "end": 33.43,
+   "i": 3,
+   "zh": "在消化了週三聯準會的升息與政策指引後，投資人正嚴陣以待今天的 11 月消費者物價指數（CPI）。",
+   "grammar": "分詞構句表達同時發生的動作",
+   "vocab": [
+    {
+     "term": "Rate Hike",
+     "zh": "升息"
+    },
+    {
+     "term": "Consumer Price Index",
+     "zh": "消費者物價指數"
+    },
+    {
+     "term": "Federal Reserve",
+     "zh": "聯準會（美國央行）"
+    },
+    {
+     "term": "guidance",
+     "zh": "財測"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Federal Reserve",
+     "kind": "fin"
+    },
+    {
+     "text": "rate hike",
+     "kind": "fin"
+    },
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "Consumer Price Index",
+     "kind": "fin"
+    },
+    {
+     "text": "brace for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "They are also mulling the latest financial update from NVIDIA and earnings from Broadcom.",
+   "start": 33.43,
+   "end": 39.09,
+   "i": 4,
+   "zh": "他們同時也在琢磨輝達（NVIDIA）的最新財務更新以及博通（Broadcom）的財報。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "mull",
+     "zh": "仔細考慮"
+    },
+    {
+     "term": "earnings",
+     "zh": "財報盈餘"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "mulling",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Monthly headline and core CPI due at 8.30 a.m. Eastern Time are seen at a 0.1% decline and a 0.2% rise respectively, compared with increases of 0.4% and 0.3% in October.",
+   "start": 40.31,
+   "end": 55.65,
+   "i": 5,
+   "zh": "美東時間上午 8 點半公布的月度整體與核心 CPI 預計分別下跌 0.1% 與上升 0.2%，相較於 10 月份分別上升 0.4% 與 0.3%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "headline CPI",
+     "zh": "整體CPI"
+    },
+    {
+     "term": "core CPI",
+     "zh": "核心CPI"
+    },
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "headline",
+     "kind": "fin"
+    },
+    {
+     "text": "core CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "respectively",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Core excludes food and energy and falling gas prices likely sent headline CPI down.",
+   "start": 56.55,
+   "end": 62.27,
+   "i": 6,
+   "zh": "核心 CPI 排除食品與能源，而下跌的油價可能推低了整體 CPI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "exclude",
+     "zh": "排除"
+    },
+    {
+     "term": "headline CPI",
+     "zh": "整體CPI"
+    },
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "excludes",
+     "kind": "vocab"
+    },
+    {
+     "text": "headline CPI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Annual CPI is seen at 3.7% and annual core CPI is forecast at 2.9%.",
+   "start": 63.35,
+   "end": 70.69,
+   "i": 7,
+   "zh": "年度 CPI 預計為 3.7%，年度核心 CPI 預測為 2.9%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "annual CPI",
+     "zh": "年度CPI"
+    },
+    {
+     "term": "forecast",
+     "zh": "預測"
+    },
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "forecast",
+     "kind": "fin"
+    },
+    {
+     "text": "Annual CPI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "October's CPI showed high energy costs spilling into other areas, a troubling sign.",
+   "start": 71.51,
+   "end": 77.51,
+   "i": 8,
+   "zh": "10 月份的 CPI 顯示高昂的能源成本正外溢到其他領域，這是個令人擔憂的跡象。",
+   "grammar": "分詞子句補充說明結果",
+   "vocab": [
+    {
+     "term": "spill into",
+     "zh": "蔓延至、外溢"
+    },
+    {
+     "term": "troubling sign",
+     "zh": "令人擔憂的跡象"
+    },
+    {
+     "term": "CPI",
+     "zh": "消費者物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CPI",
+     "kind": "fin"
+    },
+    {
+     "text": "spilling into",
+     "kind": "phrase"
+    },
+    {
+     "text": "troubling sign",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Investors could be checking for evidence of that continuing.",
+   "start": 78.37,
+   "end": 81.41,
+   "i": 9,
+   "zh": "投資人可能會尋找這種情況持續下去的證據。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "evidence",
+     "zh": "證據"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "evidence",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Yesterday, the Fed delivered what analysts call a hawkish hike, unanimously voting to raise rates by a quarter point.",
+   "start": 82.33,
+   "end": 90.17,
+   "i": 10,
+   "zh": "昨日，聯準會祭出了分析師所謂的「鷹派升息」，一致投票通過升息一碼。",
+   "grammar": "what引導的名詞子句作為受詞",
+   "vocab": [
+    {
+     "term": "hawkish hike",
+     "zh": "鷹派升息"
+    },
+    {
+     "term": "quarter point",
+     "zh": "一碼（0.25個百分點）"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    },
+    {
+     "term": "hawkish",
+     "zh": "鷹派（偏緊縮）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "hawkish",
+     "kind": "fin"
+    },
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "what",
+     "kind": "grammar"
+    },
+    {
+     "text": "hawkish hike",
+     "kind": "fin"
+    },
+    {
+     "text": "quarter point",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The increase was baked into markets, but the Fed's projections made clear the Federal Open Market Committee has no intention of easing the break pedal anytime soon.",
+   "start": 91.05,
+   "end": 99.73,
+   "i": 11,
+   "zh": "這次升息已在市場預料之中，但聯準會的預測明確表明聯邦公開市場委員會（FOMC）短期內無意放鬆煞車踏板。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bake into",
+     "zh": "預先納入考量"
+    },
+    {
+     "term": "easing",
+     "zh": "放寬、鬆綁"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "baked into",
+     "kind": "phrase"
+    },
+    {
+     "text": "Federal Open Market Committee",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The Fed's dot plot of rate projections now pencils in two likely rate hikes in 2027, far more hawkish than September when it anticipated none next year.",
+   "start": 100.55,
+   "end": 111.39,
+   "i": 12,
+   "zh": "聯準會的利率預測點陣圖現在預估 2027 年將有兩次可能的升息，比 9 月時預期明年完全沒有升息要鷹派得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dot plot",
+     "zh": "點陣圖"
+    },
+    {
+     "term": "pencil in",
+     "zh": "初步預排、暫定"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "hawkish",
+     "zh": "鷹派（偏緊縮）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "hawkish",
+     "kind": "fin"
+    },
+    {
+     "text": "dot plot",
+     "kind": "fin"
+    },
+    {
+     "text": "pencils in",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "This would bring the target to between 4.5% and 4.75% from the current 4% to 4.25%.",
+   "start": 112.09,
+   "end": 120.01,
+   "i": 13,
+   "zh": "這將把目標區間從目前的 4% 至 4.25% 帶到 4.5% 至 4.75% 之間。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "target range",
+     "zh": "目標區間"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "target",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The dot plot showed eight Fed policymakers expecting three hikes next year and nine expecting two hikes.",
+   "start": 120.01,
+   "end": 127.85,
+   "i": 14,
+   "zh": "點陣圖顯示，有 8 位聯準會決策官員預期明年升息三次，9 位預期升息兩次。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "policymaker",
+     "zh": "決策者"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "policymakers",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The takeaway from the dot plot is that most Fed officials think there's more work to be done on the inflation front, said Cooper Howard, Director of Fixed Income Research and Strategy at the Schwab Center for Financial Research, or SCIFR.",
+   "start": 128.65,
+   "end": 142.05,
+   "i": 15,
+   "zh": "嘉信金融研究中心（SCIFR）固定收益研究與策略主任 Cooper Howard 表示：「點陣圖傳達的核心訊息是，大多數聯準會官員認為在通膨戰線上還有更多工作要做。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "takeaway",
+     "zh": "核心重點、主要結論"
+    },
+    {
+     "term": "fixed income",
+     "zh": "固定收益"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "takeaway",
+     "kind": "vocab"
+    },
+    {
+     "text": "Fixed Income",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Following the Fed decision, futures trading showed January rate hike odds up to 78% from 67% previously according to the CME FedWatch tool.",
+   "start": 142.77,
+   "end": 152.77,
+   "i": 16,
+   "zh": "在聯準會做出決議後，根據 CME 的 FedWatch 工具，期貨交易顯示 1 月升息機率從先前的 67% 上升至 78%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "futures trading",
+     "zh": "期貨交易"
+    },
+    {
+     "term": "odds",
+     "zh": "機率、勝率"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "futures",
+     "zh": "期貨"
+    },
+    {
+     "term": "rate hike",
+     "zh": "升息"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "futures",
+     "kind": "fin"
+    },
+    {
+     "text": "rate hike",
+     "kind": "fin"
+    },
+    {
+     "text": "futures trading",
+     "kind": "fin"
+    },
+    {
+     "text": "odds",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Futures build in a 60% chance of another hike in March.",
+   "start": 153.47,
+   "end": 157.27,
+   "i": 17,
+   "zh": "期貨市場預期 3 月再次升息的機率為 60%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "build in",
+     "zh": "預期、計入"
+    },
+    {
+     "term": "futures",
+     "zh": "期貨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "futures",
+     "kind": "fin"
+    },
+    {
+     "text": "build in",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The rate increase took the Fed's target range to between 4% and 4.25%.",
+   "start": 158.37,
+   "end": 163.65,
+   "i": 18,
+   "zh": "這次升息將聯準會的目標區間帶至 4% 到 4.25% 之間。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "target range",
+     "zh": "目標區間"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "target range",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It was the second hike since September, erasing two of the three cuts from last year.",
+   "start": 163.65,
+   "end": 169.13,
+   "i": 19,
+   "zh": "這是自 9 月以來的第二次升息，抹去了去年三次降息中的兩次。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "erase",
+     "zh": "抹去、抵銷"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "erasing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The Fed now sees core personal consumption expenditures or PCE prices excluding food and energy rising 2.7% in 2027 from the previous 2.5% projection.",
+   "start": 170.27,
+   "end": 182.45,
+   "i": 20,
+   "zh": "聯準會現在預估，排除食品與能源的核心個人消費支出（PCE）物價在 2027 年將上升 2.7%，高於先前 2.5% 的預測。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "personal consumption expenditures",
+     "zh": "個人消費支出(PCE)"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "PCE",
+     "zh": "個人消費支出物價指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "PCE",
+     "kind": "fin"
+    },
+    {
+     "text": "personal consumption expenditures",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Then they fall to 2.3% in 2028.",
+   "start": 183.35,
+   "end": 186.59,
+   "i": 21,
+   "zh": "隨後在 2028 年降至 2.3%。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "fall to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Core PCE won't reach the Fed's goal of 2% until 2029 according to the summary of economic projections.",
+   "start": 187.53,
+   "end": 194.35,
+   "i": 22,
+   "zh": "根據經濟預測摘要，核心 PCE 直到 2029 年才會達到聯準會 2% 的目標。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "summary of economic projections",
+     "zh": "經濟預測摘要"
+    },
+    {
+     "term": "PCE",
+     "zh": "個人消費支出物價指數"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "PCE",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "summary of economic projections",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The Fed also expects stronger economic growth of 2.9% for gross domestic product in 2026, up sharply from the previous 2.3% and 2.5% next year from the prior 2.4%.",
+   "start": 195.17,
+   "end": 208.81,
+   "i": 23,
+   "zh": "聯準會也預期 2026 年國內生產毛額（GDP）將有更強勁的 2.9% 經濟成長，遠高於先前預估的 2.3%，明年則從先前的 2.4% 上修至 2.5%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "gross domestic product",
+     "zh": "國內生產毛額(GDP)"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "gross domestic product",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The economic outlook was revised up, supporting the case for higher rates, said Colin Martin, head of Fixed Income Research and Strategy at SCIFR.",
+   "start": 209.55,
+   "end": 217.73,
+   "i": 24,
+   "zh": "SCIFR 固定收益研究與策略主管 Colin Martin 表示：「經濟前景獲上修，支撐了升息的理由。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "revise up",
+     "zh": "上修"
+    },
+    {
+     "term": "support the case for",
+     "zh": "支持...的理由"
+    },
+    {
+     "term": "outlook",
+     "zh": "展望"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "outlook",
+     "kind": "fin"
+    },
+    {
+     "text": "revised up",
+     "kind": "phrase"
+    },
+    {
+     "text": "supporting the case for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The labor market is expected to remain stable, albeit with a slightly higher unemployment rate, with a strong economic backdrop that should give the Fed confidence to raise rates without doing too much damage to the economy.",
+   "start": 218.27,
+   "end": 230.65,
+   "i": 25,
+   "zh": "預期勞動市場將保持穩定，儘管失業率略高，但在強勁的經濟背景下，這應能賦予聯準會升息的信心，而不會對經濟造成太大傷害。",
+   "grammar": "with引導的附帶狀況片語",
+   "vocab": [
+    {
+     "term": "albeit",
+     "zh": "儘管"
+    },
+    {
+     "term": "backdrop",
+     "zh": "背景"
+    },
+    {
+     "term": "unemployment rate",
+     "zh": "失業率"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "unemployment rate",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "albeit",
+     "kind": "grammar"
+    },
+    {
+     "text": "backdrop",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The U.S. Dollar Index responded quickly to the rate increase hitting two-year highs above 105 that could hurt earnings for multinational U.S. companies that depend on exports.",
+   "start": 230.65,
+   "end": 242.17,
+   "i": 26,
+   "zh": "美元指數對升息反應迅速，觸及 105 以上的兩年高點，這可能會損害依賴出口的美國跨國企業的盈餘。",
+   "grammar": "現在分詞短語作結果狀語",
+   "vocab": [
+    {
+     "term": "U.S. Dollar Index",
+     "zh": "美元指數"
+    },
+    {
+     "term": "multinational",
+     "zh": "跨國的"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    },
+    {
+     "term": "earnings",
+     "zh": "財報、獲利"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "U.S. Dollar Index",
+     "kind": "fin"
+    },
+    {
+     "text": "multinational",
+     "kind": "vocab"
+    },
+    {
+     "text": "exports",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Since our rate decision in September, the dollar has appreciated nearly 5% on a trade-weighted basis, putting downward pressure on inflation largely due to lower import prices, Fed Chairman Kevin Warsh said in his post-meaning press conference.",
+   "start": 243.37,
+   "end": 257.87,
+   "i": 27,
+   "zh": "聯準會主席 Kevin Warsh 在會後記者會上表示：「自我們 9 月的利率決議以來，美元在貿易加權基礎上已升值近 5%，這對通膨構成下行壓力，主要歸因於進口價格下降。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "appreciate",
+     "zh": "升值"
+    },
+    {
+     "term": "trade-weighted basis",
+     "zh": "貿易加權基礎"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "appreciated",
+     "kind": "vocab"
+    },
+    {
+     "text": "trade-weighted basis",
+     "kind": "fin"
+    },
+    {
+     "text": "downward pressure",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Warsh cited recent declines in energy and other commodity prices.",
+   "start": 258.83,
+   "end": 262.71,
+   "i": 28,
+   "zh": "Warsh 引述了近期能源和其他商品價格的下跌。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cite",
+     "zh": "引述、提及"
+    },
+    {
+     "term": "commodity",
+     "zh": "商品、大宗物資"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cited",
+     "kind": "vocab"
+    },
+    {
+     "text": "commodity",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Inflation expectations remain well anchored, he added, calling that encouraging, but inflation is too high.",
+   "start": 263.33,
+   "end": 269.73,
+   "i": 29,
+   "zh": "他補充說，通膨預期依然錨定良好，並稱這令人鼓舞，但通膨依然過高。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "well anchored",
+     "zh": "錨定良好、穩定"
+    },
+    {
+     "term": "encouraging",
+     "zh": "令人鼓舞的"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "well anchored",
+     "kind": "phrase"
+    },
+    {
+     "text": "encouraging",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He doesn't think it's getting worse.",
+   "start": 270.45,
+   "end": 272.25,
+   "i": 30,
+   "zh": "他不認為情況正在惡化。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "getting worse",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Treasure yields fell after the decision, while stocks initially declined sharply before clawing their way back to finish flat to slightly higher.",
+   "start": 273.59,
+   "end": 280.89,
+   "i": 31,
+   "zh": "決策公布後公債殖利率下滑，而股市起初急挫，隨後艱難回升，收盤時持平或微幅收高。",
+   "grammar": "while 用於連接兩個對比的子句，表達「然而、而」。",
+   "vocab": [
+    {
+     "term": "yield",
+     "zh": "殖利率（固定收益證券的報酬率）"
+    },
+    {
+     "term": "claw their way back",
+     "zh": "艱難回升、力挽狂瀾"
+    },
+    {
+     "term": "flat",
+     "zh": "持平（股價無顯著漲跌）"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "Treasure yields",
+     "kind": "fin"
+    },
+    {
+     "text": "while",
+     "kind": "grammar"
+    },
+    {
+     "text": "flat",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The initial negative reaction could reflect concerns the Fed might be making a mistake.",
+   "start": 280.89,
+   "end": 286.41,
+   "i": 32,
+   "zh": "最初的負面反應可能反映出市場擔憂聯準會可能犯了錯。",
+   "grammar": "could reflect 後方省略了名詞子句連接詞 that。",
+   "vocab": [
+    {
+     "term": "initial",
+     "zh": "最初的、早期的"
+    },
+    {
+     "term": "reflect",
+     "zh": "反映、顯示"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會（美國聯邦準備理事會）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "initial negative reaction",
+     "kind": "phrase"
+    },
+    {
+     "text": "reflect",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Its raising rates during a weak housing market and after the last payrolls report showed job creation falling in November.",
+   "start": 287.33,
+   "end": 294.09,
+   "i": 33,
+   "zh": "其在房市疲弱之際以及上份顯示十一月就業創造下滑的非農就業報告公布後升息。",
+   "grammar": "Its raising rates 為動名詞片語作主詞，其所有格 Its 指代聯準會。",
+   "vocab": [
+    {
+     "term": "raising rates",
+     "zh": "升息、調高利率"
+    },
+    {
+     "term": "payrolls report",
+     "zh": "非農就業報告"
+    },
+    {
+     "term": "job creation",
+     "zh": "就業創造、新增工作機會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "raising rates",
+     "kind": "fin"
+    },
+    {
+     "text": "housing market",
+     "kind": "fin"
+    },
+    {
+     "text": "payrolls report",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Other economic data looked solid.",
+   "start": 294.83,
+   "end": 296.67,
+   "i": 34,
+   "zh": "其他經濟數據看起來很穩健。",
+   "grammar": "look + 形容詞表示「看起來…」。",
+   "vocab": [
+    {
+     "term": "economic data",
+     "zh": "經濟數據"
+    },
+    {
+     "term": "solid",
+     "zh": "穩健的、扎實的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "economic data",
+     "kind": "fin"
+    },
+    {
+     "text": "solid",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The U.S. economy still seems firm based on job openings, weekly claims, and ISM data, said Nathan Peterson, Director of Derivives Research and Strategy at Schiffer.",
+   "start": 297.43,
+   "end": 307.59,
+   "i": 35,
+   "zh": "希弗公司衍生性商品研究與策略主任內森·彼得森表示，從職缺數、每週初領失業金人數以及 ISM 數據來看，美國經濟似乎依然穩固。",
+   "grammar": "based on 用於引出依據的介詞片語。",
+   "vocab": [
+    {
+     "term": "job openings",
+     "zh": "職缺數、工作空缺"
+    },
+    {
+     "term": "weekly claims",
+     "zh": "每週初領失業金人數"
+    },
+    {
+     "term": "ISM data",
+     "zh": "供應管理協會（ISM）數據"
+    },
+    {
+     "term": "ISM",
+     "zh": "ISM 採購經理人指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ISM",
+     "kind": "fin"
+    },
+    {
+     "text": "job openings",
+     "kind": "fin"
+    },
+    {
+     "text": "weekly claims",
+     "kind": "fin"
+    },
+    {
+     "text": "based on",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Warsh said he feels comfortable about the labor market pointing to low jobless claims.",
+   "start": 308.55,
+   "end": 313.15,
+   "i": 36,
+   "zh": "沃什表示，他對勞動市場感到安心，並指出處於低檔的失業金申請人數。",
+   "grammar": "pointing to... 分詞構語補充說明原因。",
+   "vocab": [
+    {
+     "term": "labor market",
+     "zh": "勞動市場"
+    },
+    {
+     "term": "jobless claims",
+     "zh": "失業金請領人數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "jobless claims",
+     "kind": "fin"
+    },
+    {
+     "text": "labor market",
+     "kind": "fin"
+    },
+    {
+     "text": "pointing to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "A 10-year note yield, important to longer-term economic expectations, eased 7 basis points to 4.93% by the end of trading Wednesday, extending earlier losses from before the Fed decision.",
+   "start": 313.89,
+   "end": 326.47,
+   "i": 37,
+   "zh": "對長期經濟預期至關重要的 10 年期公債殖利率，在週三收盤時下跌 7 個基點至 4.93%，延續了聯準會決議前的先前跌幅。",
+   "grammar": "重要插入語「important to longer-term economic expectations」用以修飾前面的主詞。",
+   "vocab": [
+    {
+     "term": "10-year note yield",
+     "zh": "10年期公債殖利率"
+    },
+    {
+     "term": "basis points",
+     "zh": "基點（百分之一的百分之一，即 0.01%）"
+    },
+    {
+     "term": "extending",
+     "zh": "延續（跌幅或漲幅）"
+    },
+    {
+     "term": "10-year",
+     "zh": "十年期（公債）"
+    },
+    {
+     "term": "yield",
+     "zh": "殖利率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "10-year",
+     "kind": "fin"
+    },
+    {
+     "text": "yield",
+     "kind": "fin"
+    },
+    {
+     "text": "basis points",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "10-year note yield",
+     "kind": "fin"
+    },
+    {
+     "text": "extending",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "This could reflect investors hoping the Fed's hawkish stance might successfully address inflation.",
+   "start": 327.11,
+   "end": 332.27,
+   "i": 38,
+   "zh": "這可能反映出投資人希望聯準會的鷹派立場能夠成功壓制通膨。",
+   "grammar": "hoping... 為分詞片語修飾 investors。",
+   "vocab": [
+    {
+     "term": "hawkish stance",
+     "zh": "鷹派立場（傾向升息、對抗通膨）"
+    },
+    {
+     "term": "address",
+     "zh": "處理、應對（此處指對付通膨）"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    },
+    {
+     "term": "Fed",
+     "zh": "聯準會"
+    },
+    {
+     "term": "hawkish",
+     "zh": "鷹派（偏緊縮）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "Fed",
+     "kind": "fin"
+    },
+    {
+     "text": "hawkish",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "hawkish stance",
+     "kind": "fin"
+    },
+    {
+     "text": "address",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Ultimately lower yields appeared to be felt on Wall Street, allowing stocks to march back before Wednesday's close.",
+   "start": 333.17,
+   "end": 339.53,
+   "i": 39,
+   "zh": "最終，華爾街感受到了殖利率走低的效果，讓股市在週三收盤前回升。",
+   "grammar": "allowing... 為分詞構語表示結果。",
+   "vocab": [
+    {
+     "term": "Wall Street",
+     "zh": "華爾街（指美國金融界）"
+    },
+    {
+     "term": "march back",
+     "zh": "回升、收復失土"
+    },
+    {
+     "term": "close",
+     "zh": "收盤"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "march back",
+     "kind": "phrase"
+    },
+    {
+     "text": "close",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The S&P 500 indexes little change this week.",
+   "start": 339.53,
+   "end": 343.71,
+   "i": 40,
+   "zh": "標普 500 指數本週變動不大。",
+   "grammar": "index 作動詞用，意為「指數顯示…」。",
+   "vocab": [
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    },
+    {
+     "term": "little change",
+     "zh": "幾無變動、變化不大"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "little change",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "In other news, chip firm Broadcom reported after the close, narrowly beating Wall Street's consensus and guiding higher than analysts had anticipated for its first quarter.",
+   "start": 347.75,
+   "end": 357.81,
+   "i": 41,
+   "zh": "其他消息方面，晶片大廠博通（Broadcom）在收盤後公布財報，微幅優於華爾街共識，且第一季財測高於分析師預期。",
+   "grammar": "guiding higher... 分詞片語補充說明財測表現。",
+   "vocab": [
+    {
+     "term": "consensus",
+     "zh": "市場共識（分析師預估平均值）"
+    },
+    {
+     "term": "guiding higher",
+     "zh": "上調財測指引"
+    },
+    {
+     "term": "anticipate",
+     "zh": "預期、預料"
+    },
+    {
+     "term": "chip",
+     "zh": "晶片"
+    },
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chip",
+     "kind": "fin"
+    },
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "consensus",
+     "kind": "fin"
+    },
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "guiding higher",
+     "kind": "fin"
+    },
+    {
+     "text": "anticipate",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Semiconductor solutions revenue climbed 140% annually.",
+   "start": 358.45,
+   "end": 362.33,
+   "i": 42,
+   "zh": "半導體解決方案營收年增 140%。",
+   "grammar": "annually 在此表示「年比（YoY）」。",
+   "vocab": [
+    {
+     "term": "Semiconductor",
+     "zh": "半導體"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收、營業收入"
+    },
+    {
+     "term": "annually",
+     "zh": "每年、年比地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "semiconductor",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "Semiconductor solutions revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "annually",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Initially Broadcom shares rose just slightly in post-market trading.",
+   "start": 363.21,
+   "end": 367.37,
+   "i": 43,
+   "zh": "博通股價在盤後交易中起初僅微幅上漲。",
+   "grammar": "just slightly 修飾 rose。",
+   "vocab": [
+    {
+     "term": "shares",
+     "zh": "股票、股份"
+    },
+    {
+     "term": "post-market trading",
+     "zh": "盤後交易"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "post-market trading",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia was on deadline to release its 10-Q before the end of the day Wednesday.",
+   "start": 368.33,
+   "end": 373.11,
+   "i": 44,
+   "zh": "輝達（Nvidia）必須在週三結束前發布其 10-Q 季報。",
+   "grammar": "be on deadline 意為「面臨截稿/繳交期限」。",
+   "vocab": [
+    {
+     "term": "deadline",
+     "zh": "截止期限"
+    },
+    {
+     "term": "10-Q",
+     "zh": "10-Q 財報（美國上市公司季報）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deadline",
+     "kind": "vocab"
+    },
+    {
+     "text": "10-Q",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "As of deadline for this podcast, Nvidia hadn't issued anything.",
+   "start": 373.65,
+   "end": 377.87,
+   "i": 45,
+   "zh": "截至本 Podcast 錄製截稿時，輝達尚未發布任何文件。",
+   "grammar": "as of 介詞片語意為「截至…時」。",
+   "vocab": [
+    {
+     "term": "podcast",
+     "zh": "播客"
+    },
+    {
+     "term": "issue",
+     "zh": "發布、發行"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as of",
+     "kind": "phrase"
+    },
+    {
+     "text": "podcast",
+     "kind": "vocab"
+    },
+    {
+     "text": "issue",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In data yesterday, November existing home sales dropped to a seasonally adjusted annual rate of $3.49 million, the lowest since 2010 and before that since the 1990s.",
+   "start": 379.39,
+   "end": 392.59,
+   "i": 46,
+   "zh": "在昨天的數據中，11 月成屋銷售跌至經季節性調整後的年率 349 萬戶，創下 2010 年以來、以及在此之前 1990 年代以來的最低水準。",
+   "grammar": "seasonally adjusted 為分詞形容詞，表示「經季節調整的」。",
+   "vocab": [
+    {
+     "term": "existing home sales",
+     "zh": "成屋銷售"
+    },
+    {
+     "term": "seasonally adjusted",
+     "zh": "經季節性調整的"
+    },
+    {
+     "term": "annual rate",
+     "zh": "年率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "existing home sales",
+     "kind": "fin"
+    },
+    {
+     "text": "seasonally adjusted",
+     "kind": "fin"
+    },
+    {
+     "text": "annual rate",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The National Association of Realtors reported, consensus from Briefing.com was $3.7 million.",
+   "start": 392.59,
+   "end": 398.91,
+   "i": 47,
+   "zh": "全美不動產仲介協會（NAR）報導，Briefing.com 的市場共識預估為 370 萬戶。",
+   "grammar": "，（逗號）連接兩個獨立子句作並列敘述。",
+   "vocab": [
+    {
+     "term": "National Association of Realtors",
+     "zh": "全美不動產仲介協會（NAR）"
+    },
+    {
+     "term": "consensus",
+     "zh": "市場預期共識"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consensus",
+     "kind": "fin"
+    },
+    {
+     "text": "National Association of Realtors",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Median prices inched lower as high mortgage rates snuffed demand.",
+   "start": 399.75,
+   "end": 404.31,
+   "i": 48,
+   "zh": "隨著高房貸利率扼殺了購屋需求，房價中位數微幅走低。",
+   "grammar": "as 引導原因狀語從句，意為「隨著、因為」。",
+   "vocab": [
+    {
+     "term": "Median prices",
+     "zh": "價格中位數"
+    },
+    {
+     "term": "inch lower",
+     "zh": "微幅下跌、緩步走低"
+    },
+    {
+     "term": "mortgage rates",
+     "zh": "房貸利率"
+    },
+    {
+     "term": "snuff",
+     "zh": "撲滅、扼殺"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Median prices",
+     "kind": "fin"
+    },
+    {
+     "text": "mortgage rates",
+     "kind": "fin"
+    },
+    {
+     "text": "snuffed",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Other data today includes weekly initial unemployment claims at 8.30 a.m. ET.",
+   "start": 405.59,
+   "end": 410.91,
+   "i": 49,
+   "zh": "今天的其他數據包括美國東岸時間上午 8 點 30 分公布的每週初領失業金人數。",
+   "grammar": "include 動詞用以列舉。",
+   "vocab": [
+    {
+     "term": "initial unemployment claims",
+     "zh": "初領失業金人數"
+    },
+    {
+     "term": "ET",
+     "zh": "美東時間（Eastern Time）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "initial unemployment claims",
+     "kind": "fin"
+    },
+    {
+     "text": "ET",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "These fell to historic lows near $180,000 last week and what remains a low-hire, low-fire jobs environment.",
+   "start": 411.97,
+   "end": 419.83,
+   "i": 50,
+   "zh": "上週該數據跌至歷史低點約 18 萬人，處於持續的低招聘、低裁員就業環境中。",
+   "grammar": "what remains 為名詞子句，作介詞 in 的受詞。",
+   "vocab": [
+    {
+     "term": "historic lows",
+     "zh": "歷史低點"
+    },
+    {
+     "term": "low-hire, low-fire",
+     "zh": "低招聘、低裁員（指就業市場僵固但穩定）"
+    },
+    {
+     "term": "jobs environment",
+     "zh": "就業環境"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "historic lows",
+     "kind": "phrase"
+    },
+    {
+     "text": "low-hire, low-fire",
+     "kind": "phrase"
+    },
+    {
+     "text": "jobs environment",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Six of 11 S&P 500 sectors rose Wednesday.",
+   "start": 420.85,
+   "end": 424.53,
+   "i": 51,
+   "zh": "標普 500 指數的 11 個類股中有 6 個在週三收高。",
+   "grammar": "數字 + of + 名詞複數作主詞。",
+   "vocab": [
+    {
+     "term": "sectors",
+     "zh": "產業類股"
+    },
+    {
+     "term": "rose",
+     "zh": "上漲、收高"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500 sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Cyclical and rate-sensitive sectors led, including materials, industrials, infotech, and real estate.",
+   "start": 425.21,
+   "end": 431.09,
+   "i": 52,
+   "zh": "景氣循環股與利率敏感型類股領漲，包括原物料股、工業股、資訊科技股與房地產股。",
+   "grammar": "including 引導舉例說明。",
+   "vocab": [
+    {
+     "term": "Cyclical",
+     "zh": "景氣循環股"
+    },
+    {
+     "term": "rate-sensitive",
+     "zh": "利率敏感型（對利率變動反應劇烈）"
+    },
+    {
+     "term": "materials",
+     "zh": "原物料類股"
+    },
+    {
+     "term": "sectors",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sectors",
+     "kind": "fin"
+    },
+    {
+     "text": "Cyclical",
+     "kind": "fin"
+    },
+    {
+     "text": "rate-sensitive",
+     "kind": "fin"
+    },
+    {
+     "text": "infotech",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Consumer discretionary had the worst day, with many firms in that sector hurt by the rate hike.",
+   "start": 431.75,
+   "end": 436.81,
+   "i": 53,
+   "zh": "非必需消費品類股表現最差，該類股許多公司都受到升息打擊。",
+   "grammar": "with + 名詞 + 過去分詞片語表示附帶狀況。",
+   "vocab": [
+    {
+     "term": "Consumer discretionary",
+     "zh": "非必需消費品類股"
+    },
+    {
+     "term": "rate hike",
+     "zh": "升息、調高利率"
+    },
+    {
+     "term": "sector",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sector",
+     "kind": "fin"
+    },
+    {
+     "text": "rate hike",
+     "kind": "fin"
+    },
+    {
+     "text": "Consumer discretionary",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Chip and AI-related stocks mostly saw Tuesday's firmness continue, led by the memory group.",
+   "start": 437.93,
+   "end": 443.21,
+   "i": 54,
+   "zh": "晶片與 AI 相關股票大多延續了週二的強勢，由記憶體族群帶領。",
+   "grammar": "see + 受詞 + 原形動詞（或現在分詞）表示「見證、看到某事持續」。",
+   "vocab": [
+    {
+     "term": "AI-related",
+     "zh": "人工智慧相關的"
+    },
+    {
+     "term": "firmness",
+     "zh": "強勢、堅挺（股價）"
+    },
+    {
+     "term": "memory group",
+     "zh": "記憶體族群"
+    },
+    {
+     "term": "chip",
+     "zh": "晶片"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chip",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "AI-related stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "firmness",
+     "kind": "vocab"
+    },
+    {
+     "text": "memory group",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Micron and SK Hynex climbed, despite Bloomberg reporting a memory price deterioration and quoting analysts who said memory prices could peak within a year.",
+   "start": 443.85,
+   "end": 453.73,
+   "i": 55,
+   "zh": "美光（Micron）與 SK 海力士（SK Hynex）股價攀升，儘管彭博社報導記憶體價格惡化，並引述分析師稱記憶體價格可能在一年內觸頂。",
+   "grammar": "despite 後方接動名詞短語或子句，表示「儘管」。",
+   "vocab": [
+    {
+     "term": "price deterioration",
+     "zh": "價格惡化、跌價"
+    },
+    {
+     "term": "peak",
+     "zh": "達到頂峰、觸頂"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "despite",
+     "kind": "grammar"
+    },
+    {
+     "text": "price deterioration",
+     "kind": "fin"
+    },
+    {
+     "text": "peak",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "At the same time, analysts hold Bloomberg demand remains firm.",
+   "start": 454.43,
+   "end": 457.91,
+   "i": 56,
+   "zh": "與此同時，分析師認為彭博社的需求數據依然強勁。",
+   "grammar": "hold 在財經語境中常指「堅持認為、維持看法」。",
+   "vocab": [
+    {
+     "term": "hold",
+     "zh": "堅持、認為（看法）"
+    },
+    {
+     "term": "demand",
+     "zh": "需求"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "hold",
+     "kind": "vocab"
+    },
+    {
+     "text": "demand",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Other AI-related stocks climbing Wednesday included Supermicrocomputer, Western Digital, CoreWeave, Lumentum, and Marvell Technology.",
+   "start": 459.11,
+   "end": 468.25,
+   "i": 57,
+   "zh": "週三攀升的其他 AI 相關股票包括美超微電腦（Supermicrocomputer）、威騰電子（Western Digital）、CoreWeave、Lumentum 以及邁威爾科技（Marvell Technology）。",
+   "grammar": "climbing Wednesday 為分詞片語後位修飾 stocks。",
+   "vocab": [
+    {
+     "term": "AI-related stocks",
+     "zh": "AI 概念股"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "AI-related stocks",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia rose 2% as investors awaited its 10-Q filing.",
+   "start": 469.17,
+   "end": 473.45,
+   "i": 58,
+   "zh": "輝達上漲 2%，因投資人等待其 10-Q 財報提交。",
+   "grammar": "as 引發原因子句「因為」。",
+   "vocab": [
+    {
+     "term": "await",
+     "zh": "等待"
+    },
+    {
+     "term": "filing",
+     "zh": "（向監管機構提交的）文件、申報"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "await",
+     "kind": "vocab"
+    },
+    {
+     "text": "10-Q filing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Lululemon turned around sharp early losses to close 3% higher after earnings and revenue topped consensus.",
+   "start": 474.85,
+   "end": 481.51,
+   "i": 59,
+   "zh": "露露檸檬（Lululemon）扭轉了早盤的急跌，在財報與營收超越市場預期後，收盤大漲 3%。",
+   "grammar": "turn around 意為「扭轉局勢、由跌轉升」。",
+   "vocab": [
+    {
+     "term": "turn around",
+     "zh": "扭轉（劣勢）、轉虧為盈"
+    },
+    {
+     "term": "earnings",
+     "zh": "獲利、盈餘報告"
+    },
+    {
+     "term": "top consensus",
+     "zh": "優於市場預期"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "consensus",
+     "zh": "市場共識"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "consensus",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Sales at comparable outlets fell 13% annually, including 19% in the Americas and gross profit fell.",
+   "start": 482.09,
+   "end": 489.55,
+   "i": 60,
+   "zh": "同店銷售額年減 13%，其中美洲地區大跌 19%，且毛利下跌。",
+   "grammar": "including 引導細項數據說明。",
+   "vocab": [
+    {
+     "term": "comparable outlets",
+     "zh": "同店（可比較門市）"
+    },
+    {
+     "term": "gross profit",
+     "zh": "毛利"
+    },
+    {
+     "term": "profit",
+     "zh": "獲利"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "profit",
+     "kind": "fin"
+    },
+    {
+     "text": "comparable outlets",
+     "kind": "fin"
+    },
+    {
+     "text": "gross profit",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Guidance missed, Wall Street's thinking.",
+   "start": 490.23,
+   "end": 492.15,
+   "i": 61,
+   "zh": "財測不如預期，華爾街正在重新評估。",
+   "grammar": "使用名詞片語獨立結構進行簡短的財經快報標題寫法。",
+   "vocab": [
+    {
+     "term": "Guidance",
+     "zh": "企業財測（預估未來營收與獲利）"
+    },
+    {
+     "term": "missed",
+     "zh": "未達預期"
+    },
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "missed",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Synopsis rose 9% on earnings and revenue that beat estimates and better than expected guidance.",
+   "start": 493.23,
+   "end": 498.97,
+   "i": 62,
+   "zh": "新思科技（Synopsis）股價上漲 9%，因其公布的獲利和營收優於預期，且未來財測也高於預期。",
+   "grammar": "使用關係代名詞 that 引導子句修飾 earnings and revenue。",
+   "vocab": [
+    {
+     "term": "earnings",
+     "zh": "獲利、盈餘"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "beat estimates",
+     "zh": "優於預期"
+    },
+    {
+     "term": "estimates",
+     "zh": "預估值"
+    },
+    {
+     "term": "guidance",
+     "zh": "財測"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "estimates",
+     "kind": "fin"
+    },
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "rose",
+     "kind": "vocab"
+    },
+    {
+     "text": "beat estimates",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Adobe plunged 7% in post-market trading after reporting earnings and revenue late Wednesday that narrowly topped consensus.",
+   "start": 499.59,
+   "end": 507.33,
+   "i": 63,
+   "zh": "Adobe 盤後交易重挫 7%，此前該公司於週三稍晚公布的營收與獲利僅險勝市場共識。",
+   "grammar": "使用分詞構句 after reporting... 說明股價下跌的時間點與原因。",
+   "vocab": [
+    {
+     "term": "plunged",
+     "zh": "暴跌、重挫"
+    },
+    {
+     "term": "post-market trading",
+     "zh": "盤後交易"
+    },
+    {
+     "term": "consensus",
+     "zh": "市場分析師預期共識"
+    },
+    {
+     "term": "earnings",
+     "zh": "財報、獲利"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "consensus",
+     "kind": "fin"
+    },
+    {
+     "text": "plunged",
+     "kind": "vocab"
+    },
+    {
+     "text": "post-market trading",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The software firm's guidance was mostly higher, but fiscal 2027 revenue fell short of Wall Street's range of estimates.",
+   "start": 508.11,
+   "end": 515.35,
+   "i": 64,
+   "zh": "這家軟體公司的財測多數偏高，但 2027 會計年度營收低於華爾街的預估範圍。",
+   "grammar": "使用對等連接詞 but 連接兩個轉折子句。",
+   "vocab": [
+    {
+     "term": "guidance",
+     "zh": "財測"
+    },
+    {
+     "term": "fiscal",
+     "zh": "會計年度的"
+    },
+    {
+     "term": "fell short of",
+     "zh": "低於、未達到"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "fiscal",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "estimates",
+     "kind": "fin"
+    },
+    {
+     "text": "fell short of",
+     "kind": "phrase"
+    },
+    {
+     "text": "Wall Street's range",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Chewie soared 27% after third quarter sales grew 8.3% up from 5.7% in the second quarter.",
+   "start": 516.31,
+   "end": 525.09,
+   "i": 65,
+   "zh": "Chewie 股價飆升 27%，因第三季銷售額成長 8.3%，高於第二季的 5.7%。",
+   "grammar": "使用 up from... 作為分詞片語補充說明成長幅度的來源。",
+   "vocab": [
+    {
+     "term": "soared",
+     "zh": "飆升、大漲"
+    },
+    {
+     "term": "sales",
+     "zh": "銷售額"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "soared",
+     "kind": "vocab"
+    },
+    {
+     "text": "sales",
+     "kind": "fin"
+    },
+    {
+     "text": "up from",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Earnings for the pet supplies company beat estimates and revenue met consensus, while the company also added to its stock repurchase program.",
+   "start": 525.77,
+   "end": 533.91,
+   "i": 66,
+   "zh": "這家寵物用品公司的獲利優於預期，營收符合市場共識，同時該公司也擴大了庫藏股計畫。",
+   "grammar": "使用 while 引導對比或同時發生動作的子句。",
+   "vocab": [
+    {
+     "term": "pet supplies",
+     "zh": "寵物用品"
+    },
+    {
+     "term": "met consensus",
+     "zh": "符合市場預期"
+    },
+    {
+     "term": "stock repurchase program",
+     "zh": "庫藏股買回計畫"
+    },
+    {
+     "term": "earnings",
+     "zh": "財報、獲利"
+    },
+    {
+     "term": "estimates",
+     "zh": "預估值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "estimates",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "consensus",
+     "kind": "fin"
+    },
+    {
+     "text": "stock",
+     "kind": "fin"
+    },
+    {
+     "text": "met consensus",
+     "kind": "phrase"
+    },
+    {
+     "text": "stock repurchase program",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Petco toppled 24% after earnings missed analysts' expectations and guidance came in beneath consensus.",
+   "start": 535.25,
+   "end": 542.15,
+   "i": 67,
+   "zh": "Petco 股價大跌 24%，因獲利低於分析師預期，且財測落於市場共識之下。",
+   "grammar": "使用 come in beneath 表達數據表現低於預期水準。",
+   "vocab": [
+    {
+     "term": "toppled",
+     "zh": "跌落、重挫"
+    },
+    {
+     "term": "analysts' expectations",
+     "zh": "分析師預期"
+    },
+    {
+     "term": "come in beneath",
+     "zh": "低於、落於...之下"
+    },
+    {
+     "term": "earnings",
+     "zh": "財報、獲利"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "earnings",
+     "kind": "fin"
+    },
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "guidance",
+     "kind": "fin"
+    },
+    {
+     "text": "consensus",
+     "kind": "fin"
+    },
+    {
+     "text": "toppled",
+     "kind": "vocab"
+    },
+    {
+     "text": "analysts' expectations",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Bitcoin surged 5.6%, helping lift shares of crypto-related stocks like Strategy, Circle, Internet Group and Coinbase.",
+   "start": 543.03,
+   "end": 551.05,
+   "i": 68,
+   "zh": "比特幣大漲 5.6%，帶動 Strategy、Circle、Internet Group 和 Coinbase 等加密貨幣相關股價走揚。",
+   "grammar": "使用現在分詞片語 helping lift... 表達伴隨發生的結果。",
+   "vocab": [
+    {
+     "term": "surged",
+     "zh": "急升、大漲"
+    },
+    {
+     "term": "crypto-related stocks",
+     "zh": "加密貨幣相關類股"
+    },
+    {
+     "term": "Bitcoin",
+     "zh": "比特幣"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    },
+    {
+     "term": "crypto",
+     "zh": "加密貨幣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Bitcoin",
+     "kind": "fin"
+    },
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "crypto",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "surged",
+     "kind": "vocab"
+    },
+    {
+     "text": "crypto-related stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "helping lift",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Bitcoin drew support this week after Anthropoc said it would restrict use of its AI models to break cryptography.",
+   "start": 551.67,
+   "end": 558.59,
+   "i": 69,
+   "zh": "比特幣本週獲得支撐，此前 Anthropoc 表示將限制其 AI 模型用於破解密碼學。",
+   "grammar": "使用 after 引導時間子句說明支撐來源。",
+   "vocab": [
+    {
+     "term": "drew support",
+     "zh": "獲得支撐"
+    },
+    {
+     "term": "restrict",
+     "zh": "限制"
+    },
+    {
+     "term": "cryptography",
+     "zh": "密碼學"
+    },
+    {
+     "term": "Bitcoin",
+     "zh": "比特幣"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Bitcoin",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "drew support",
+     "kind": "phrase"
+    },
+    {
+     "text": "restrict",
+     "kind": "vocab"
+    },
+    {
+     "text": "cryptography",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Microsoft dropped nearly 4% on concerns about co-pilot demand trends, and crude remained near recent lows after U.S. stockpiles rose 2.23 million barrels last week, well above analysts' expectations.",
+   "start": 559.75,
+   "end": 574.81,
+   "i": 70,
+   "zh": "微軟下跌近 4%，主因是市場對 Co-pilot 需求趨勢的擔憂；同時原油價格維持在近期低點附近，因上週美國原油庫存增加 223 萬桶，遠高於分析師預期。",
+   "grammar": "使用逗號連接多個並列句與分詞原因說明。",
+   "vocab": [
+    {
+     "term": "stockpiles",
+     "zh": "庫存量"
+    },
+    {
+     "term": "crude",
+     "zh": "原油"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crude",
+     "kind": "fin"
+    },
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "dropped",
+     "kind": "vocab"
+    },
+    {
+     "text": "stockpiles",
+     "kind": "fin"
+    },
+    {
+     "text": "analysts' expectations",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Gasoline stocks rose sharply.",
+   "start": 575.81,
+   "end": 577.73,
+   "i": 71,
+   "zh": "汽油庫存急遽上升。",
+   "grammar": "主詞加動詞與副詞的基本句型。",
+   "vocab": [
+    {
+     "term": "Gasoline stocks",
+     "zh": "汽油庫存"
+    },
+    {
+     "term": "sharply",
+     "zh": "急遽地"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "Gasoline stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "rose sharply",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The Dow Jones industrial average dropped 3.63 points Wednesday or 0.01% to 50,735.17.",
+   "start": 582.04,
+   "end": 590.42,
+   "i": 72,
+   "zh": "道瓊工業指數週三下跌 3.63 點，或跌幅 0.01%，收在 50,735.17 點。",
+   "grammar": "使用數字與百分比並列補充指數變動幅度。",
+   "vocab": [
+    {
+     "term": "industrial average",
+     "zh": "工業平均指數"
+    },
+    {
+     "term": "points",
+     "zh": "點（股市指數單位）"
+    },
+    {
+     "term": "Dow Jones industrial average",
+     "zh": "道瓊工業平均指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Dow Jones industrial average",
+     "kind": "fin"
+    },
+    {
+     "text": "dropped",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The S&P 500 index inched up 0.99 points or 0.01% to 7,258.07 and the Nasdaq composite climbed 37.28 points or 0.16% to 24,063.38.",
+   "start": 590.42,
+   "end": 608.24,
+   "i": 73,
+   "zh": "標普 500 指數微升 0.99 點或 0.01%，收報 7,258.07 點；那斯達克綜合指數則攀升 37.28 點或 0.16%，收在 24,063.38 點。",
+   "grammar": "使用對等連接詞 and 連接兩個主要的指數漲跌數據。",
+   "vocab": [
+    {
+     "term": "ched up",
+     "zh": "微幅上升"
+    },
+    {
+     "term": "Nasdaq composite",
+     "zh": "那斯達克綜合指數"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    },
+    {
+     "term": "Nasdaq",
+     "zh": "那斯達克"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "Nasdaq",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500 index",
+     "kind": "fin"
+    },
+    {
+     "text": "inched up",
+     "kind": "phrase"
+    },
+    {
+     "text": "Nasdaq composite",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Or follow us for free in your favorite podcasting app.",
+   "start": 620.42,
+   "end": 623.76,
+   "i": 74,
+   "zh": "或者在您喜愛的 Podcast 應用程式中免費追蹤我們。",
+   "grammar": "祈使句用法，以原形動詞開頭。",
+   "vocab": [
+    {
+     "term": "follow",
+     "zh": "追蹤、關注"
+    },
+    {
+     "term": "podcasting app",
+     "zh": "podcast 播放應用程式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "follow us",
+     "kind": "phrase"
+    },
+    {
+     "text": "podcasting app",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And if you like what you've heard, please consider leaving us a rating or a review.",
+   "start": 624.3,
+   "end": 628.04,
+   "i": 75,
+   "zh": "如果您喜歡我們節目的內容，請考慮為我們留下評分或評論。",
+   "grammar": "使用 if 引導條件句，搭配 consider + 動名詞。",
+   "vocab": [
+    {
+     "term": "rating",
+     "zh": "評分"
+    },
+    {
+     "term": "review",
+     "zh": "評論"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rating or a review",
+     "kind": "phrase"
+    },
+    {
+     "text": "consider",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "It really helps new listeners find the show.",
+   "start": 628.48,
+   "end": 630.42,
+   "i": 76,
+   "zh": "這真的能幫助新聽眾找到這個節目。",
+   "grammar": "help + 受詞 + 原形動詞（或帶 to）的使役用法。",
+   "vocab": [
+    {
+     "term": "listeners",
+     "zh": "聽眾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "helps",
+     "kind": "vocab"
+    },
+    {
+     "text": "new listeners",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Join us for another update tomorrow.",
+   "start": 630.98,
+   "end": 632.84,
+   "i": 77,
+   "zh": "明天請繼續收看我們的另一個更新。",
+   "grammar": "祈使句開頭，邀請聽眾持續鎖定。",
+   "vocab": [
+    {
+     "term": "update",
+     "zh": "最新資訊、更新"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Join us",
+     "kind": "phrase"
+    },
+    {
+     "text": "update",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "For important disclosures, see the show notes and Schwab.com slash Market Update podcast.",
+   "start": 639.08,
+   "end": 644.08,
+   "i": 78,
+   "zh": "重要資訊揭露，請參閱節目資訊欄以及 Schwab.com 斜線 Market Update podcast。",
+   "grammar": "祈使句搭配 see 引導參閱特定資訊來源。",
+   "vocab": [
+    {
+     "term": "disclosures",
+     "zh": "資訊揭露、免責聲明"
+    },
+    {
+     "term": "show notes",
+     "zh": "節目資訊欄、shownotes"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "disclosures",
+     "kind": "fin"
+    },
+    {
+     "text": "show notes",
+     "kind": "phrase"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 3,
+  "prompt_tokens": 2908,
+  "completion_tokens": 15306,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 3,
+    "prompt_tokens": 2908,
+    "completion_tokens": 15306,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

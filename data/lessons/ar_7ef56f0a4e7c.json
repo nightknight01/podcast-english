@@ -1,0 +1,710 @@
+{
+ "id": "ar_7ef56f0a4e7c",
+ "source_id": "ar_7ef56f0a4e7c",
+ "kind": "article",
+ "title": "BepiColombo orbiters successfully separate at Mercury",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/10/science/bepicolombo-orbiters-separation-mercury",
+ "apple": "",
+ "created": "2026-12-10T23:39:52+08:00",
+ "notice": "",
+ "topic": "科技",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "BepiColombo, only the third spacecraft to visit Mercury, has successfully split into two orbiters — a crucial and delicate step as the mission prepares to start science operations.",
+   "p": 0,
+   "i": 1,
+   "zh": "「貝比可倫坡號」是史上第三艘造訪水星的太空船，已成功拆分為兩個軌道器，隨著任務準備展開科學運作，這是一個至關重要且微妙的步驟。",
+   "grammar": "使用同位語與分詞構句補充說明主詞狀態。",
+   "vocab": [
+    {
+     "term": "spacecraft",
+     "zh": "太空船"
+    },
+    {
+     "term": "orbiter",
+     "zh": "軌道器"
+    },
+    {
+     "term": "mission",
+     "zh": "太空任務"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spacecraft",
+     "kind": "vocab"
+    },
+    {
+     "text": "orbiters",
+     "kind": "vocab"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The probe, a joint effort between the European Space Agency and the Japan Aerospace Exploration Agency, entered orbit around Mercury on November 21.",
+   "p": 0,
+   "i": 2,
+   "zh": "這個探測器是歐洲太空總署與日本宇宙航空研究開發機構的合作計畫，已於 11 月 21 日進入水星軌道。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "probe",
+     "zh": "探測器"
+    },
+    {
+     "term": "joint effort",
+     "zh": "共同合作"
+    },
+    {
+     "term": "orbit",
+     "zh": "軌道"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "probe",
+     "kind": "vocab"
+    },
+    {
+     "text": "joint effort",
+     "kind": "phrase"
+    },
+    {
+     "text": "orbit",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "After traveling as a unit for more than eight years, its two components — ESA's Mercury Planetary Orbiter, or MPO, and JAXA's Mercury Magnetospheric Orbiter, or Mio — are now flying independently for the first time, the agencies announced.",
+   "p": 0,
+   "i": 3,
+   "zh": "經過八年多的整體飛行後，其兩個組成部分——歐洲太空總署的水星行星軌道器（MPO）以及日本宇宙航空研究開發機構的水星磁氣圈軌道器（Mio）——首次開始獨立飛行，各機構宣布。",
+   "grammar": "利用破折號補充說明主詞。",
+   "vocab": [
+    {
+     "term": "component",
+     "zh": "組件、部分"
+    },
+    {
+     "term": "independently",
+     "zh": "獨立地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "components",
+     "kind": "vocab"
+    },
+    {
+     "text": "independently",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The maneuver, which ESA calls \"one of the most operationally challenging sequences\" it has ever attempted, was executed with smaller margins for errors after a software glitch affected the spacecraft's arrival to Mercury.",
+   "p": 0,
+   "i": 4,
+   "zh": "這項被歐洲太空總署稱為「嘗試過操作挑戰性最高的操作程序之一」的機動動作，在軟體故障影響太空船抵達水星後，在更小的容錯空間下執行。",
+   "grammar": "使用關係代間子 which 引出非限定子句補充說明。",
+   "vocab": [
+    {
+     "term": "maneuver",
+     "zh": "機動動作、調控"
+    },
+    {
+     "term": "glitch",
+     "zh": "小故障、失靈"
+    },
+    {
+     "term": "margins",
+     "zh": "利潤率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "margins",
+     "kind": "fin"
+    },
+    {
+     "text": "maneuver",
+     "kind": "fin"
+    },
+    {
+     "text": "which",
+     "kind": "grammar"
+    },
+    {
+     "text": "glitch",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"This was a very delicate undertaking from an engineering, flight dynamics and operations perspective, and we have all been very anxious,\" said Josef Aschbacher, ESA's director general, during a news conference at the European Space Operations Centre in Darmstadt, Germany, on Thursday.",
+   "p": 0,
+   "i": 5,
+   "zh": "歐洲太空總署署長約瑟夫·阿施巴赫週四在德國達姆施塔特歐洲太空營運中心的記者會上表示：「從工程、飛行動力學和操作的角度來看，這是一項非常微妙的任務，我們大家都非常焦慮。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "undertaking",
+     "zh": "事業、艱巨任務"
+    },
+    {
+     "term": "flight dynamics",
+     "zh": "飛行動力學"
+    },
+    {
+     "term": "anxious",
+     "zh": "焦慮的、擔憂的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "undertaking",
+     "kind": "vocab"
+    },
+    {
+     "text": "flight dynamics",
+     "kind": "fin"
+    },
+    {
+     "text": "anxious",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"I'm very relieved, very happy, and very grateful to everyone for the wonderful work.\"",
+   "p": 0,
+   "i": 6,
+   "zh": "「我感到非常寬心、非常高興，也非常感謝大家做出如此精彩的工作。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "relieved",
+     "zh": "寬心的、卸下心中大石的"
+    },
+    {
+     "term": "grateful",
+     "zh": "感謝的、感激的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "relieved",
+     "kind": "vocab"
+    },
+    {
+     "text": "grateful",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "On November 21, BepiColombo's thrusters stopped firing earlier than expected, putting the spacecraft into an orbit lasting 75 hours instead of the desired 58.",
+   "p": 0,
+   "i": 7,
+   "zh": "11 月 21 日，貝比可倫坡號的推進器停止噴射的時間比預期早，使得太空船進入了一個歷時 75 小時的軌道，而不是原先期望的 58 小時。",
+   "grammar": "使用現在分詞片語表達結果。",
+   "vocab": [
+    {
+     "term": "thruster",
+     "zh": "推進器"
+    },
+    {
+     "term": "orbit",
+     "zh": "軌道"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "thrusters",
+     "kind": "fin"
+    },
+    {
+     "text": "orbit",
+     "kind": "fin"
+    },
+    {
+     "text": "putting",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "At its highest point, BepiColombo was about 10,000 kilometers (6,200 miles) higher than expected over Mercury, which Ignacio Tanco, head of Inner Solar System Mission Operations at ESA, called \"inconvenient, but not terrible.\"",
+   "p": 0,
+   "i": 8,
+   "zh": "在最高點時，貝比可倫坡號在水星上空的高度比預期高出約 10,000 公里（6,200 英里），歐洲太空總署內太陽系任務營運主管伊格納西奧·坦科稱之為「不太方便，但並非糟糕透頂」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inconvenient",
+     "zh": "不方便的"
+    },
+    {
+     "term": "terrible",
+     "zh": "糟糕的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inconvenient",
+     "kind": "vocab"
+    },
+    {
+     "text": "terrible",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The unexpected orbital path required new calculations for the series of trajectory adjustments that preceded Wednesday's successful separation, as the spacecraft steered itself ever closer to Mercury's surface.",
+   "p": 0,
+   "i": 9,
+   "zh": "由於太空船引導自身更靠近水星表面，這個意料之外的軌道路徑需要為週三成功分離前的一系列軌跡調整重新進行計算。",
+   "grammar": "使用 as 引導原因子句。",
+   "vocab": [
+    {
+     "term": "trajectory",
+     "zh": "軌跡"
+    },
+    {
+     "term": "separation",
+     "zh": "分離"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "trajectory",
+     "kind": "fin"
+    },
+    {
+     "text": "separation",
+     "kind": "vocab"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "However, the separation procedure itself was not affected by the previous glitch.",
+   "p": 0,
+   "i": 10,
+   "zh": "然而，分離程序本身並未受到先前故障的影響。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "procedure",
+     "zh": "程序、步驟"
+    },
+    {
+     "term": "affected",
+     "zh": "受到影響的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "procedure",
+     "kind": "vocab"
+    },
+    {
+     "text": "affected",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "ESA said the maneuver was \"flawless\" and confirmed the orbiters are both communicating with Earth and are exactly where they are supposed to be.",
+   "p": 0,
+   "i": 11,
+   "zh": "歐洲太空總署表示，這項機動動作「完美無瑕」，並證實兩個軌道器都正在與地球通訊，且確實位於它們應該在的位置。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "flawless",
+     "zh": "完美無瑕的"
+    },
+    {
+     "term": "communicating",
+     "zh": "通訊中"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "flawless",
+     "kind": "vocab"
+    },
+    {
+     "text": "communicating",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The agencies also released the first photo of Mercury taken by BepiColombo's main science camera.",
+   "p": 0,
+   "i": 12,
+   "zh": "各機構也發布了由貝比可倫坡號主要科學相機拍攝的第一張水星照片。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "release",
+     "zh": "發布、釋出"
+    },
+    {
+     "term": "camera",
+     "zh": "相機、攝影機"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "released",
+     "kind": "vocab"
+    },
+    {
+     "text": "camera",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The image shows Mercury as a gray, cratered crescent and was taken on October 18, which ESA says was the only day the camera could capture the entire planet in a single shot.",
+   "p": 0,
+   "i": 13,
+   "zh": "這張影像顯示水星呈灰色、佈滿坑洞的殘月狀，拍攝於 10 月 18 日。歐洲太空總署表示，這是相機唯一能在單一鏡頭中捕捉整顆行星的一天。",
+   "grammar": "使用過去分詞作為形容詞修飾名詞。",
+   "vocab": [
+    {
+     "term": "cratered",
+     "zh": "佈滿坑洞的"
+    },
+    {
+     "term": "crescent",
+     "zh": "新月形、眉形"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cratered",
+     "kind": "vocab"
+    },
+    {
+     "text": "crescent",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "After the separation, JAXA's Mio orbiter entered its final orbit, while ESA's MPO started reconfiguring itself to release a sunshield that was used to protect Mio on the way to Mercury — another challenging procedure, scheduled for December 16.",
+   "p": 0,
+   "i": 14,
+   "zh": "分離後，日本宇宙航空研究開發機構的 Mio 軌道器進入了最終軌道，而歐洲太空總署的 MPO 則開始重新配置，以釋放在前往水星途中用於保護 Mio 的遮陽板——這是另一項具挑戰性的程序，預定於 12 月 16 日進行。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reconfigure",
+     "zh": "重新配置"
+    },
+    {
+     "term": "sunshield",
+     "zh": "遮陽板"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reconfiguring",
+     "kind": "vocab"
+    },
+    {
+     "text": "sunshield",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Then MPO will slowly move toward its own final orbit, which it is expected to reach in March.",
+   "p": 0,
+   "i": 15,
+   "zh": "接著，MPO 將緩慢移向其最終軌道，預計在 3 月到達。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "slowly",
+     "zh": "緩慢地"
+    },
+    {
+     "term": "reach",
+     "zh": "到達、抵達"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "slowly",
+     "kind": "vocab"
+    },
+    {
+     "text": "reach",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The two orbiters carry different scientific instruments and can cover both the northern and southern hemispheres of Mercury with the same accuracy.",
+   "p": 0,
+   "i": 16,
+   "zh": "這兩個軌道器攜帶不同的科學儀器，並且能夠以相同的精確度涵蓋水星的南北半球。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "scientific instruments",
+     "zh": "科學儀器"
+    },
+    {
+     "term": "hemisphere",
+     "zh": "半球"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "scientific instruments",
+     "kind": "fin"
+    },
+    {
+     "text": "hemispheres",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In contrast, NASA's MESSENGER — the only previous spacecraft to enter Mercury orbit — was primarily focused on the northern hemisphere.",
+   "p": 0,
+   "i": 17,
+   "zh": "相比之下，美國國家航空暨太空總署的「信使號」——唯一先前進入水星軌道的太空船——主要聚焦於北半球。",
+   "grammar": "使用 In contrast 表對比。",
+   "vocab": [
+    {
+     "term": "In contrast",
+     "zh": "相比之下"
+    },
+    {
+     "term": "primarily",
+     "zh": "主要地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "In contrast",
+     "kind": "phrase"
+    },
+    {
+     "text": "primarily",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Named after Italian engineer and mathematician Giuseppe \"Bepi\" Colombo — who studied Mercury's peculiar rotation and proposed trajectories that enabled NASA's first flybys of the planet in 1974 — BepiColombo launched on an Ariane 5 rocket from Europe's Spaceport near Kourou, French Guiana, in October 2018.",
+   "p": 0,
+   "i": 18,
+   "zh": "「貝比可倫坡號」以義大利工程師兼數學家朱塞佩·「貝比」·科倫坡命名，他曾研究水星奇特的自轉並提出軌跡方案，促成了美國國家航空暨太空總署 1974 年對該行星的首次飛越。該探測器於 2018 年 10 月在法屬圭亞那庫魯附近的歐洲太空港由亞利安 5 號火箭發射升空。",
+   "grammar": "使用過去分詞片語作後置修飾語。",
+   "vocab": [
+    {
+     "term": "mathematician",
+     "zh": "數學家"
+    },
+    {
+     "term": "rotation",
+     "zh": "自轉、旋轉"
+    },
+    {
+     "term": "flyby",
+     "zh": "飛越"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rotation",
+     "kind": "fin"
+    },
+    {
+     "text": "flybys",
+     "kind": "fin"
+    },
+    {
+     "text": "launched",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Since then, it has traveled more than 6 billion miles (10 billion kilometers).",
+   "p": 0,
+   "i": 19,
+   "zh": "自那時以來，它已經旅行了超過 60 億英里（100 億公里）。",
+   "grammar": "使用現在完成式表達持續到現在的動作。",
+   "vocab": [
+    {
+     "term": "travel",
+     "zh": "旅行、行進"
+    },
+    {
+     "term": "billion",
+     "zh": "十億"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has traveled",
+     "kind": "grammar"
+    },
+    {
+     "text": "billion",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Mercury is the least studied of the inner planets of the solar system, and the proximity of the sun makes exploring it particularly difficult, because of the star's immense gravitational pull and punishing heat.",
+   "p": 0,
+   "i": 20,
+   "zh": "水星是太陽系內行星中研究最少的，且太陽的近距離使得探索水星格外困難，因為恆星巨大的引力和嚴酷的高溫。",
+   "grammar": "使用 superlative 最高級形容詞。",
+   "vocab": [
+    {
+     "term": "proximity",
+     "zh": "接近、鄰近"
+    },
+    {
+     "term": "gravitational pull",
+     "zh": "引力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "least",
+     "kind": "grammar"
+    },
+    {
+     "text": "proximity",
+     "kind": "vocab"
+    },
+    {
+     "text": "gravitational pull",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The planet's surface temperatures can reach about 800 degrees Fahrenheit (430 degrees Celsius) during the day.",
+   "p": 0,
+   "i": 21,
+   "zh": "白天時，該行星表面的溫度可達到約 800 華氏度（430 攝氏度）。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "surface temperature",
+     "zh": "表面溫度"
+    },
+    {
+     "term": "Fahrenheit",
+     "zh": "華氏溫標"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "surface temperatures",
+     "kind": "fin"
+    },
+    {
+     "text": "Fahrenheit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The BepiColombo mission previously faced an 11-month delay in its arrival to Mercury after a propulsion system problem in 2024 forced engineers to rethink its route.",
+   "p": 0,
+   "i": 22,
+   "zh": "貝比可倫坡號任務先前在 2024 年發生推進系統問題後，面臨了長達 11 個月的抵達水星延誤，迫使工程師重新思考其飛行路線。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "delay",
+     "zh": "延誤"
+    },
+    {
+     "term": "propulsion system",
+     "zh": "推進系統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "delay",
+     "kind": "vocab"
+    },
+    {
+     "text": "propulsion system",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The start of the scientific leg of the mission is currently planned for April 2027.",
+   "p": 0,
+   "i": 23,
+   "zh": "該任務科學階段的啟動目前計畫於 2027 年 4 月進行。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "scientific leg",
+     "zh": "科學任務階段"
+    },
+    {
+     "term": "planned",
+     "zh": "計畫的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "scientific leg",
+     "kind": "fin"
+    },
+    {
+     "text": "planned",
+     "kind": "vocab"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 2,
+  "prompt_tokens": 2262,
+  "completion_tokens": 9351,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 2,
+    "prompt_tokens": 2262,
+    "completion_tokens": 9351,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

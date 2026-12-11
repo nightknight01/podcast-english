@@ -1,0 +1,1596 @@
+{
+ "id": "ar_04aada17bfbc",
+ "source_id": "ar_04aada17bfbc",
+ "kind": "article",
+ "title": "'American Pie' singer Don McLean has died at 81",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/10/entertainment/don-mclean-death",
+ "apple": "",
+ "created": "2026-12-10T23:40:33+08:00",
+ "notice": "",
+ "topic": "生活",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Don McLean, the singer-songwriter whose eulogy for the American dream set on the \"day the music died\" in the song \"American Pie\" became a nostalgic anthem for generations, died Thursday.",
+   "p": 0,
+   "i": 1,
+   "zh": "創作「美國派」、以歌中「音樂死去的那天」悼念美國夢而成為好幾代人懷舊國歌的創作歌手唐·麥克林於週四逝世。",
+   "grammar": "使用 whose 引導的所有格關係代間子句來修飾先行詞。",
+   "vocab": [
+    {
+     "term": "singer-songwriter",
+     "zh": "創作歌手"
+    },
+    {
+     "term": "eulogy",
+     "zh": "頌詞、悼文"
+    },
+    {
+     "term": "anthem",
+     "zh": "國歌、頌歌"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "whose",
+     "kind": "grammar"
+    },
+    {
+     "text": "singer-songwriter",
+     "kind": "vocab"
+    },
+    {
+     "text": "eulogy",
+     "kind": "vocab"
+    },
+    {
+     "text": "anthem",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He was 81.",
+   "p": 0,
+   "i": 2,
+   "zh": "享壽 81 歲。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "McLean died at a hospital in Palm Springs, California of cardiac arrest brought on by complications of heart disease, his brand manager Kirt Webster said in a statement.",
+   "p": 0,
+   "i": 3,
+   "zh": "他的品牌經理科特·韋伯斯特在聲明中表示，麥克林因心臟病併發症引發心臟驟停，在加州棕櫚泉的一家醫院過世。",
+   "grammar": "使用過去分詞片語 brought on by 修飾 cardiac arrest。",
+   "vocab": [
+    {
+     "term": "cardiac arrest",
+     "zh": "心臟驟停"
+    },
+    {
+     "term": "complications",
+     "zh": "併發症"
+    },
+    {
+     "term": "brand manager",
+     "zh": "品牌經理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cardiac arrest",
+     "kind": "fin"
+    },
+    {
+     "text": "brought on by",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Don was more than a songwriter, he was a musical genius.",
+   "p": 0,
+   "i": 4,
+   "zh": "「唐不只是個詞曲作家，他是一位音樂奇才。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "musical genius",
+     "zh": "音樂天才"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "musical genius",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "His stylistic ways and approach to crafting a song was unparalleled,\" Webster's statement said.",
+   "p": 0,
+   "i": 5,
+   "zh": "韋伯斯特的聲明表示：「他獨特的風格與創作歌曲的方法是無與倫比的。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "unparalleled",
+     "zh": "無與倫比的"
+    },
+    {
+     "term": "crafting",
+     "zh": "精心創作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "unparalleled",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "McLean had seven top 10 Billboard hits in the 1970s and early '80s — including \"Castles in the Air\" and \"Vincent (Starry, Starry Night)\" — but he will forever be associated with the song stirred by the 1959 death of Buddy Holly, \"American Pie,\" which has inspired everyone from Garth Brooks and John Mayer to \"Weird Al\" Yankovic and Madonna.",
+   "p": 0,
+   "i": 6,
+   "zh": "麥克林在 1970 年代和 80 年代初有七首告示牌前 10 名熱門歌曲——包括《空中樓閣》和《文森（繁星點點的夜）》——但他永遠與因巴迪·霍利 1959 年逝世而激發靈感、並啟發了從加斯·布魯克斯、約翰·梅爾到「怪人奧爾」揚科維奇與瑪丹娜等所有人的歌曲《美國派》聯繫在一起。",
+   "grammar": "使用被動語態 will forever be associated with 表達永恆的連結。",
+   "vocab": [
+    {
+     "term": "Billboard hits",
+     "zh": "告示牌熱門歌曲"
+    },
+    {
+     "term": "associated with",
+     "zh": "與...聯想在一起"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Billboard hits",
+     "kind": "fin"
+    },
+    {
+     "text": "be associated with",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "(Madonna's version of \"American Pie\" entered the UK singles chart at No. 1 in 2000.)",
+   "p": 0,
+   "i": 7,
+   "zh": "（瑪丹娜版本的《美國派》於 2000 年打入英國單曲榜冠軍。）",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "singles chart",
+     "zh": "單曲排行榜"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "singles chart",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "McLean was inducted into the Songwriters Hall of Fame in 2004 and \"American Pie\" was inducted into the Grammy Hall of Fame in 2002.",
+   "p": 0,
+   "i": 8,
+   "zh": "麥克林於 2004 年入選詞曲作家名人堂，《美國派》則於 2002 年入選葛萊美名人堂。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inducted into",
+     "zh": "入選、納入名人堂"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inducted into",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"American Pie\" was also voted No. 5 in a poll of the 365 Songs of the Century compiled by the Recording Industry Association of America and the National Endowment for the Arts, alongside \"Respect\" by Aretha Franklin and \"This Land Is Your Land\" by Woody Guthrie.",
+   "p": 0,
+   "i": 9,
+   "zh": "《美國派》也在美國唱片業協會與國家藝術基金會編纂的世紀 365 首歌曲民調中被選為第 5 名，與艾瑞莎·弗蘭克林的《尊重》和伍迪·格思里的《這片土地是你的土地》並列。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Recording Industry Association of America",
+     "zh": "美國唱片業協會"
+    },
+    {
+     "term": "National Endowment for the Arts",
+     "zh": "美國國家藝術基金會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Recording Industry Association of America",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"I've heard whole bars burst into this song when I've been across the room,\" McLean told The Associated Press in 2022.",
+   "p": 0,
+   "i": 10,
+   "zh": "「當我在房間另一頭時，我聽過整個酒吧的人突然唱起這首歌，」麥克林 2022 年告訴美聯社。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "burst into",
+     "zh": "突然開始（唱歌等）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "burst into",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"And they're so happy singing it that I realized, 'You don't really have to worry about how well you sing this song anymore.",
+   "p": 0,
+   "i": 11,
+   "zh": "「他們唱得那麼開心，以至於我意識到，『你真的再也不用擔心這首歌你唱得有多好了。』」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Even sung badly, people are really happy with it.'\"",
+   "p": 0,
+   "i": 12,
+   "zh": "「就算唱得不好，大家也真的很喜歡它。」",
+   "grammar": "使用分詞構句 Even sung badly 省略主詞與be動詞。",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "Even sung badly",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"American Pie\" uses the 1959 plane crash that killed musicians Buddy Holly, Ritchie Valens and Jiles P. Richardson to look back at the loss of the American dream.",
+   "p": 0,
+   "i": 13,
+   "zh": "《美國派》利用 1959 年奪走音樂人巴迪·霍利、里奇·瓦倫斯和吉爾斯·P·理查森生命的墜機事件，來回顧美國夢的喪失。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "plane crash",
+     "zh": "飛機失事"
+    },
+    {
+     "term": "look back at",
+     "zh": "回顧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "plane crash",
+     "kind": "phrase"
+    },
+    {
+     "text": "look back at",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The song is packed with cultural references, from Chevrolet to nursery rhymes, while namechecking The Byrds, John Lennon, Charles Manson and James Dean.",
+   "p": 0,
+   "i": 14,
+   "zh": "這首歌充滿了文化典故，從雪佛蘭到童謠，同時點名了飛鳥樂隊、約翰·藍儂、查爾斯·曼森和詹姆斯·狄恩。",
+   "grammar": "使用 while 引導的分詞構句表示同時進行的動作。",
+   "vocab": [
+    {
+     "term": "cultural references",
+     "zh": "文化典故"
+    },
+    {
+     "term": "nursery rhymes",
+     "zh": "童謠"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cultural references",
+     "kind": "phrase"
+    },
+    {
+     "text": "while",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The lyrics — dreamlike and impressionistic — have been pored over for decades, dissected for meaning.",
+   "p": 0,
+   "i": 15,
+   "zh": "這些歌詞——如夢似幻且充滿印象派色彩——幾十年來一直被細細研讀、剖析其含義。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dreamlike",
+     "zh": "如夢幻般的"
+    },
+    {
+     "term": "impressionistic",
+     "zh": "印象派的"
+    },
+    {
+     "term": "pore over",
+     "zh": "仔細研讀"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "\"I'm not a genius like Bob Dylan or somebody like that,\" he told the AP.",
+   "p": 0,
+   "i": 16,
+   "zh": "「我不是像鮑布·狄倫那樣的天才，」他告訴美聯社。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "\"I am an inventor.",
+   "p": 0,
+   "i": 17,
+   "zh": "「我是一個發明家。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inventor",
+     "zh": "發明家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inventor",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "I'm a little bit probably more like Paul Simon in some ways.",
+   "p": 0,
+   "i": 18,
+   "zh": "「在某些方面，我可能更像保羅·賽門一點。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I'm careful with my use of language.",
+   "p": 0,
+   "i": 19,
+   "zh": "「我很謹慎使用語言。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "be careful with",
+     "zh": "對...謹慎"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "I don't just have this wonderful talent.",
+   "p": 0,
+   "i": 20,
+   "zh": "「我不是只有這種奇妙的天賦。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I have a limited talent.",
+   "p": 0,
+   "i": 21,
+   "zh": "「我有的是有限的天賦。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "limited talent",
+     "zh": "有限的天賦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "limited talent",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But I know what I want and I know when an idea really excites me.",
+   "p": 0,
+   "i": 22,
+   "zh": "「但我知道我要什麼，也知道什麼時候一個點子真的讓我興奮。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "And then I lose myself in it.\"",
+   "p": 0,
+   "i": 23,
+   "zh": "「然後我就全神貫注其中。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "lose oneself in",
+     "zh": "全神貫注、沉浸於"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "Like many of his songs, the music and lyrics tumbled out of him.",
+   "p": 0,
+   "i": 24,
+   "zh": "就像他的許多歌曲一樣，音樂和歌詞自然而然地從他心中湧現。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tumble out",
+     "zh": "湧現、傾瀉而出"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "\"I'm just a simple person.",
+   "p": 0,
+   "i": 25,
+   "zh": "「我只是一個簡單的人。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I hear these things in my head and they come out of my mouth.",
+   "p": 0,
+   "i": 26,
+   "zh": "「我腦海中聽到這些東西，然後它們就從我嘴裡吐出來。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "The same with 'Vincent.'",
+   "p": 0,
+   "i": 27,
+   "zh": "「《文森》也是一樣。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I just looked at the painting and wrote the song.",
+   "p": 0,
+   "i": 28,
+   "zh": "「我只是看著那幅畫就寫了這首歌。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "I that's what I do.",
+   "p": 0,
+   "i": 29,
+   "zh": "「我，那就是我做的事。」",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Words and lyrics come together.\"",
+   "p": 0,
+   "i": 30,
+   "zh": "「字詞與歌詞就這樣融合在一起。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "come together",
+     "zh": "結合、匯聚"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "come together",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "McLean was 13, living in a suburban, middle class home in New Rochelle, New York, when the 1959 crash occurred.",
+   "p": 0,
+   "i": 31,
+   "zh": "1959年股市崩盤發生時，13歲的麥克lean住在紐約州新羅雪爾市郊的中產階級家庭。",
+   "grammar": "使用分詞構句 living 表示同時進行的動作。",
+   "vocab": [
+    {
+     "term": "crash",
+     "zh": "（股市）崩盤"
+    },
+    {
+     "term": "suburban",
+     "zh": "郊區的"
+    },
+    {
+     "term": "middle class",
+     "zh": "中產階級"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crash",
+     "kind": "fin"
+    },
+    {
+     "text": "middle class",
+     "kind": "phrase"
+    },
+    {
+     "text": "living in",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "He had bronchial asthma, prompting the description of him in \"American Pie\" as \"a lonely teenage broncin' buck.\"",
+   "p": 0,
+   "i": 32,
+   "zh": "他患有支氣管氣喘，這促使《美國派》將他形容為「一個寂寞的青少年縱馬者」。",
+   "grammar": "用分詞構句 prompting 來補充說明前句引發的結果。",
+   "vocab": [
+    {
+     "term": "prompt",
+     "zh": "促使、引發"
+    },
+    {
+     "term": "bronchial asthma",
+     "zh": "支氣管氣喘"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bronchial asthma",
+     "kind": "phrase"
+    },
+    {
+     "text": "prompting",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The \"sacred store\" he sings about was the House of Music on Main Street, where he bought records and his first guitar.",
+   "p": 0,
+   "i": 33,
+   "zh": "他歌中所唱的「神聖商店」是主街上的音樂之家，他在那裡買了唱片和他的第一把吉他。",
+   "grammar": "使用關係代間詞 where 引導子句修飾 Main Street。",
+   "vocab": [
+    {
+     "term": "records",
+     "zh": "唱片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "records",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Young McLean was a paperboy — \"every paper I'd deliver\" — and adored Elvis, Gene Vincent, Bo Diddley but especially Holly, whose death deeply affected him.",
+   "p": 0,
+   "i": 34,
+   "zh": "年輕的麥克lean曾是個送報生——「我送出的每一份報紙」——並且崇拜艾維斯、吉恩·文森、博·迪德利，特別是荷莉，他的死對他打擊極深。",
+   "grammar": "用破折號插入補充說明，whose 引導所有格關係子句。",
+   "vocab": [
+    {
+     "term": "paperboy",
+     "zh": "送報生"
+    },
+    {
+     "term": "adore",
+     "zh": "崇拜、熱愛"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "paperboy",
+     "kind": "vocab"
+    },
+    {
+     "text": "whose",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"I was in absolute shock.",
+   "p": 0,
+   "i": 35,
+   "zh": "「我當時震驚絕倫。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "absolute shock",
+     "zh": "絕對的震驚"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "absolute shock",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "I may have actually cried,\" he said in the 2022 feature documentary, \"The Day the Music Died: The Story of Don McLean's 'American Pie.'\"",
+   "p": 0,
+   "i": 36,
+   "zh": "我可能真的哭了，」他在2022年的長篇紀錄片《音樂死去的那天：唐·麥克lean〈美國派〉的故事》中說道。",
+   "grammar": "情態動詞 may have 搭配過去分詞表示對過去事物的推測。",
+   "vocab": [
+    {
+     "term": "feature documentary",
+     "zh": "長篇紀錄片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "may have",
+     "kind": "grammar"
+    },
+    {
+     "text": "feature documentary",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "McLean paid his dues in the New York club scene in the late '60s and even performed free on behalf of Pete Seeger's efforts to clean up the Hudson River.",
+   "p": 0,
+   "i": 37,
+   "zh": "麥克lean在60年代末期於紐約俱樂部界熬出頭，甚至免費為皮特·西格清理哈德遜河的行動出力表演。",
+   "grammar": "pay one's dues 為慣用語，意指付出代價或熬出頭。",
+   "vocab": [
+    {
+     "term": "pay one's dues",
+     "zh": "熬出頭、付出努力"
+    },
+    {
+     "term": "on behalf of",
+     "zh": "代表..."
+    }
+   ],
+   "keywords": [
+    {
+     "text": "on behalf of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "In 1968, McLean earned a bachelor's from Iona College with a major in finance and a minor in philosophy.",
+   "p": 0,
+   "i": 38,
+   "zh": "1968年，麥克lean獲得愛奧納學院的學士學位，主修財務，副修哲學。",
+   "grammar": "with 引導附帶狀況，說明主副修領域。",
+   "vocab": [
+    {
+     "term": "bachelor's",
+     "zh": "學士學位"
+    },
+    {
+     "term": "finance",
+     "zh": "財務、金融"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bachelor's",
+     "kind": "vocab"
+    },
+    {
+     "text": "finance",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "His first album, \"Tapestry,\" was turned down by several labels because of his insistence on retaining his own publishing rights.",
+   "p": 0,
+   "i": 39,
+   "zh": "他的第一張專輯《織錦》被幾家唱片公司拒絕，因為堅持保留自己的出版權。",
+   "grammar": "because of 後面接名詞片語表達原因。",
+   "vocab": [
+    {
+     "term": "turn down",
+     "zh": "拒絕"
+    },
+    {
+     "term": "publishing rights",
+     "zh": "出版權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "turned down",
+     "kind": "phrase"
+    },
+    {
+     "text": "because of",
+     "kind": "grammar"
+    },
+    {
+     "text": "publishing rights",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "But it produced the modest hits \"Castles in the Air\" and \"And I Love You So.\"",
+   "p": 0,
+   "i": 40,
+   "zh": "但它製作出了溫和的暢銷曲《空中樓閣》和《我也愛你》。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "modest",
+     "zh": "適度的、不大的"
+    },
+    {
+     "term": "castles in the air",
+     "zh": "空中樓閣、空想"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "modest hits",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Neither \"American Pie\" the album nor its title single won Grammy Awards in 1972.",
+   "p": 0,
+   "i": 41,
+   "zh": "專輯《美國派》及其同名單曲在1972年均未贏得葛萊美獎。",
+   "grammar": "Neither... nor... 連接兩個主語表示兩者皆非。",
+   "vocab": [
+    {
+     "term": "title single",
+     "zh": "同名單曲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Neither",
+     "kind": "grammar"
+    },
+    {
+     "text": "title single",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The album lost out to the starry \"The Concert for Bangladesh,\" while song of the year and record of the year honors both went to \"The First Time Ever I Saw Your Face\" by Roberta Flack.",
+   "p": 0,
+   "i": 42,
+   "zh": "這張專輯輸給了眾星雲集的《孟加拉演唱會》，而年度歌曲與年度唱片大獎則雙雙頒給羅伯塔·弗拉克演唱的《我第一次看見你的臉》。",
+   "grammar": "lose out to 表示在競爭中輸給...",
+   "vocab": [
+    {
+     "term": "lose out to",
+     "zh": "輸給..."
+    },
+    {
+     "term": "honors",
+     "zh": "榮譽、大獎"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "lost out to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Even so, music writer Steve Baltin in \"Anthems We Love\" writes \"American Pie\" transcends age, gender and ethnicity.",
+   "p": 0,
+   "i": 43,
+   "zh": "即便如此，音樂作家史蒂夫·巴爾廷在《我們喜愛的讚歌》中寫道，《美國派》超越了年齡、性別和種族。",
+   "grammar": "Even so 表示「即便如此、雖然如此」。",
+   "vocab": [
+    {
+     "term": "transcend",
+     "zh": "超越"
+    },
+    {
+     "term": "ethnicity",
+     "zh": "種族"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Even so",
+     "kind": "phrase"
+    },
+    {
+     "text": "transcends",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"It is one of those songs handed down from generation to generation, and a big part of the magic of the song is McLean's undeniable and obvious love of music.\"",
+   "p": 0,
+   "i": 44,
+   "zh": "「它是那種代代相傳的歌曲之一，而這首歌魔力的一大部份，在於麥克lean無庸置疑且顯而易見對音樂的愛。」",
+   "grammar": "one of those + 名詞複數 + 關代子句的常見句型。",
+   "vocab": [
+    {
+     "term": "hand down",
+     "zh": "流傳、代代相傳"
+    },
+    {
+     "term": "undeniable",
+     "zh": "無庸置疑的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "handed down",
+     "kind": "phrase"
+    },
+    {
+     "text": "one of those songs",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Although McLean wanted \"American Pie\" to end the album as a summation of his thoughts, it ended up opening the set and a 3-minute version was released without his approval.",
+   "p": 0,
+   "i": 45,
+   "zh": "儘管麥克lean希望《美國派》作為專輯的結尾來總結他的想法，但它最終卻成了開場曲，且在未經他同意的情況下發行了3分鐘版本。",
+   "grammar": "Although引導讓步子句，end up + V-ing 表示「結果...」。",
+   "vocab": [
+    {
+     "term": "summation",
+     "zh": "總結"
+    },
+    {
+     "term": "approval",
+     "zh": "同意、批准"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Although",
+     "kind": "grammar"
+    },
+    {
+     "text": "ended up",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But there were few other compromises along the way.",
+   "p": 0,
+   "i": 46,
+   "zh": "但一路走來，幾乎沒有其他妥協。",
+   "grammar": "along the way 表示「一路上、過程中」。",
+   "vocab": [
+    {
+     "term": "compromise",
+     "zh": "妥協"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "along the way",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"I was going to have it the way I wanted it because I realized I may never get to do this again,\" he said.",
+   "p": 0,
+   "i": 47,
+   "zh": "「我打算按照我要的方式呈現，因為我意識到我可能再也沒有機會這樣做了，」他說。",
+   "grammar": "be going to 表達過去的意圖。",
+   "vocab": [
+    {
+     "term": "realize",
+     "zh": "意識到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "was going to",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Asked for advice, he answered: \"Follow your instincts, man.",
+   "p": 0,
+   "i": 48,
+   "zh": "當被問及建議時，他回答：「聽從你的直覺，老兄。",
+   "grammar": "過去分詞片語 Asked for advice 作為簡化的被動分詞構句。",
+   "vocab": [
+    {
+     "term": "instinct",
+     "zh": "直覺"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Asked for",
+     "kind": "grammar"
+    },
+    {
+     "text": "instincts",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "If you like it and everybody says it's wrong, it's probably righter than you ever thought.\"",
+   "p": 0,
+   "i": 49,
+   "zh": "如果你喜歡它，而大家都說錯了，它可能比你想像的還要對。」",
+   "grammar": "使用形容詞比較級 righter 來表達程度。",
+   "vocab": [
+    {
+     "term": "probably",
+     "zh": "很可能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "righter",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The shows and movies that have used \"American Pie\" includes Netflix's \"Stranger Things\"; Marvel's \"Black Widow\" movie; the seminal sitcom \"The Office,\" starring Steve Carell; and \"Charlie Wilson's War,\" with Tom Hanks and Julia Roberts.",
+   "p": 0,
+   "i": 50,
+   "zh": "使用過《美國派》的節目和電影包括Netflix的《怪奇物語》；漫威的《黑寡婦》電影；由史提夫·卡爾主演的開創性情境喜劇《辦公室瘋雲》；以及由湯姆·漢克斯和茱莉亞·羅勃茲主演的《查理威爾森的戰爭》。",
+   "grammar": "關係代間詞 that have used 引導修飾 shows and movies。",
+   "vocab": [
+    {
+     "term": "seminal",
+     "zh": "開創性的、具重大影響的"
+    },
+    {
+     "term": "sitcom",
+     "zh": "情境喜劇"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "that have used",
+     "kind": "grammar"
+    },
+    {
+     "text": "seminal",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In 2015, he auctioned the song's original manuscript for over $1 million.",
+   "p": 0,
+   "i": 51,
+   "zh": "2015年，他以超過100萬美元的價格拍賣了這首歌的原版手稿。",
+   "grammar": "for 引導價格或金額。",
+   "vocab": [
+    {
+     "term": "auction",
+     "zh": "拍賣"
+    },
+    {
+     "term": "manuscript",
+     "zh": "手稿"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "auctioned",
+     "kind": "vocab"
+    },
+    {
+     "text": "manuscript",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In 2023, at a White House State Dinner, South Korea President Yoon Suk Yeol stole the show with his rendition of \"American Pie.\"",
+   "p": 0,
+   "i": 52,
+   "zh": "2023年，在白宮國宴上，南韓總統尹錫悅以其對《美國派》的詮釋搶盡了風頭。",
+   "grammar": "steal the show 為慣用語，意指「搶風頭、成為全場焦點」。",
+   "vocab": [
+    {
+     "term": "steal the show",
+     "zh": "搶盡風頭、成為焦點"
+    },
+    {
+     "term": "rendition",
+     "zh": "演繹、表演"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rendition",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "His third album, \"Don McLean,\" was a No. 23 LP and included a top 30 song, \"Dreidel.\"",
+   "p": 0,
+   "i": 53,
+   "zh": "他的第三張專輯《唐·麥克lean》是一張排名第23的LP，並收錄了一首進入前30名的歌曲《陀螺》。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "LP",
+     "zh": "長期播放唱片、黑膠唱片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LP",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Other albums included \"Playin' Favorites,\" \"Homeless Brother\" and \"The River of Love.″ He had hits again with \"Chain Lightning,\" including a cover of Roy Orbison's hit \"Crying\" and the top 30 hit \"Since I Don't Have You.\"",
+   "p": 0,
+   "i": 54,
+   "zh": "其他專輯包括《玩轉最愛》、《無家可歸的兄弟》和《愛之河》。他以《連鎖閃電》再度締造熱銷，其中包括對羅伊·歐比森熱門曲《哭泣》的翻唱以及進入前30名的熱門曲《既然我沒有你》。",
+   "grammar": "including 引導包含的範圍。",
+   "vocab": [
+    {
+     "term": "cover",
+     "zh": "翻唱歌曲"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "including",
+     "kind": "grammar"
+    },
+    {
+     "text": "cover",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "In the 1970s, McLean went through rough times.",
+   "p": 0,
+   "i": 55,
+   "zh": "在1970年代，麥克lean經歷了艱難的時期。",
+   "grammar": "go through 為片語，意指「經歷、度過」。",
+   "vocab": [
+    {
+     "term": "go through",
+     "zh": "經歷、遭受"
+    },
+    {
+     "term": "rough times",
+     "zh": "艱難時期"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "went through",
+     "kind": "phrase"
+    },
+    {
+     "text": "rough times",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "He had to come to terms with his father's death and working relentlessly caught up with him.",
+   "p": 0,
+   "i": 56,
+   "zh": "他不得不接受父親的去世，而不斷地工作也對他造成了負面影響。",
+   "grammar": "come to terms with 表示「接受、妥協於...」，caught up with 表示「帶來負面影響、找麻煩」。",
+   "vocab": [
+    {
+     "term": "come to terms with",
+     "zh": "接受、妥協於"
+    },
+    {
+     "term": "relentlessly",
+     "zh": "不懈地、不停歇地"
+    },
+    {
+     "term": "catch up with",
+     "zh": "（負面影響）找上門"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "come to terms with",
+     "kind": "phrase"
+    },
+    {
+     "text": "caught up with",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "He got divorced.",
+   "p": 0,
+   "i": 57,
+   "zh": "他離婚了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "get divorced",
+     "zh": "離婚"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "got divorced",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"In 1975 I put myself back together and never looked back.‴ McLean toured deep into his 70s.",
+   "p": 0,
+   "i": 58,
+   "zh": "「1975年我重新振作起來，從此再未回頭。」麥克lean巡演直到70多歲高齡。",
+   "grammar": "put oneself back together 意指「重整旗鼓、重新振作」。",
+   "vocab": [
+    {
+     "term": "put together",
+     "zh": "組合、重整"
+    },
+    {
+     "term": "never look back",
+     "zh": "全心向前、永不回頭"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "put myself back together",
+     "kind": "phrase"
+    },
+    {
+     "text": "never looked back",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"I sing my own version of the American Songbook every night.",
+   "p": 0,
+   "i": 59,
+   "zh": "「我每晚都唱我自己版本的美國歌集。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "songbook",
+     "zh": "歌集、歌曲集"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Songbook",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "I never do the same show twice,\" he told the AP.",
+   "p": 0,
+   "i": 60,
+   "zh": "我從不做相同的表演兩次，」他告訴美聯社。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "twice",
+     "zh": "兩次"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "twice",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"I am not a folkie and I am not a rock 'n' roll guy and I am not a pop singer.",
+   "p": 0,
+   "i": 61,
+   "zh": "我不是民謠歌手，也不是搖滾樂咖，更不是流行歌手。",
+   "grammar": "利用平行結構連用三個否定句，強調自我定位。",
+   "vocab": [
+    {
+     "term": "folkie",
+     "zh": "民謠音樂愛好者或歌手"
+    },
+    {
+     "term": "pop singer",
+     "zh": "流行歌手"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "folkie",
+     "kind": "vocab"
+    },
+    {
+     "text": "pop singer",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "I am what I am.",
+   "p": 0,
+   "i": 62,
+   "zh": "我就是我。",
+   "grammar": "what引導的名詞子句作表語，表達本質。",
+   "vocab": [
+    {
+     "term": "what I am",
+     "zh": "我原本的樣子"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what I am",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "I'm an amalgam of stuff.\"",
+   "p": 0,
+   "i": 63,
+   "zh": "我是各種東西的混合體。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "amalgam",
+     "zh": "混合物、綜合體"
+    },
+    {
+     "term": "stuff"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "He played the Pyramid Stage at Glastonbury in 2011 and Shirley Bassey's version of his \"And I Love You So\" was played at Prince Harry and Meghan Markle's wedding reception in 2018.",
+   "p": 0,
+   "i": 64,
+   "zh": "他在 2011 年登上了格拉斯頓伯里音樂節的金字塔舞台，雪莉·貝西翻唱他的〈And I Love You So〉則在哈利王子與梅根·馬克爾 2018 年的婚禮招待會上播放。",
+   "grammar": "and連接兩個獨立子句，敘述不同時期的成就。",
+   "vocab": [
+    {
+     "term": "wedding reception",
+     "zh": "婚禮招待會、婚宴"
+    },
+    {
+     "term": "version",
+     "zh": "翻唱版本、版本"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wedding reception",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Ellie Goulding recorded a stripped-back version of \"Vincent\" and Ed Sheeran sang the song as a duet with McLean at a Teen Cancer America benefit in 2018.",
+   "p": 0,
+   "i": 65,
+   "zh": "艾莉·高登錄製了〈Vincent〉的簡約不插電版本，艾德·希蘭則在 2018 年美國青少年癌症協會慈善活動上與麥克林合唱了這首歌。",
+   "grammar": "as a duet表示以對唱形式呈現。",
+   "vocab": [
+    {
+     "term": "stripped-back",
+     "zh": "極簡的、去除多餘編曲的"
+    },
+    {
+     "term": "duet",
+     "zh": "二重唱、對唱"
+    },
+    {
+     "term": "benefit",
+     "zh": "慈善義演"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stripped-back",
+     "kind": "vocab"
+    },
+    {
+     "text": "duet",
+     "kind": "vocab"
+    },
+    {
+     "text": "benefit",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "He held the record for the longest song to top the charts until Taylor Swift's 10-minute \"All to Well\" bested it in 2021.",
+   "p": 0,
+   "i": 66,
+   "zh": "他曾保持著登上排行榜冠軍的最長歌曲紀錄，直到泰勒絲 10 分鐘長的〈All Too Well〉在 2021 年打破紀錄。",
+   "grammar": "until引導時間副詞子句，表達直到某事發生前狀態持續。",
+   "vocab": [
+    {
+     "term": "top the charts",
+     "zh": "登上排行榜冠軍"
+    },
+    {
+     "term": "bested",
+     "zh": "勝過、超越"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "top the charts",
+     "kind": "phrase"
+    },
+    {
+     "text": "bested",
+     "kind": "vocab"
+    },
+    {
+     "text": "until",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "(She sent him flowers and a written note.)",
+   "p": 0,
+   "i": 67,
+   "zh": "（她送了他花和一張手寫便條。）",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "written note",
+     "zh": "手寫便條"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "written note",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "McLean was arrested and charged with misdemeanor domestic violence in 2016.",
+   "p": 0,
+   "i": 68,
+   "zh": "麥克林於 2016 年被捕，並被指控犯有輕罪家庭暴力。",
+   "grammar": "be arrested and charged with被動語態結構。",
+   "vocab": [
+    {
+     "term": "misdemeanor",
+     "zh": "輕罪"
+    },
+    {
+     "term": "domestic violence",
+     "zh": "家庭暴力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "misdemeanor",
+     "kind": "vocab"
+    },
+    {
+     "text": "domestic violence",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "He pleaded guilty to four of six charges as part of a plea agreement.",
+   "p": 0,
+   "i": 69,
+   "zh": "作為認罪協議的一部分，他對六項指控中的四項表示認罪。",
+   "grammar": "as part of表達作為...的一部分。",
+   "vocab": [
+    {
+     "term": "pleaded guilty",
+     "zh": "認罪"
+    },
+    {
+     "term": "plea agreement",
+     "zh": "認罪協商"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pleaded guilty",
+     "kind": "phrase"
+    },
+    {
+     "text": "plea agreement",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "It ended his second marriage, to Patrisha McLean, who now runs a domestic violence organization.",
+   "p": 0,
+   "i": 70,
+   "zh": "這結束了他的第二段婚姻，對象是帕特里夏·麥克林，她現在經營一個家庭暴力組織。",
+   "grammar": "逗號後的who引導非限定關係代名詞子句，補充說明前述人物。",
+   "vocab": [
+    {
+     "term": "second marriage",
+     "zh": "第二段婚姻"
+    },
+    {
+     "term": "runs",
+     "zh": "經營、管理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "second marriage",
+     "kind": "phrase"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "For McLean, \"American Pie\" is both a blueprint of his mind at the time and a homage to his musical influences, but also a roadmap for future students of history: \"If it starts young people thinking about Buddy Holly, about rock 'n' roll and that music, and then it teaches them maybe about what else happened in the country, maybe look at a little history, maybe ask why John Kennedy was shot and who did it, maybe ask why all our leaders were shot in the 1960s and who did it, maybe start to look at war and the stupidity of it — if that can happen, then the song really is serving a wonderful purpose and a positive purpose.\"",
+   "p": 0,
+   "i": 71,
+   "zh": "對麥克林而言，〈美國派〉既是他當時心境的藍圖，也是對其音樂影響的致敬，同時也是未來歷史學子的路線圖：「如果這能讓年輕人開始思考巴迪·霍利、搖滾樂和那種音樂，然後也許能教導他們關於這國家還發生了什麼事、去看看一點歷史、也許問問為什麼約翰·甘迺迪被槍殺以及是誰幹的、也許問問為什麼我們所有的領導人在 1960 年代都被槍殺以及是誰幹的、也許開始去看戰爭及其愚蠢之處——如果能做到這些，那麼這首歌確實發揮了奇妙且積極的作用。」",
+   "grammar": "If引導的巨型條件句，結尾才帶出主句。",
+   "vocab": [
+    {
+     "term": "blueprint",
+     "zh": "藍圖"
+    },
+    {
+     "term": "homage",
+     "zh": "致敬"
+    },
+    {
+     "term": "roadmap",
+     "zh": "路線圖、指導方針"
+    },
+    {
+     "term": "serving a purpose",
+     "zh": "發揮作用、達到目的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "blueprint",
+     "kind": "vocab"
+    },
+    {
+     "text": "homage",
+     "kind": "vocab"
+    },
+    {
+     "text": "roadmap",
+     "kind": "vocab"
+    },
+    {
+     "text": "If",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "He is survived by his longtime partner Paris Dylan and children, Wyatt and Jackie, a musician who was the frontwoman for indie rock duo Roan Yellowthorn.",
+   "p": 0,
+   "i": 72,
+   "zh": "他的倖存親屬包括交往多年的伴侶巴黎·狄倫以及孩子們懷亞特和潔琪（獨立搖滾雙人組羅安黃刺柏的前女主唱）。",
+   "grammar": "過去分詞片語後置修飾，或同位語補充說明。",
+   "vocab": [
+    {
+     "term": "is survived by",
+     "zh": "遺留下...（親屬健在）"
+    },
+    {
+     "term": "longtime partner",
+     "zh": "交往多年的伴侶"
+    },
+    {
+     "term": "frontwoman",
+     "zh": "女主唱"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "is survived by",
+     "kind": "phrase"
+    },
+    {
+     "text": "longtime partner",
+     "kind": "phrase"
+    },
+    {
+     "text": "frontwoman",
+     "kind": "vocab"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 3,
+  "prompt_tokens": 2848,
+  "completion_tokens": 11043,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 3,
+    "prompt_tokens": 2848,
+    "completion_tokens": 11043,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

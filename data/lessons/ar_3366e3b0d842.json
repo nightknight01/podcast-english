@@ -1,0 +1,1859 @@
+{
+ "id": "ar_3366e3b0d842",
+ "source_id": "ar_3366e3b0d842",
+ "kind": "article",
+ "title": "Federal hemp THC ban set to make business owners 'felons' overnight",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
+ "apple": "",
+ "created": "2026-12-10T23:39:21+08:00",
+ "notice": "",
+ "topic": "財經",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plant's compounds (cannabinoids).",
+   "p": 0,
+   "i": 1,
+   "zh": "當大麻二酚（hemp）在 2018 年合法化時，它為飲料、軟糖、藥膏以及其他含有該植物化合物（大麻素）的產品開啟了一個蓬勃發展的數十億美元產業。",
+   "grammar": "opened the doors for 用來表示「為……敞開大門、創造契機」。",
+   "vocab": [
+    {
+     "term": "hemp",
+     "zh": "大麻（指工業大麻，幻覺成分低）"
+    },
+    {
+     "term": "cannabinoids",
+     "zh": "大麻素"
+    },
+    {
+     "term": "multibillion-dollar",
+     "zh": "數十億美元的"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "opened the doors for",
+     "kind": "phrase"
+    },
+    {
+     "text": "hemp",
+     "kind": "fin"
+    },
+    {
+     "text": "cannabinoids",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That includes Chris Potratz's Greenlight Natural, which started in 2019 as a boutique dispensary in the Benson historic arts district in Omaha, Nebraska, and has expanded to two stores that now bring in nearly $3 million in total sales and employ 10 people.",
+   "p": 0,
+   "i": 2,
+   "zh": "這包括克里斯·波特拉茲的 Greenlight Natural，該店於 2019 年在內布拉斯加州奧馬哈的本森歷史藝術區以精品大麻藥房起家，現已擴展到兩家店，年總銷售額近 300 萬美元並雇用 10 名員工。",
+   "grammar": "which 引導的非限定關係子代名詞子句，用來補充說明前面的專有名詞。",
+   "vocab": [
+    {
+     "term": "dispensary",
+     "zh": "大麻藥房／醫療大麻配發所"
+    },
+    {
+     "term": "bring in",
+     "zh": "賺進、帶入（收入）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dispensary",
+     "kind": "vocab"
+    },
+    {
+     "text": "bring in",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But as of this Friday, Greenlight Natural's products are set to become federally illegal, as a stricter definition of hemp (banning products that contain greater than 0.4 milligrams of psychoactive compound THC) hits the books.",
+   "p": 0,
+   "i": 3,
+   "zh": "但截至本週五，隨著對大麻更嚴格的定義（禁止含有超過 0.4 毫克精神活性化合物 THC 的產品）正式生效，Greenlight Natural 的產品將成為聯邦法律下的非法商品。",
+   "grammar": "are set to 常用於表示某事「蓄勢待發、預定將要發生」。",
+   "vocab": [
+    {
+     "term": "federally illegal",
+     "zh": "聯邦法律規定非法的"
+    },
+    {
+     "term": "psychoactive",
+     "zh": "具精神活性的（會影響大腦意識的）"
+    },
+    {
+     "term": "hits the books",
+     "zh": "正式生效、登載於法規"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "are set to",
+     "kind": "grammar"
+    },
+    {
+     "text": "psychoactive",
+     "kind": "fin"
+    },
+    {
+     "text": "THC",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"It's like overnight you're a felon,\" Potratz said.",
+   "p": 0,
+   "i": 4,
+   "zh": "「這就像一夜之間你成了重罪犯，」波特拉茲說。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "felon",
+     "zh": "重罪犯"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "felon",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"Yesterday, I'm a local businessman and serving the community, and the next day, I'm a felon.\"",
+   "p": 0,
+   "i": 5,
+   "zh": "「昨天我還是一個服務社區的當地商人，隔天我就成了重罪犯。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "businessman",
+     "zh": "商人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "businessman",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Wanting to nix 'gas station weed' The hemp cannabinoid industry is one of multitudes.",
+   "p": 0,
+   "i": 6,
+   "zh": "意在排除「加油站大麻」：大麻素產業種類繁多。",
+   "grammar": "分詞構句 Wanting to nix... 作為主句的主動補充說明。",
+   "vocab": [
+    {
+     "term": "nix",
+     "zh": "否決、拒絕、排除"
+    },
+    {
+     "term": "multitudes",
+     "zh": "許多、繁多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nix",
+     "kind": "vocab"
+    },
+    {
+     "text": "multitudes",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Farmers, small businesses, craft brewers and mom-and-pop shops cater to a diverse customer base that includes pet owners, parents of children suffering from epileptic seizures, adults of all ages seeking alternatives to alcohol or access to functional, natural products to address concerns such as anxiety, pain and sleep.",
+   "p": 0,
+   "i": 7,
+   "zh": "農夫、小型企業、精釀啤酒商和夫妻店迎合了多元的客戶群，包括寵物主人、癲癇發作兒童的家長、尋找酒精替代品的各年齡層成人，或是尋求功能性天然產品以解決焦慮、疼痛和睡眠等問題的人。",
+   "grammar": "cater to 表示「迎合、滿足……的需求」。",
+   "vocab": [
+    {
+     "term": "cater to",
+     "zh": "迎合、滿足"
+    },
+    {
+     "term": "epileptic seizures",
+     "zh": "癲癇發作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cater to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Since the farm bill's passage in 2018, many of those products have been the subject of federal court cases, federal agency reviews, proposed congressional legislation and the like.",
+   "p": 0,
+   "i": 8,
+   "zh": "自 2018 年農業法案通過以來，許多這類產品一直是聯邦法院案件、聯邦機構審查、國會擬議立法等的主題。",
+   "grammar": "Since... 搭配現在完成式（have been）的經典時間子句句型。",
+   "vocab": [
+    {
+     "term": "farm bill",
+     "zh": "農業法案"
+    },
+    {
+     "term": "legislation",
+     "zh": "立法"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "farm bill",
+     "kind": "fin"
+    },
+    {
+     "text": "legislation",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "But, ultimately, no federal regulatory framework was created, though many states established their own regulations.",
+   "p": 0,
+   "i": 9,
+   "zh": "但最終，並沒有建立任何聯邦監管框架，儘管許多州建立了自己的法規。",
+   "grammar": "though 引導讓步副詞子句。",
+   "vocab": [
+    {
+     "term": "regulatory framework",
+     "zh": "監管框架"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "regulatory framework",
+     "kind": "fin"
+    },
+    {
+     "text": "though",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "At issue is the psychoactive compound THC (tetrahydrocannabinol), which is produced naturally in hemp – albeit at substantially smaller levels than what's found in its sister plant, marijuana.",
+   "p": 0,
+   "i": 10,
+   "zh": "問題的核心在於精神活性化合物 THC（四氫大麻酚），它在大麻中自然產生——儘管其濃度遠低於其姊妹植物大麻（marijuana）中所發現的含量。",
+   "grammar": "At issue is... 倒裝句型，強調焦點所在。",
+   "vocab": [
+    {
+     "term": "at issue",
+     "zh": "爭論中的、問題核心"
+    },
+    {
+     "term": "tetrahydrocannabinol",
+     "zh": "四氫大麻酚（THC）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "At issue is",
+     "kind": "phrase"
+    },
+    {
+     "text": "THC",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "THC cannabinoids also can be synthetically produced from hemp byproducts in a lab.",
+   "p": 0,
+   "i": 11,
+   "zh": "THC 大麻素也可以在實驗室中由大麻副產品合成製造。",
+   "grammar": "can be synthetically produced 被動語態的助動詞用法。",
+   "vocab": [
+    {
+     "term": "synthetically produced",
+     "zh": "合成製造的"
+    },
+    {
+     "term": "byproducts",
+     "zh": "副產品"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "synthetically produced",
+     "kind": "phrase"
+    },
+    {
+     "text": "byproducts",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The lack of federal oversight or regulations, however, also resulted in a large market of unregulated, highly potent, synthetic THC products being sold online and in convenience stores.",
+   "p": 0,
+   "i": 12,
+   "zh": "然而，缺乏聯邦監督或法規，也導致了一個龐大的市場，充斥著在網路和便利商店販售、不受監管且效力極強的合成 THC 產品。",
+   "grammar": "resulted in 表示「導致、造成」。",
+   "vocab": [
+    {
+     "term": "federal oversight",
+     "zh": "聯邦監督"
+    },
+    {
+     "term": "unregulated",
+     "zh": "不受監管的"
+    },
+    {
+     "term": "potent",
+     "zh": "效力強的、強效的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "resulted in",
+     "kind": "phrase"
+    },
+    {
+     "text": "oversight",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Critics, including Kentucky Republican Sen. Mitch McConnell, say they are concerned about the safety of the products and accessibility by teens and children.",
+   "p": 0,
+   "i": 13,
+   "zh": "包括肯塔基州共和黨參議員米奇·麥康奈爾在內的批評者表示，他們擔憂這些產品的安全性以及青少年和兒童取得的便利性。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "accessibility",
+     "zh": "易近性、可取得性"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "accessibility",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "A Republican-led contingent of lawmakers sought to close what they called the \"THC loophole\" in last year's sweeping budget bill.",
+   "p": 0,
+   "i": 14,
+   "zh": "由共和黨主導的議員陣營試圖在去年的廣泛預算法案中堵住他們所謂的「THC 漏洞」。",
+   "grammar": "what they called 作為受詞補語的名詞子句。",
+   "vocab": [
+    {
+     "term": "contingent",
+     "zh": "代表團、派別、陣營"
+    },
+    {
+     "term": "loophole",
+     "zh": "法律漏洞"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "loophole",
+     "kind": "vocab"
+    },
+    {
+     "text": "budget bill",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The definition – which also effectively bans non-psychoactive products, such as CBD gummies and tinctures, that have trace amounts of THC – was set to go into effect last month, but a bipartisan coalition of senators got it extended to Friday.",
+   "p": 0,
+   "i": 15,
+   "zh": "該定義（同時也有效禁止了含有微量 THC 的非精神活性產品，如 CBD 軟糖和酊劑）原定於上個月生效，但跨黨派參議員聯盟將其延期至週五。",
+   "grammar": "was set to go into effect 表示「原本預定生效」。",
+   "vocab": [
+    {
+     "term": "tinctures",
+     "zh": "酊劑（藥酒）"
+    },
+    {
+     "term": "trace amounts",
+     "zh": "微量"
+    },
+    {
+     "term": "bipartisan coalition",
+     "zh": "兩黨聯盟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "was set to",
+     "kind": "grammar"
+    },
+    {
+     "text": "tinctures",
+     "kind": "vocab"
+    },
+    {
+     "text": "bipartisan coalition",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The supporters of the hemp restrictions included some unlikely bedfellows: opponents of marijuana legalization as well as members of the alcohol industry and the state-legal marijuana industry.",
+   "p": 0,
+   "i": 16,
+   "zh": "大麻限制令的支持者包括一些意想不到的同路人：大麻合法化的反對者，以及酒類產業和各州合法大麻產業的成員。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bedfellows",
+     "zh": "同路人、結盟者"
+    },
+    {
+     "term": "opponents",
+     "zh": "反對者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bedfellows",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "As of Thursday, efforts to establish guardrails that would allow certain low-dose hemp THC products while prohibiting synthetics as well as efforts to further delay the ban appeared to be unfruitful.",
+   "p": 0,
+   "i": 17,
+   "zh": "截至週四，建立防護網以允許某些低劑量大麻 THC 產品同時禁止合成品的努力，以及進一步延遲禁令的努力，似乎都徒勞無功。",
+   "grammar": "as of Thursday 表示「截至週四為止」。",
+   "vocab": [
+    {
+     "term": "guardrails",
+     "zh": "防護網、規範機制"
+    },
+    {
+     "term": "unfruitful",
+     "zh": "徒勞無功的、無成果的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as of",
+     "kind": "phrase"
+    },
+    {
+     "text": "guardrails",
+     "kind": "vocab"
+    },
+    {
+     "text": "unfruitful",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Still, legislators and hemp cannabinoid proponents have indicated they plan to fight for hemp cannabinoid regulations in 2027.",
+   "p": 0,
+   "i": 18,
+   "zh": "不過，議員和大麻素支持者已表示，他們計劃在 2027 年為大麻素法規而戰。",
+   "grammar": "have indicated they plan... 省略了that的名詞子句。",
+   "vocab": [
+    {
+     "term": "proponents",
+     "zh": "支持者、倡議者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "proponents",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "On Wednesday, a coalition of hemp businesses filed a lawsuit seeking to block the federal ban.",
+   "p": 0,
+   "i": 19,
+   "zh": "週三，一個大麻企業聯盟提起訴訟，尋求阻止聯邦禁令。",
+   "grammar": "seeking to block 分詞片語作後位修飾。",
+   "vocab": [
+    {
+     "term": "filed a lawsuit",
+     "zh": "提起訴訟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "filed a lawsuit",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Jobs, livelihoods at risk Barring any 11th-hour surprises, hemp cannabinoid makers could soon face a regulatory environment that is all too familiar to those in the marijuana business – a market where their product is federally illegal but potentially supported by a patchwork of state regulations.",
+   "p": 0,
+   "i": 20,
+   "zh": "工作與生計面臨風險：除非出現最後關頭的意外，大麻素製造商很快就會面臨一個對大麻業內人士來說再熟悉不過的監管環境——在那個市場中，他們的產品在聯邦層級是非法的，但可能受到各州法規拼湊而成的支援。",
+   "grammar": "Barring 表示「除非……否則沒有」，為實用的介系詞用法。",
+   "vocab": [
+    {
+     "term": "livelihoods",
+     "zh": "生計"
+    },
+    {
+     "term": "11th-hour",
+     "zh": "最後關頭的"
+    },
+    {
+     "term": "patchwork",
+     "zh": "拼湊而成的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Barring",
+     "kind": "grammar"
+    },
+    {
+     "text": "livelihoods",
+     "kind": "vocab"
+    },
+    {
+     "text": "11th-hour",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "(A handful of states, such as Minnesota and Colorado, have recently passed laws allowing for the sale of certain hemp-derived products in some retailers in addition to dispensaries.)",
+   "p": 0,
+   "i": 21,
+   "zh": "（少數幾個州，例如明尼蘇達州和科羅拉多州，最近通過了法律，允許某些零售商除了大麻藥房外，也可以販售特定的大麻衍生產品。）",
+   "grammar": "such as 用於舉例說明。",
+   "vocab": [
+    {
+     "term": "hemp-derived",
+     "zh": "大麻萃取的、大麻衍生的"
+    },
+    {
+     "term": "retailers",
+     "zh": "零售商"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hemp-derived",
+     "kind": "fin"
+    },
+    {
+     "text": "retailers",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "However, not all hemp cannabinoid makers will be able to survive as a result of the stricter federal definition of hemp.",
+   "p": 0,
+   "i": 22,
+   "zh": "然而，並非所有大麻素製造商都能在更嚴格的聯邦大麻定義下存活下來。",
+   "grammar": "not all 部分否定用法。",
+   "vocab": [
+    {
+     "term": "survive",
+     "zh": "存活、生存"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as a result of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "They could lose access to interstate commerce; lose distribution channels in certain states (or face outright bans); and lose business relationship with ancillary businesses (such as banks, distributors, lawyers) who cut ties amid the federal recriminalization.",
+   "p": 0,
+   "i": 23,
+   "zh": "他們可能會失去州際貿易的管道；失去某些州的經銷管道（或面臨直接禁止）；並且失去與在聯邦重新刑事化期間切斷聯繫的輔助企業（例如銀行、經銷商、律師）的商業關係。",
+   "grammar": "could lose...; lose...; and lose... 平行結構的動詞片語。",
+   "vocab": [
+    {
+     "term": "interstate commerce",
+     "zh": "州際貿易"
+    },
+    {
+     "term": "ancillary businesses",
+     "zh": "週邊產業、輔助企業"
+    },
+    {
+     "term": "recriminalization",
+     "zh": "重新刑事化"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "interstate commerce",
+     "kind": "fin"
+    },
+    {
+     "text": "ancillary businesses",
+     "kind": "phrase"
+    },
+    {
+     "text": "recriminalization",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "More than 36,000 such businesses could close, impacting 225,000 jobs and accounting for $40 billion in lost revenue, according to estimates from Oregon-based Whitney Economics.",
+   "p": 0,
+   "i": 24,
+   "zh": "根據俄勒岡州 Whitney Economics 的估計，超過 36,000 家此類企業可能會倒閉，影響 225,000 個工作機會，並造成 400 美元（應為 400 億美元）的營收損失。",
+   "grammar": "according to 引述來源的常見介系詞片語。",
+   "vocab": [
+    {
+     "term": "impact",
+     "zh": "衝擊、影響"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收、收益"
+    },
+    {
+     "term": "estimates",
+     "zh": "預估值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "estimates",
+     "kind": "fin"
+    },
+    {
+     "text": "according to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Then there are the ripple effects, said Whitney Economics' founder and chief economist, Beau Whitney.",
+   "p": 0,
+   "i": 25,
+   "zh": "Whitney Economics 的創辦人兼首席經濟學家鮑機構（Beau Whitney）表示，還有隨之而來的連鎖效應。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "ripple effects",
+     "zh": "連鎖效應、漣漪效應"
+    },
+    {
+     "term": "chief economist",
+     "zh": "首席經濟學家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ripple effects",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"You're going to have a large number of defaults on loans, a large number of defaults on leases, and you're going to have contract issues on these supplier agreements,\" he said.",
+   "p": 0,
+   "i": 26,
+   "zh": "他說：「你們將會看到大量貸款違約、大量租約違約，並且在這些供應商協議上會出現合約問題。」",
+   "grammar": "You're going to have 表示「將會發生……」。",
+   "vocab": [
+    {
+     "term": "defaults",
+     "zh": "違約"
+    },
+    {
+     "term": "leases",
+     "zh": "租約"
+    },
+    {
+     "term": "supplier agreements",
+     "zh": "供應商協議"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "defaults",
+     "kind": "fin"
+    },
+    {
+     "text": "supplier agreements",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"This is going to have a disruptive force that is going to impact real estate, the automobile industry, the construction industry, the textile industry and the transportation industry.\"",
+   "p": 0,
+   "i": 27,
+   "zh": "「這將產生一種破壞性力量，將衝擊房地產業、汽車業、建築業、紡織業和運輸業。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "disruptive force",
+     "zh": "破壞性力量"
+    },
+    {
+     "term": "textile industry",
+     "zh": "紡織業"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "disruptive force",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The upheaval of the hemp cannabinoid sector comes at an inflection point for the broader cannabis industry.",
+   "p": 0,
+   "i": 28,
+   "zh": "大麻素產業的動盪正值更廣泛的大麻產業的一個轉折點。",
+   "grammar": "comes at an inflection point 表示「正值轉折點」。",
+   "vocab": [
+    {
+     "term": "upheaval",
+     "zh": "動盪、劇變"
+    },
+    {
+     "term": "inflection point",
+     "zh": "轉折點"
+    },
+    {
+     "term": "sector",
+     "zh": "類股"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sector",
+     "kind": "fin"
+    },
+    {
+     "text": "upheaval",
+     "kind": "vocab"
+    },
+    {
+     "text": "inflection point",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Earlier this year, medical marijuana products were rescheduled under the less-restrictive Schedule III.",
+   "p": 0,
+   "i": 29,
+   "zh": "今年稍早，醫療大麻產品被重新分類至限制較少的第三級（Schedule III）。",
+   "grammar": "were rescheduled 被動語態用法。",
+   "vocab": [
+    {
+     "term": "rescheduled",
+     "zh": "重新分類（管制藥品分級）"
+    },
+    {
+     "term": "Schedule III",
+     "zh": "第三級管制藥品"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rescheduled",
+     "kind": "fin"
+    },
+    {
+     "text": "Schedule III",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The rescheduling of all marijuana (which would cover products for recreational use) is being heard before an administrative law judge.",
+   "p": 0,
+   "i": 30,
+   "zh": "所有大麻的重新分類（將涵蓋娛樂用途產品）目前正在行政法法官面前進行聽審。",
+   "grammar": "is being heard 現在進行式被動語態。",
+   "vocab": [
+    {
+     "term": "recreational use",
+     "zh": "娛樂用途"
+    },
+    {
+     "term": "administrative law judge",
+     "zh": "行政法法官"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "recreational use",
+     "kind": "fin"
+    },
+    {
+     "text": "administrative law judge",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"What remains is state law,\" officials for the American Trade Association for Cannabis and Hemp wrote in a statement earlier this month.",
+   "p": 0,
+   "i": 31,
+   "zh": "「剩下的就是各州法律，」美國大麻與工業大麻貿易協會的官員本月初在一份聲明中寫道。",
+   "grammar": "what 帶領的名詞子句作主詞",
+   "vocab": [
+    {
+     "term": "state law",
+     "zh": "州法律"
+    },
+    {
+     "term": "statement",
+     "zh": "聲明"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "What remains",
+     "kind": "grammar"
+    },
+    {
+     "text": "state law",
+     "kind": "fin"
+    },
+    {
+     "text": "statement",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"Every state now decides, through the laws it has already passed, whether THC products are sold within its borders and through which channel.",
+   "p": 0,
+   "i": 32,
+   "zh": "「現在每一個州都透過已經通過的法律，自行決定是否在其境內銷售 THC 產品以及透過什麼管道。",
+   "grammar": "whether 引導名詞子句作受詞",
+   "vocab": [
+    {
+     "term": "decides",
+     "zh": "決定"
+    },
+    {
+     "term": "borders",
+     "zh": "邊界／境內"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "whether",
+     "kind": "grammar"
+    },
+    {
+     "text": "THC products",
+     "kind": "fin"
+    },
+    {
+     "text": "borders",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "For most of the country, that channel is a licensed cannabis dispensary.\"",
+   "p": 0,
+   "i": 33,
+   "zh": "對全國大部分地區而言，那個管道就是有牌照的大麻藥局。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "licensed",
+     "zh": "有執照的"
+    },
+    {
+     "term": "dispensary",
+     "zh": "大麻藥局／醫療大麻配發所"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "licensed",
+     "kind": "vocab"
+    },
+    {
+     "text": "dispensary",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "A diverse customer base In Woodstock, Illinois, customers will come by Stacy McCaskill's small farmhouse, sit for a cup of coffee and have a chat about what's been bothering them – the painful knee that keeps acting up, the insomnia at night – and learn about the cannabinoids that research have shown to be helpful.",
+   "p": 0,
+   "i": 34,
+   "zh": "多元的客戶群。在伊利諾州伍德斯托克，顧客會來找史黛西・麥卡斯基爾的小農舍，坐下來喝杯咖啡，聊聊一直困擾他們的事——那老是發作的疼痛膝蓋、晚上的失眠——並了解研究已證明有幫助的大麻素。",
+   "grammar": "what 帶領的名詞子句作介系詞受詞",
+   "vocab": [
+    {
+     "term": "customer base",
+     "zh": "客戶群"
+    },
+    {
+     "term": "cannabinoids",
+     "zh": "大麻素"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "customer base",
+     "kind": "phrase"
+    },
+    {
+     "text": "cannabinoids",
+     "kind": "fin"
+    },
+    {
+     "text": "what's been bothering them",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"Most of my customers are 65+, never stepped into a dispensary, not marijuana smokers, never in the so-called culture,\" said McCaskill, who started Hempstock Pharms, a seed-to-label cultivator and seller of CBD topicals and tinctures, in 2019.",
+   "p": 0,
+   "i": 35,
+   "zh": "「我的顧客大多在 65 歲以上，從沒踏進過大麻藥局、不抽大麻，也從不屬於所謂的次文化，」麥卡斯基爾說。她在 2019 年創辦了 Hempstock Pharms，這是一家從種子到標籤一條龍的 CBD 外用藥與酊劑種植與銷售商。",
+   "grammar": "非限定關代 who 引導補充說明主詞",
+   "vocab": [
+    {
+     "term": "cultivator",
+     "zh": "種植者／培育商"
+    },
+    {
+     "term": "topicals",
+     "zh": "外用藥膏"
+    },
+    {
+     "term": "tinctures",
+     "zh": "酊劑"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dispensary",
+     "kind": "fin"
+    },
+    {
+     "text": "cultivator",
+     "kind": "vocab"
+    },
+    {
+     "text": "topicals",
+     "kind": "fin"
+    },
+    {
+     "text": "tinctures",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We were successful; we grew 1,000 plants our first year, and I sold out of my laundry room out of the back of my farmhouse,\" she said.",
+   "p": 0,
+   "i": 36,
+   "zh": "「我們很成功；第一年就種了 1,000 株植物，我在農舍後方的洗衣間把產品賣光了，」她說。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sold out",
+     "zh": "賣光"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sold out",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Now we have built a drying barn, we're cGMP-certified (processes that meet Current Good Manufacturing Practice standards), and I have seven employees … well, not anymore.",
+   "p": 0,
+   "i": 37,
+   "zh": "「現在我們建了一間乾燥倉庫，我們通過了 cGMP 認證（符合現行優良製造規範標準的流程），我本來有七個員工……嗯，現在沒有了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cGMP-certified",
+     "zh": "通過現行優良製造規範認證的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cGMP-certified",
+     "kind": "fin"
+    },
+    {
+     "text": "Current Good Manufacturing Practice",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "I laid half of them off.\"",
+   "p": 0,
+   "i": 38,
+   "zh": "我裁掉了一半的人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "laid off",
+     "zh": "資遣／解雇"
+    }
+   ],
+   "keywords": []
+  },
+  {
+   "en": "McCaskill stopped growing hemp as of last month, when the Illinois Hemp Act went into effect, capping total THC at 0.4 mg per container.",
+   "p": 0,
+   "i": 39,
+   "zh": "麥卡斯基爾在上個月生效的《伊利諾州工業大麻法》生效時，便停止種植工業大麻，該法將每個容器的總 THC 限制在 0.4 毫克。",
+   "grammar": "分詞構句 capper 表結果",
+   "vocab": [
+    {
+     "term": "went into effect",
+     "zh": "生效"
+    },
+    {
+     "term": "capping",
+     "zh": "設定上限"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "went into effect",
+     "kind": "phrase"
+    },
+    {
+     "text": "capping",
+     "kind": "vocab"
+    },
+    {
+     "text": "THC",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Hempstock Pharms has received a provisional license for hemp manufacturing, which allows her to source individual hemp-derived cannabinoids to use in production She's now attempting to replicate her products by cobbling together cannabinoid isolates produced from other US hemp growers.",
+   "p": 0,
+   "i": 40,
+   "zh": "Hempstock Pharms 已獲得工業大麻製造的臨時牌照，這讓她能夠採購單獨的大麻素衍生物用於生產。她現在正試圖透過拼湊來自其他美國工業大麻種植者的分離大麻素，來複製她的產品。",
+   "grammar": "which 引導非限定關係代間子句",
+   "vocab": [
+    {
+     "term": "provisional license",
+     "zh": "臨時牌照"
+    },
+    {
+     "term": "cannabinoid isolates",
+     "zh": "大麻素分離物"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "provisional license",
+     "kind": "fin"
+    },
+    {
+     "text": "cobbling together",
+     "kind": "phrase"
+    },
+    {
+     "text": "cannabinoid isolates",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Not all cannabinoids are available, she said.",
+   "p": 0,
+   "i": 41,
+   "zh": "並非所有大麻素都能買得到，她說。",
+   "grammar": "部分否定結構 Not all",
+   "vocab": [
+    {
+     "term": "available",
+     "zh": "可取得的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Not all",
+     "kind": "grammar"
+    },
+    {
+     "text": "cannabinoids",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We're basically launching an entirely new company with entirely new cost structures, new sourcing, new distribution requirements,\" she said.",
+   "p": 0,
+   "i": 42,
+   "zh": "「我們基本上是在推出一家全新的公司，有著全新的成本結構、新的採購來源、新的經銷要求，」她說。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cost structures",
+     "zh": "成本結構"
+    },
+    {
+     "term": "sourcing",
+     "zh": "採購／物源"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cost structures",
+     "kind": "fin"
+    },
+    {
+     "text": "sourcing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"It's a brand-new venture.\"",
+   "p": 0,
+   "i": 43,
+   "zh": "「這是一個全新的事業。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "venture",
+     "zh": "企業／商業冒險"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "venture",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "It 'breaks our hearts' Over in Nebraska, Greenlight Natural's Potratz doesn't know what fate awaits his shops.",
+   "p": 0,
+   "i": 44,
+   "zh": "「這碎了我們的心」。在內布拉斯加州，Greenlight Natural 的波特拉茲（Potratz）不知道他的店面會面臨什麼命運。",
+   "grammar": "what 帶領的名詞子句作受詞",
+   "vocab": [
+    {
+     "term": "fate",
+     "zh": "命運"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what fate awaits",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "He has deeply discounted the products in store and online, warning customers on social media that \"it breaks our hearts to announce that Greenlight will likely have to shut down.\"",
+   "p": 0,
+   "i": 45,
+   "zh": "他已將店內和線上的產品大幅打折，並在社群媒體上警告顧客：「宣佈 Greenlight 很可能被迫關閉，讓我們心碎。」",
+   "grammar": "that 引導受詞子句與同位格子句",
+   "vocab": [
+    {
+     "term": "deeply discounted",
+     "zh": "大幅折扣的"
+    },
+    {
+     "term": "shut down",
+     "zh": "關閉／歇業"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deeply discounted",
+     "kind": "phrase"
+    },
+    {
+     "text": "shut down",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Recreational marijuana is illegal in Nebraska, and although medical cannabis is legal, the regulatory framework and retail network has not been established.",
+   "p": 0,
+   "i": 46,
+   "zh": "消遣用大麻在內布拉斯加州是非法的，雖然醫療大麻是合法的，但監管框架與零售網路尚未建立。",
+   "grammar": "and although 對等連接詞結合讓步子句",
+   "vocab": [
+    {
+     "term": "Recreational marijuana",
+     "zh": "消遣用大麻"
+    },
+    {
+     "term": "regulatory framework",
+     "zh": "監管框架"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Recreational marijuana",
+     "kind": "fin"
+    },
+    {
+     "text": "regulatory framework",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Potratz's disappointment was apparent when he spoke with a CNN reporter this week.",
+   "p": 0,
+   "i": 47,
+   "zh": "本週波特拉茲接受 CNN 記者採訪時，他的失望之情顯而易見。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "disappointment",
+     "zh": "失望"
+    },
+    {
+     "term": "apparent",
+     "zh": "顯而易見的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "apparent",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The Air Force veteran had started the business because he personally found benefits from CBD as well as THC for his post-traumatic stress disorder and anxiety symptoms.",
+   "p": 0,
+   "i": 48,
+   "zh": "這位空軍退伍軍人會創業，是因為他個人發現 CBD 以及 THC 對他的創傷後壓力症候群（PTSD）和焦慮症狀有幫助。",
+   "grammar": "because 引導原因副詞子句",
+   "vocab": [
+    {
+     "term": "post-traumatic stress disorder",
+     "zh": "創傷後壓力症候群"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "post-traumatic stress disorder",
+     "kind": "phrase"
+    },
+    {
+     "text": "CBD",
+     "kind": "fin"
+    },
+    {
+     "text": "THC",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"I've been hearing it nonstop the last few weeks where people said that (the hemp cannabinoid products) have 'helped me get off benzodiazepines,' or 'this has helped me get off my SSRIs or opiates,'\" he said.",
+   "p": 0,
+   "i": 49,
+   "zh": "「過去幾週我不斷聽到人們說（大麻素產品）『幫我戒掉了苯二氮平類藥物』，或者『這幫我戒掉了抗憂鬱劑或鴉片類藥物』，」他說。",
+   "grammar": "現在完成進行式 have been hearing",
+   "vocab": [
+    {
+     "term": "nonstop",
+     "zh": "不斷地"
+    },
+    {
+     "term": "benzodiazepines",
+     "zh": "苯二氮平類藥物（鎮靜劑）"
+    },
+    {
+     "term": "SSRIs",
+     "zh": "選擇性血清素再回收抑制劑（抗憂鬱藥）"
+    },
+    {
+     "term": "opiates",
+     "zh": "鴉片類藥物"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "benzodiazepines",
+     "kind": "vocab"
+    },
+    {
+     "text": "SSRIs",
+     "kind": "vocab"
+    },
+    {
+     "text": "opiates",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"I don't think a lot of us are really as keen to be put on psychotropic drugs anymore when we have natural options.\"",
+   "p": 0,
+   "i": 50,
+   "zh": "「當我們有天然選擇時，我認為我們很多人不再那麼熱衷於服用精神科藥物了。」",
+   "grammar": "when 引導時間副詞子句",
+   "vocab": [
+    {
+     "term": "keen",
+     "zh": "熱衷的／渴望的"
+    },
+    {
+     "term": "psychotropic drugs",
+     "zh": "精神科藥物／精神作用藥物"
+    },
+    {
+     "term": "options",
+     "zh": "選擇權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "options",
+     "kind": "fin"
+    },
+    {
+     "text": "keen",
+     "kind": "vocab"
+    },
+    {
+     "text": "psychotropic drugs",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"There's also a growing trend away from using alcohol,\" he added.",
+   "p": 0,
+   "i": 51,
+   "zh": "「而且遠離酒精的趨勢也正在成長，」他補充說。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "growing trend",
+     "zh": "成長中的趨勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "growing trend",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "That trend has emerged across Total Wine & More adult beverage stores across the country as well, said Eric Brewer, senior vice president of corporate affairs and government relations.",
+   "p": 0,
+   "i": 52,
+   "zh": "企業事務與政府關係資深副總裁埃里克・布魯爾（Eric Brewer）表示，這種趨勢也出現在全國各地的 Total Wine & More 成人飲料店中。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "senior vice president",
+     "zh": "資深副總裁"
+    },
+    {
+     "term": "corporate affairs",
+     "zh": "企業事務"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "senior vice president",
+     "kind": "phrase"
+    },
+    {
+     "text": "corporate affairs",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Low-dose THC beverages are the fastest-growth category at Total Wine, followed by non-alcoholic beverages, said Brewer, who is lobbying against the hemp THC ban.",
+   "p": 0,
+   "i": 53,
+   "zh": "正遊說反對工業大麻 THC 禁令的布魯爾表示，低劑量 THC 飲料是 Total Wine 成長最快的類別，其次是無酒精飲料。",
+   "grammar": "分詞片語作後置修飾 lobbying against",
+   "vocab": [
+    {
+     "term": "fastest-growth category",
+     "zh": "成長最快的類別"
+    },
+    {
+     "term": "lobbies",
+     "zh": "遊說"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fastest-growth category",
+     "kind": "phrase"
+    },
+    {
+     "text": "THC",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We sell more of the low-dose beverages to Americans over the age of 60 than we do under the age of 30,\" he said.",
+   "p": 0,
+   "i": 54,
+   "zh": "「我們賣給 60 歲以上美國人的低劑量飲料，比賣給 30 歲以下的還多，」他說。",
+   "grammar": "比較構句 more ... than we do",
+   "vocab": [
+    {
+     "term": "low-dose beverages",
+     "zh": "低劑量飲料"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "low-dose beverages",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We actually are selling more of the low-dose THC-infused beverages right now than we are vodka.",
+   "p": 0,
+   "i": 55,
+   "zh": "「我們現在實際賣出的低劑量 THC infused 飲料，比伏特加還要多。",
+   "grammar": "比較構句 more ... than we are",
+   "vocab": [
+    {
+     "term": "THC-infused",
+     "zh": "注入 THC 的"
+    },
+    {
+     "term": "vodka",
+     "zh": "伏特加"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "THC-infused",
+     "kind": "fin"
+    },
+    {
+     "text": "vodka",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "That's substantial.\"",
+   "p": 0,
+   "i": 56,
+   "zh": "這相當可觀。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "substantial",
+     "zh": "相當大的／重大的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "substantial",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "'We paused everything' In Louisiana, Marie La France is furiously trying to sell through the remaining stock of her low-dose THC and CBD seltzers.",
+   "p": 0,
+   "i": 57,
+   "zh": "「我們暫停了一切」。在路易斯安那州，瑪麗・拉法國（Marie La France）正拼命想要清倉她剩餘庫存的低劑量 THC 和 CBD 蘇打水。",
+   "grammar": "現在進行式 is furiously trying",
+   "vocab": [
+    {
+     "term": "furiously",
+     "zh": "拼命地／激烈地"
+    },
+    {
+     "term": "remaining stock",
+     "zh": "剩餘庫存"
+    },
+    {
+     "term": "seltzer",
+     "zh": "蘇打水／氣泡水"
+    },
+    {
+     "term": "stock",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stock",
+     "kind": "fin"
+    },
+    {
+     "text": "sell through",
+     "kind": "phrase"
+    },
+    {
+     "text": "remaining stock",
+     "kind": "phrase"
+    },
+    {
+     "text": "seltzer",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"To be honest, we were about to go on a huge expansion last October and hire up to 10 to 15 more people, and we paused everything,\" said La France, who co-founded and runs the THC seltzer brand Louie Louie.",
+   "p": 0,
+   "i": 58,
+   "zh": "共同創辦並經營 THC 氣泡水品牌 Louie Louie 的拉法國說：「老實說，我們去年 10 月本打算進行大規模擴張，並增聘 10 到 15 名員工，但我們暫停了一切。」",
+   "grammar": "be about to 正要／即將",
+   "vocab": [
+    {
+     "term": "expansion",
+     "zh": "擴張"
+    },
+    {
+     "term": "co-founded",
+     "zh": "共同創辦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "expansion",
+     "kind": "vocab"
+    },
+    {
+     "text": "THC seltzer",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We've just been operating as nimbly as we can (staying at seven employees) in preparation for this moment.\"",
+   "p": 0,
+   "i": 59,
+   "zh": "「為了迎接這一刻，我們一直盡可能靈活地營運（維持七名員工）。」",
+   "grammar": "現在完成進行式 have just been operating",
+   "vocab": [
+    {
+     "term": "nimbly",
+     "zh": "靈活地／敏捷地"
+    },
+    {
+     "term": "in preparation for",
+     "zh": "為了準備……"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nimbly",
+     "kind": "vocab"
+    },
+    {
+     "text": "in preparation for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Low-dose THC beverages have become wildly popular across the Gulf South, where there are little to no medical or recreational cannabis markets established, she said.",
+   "p": 0,
+   "i": 60,
+   "zh": "她說，低劑量 THC 飲料在墨西哥灣南部（Gulf South）變得極為流行，那裡幾乎沒有建立醫療或消遣用大麻市場。",
+   "grammar": "where 引導非限定關係副詞子句",
+   "vocab": [
+    {
+     "term": "wildly popular",
+     "zh": "極為流行的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wildly popular",
+     "kind": "phrase"
+    },
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "recreational cannabis markets",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "To sell consumable hemp beverages, La France had to obtain a license and meet strict state regulations.",
+   "p": 0,
+   "i": 61,
+   "zh": "為了販售可食用大麻素飲料，La France 必須取得執照並符合嚴格的州政府法規。",
+   "grammar": "使用 to 不定詞片語置於句首表示目的。",
+   "vocab": [
+    {
+     "term": "consumable",
+     "zh": "可食用的、消費性的"
+    },
+    {
+     "term": "hemp",
+     "zh": "大麻（工業大麻）"
+    },
+    {
+     "term": "regulation",
+     "zh": "法規、規章"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consumable hemp beverages",
+     "kind": "fin"
+    },
+    {
+     "text": "obtain a license",
+     "kind": "phrase"
+    },
+    {
+     "text": "state regulations",
+     "kind": "fin"
+    },
+    {
+     "text": "To sell",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "However, as of Friday, producers of hemp beverages in Louisiana will have to adhere to the new federal definition, meaning Louie Louie can no longer be sold.",
+   "p": 0,
+   "i": 62,
+   "zh": "然而，截至週五，路易斯安那州的大麻飲料製造商將必須遵守新的聯邦定義，這意味著 Louie Louie 將無法繼續販售。",
+   "grammar": "使用分詞構句 meaning 來補充說明前句帶來的結果。",
+   "vocab": [
+    {
+     "term": "adhere to",
+     "zh": "遵守、堅持"
+    },
+    {
+     "term": "federal definition",
+     "zh": "聯邦定義"
+    },
+    {
+     "term": "producer",
+     "zh": "製造商、生產者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "adhere to",
+     "kind": "phrase"
+    },
+    {
+     "text": "federal definition",
+     "kind": "fin"
+    },
+    {
+     "text": "meaning",
+     "kind": "grammar"
+    },
+    {
+     "text": "producers of hemp beverages",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And with very few medical marijuana dispensaries in the state, La France expressed concern about an illicit market cropping up.",
+   "p": 0,
+   "i": 63,
+   "zh": "由於該州合法的醫療大麻藥局寥寥無幾，La France 對地下市場的竄起表示擔憂。",
+   "grammar": "使用「with + 受詞 + 形容詞/分詞」結構表達附帶狀況。",
+   "vocab": [
+    {
+     "term": "medical marijuana",
+     "zh": "醫療大麻"
+    },
+    {
+     "term": "dispensary",
+     "zh": "藥局、大麻分銷處"
+    },
+    {
+     "term": "illicit market",
+     "zh": "非法市場、地下經濟"
+    },
+    {
+     "term": "crop up",
+     "zh": "突然出現、冒出"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "medical marijuana dispensaries",
+     "kind": "fin"
+    },
+    {
+     "text": "illicit market",
+     "kind": "fin"
+    },
+    {
+     "text": "cropping up",
+     "kind": "phrase"
+    },
+    {
+     "text": "with",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "While La France is optimistic for changes to occur on the federal regulatory level, in the meantime, she'll pause operations on Louie Louie and instead shift production and resources to its newly launched soda brand, Louie POP.",
+   "p": 0,
+   "i": 64,
+   "zh": "雖然 La France 對聯邦監管層面的改變保持樂觀，但在此期間，她將暫停 Louie Louie 的營運，轉而將生產與資源轉移到新推出的汽水品牌 Louie POP。",
+   "grammar": "利用 while 引導讓步子句，再用 in the meantime 承接轉折。",
+   "vocab": [
+    {
+     "term": "regulatory level",
+     "zh": "監管層級"
+    },
+    {
+     "term": "in the meantime",
+     "zh": "在此期間、與其同時"
+    },
+    {
+     "term": "shift production",
+     "zh": "轉移產能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "While",
+     "kind": "grammar"
+    },
+    {
+     "text": "regulatory level",
+     "kind": "fin"
+    },
+    {
+     "text": "in the meantime",
+     "kind": "phrase"
+    },
+    {
+     "text": "shift production",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"We are nowhere near the size, scale and sales awareness of our hemp product, which is our core product, so we are going to hold on for as long as we can,\" she said.",
+   "p": 0,
+   "i": 65,
+   "zh": "她表示：「我們的規模、市佔與銷售知名度遠不及我們的大麻產品——那是我們的主力產品，所以我們會盡可能支撐下去。」",
+   "grammar": "使用 nowhere near 來強調程度上的巨大落差。",
+   "vocab": [
+    {
+     "term": "nowhere near",
+     "zh": "遠不及、差得遠"
+    },
+    {
+     "term": "sales awareness",
+     "zh": "銷售知名度、品牌意識"
+    },
+    {
+     "term": "core product",
+     "zh": "核心產品、主力商品"
+    },
+    {
+     "term": "hold on",
+     "zh": "堅持下去、支撐"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nowhere near",
+     "kind": "phrase"
+    },
+    {
+     "text": "core product",
+     "kind": "fin"
+    },
+    {
+     "text": "hold on",
+     "kind": "phrase"
+    },
+    {
+     "text": "so we are going to",
+     "kind": "grammar"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 3,
+  "prompt_tokens": 3026,
+  "completion_tokens": 12834,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 3,
+    "prompt_tokens": 3026,
+    "completion_tokens": 12834,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

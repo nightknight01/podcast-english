@@ -1,5 +1,16 @@
 {
- "updated": "2026-12-10T00:28:46+08:00",
+ "attempts": {
+  "ep_b9a1ff6976db": 1,
+  "ep_fc1ed4e61662": 1,
+  "ep_d22c5b177bf9": 1,
+  "ep_39128d5ac104": 1,
+  "ep_826f5dfc2c81": 1
+ },
+ "auto_day": {
+  "date": "2026-12-11",
+  "n": 2
+ },
+ "updated": "2026-12-10T23:39:08+08:00",
  "shows": [
   {
    "id": "mad-money",
@@ -17,8 +28,8 @@
      "date": "2026-12-10",
      "duration": 2660.0,
      "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/42995b26-e879-4f19-9c56-4ace83386952/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=42995b26-e879-4f19-9c56-4ace83386952&feed=TkQfZXMD",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/cramers-exclusive-with-tapestry-simon-property-group/id147247199?i=1000806667280&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cramers-exclusive-with-tapestry-simon-property-group/id147247199?i=1000806667280&uo=4",
      "published": "2026-12-10T00:22:28+00:00"
     },
     {
@@ -27,8 +38,8 @@
      "date": "2026-12-09",
      "duration": 2661.0,
      "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bd2b8353-d7a6-4da0-9952-38a991dbc3aa/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bd2b8353-d7a6-4da0-9952-38a991dbc3aa&feed=TkQfZXMD",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/cramers-ceo-exclusives-with-marvell-technology-affirm/id147247199?i=1000806478992&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cramers-ceo-exclusives-with-marvell-technology-affirm/id147247199?i=1000806478992&uo=4",
      "published": "2026-12-09T00:23:01+00:00"
     },
     {
@@ -324,13 +335,23 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/85/c4/81/85c4817e-19f0-b146-72be-b99c490adc4b/mza_16220284286343366013.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_39128d5ac104",
+     "title": "CPI Next After Fed's Hawkish Tone, Broadcom Mulled",
+     "date": "2026-12-10",
+     "duration": 644.0,
+     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ac8285ef-293e-4e93-bcb7-40dd5c26048e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ac8285ef-293e-4e93-bcb7-40dd5c26048e&feed=ehQdhOq1",
+     "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
+     "apple": "",
+     "published": "2026-12-10T08:00:00+00:00"
+    },
+    {
      "id": "ep_fc1ed4e61662",
      "title": "Fed Rate Hike Seen, Followed by Broadcom Earnings",
      "date": "2026-12-09",
      "duration": 660.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/4f3357dc-3421-47ae-a37b-fecdcbc86ccc/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=4f3357dc-3421-47ae-a37b-fecdcbc86ccc&feed=ehQdhOq1",
      "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
-     "apple": "",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-rate-hike-seen-followed-by-broadcom-earnings/id1421968445?i=1000806519747&uo=4",
      "published": "2026-12-09T08:00:00+00:00"
     },
     {
@@ -612,16 +633,6 @@
      "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
      "apple": "https://podcasts.apple.com/us/podcast/fed-decision-microsoft-and-alphabet-results-ahead/id1421968445?i=1000798479851&uo=4",
      "published": "2026-10-28T07:00:00+00:00"
-    },
-    {
-     "id": "ep_a7ec90a5f525",
-     "title": "Earnings Calendar Accelerates, Fed Meeting Begins",
-     "date": "2026-10-27",
-     "duration": 656.0,
-     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/003c1607-d2c7-4a09-be9d-5ed02bdcdc33/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=003c1607-d2c7-4a09-be9d-5ed02bdcdc33&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/tuesdays-schwab-market-update-podcast",
-     "apple": "https://podcasts.apple.com/us/podcast/earnings-calendar-accelerates-fed-meeting-begins/id1421968445?i=1000798310204&uo=4",
-     "published": "2026-10-27T07:00:00+00:00"
     }
    ]
   },
@@ -636,13 +647,43 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_0863bf33b20c",
+     "title": "AI Financing Fears, IBM CEO on Quantum & Jensen Huang Hearing Today",
+     "date": "2026-12-10",
+     "duration": 2824.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/9b89bdd0-fece-4281-9d3b-7c82189ca3d4/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=9b89bdd0-fece-4281-9d3b-7c82189ca3d4&feed=GcylmXl7",
+     "link": "https://podcasts.apple.com/us/podcast/ai-financing-fears-ibm-ceo-on-quantum-jensen-huang/id1475116211?i=1000806816590&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-financing-fears-ibm-ceo-on-quantum-jensen-huang/id1475116211?i=1000806816590&uo=4",
+     "published": "2026-12-10T17:28:20+00:00"
+    },
+    {
+     "id": "ep_7c86dca95f3d",
+     "title": "NEC Director Kevin Hassett, AI Financing Fears and IBM Quantum Targets",
+     "date": "2026-12-10",
+     "duration": 2776.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/9370c8b9-4053-49b5-9db6-aecfd66aea08/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=9370c8b9-4053-49b5-9db6-aecfd66aea08&feed=GcylmXl7",
+     "link": "https://podcasts.apple.com/us/podcast/nec-director-kevin-hassett-ai-financing-fears-and-ibm/id1475116211?i=1000806810080&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/nec-director-kevin-hassett-ai-financing-fears-and-ibm/id1475116211?i=1000806810080&uo=4",
+     "published": "2026-12-10T16:50:39+00:00"
+    },
+    {
+     "id": "ep_826f5dfc2c81",
+     "title": "AI Data Center Financing Fears, Broadcom's AI Boost and Nvidia 10-Q",
+     "date": "2026-12-10",
+     "duration": 2551.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/78760369-0bdc-44b4-826d-1499b591bfd3/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=78760369-0bdc-44b4-826d-1499b591bfd3&feed=GcylmXl7",
+     "link": "https://podcasts.apple.com/us/podcast/ai-data-center-financing-fears-broadcoms-ai-boost-and/id1475116211?i=1000806798667&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-data-center-financing-fears-broadcoms-ai-boost-and/id1475116211?i=1000806798667&uo=4",
+     "published": "2026-12-10T15:42:15+00:00"
+    },
+    {
      "id": "ep_e6ce5cecf4c1",
      "title": "Palo Alto CEO, Looking Ahead to the Fed & Goldman's Take on Bank Stocks",
      "date": "2026-12-09",
      "duration": 2602.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/25a009fb-0f5d-4b60-81eb-290e9dceb059/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=25a009fb-0f5d-4b60-81eb-290e9dceb059&feed=GcylmXl7",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/palo-alto-ceo-looking-ahead-to-the-fed-goldmans-take/id1475116211?i=1000806611416&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/palo-alto-ceo-looking-ahead-to-the-fed-goldmans-take/id1475116211?i=1000806611416&uo=4",
      "published": "2026-12-09T18:02:25+00:00"
     },
     {
@@ -651,8 +692,8 @@
      "date": "2026-12-09",
      "duration": 2528.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/227f97c0-e2f0-457e-8afb-a78d762df5f0/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=227f97c0-e2f0-457e-8afb-a78d762df5f0&feed=GcylmXl7",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/fed-decision-ai-cyber-risks-and-broadcom-options/id1475116211?i=1000806602173&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-decision-ai-cyber-risks-and-broadcom-options/id1475116211?i=1000806602173&uo=4",
      "published": "2026-12-09T17:02:10+00:00"
     },
     {
@@ -661,8 +702,8 @@
      "date": "2026-12-09",
      "duration": 2559.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/01e101ad-01cc-4714-ad50-0a8a2e44df2c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=01e101ad-01cc-4714-ad50-0a8a2e44df2c&feed=GcylmXl7",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/ai-cryptography-risks-oracle-debate-and-fed-for-thought/id1475116211?i=1000806587101&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/ai-cryptography-risks-oracle-debate-and-fed-for-thought/id1475116211?i=1000806587101&uo=4",
      "published": "2026-12-09T15:40:58+00:00"
     },
     {
@@ -904,49 +945,10 @@
      "link": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4",
      "published": "2026-11-27T18:11:45+00:00"
-    },
-    {
-     "id": "ep_46b85c1f5476",
-     "title": "FCC Chairman Brendan Carr, NVIDIA Scrutiny in Focus and Black Friday Shopping Underway",
-     "date": "2026-11-27",
-     "duration": 2538.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/c59e8618-3aaa-4eee-8a68-f16229bb64ca/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=c59e8618-3aaa-4eee-8a68-f16229bb64ca&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/fcc-chairman-brendan-carr-nvidia-scrutiny-in-focus/id1475116211?i=1000804421071&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/fcc-chairman-brendan-carr-nvidia-scrutiny-in-focus/id1475116211?i=1000804421071&uo=4",
-     "published": "2026-11-27T17:10:51+00:00"
-    },
-    {
-     "id": "ep_b73f54bca45d",
-     "title": "AI Stocks, Nvidia Scrutiny, SpaceX Strategy and the Black Friday Rally",
-     "date": "2026-11-27",
-     "duration": 2748.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/1f4c01e8-adf3-4104-a927-4ae4e9d45ac1/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=1f4c01e8-adf3-4104-a927-4ae4e9d45ac1&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ai-stocks-nvidia-scrutiny-spacex-strategy-and-the/id1475116211?i=1000804409251&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/ai-stocks-nvidia-scrutiny-spacex-strategy-and-the/id1475116211?i=1000804409251&uo=4",
-     "published": "2026-11-27T15:36:00+00:00"
-    },
-    {
-     "id": "ep_58e5d69eb80d",
-     "title": "AI Sell-Off Deepens: Nvidia, Dell & The Broader Tech Trade",
-     "date": "2026-11-25",
-     "duration": 2621.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/2578da3d-ffd1-474b-aef0-356b6f1f183a/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=2578da3d-ffd1-474b-aef0-356b6f1f183a&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ai-sell-off-deepens-nvidia-dell-the-broader-tech-trade/id1475116211?i=1000804035664&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/ai-sell-off-deepens-nvidia-dell-the-broader-tech-trade/id1475116211?i=1000804035664&uo=4",
-     "published": "2026-11-25T17:31:51+00:00"
     }
    ],
    "pick": "earliest_of_day",
    "pick_tz": "America/New_York"
   }
- ],
- "attempts": {
-  "ep_b9a1ff6976db": 1,
-  "ep_fc1ed4e61662": 1,
-  "ep_d22c5b177bf9": 1
- },
- "auto_day": {
-  "date": "2026-12-10",
-  "n": 3
- }
+ ]
 }

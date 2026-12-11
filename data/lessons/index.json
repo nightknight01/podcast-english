@@ -1,5 +1,177 @@
 [
  {
+  "id": "ep_826f5dfc2c81",
+  "source_id": "pe_826f5dfc2c81",
+  "kind": "audio",
+  "title": "AI Data Center Financing Fears, Broadcom's AI Boost and Nvidia 10-Q",
+  "show": "Squawk on the Street",
+  "date": "2026-12-10",
+  "provider": "openai",
+  "created": "2026-12-10T23:54:27+08:00",
+  "n": 1022,
+  "usage": {
+   "requests": 38,
+   "prompt_tokens": 26389,
+   "completion_tokens": 123546,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 38,
+     "prompt_tokens": 26389,
+     "completion_tokens": 123546,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ep_39128d5ac104",
+  "source_id": "pod_2b0e1983838e",
+  "kind": "audio",
+  "title": "CPI Next After Fed's Hawkish Tone, Broadcom Mulled",
+  "show": "Schwab Market Update Audio",
+  "date": "2026-12-10",
+  "provider": "openai",
+  "created": "2026-12-10T23:42:40+08:00",
+  "n": 78,
+  "usage": {
+   "requests": 3,
+   "prompt_tokens": 2908,
+   "completion_tokens": 15306,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 3,
+     "prompt_tokens": 2908,
+     "completion_tokens": 15306,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_04aada17bfbc",
+  "source_id": "ar_04aada17bfbc",
+  "kind": "article",
+  "title": "'American Pie' singer Don McLean has died at 81",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T23:40:33+08:00",
+  "n": 72,
+  "topic": "生活",
+  "usage": {
+   "requests": 3,
+   "prompt_tokens": 2848,
+   "completion_tokens": 11043,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 3,
+     "prompt_tokens": 2848,
+     "completion_tokens": 11043,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_7ef56f0a4e7c",
+  "source_id": "ar_7ef56f0a4e7c",
+  "kind": "article",
+  "title": "BepiColombo orbiters successfully separate at Mercury",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T23:39:52+08:00",
+  "n": 23,
+  "topic": "科技",
+  "usage": {
+   "requests": 2,
+   "prompt_tokens": 2262,
+   "completion_tokens": 9351,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 2,
+     "prompt_tokens": 2262,
+     "completion_tokens": 9351,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_3366e3b0d842",
+  "source_id": "ar_3366e3b0d842",
+  "kind": "article",
+  "title": "Federal hemp THC ban set to make business owners 'felons' overnight",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T23:39:21+08:00",
+  "n": 65,
+  "topic": "財經",
+  "usage": {
+   "requests": 3,
+   "prompt_tokens": 3026,
+   "completion_tokens": 12834,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 3,
+     "prompt_tokens": 3026,
+     "completion_tokens": 12834,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ar_8468c72a6c3d",
+  "source_id": "ar_8468c72a6c3d",
+  "kind": "article",
+  "title": "US will help Colombia hunt alleged culprits who tried to 'assassinate' its president, Hegseth says",
+  "show": "",
+  "date": "",
+  "provider": "openai",
+  "created": "2026-12-10T23:39:08+08:00",
+  "n": 32,
+  "topic": "頭條",
+  "usage": {
+   "requests": 2,
+   "prompt_tokens": 1531,
+   "completion_tokens": 5804,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 2,
+     "prompt_tokens": 1531,
+     "completion_tokens": 5804,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "ep_b9a1ff6976db",
   "source_id": "pod_295e359479fe",
   "kind": "audio",

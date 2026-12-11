@@ -1,0 +1,845 @@
+{
+ "id": "ar_8468c72a6c3d",
+ "source_id": "ar_8468c72a6c3d",
+ "kind": "article",
+ "title": "US will help Colombia hunt alleged culprits who tried to 'assassinate' its president, Hegseth says",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl",
+ "apple": "",
+ "created": "2026-12-10T23:39:08+08:00",
+ "notice": "",
+ "topic": "頭條",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "Defense Secretary Pete Hegseth said the United States will help Colombia hunt down those behind a claimed attempt on the life of the country's president Abelardo De La Espriella.",
+   "p": 0,
+   "i": 1,
+   "zh": "國防部長皮特·赫格塞斯表示，美國將協助哥倫比亞追捕那些據稱企圖謀殺該國總統阿貝拉多·德拉埃斯普里耶拉的幕後黑手。",
+   "grammar": "used to describe an attempt on someone's life",
+   "vocab": [
+    {
+     "term": "hunt down",
+     "zh": "追捕、搜尋"
+    },
+    {
+     "term": "attempt on the life of",
+     "zh": "謀殺未遂、企圖奪取性命"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hunt down",
+     "kind": "phrase"
+    },
+    {
+     "text": "attempt on the life of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "An explosive-laden drone appeared to have targeted his helicopter in the southwestern city of Pasto on Wednesday, which De La Espriella said was a \"terrorist attack\" directed at him.",
+   "p": 0,
+   "i": 2,
+   "zh": "週三，在西南部城市帕斯托，一架裝有炸藥的無人機似乎鎖定了他的直升機，德拉埃斯普里耶拉稱這是針對他的「恐怖攻擊」。",
+   "grammar": "appeared to have targeted 表對過去事件的推測",
+   "vocab": [
+    {
+     "term": "explosive-laden",
+     "zh": "裝載炸藥的"
+    },
+    {
+     "term": "targeted",
+     "zh": "鎖定、針對"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "explosive-laden",
+     "kind": "vocab"
+    },
+    {
+     "text": "appeared to have",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The explosive it launched instead struck a sewing workshop in a residential area, killing two people — the sister and father of an employee at Colombia's weather and environmental agency, he said on X Thursday.",
+   "p": 0,
+   "i": 3,
+   "zh": "他週四在 X 上表示，它發射的炸彈沒有擊中目標，而是擊中了住宅區的一家縫紉作坊，造成兩人死亡——死者為哥倫比亞氣象與環境機構一名員工的姐姐和父親。",
+   "grammar": "using a dash for apposition and clarification",
+   "vocab": [
+    {
+     "term": "struck",
+     "zh": "擊中、撞擊"
+    },
+    {
+     "term": "residential area",
+     "zh": "住宅區"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "struck",
+     "kind": "vocab"
+    },
+    {
+     "text": "residential area",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The right-wing leader, who took office earlier this year espousing an iron-fist approach to criminal justice, is considered one of US President Donald Trump's strongest Latin American allies.",
+   "p": 0,
+   "i": 4,
+   "zh": "這位右翼領導人今年稍早宣誓就職，抱持鐵腕刑事司法作風，被認為是美國總統唐納·川普在拉丁美洲最強有力的盟友之一。",
+   "grammar": "espousing 分詞構句表伴隨狀況",
+   "vocab": [
+    {
+     "term": "iron-fist approach",
+     "zh": "鐵腕作風"
+    },
+    {
+     "term": "criminal justice",
+     "zh": "刑事司法"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "iron-fist approach",
+     "kind": "phrase"
+    },
+    {
+     "text": "criminal justice",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The alleged attempt on his life was quickly condemned by Washington.",
+   "p": 0,
+   "i": 5,
+   "zh": "這起針對他生命的謀殺未遂案迅速遭到華盛頓譴責。",
+   "grammar": "passive voice to emphasize the action's recipient",
+   "vocab": [
+    {
+     "term": "condemned",
+     "zh": "譴責"
+    },
+    {
+     "term": "Washington",
+     "zh": "華盛頓（代指美國政府）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "condemned",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Hegseth said the US will work with De La Espriella \"to hunt down the terrorists that tried to assassinate him,\" in an X post Wednesday.",
+   "p": 0,
+   "i": 6,
+   "zh": "赫格塞斯週三在 X 發文表示，美國將與德拉埃斯普里耶拉合作「追捕試圖暗殺他的恐怖分子」。",
+   "grammar": "direct quote integration within a news report",
+   "vocab": [
+    {
+     "term": "assassinate",
+     "zh": "暗殺"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "assassinate",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The Colombian president said Thursday night that four people have been arrested over the suspected assassination attempt and that authorities are still looking for other suspects.",
+   "p": 0,
+   "i": 7,
+   "zh": "哥倫比亞總統週四晚間表示，已有四人因涉嫌暗殺未遂被捕，當局仍在尋找其他嫌疑人。",
+   "grammar": "present perfect passive for recent completed actions",
+   "vocab": [
+    {
+     "term": "arrested",
+     "zh": "逮捕"
+    },
+    {
+     "term": "assassination attempt",
+     "zh": "暗殺未遂"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "assassination attempt",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "De La Espriella, who has the nickname \"the Tiger,\" said the attack appeared to have been carried out by the Jacobo Arenas Western Bloc, a dissident armed faction of former FARC rebels who rejected a 2016 peace accord.",
+   "p": 0,
+   "i": 8,
+   "zh": "外號「老虎」的德拉埃斯普里耶拉表示，這次攻擊似乎是由「雅各布·阿雷納斯西部集團」（Jacobo Arenas Western Bloc）發動的，這是一個拒絕 2016 年和平協議的前哥武（FARC）叛軍不同政見武裝派別。",
+   "grammar": "non-defining relative clause providing extra information",
+   "vocab": [
+    {
+     "term": "dissident",
+     "zh": "持異見的、反叛的"
+    },
+    {
+     "term": "peace accord",
+     "zh": "和平協議"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dissident",
+     "kind": "vocab"
+    },
+    {
+     "text": "peace accord",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "He didn't provide evidence for his claim.",
+   "p": 0,
+   "i": 9,
+   "zh": "他沒有為自己的說法提供證據。",
+   "grammar": "negative past tense statement",
+   "vocab": [
+    {
+     "term": "evidence",
+     "zh": "證據"
+    },
+    {
+     "term": "claim",
+     "zh": "聲稱、主張"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "evidence",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The president expressed condolences and support to the victims' family.",
+   "p": 0,
+   "i": 10,
+   "zh": "總統向受害者家屬表達了哀悼與支持。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "condolences",
+     "zh": "哀悼"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "condolences",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"To all of (the perpetrators), I say this: either a prison cell or a grave awaits you.",
+   "p": 0,
+   "i": 11,
+   "zh": "「對於所有（凶手），我要這麼說：等待你們的不是牢房就是墳墓。」",
+   "grammar": "either... or structure for alternatives",
+   "vocab": [
+    {
+     "term": "perpetrators",
+     "zh": "肇事者、凶手"
+    },
+    {
+     "term": "prison cell",
+     "zh": "牢房"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "perpetrators",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "I, for one, would prefer the latter — because that is what you deserve,\" he said.",
+   "p": 0,
+   "i": 12,
+   "zh": "他表示：「就我個人而言，我寧願選擇後者——因為那是你們應得的。」",
+   "grammar": "for one used to express a personal opinion",
+   "vocab": [
+    {
+     "term": "for one",
+     "zh": "就個人而言"
+    },
+    {
+     "term": "the latter",
+     "zh": "後者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "for one",
+     "kind": "phrase"
+    },
+    {
+     "text": "the latter",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Security forces have been ordered to identify and capture those responsible, he added.",
+   "p": 0,
+   "i": 13,
+   "zh": "他補充說，安全部隊已被下令識別並逮捕責任人。",
+   "grammar": "passive infinitive construction",
+   "vocab": [
+    {
+     "term": "security forces",
+     "zh": "安全部隊"
+    },
+    {
+     "term": "responsible",
+     "zh": "負有責任的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "security forces",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Pasto Mayor Nicolas Toro Muñoz told reporters that his city is on \"red alert,\" noting that authorities there have thwarted other attempted attacks with drones and weapons over the past two months.",
+   "p": 0,
+   "i": 14,
+   "zh": "帕斯托市長尼古拉斯·托羅·穆尼奧斯（Nicolas Toro Munoz）告訴記者，他的市鎮處於「紅色警戒」狀態，並指出當地當局在過去兩個月中已經挫敗了其他使用無人機和武器的攻擊企圖。",
+   "grammar": "noting that introducing a supplementary fact",
+   "vocab": [
+    {
+     "term": "red alert",
+     "zh": "紅色警戒"
+    },
+    {
+     "term": "thwarted",
+     "zh": "挫敗、阻止"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "red alert",
+     "kind": "phrase"
+    },
+    {
+     "text": "thwarted",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Colombia in recent years has faced a surge in drone attacks from armed groups.",
+   "p": 0,
+   "i": 15,
+   "zh": "近年來，哥倫比亞面臨武裝集團無人機攻擊激增的情況。",
+   "grammar": "in recent years paired with present perfect",
+   "vocab": [
+    {
+     "term": "surge",
+     "zh": "激增、暴增"
+    },
+    {
+     "term": "armed groups",
+     "zh": "武裝集團"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "surge",
+     "kind": "vocab"
+    },
+    {
+     "text": "armed groups",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The violence across the country appears to have escalated since the current administration launched an offensive against such groups.",
+   "p": 0,
+   "i": 16,
+   "zh": "自現任政府對此類集團發動攻勢以來，全國各地的暴力事件似乎有所升級。",
+   "grammar": "since clause indicating the starting point of an ongoing state",
+   "vocab": [
+    {
+     "term": "escalated",
+     "zh": "升級、惡化"
+    },
+    {
+     "term": "offensive",
+     "zh": "攻勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "since",
+     "kind": "grammar"
+    },
+    {
+     "text": "escalated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Over the past few months, there have been attacks on military battalions, police stations and urban areas involving drones, car bombs and other explosives.",
+   "p": 0,
+   "i": 17,
+   "zh": "過去幾個月來，針對軍事營地、警察局和市區的攻擊涉及無人機、汽車炸彈和其他爆炸物。",
+   "grammar": "involving acting as a participle modifier",
+   "vocab": [
+    {
+     "term": "military battalions",
+     "zh": "軍事營地、軍營"
+    },
+    {
+     "term": "car bombs",
+     "zh": "汽車炸彈"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "car bombs",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Some analysts say the violence is both a result of the previous administration's peace policy, which they say allowed armed groups to grow stronger, and a reaction to De La Espriella's hardline policies.",
+   "p": 0,
+   "i": 18,
+   "zh": "一些分析人士表示，暴力事件既是前政府和平政策的結果（他們認為該政策使武裝集團得以壯大），也是對德拉埃斯普里耶拉強硬政策的反彈。",
+   "grammar": "both... and structure for dual causes",
+   "vocab": [
+    {
+     "term": "hardline policies",
+     "zh": "強硬政策"
+    },
+    {
+     "term": "reaction",
+     "zh": "反彈、反應"
+    },
+    {
+     "term": "analysts",
+     "zh": "分析師"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "analysts",
+     "kind": "fin"
+    },
+    {
+     "text": "hardline policies",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The defense ministry suggested that this latest attack also appears to be in retaliation to the ongoing offensive.",
+   "p": 0,
+   "i": 19,
+   "zh": "國防部表示，這起最新攻擊似乎也是對持續進行的攻勢的報復。",
+   "grammar": "in retaliation to indicating response action",
+   "vocab": [
+    {
+     "term": "retaliation",
+     "zh": "報復"
+    },
+    {
+     "term": "ongoing offensive",
+     "zh": "進行中的攻勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "retaliation",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The president said Wednesday that he would not be intimidated by what he called narco-terrorists, adding: \"You will not stop me and I will not take a single step back!\"",
+   "p": 0,
+   "i": 20,
+   "zh": "總統週三表示，他不會被他所稱的毒品恐怖分子嚇倒，並補充說：「你們阻止不了我，我也絕不會退縮半步！」",
+   "grammar": "would not be intimidated by passive modal structure",
+   "vocab": [
+    {
+     "term": "intimidated",
+     "zh": "受恐嚇、被威脅"
+    },
+    {
+     "term": "narco-terrorists",
+     "zh": "毒品恐怖分子"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "intimidated",
+     "kind": "vocab"
+    },
+    {
+     "text": "narco-terrorists",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Security expert Hugo Acero says the situation in Colombia is very complex and requires a strategy that goes beyond the president's determination to attack armed groups.",
+   "p": 0,
+   "i": 21,
+   "zh": "安全專家雨果·阿塞羅（Hugo Acero）表示，哥倫比亞的局勢非常複雜，需要超越總統打擊武裝集團決心的戰略。",
+   "grammar": "goes beyond indicating exceeding scope",
+   "vocab": [
+    {
+     "term": "complex",
+     "zh": "複雜的"
+    },
+    {
+     "term": "determination",
+     "zh": "決心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "goes beyond",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Bombings and other isolated actions are not enough to effectively restore security and governance in territories where the (National Liberation Army), FARC dissidents and drug trafficking gangs are present.",
+   "p": 0,
+   "i": 22,
+   "zh": "阿塞羅告訴美國有線電視新聞網（CNN）：「轟炸和其他孤立行動不足以有效恢復民族解放軍（ELN）、FARC 不同政見者和販毒集團出沒地區的安全與治理。」",
+   "grammar": "where relative clause specifying territories",
+   "vocab": [
+    {
+     "term": "isolated actions",
+     "zh": "孤立行動"
+    },
+    {
+     "term": "governance",
+     "zh": "治理、統治"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "governance",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That requires a coordinated and long-term effort,\" Acero told CNN.",
+   "p": 0,
+   "i": 23,
+   "zh": "「這需要協調一致的長期努力。」",
+   "grammar": "coordinated and long-term acting as modifiers",
+   "vocab": [
+    {
+     "term": "coordinated",
+     "zh": "協調的"
+    },
+    {
+     "term": "long-term effort",
+     "zh": "長期努力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "coordinated",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "US-Colombia security partnership The US said it would continue to support De La Espriella, a key ally in Washington's broader security operations across Latin America.",
+   "p": 0,
+   "i": 24,
+   "zh": "美哥安全夥伴關係：美國表示將繼續支持德拉埃斯普里耶拉，他是華盛頓在整個拉丁美洲更廣泛安全行動中的關鍵盟友。",
+   "grammar": "capitalized heading followed by descriptive clause",
+   "vocab": [
+    {
+     "term": "security partnership",
+     "zh": "安全夥伴關係"
+    },
+    {
+     "term": "broader",
+     "zh": "更廣泛的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "security partnership",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The Colombian president has backed the Trump administration's deadly campaign against alleged drug traffickers in the Caribbean and Pacific, and enlisted Colombia in the US-led Americas Counter Cartel Coalition (A3C).",
+   "p": 0,
+   "i": 25,
+   "zh": "哥倫比亞總統支持川普政府在加勒比海和太平洋針對涉嫌販毒者的致命行動，並將哥倫比亞納入美國領導的美洲反販毒聯盟（A3C）。",
+   "grammar": "enlisted... in... structure for joining alliances",
+   "vocab": [
+    {
+     "term": "deadly campaign",
+     "zh": "致命軍事行動"
+    },
+    {
+     "term": "enlisted",
+     "zh": "使入會、爭取參與"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deadly campaign",
+     "kind": "phrase"
+    },
+    {
+     "text": "enlisted",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"To the narco terrorists, if you target our A3C partners we will hunt you down and kill you,\" Hegseth said.",
+   "p": 0,
+   "i": 26,
+   "zh": "赫格塞斯說：「致毒品恐怖分子，如果你們把目標對準我們的 A3C 夥伴，我們將追捕並消滅你們。」",
+   "grammar": "conditional sentence with future consequence",
+   "vocab": [
+    {
+     "term": "target",
+     "zh": "將...作為目標"
+    },
+    {
+     "term": "kill you",
+     "zh": "消滅你們"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "if",
+     "kind": "grammar"
+    },
+    {
+     "text": "target",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "US Secretary of State Marco Rubio said he was \"deeply concerned\" about the attempted attack on De La Espriella, \"who's a dual US citizen.\"",
+   "p": 0,
+   "i": 27,
+   "zh": "美國國務卿馬可·魯比奧表示，他對針對德拉埃斯普里耶拉的未遂攻擊「深感擔憂」，「他是一位擁有雙重國籍的美國公民。」",
+   "grammar": "who-clause for non-defining personal detail",
+   "vocab": [
+    {
+     "term": "deeply concerned",
+     "zh": "深感擔憂"
+    },
+    {
+     "term": "dual citizen",
+     "zh": "雙重國籍公民"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deeply concerned",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"This act of cowardice will not deter or intimidate the Trump Administration's commitment to combatting vicious criminals in our region,\" he posted on X. The Colombian presidency said Thursday that Rubio spoke with De La Espriella by phone and \"expressed his solidarity and support.\"",
+   "p": 0,
+   "i": 28,
+   "zh": "他在 X 上發文稱：「這種怯懦的行徑絕不會動搖或嚇退川普政府打擊我們地區兇殘罪犯的決心。」哥倫比亞總統府週四表示，魯比奧已與德拉埃斯普里耶拉通電話，並「表達了他的團結與支持」。",
+   "grammar": "will not deter or intimidate joint modal verbs",
+   "vocab": [
+    {
+     "term": "act of cowardice",
+     "zh": "怯懦的行徑"
+    },
+    {
+     "term": "deter",
+     "zh": "阻撓、使打消念頭"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "act of cowardice",
+     "kind": "phrase"
+    },
+    {
+     "text": "deter",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The US Embassy in Bogota also condemned Wednesday's attack, saying the United States is \"committed to working with the Colombian authorities to combat these terrorist groups.\"",
+   "p": 0,
+   "i": 29,
+   "zh": "美國駐波哥大大使館也譴責了週三的攻擊事件，稱美國「致力於與哥倫比亞當局合作打擊這些恐怖集團」。",
+   "grammar": "committed to working with gerund phrase following preposition",
+   "vocab": [
+    {
+     "term": "condemned",
+     "zh": "譴責"
+    },
+    {
+     "term": "committed to",
+     "zh": "致力於"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "committed to",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Vice President Jose Manuel Restrepo said the attack affects all Colombians.",
+   "p": 0,
+   "i": 30,
+   "zh": "副總統何塞·曼努埃爾·雷斯特雷波（Jose Manuel Restrepo）表示，這次攻擊影響了所有哥倫比亞人。",
+   "grammar": "simple present tense for general impact statement",
+   "vocab": [
+    {
+     "term": "affects",
+     "zh": "影響"
+    },
+    {
+     "term": "Vice President",
+     "zh": "副總統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "affects",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "\"Everyone in this country has the right to leave their home, move about without fear, and return home safe and sound.",
+   "p": 0,
+   "i": 31,
+   "zh": "這個國家的每個人都有權利離開家園、自由移動而不受恐懼，並安全無虞地返回家園。",
+   "grammar": "使用三個並列的動詞不定式（leave, move, return）來修飾 right。",
+   "vocab": [
+    {
+     "term": "have the right to",
+     "zh": "有權利做..."
+    },
+    {
+     "term": "move about",
+     "zh": "四處移動、自由活動"
+    },
+    {
+     "term": "safe and sound",
+     "zh": "平安無恙"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "move about",
+     "kind": "phrase"
+    },
+    {
+     "text": "without fear",
+     "kind": "phrase"
+    },
+    {
+     "text": "safe and sound",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "That is the right President Abelardo de la Espriella has decided to defend, even at the risk of his own life,\" he said on X.",
+   "p": 0,
+   "i": 32,
+   "zh": "「這正是艾貝拉多·德·拉·埃斯普列拉總統決定捍衛的權利，甚至不惜冒著生命危險，」他在 X 上表示。",
+   "grammar": "使用關係代間詞省略（that）引出修飾 the right 的子句。",
+   "vocab": [
+    {
+     "term": "defend",
+     "zh": "捍衛、維護"
+    },
+    {
+     "term": "at the risk of",
+     "zh": "冒著...的風險"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "decided to defend",
+     "kind": "phrase"
+    },
+    {
+     "text": "even at the risk of",
+     "kind": "grammar"
+    },
+    {
+     "text": "his own life",
+     "kind": "phrase"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 2,
+  "prompt_tokens": 1531,
+  "completion_tokens": 5804,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 2,
+    "prompt_tokens": 1531,
+    "completion_tokens": 5804,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
