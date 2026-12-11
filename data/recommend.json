@@ -1,34 +1,27 @@
 {
- "updated": "2026-12-10T23:39:07+08:00",
+ "updated": "2026-12-11T17:14:50+08:00",
  "source": "lite.cnn.com",
  "items": [
   {
-   "url": "https://lite.cnn.com/2026/12/09/americas/colombia-president-drone-attack-latam-intl",
-   "title": "US will help Colombia hunt alleged culprits who tried to ‘assassinate’ its president, Hegseth says",
-   "summary": "Defense Secretary Pete Hegseth said the United States will help Colombia hunt down those behind a claimed attempt on the life of the country's president Abelardo De La Espriella.",
+   "url": "https://lite.cnn.com/2026/12/11/europe/pope-instructions-church-leaders-abuse-intl",
+   "title": "Pope gives fresh instructions to church leaders in wake of damning abuse report",
+   "summary": "Pope Leo XIV has told church leaders they must report allegations of abuse to civil authorities, even when there is no legal obligation, and protect whistleblowers within religious communities who…",
    "tag": "頭條",
-   "section": "americas"
+   "section": "europe"
   },
   {
-   "url": "https://lite.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
-   "title": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
-   "summary": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plant's compounds (cannabinoids).",
+   "url": "https://lite.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+   "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
+   "summary": "A sell-off in tech stocks extended globally Friday amid growing concerns that the Federal Reserve could derail the AI bonanza that has powered the bull market of recent years.",
    "tag": "財經",
-   "section": "economy"
+   "section": "markets"
   },
   {
-   "url": "https://lite.cnn.com/2026/12/10/science/bepicolombo-orbiters-separation-mercury",
-   "title": "Spacecraft reaches major milestone and shares stunning first image on its journey to explore Mercury",
-   "summary": "BepiColombo, only the third spacecraft to visit Mercury, has successfully split into two orbiters — a crucial and delicate step as the mission prepares to start science operations.",
+   "url": "https://lite.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers",
+   "title": "The market is starting to separate the AI winners from the losers",
+   "summary": "We're getting a closer peek behind the Jensen Huang circular financing curtain, and it ain't pretty.",
    "tag": "科技",
-   "section": "science"
-  },
-  {
-   "url": "https://lite.cnn.com/2026/12/10/entertainment/don-mclean-death",
-   "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
-   "summary": "Don McLean, the singer-songwriter whose eulogy for the American dream set on the \"day the music died\" in the song \"American Pie\" became a nostalgic anthem for generations, died Thursday.",
-   "tag": "生活",
-   "section": "entertainment"
+   "section": "tech"
   }
  ]
 }

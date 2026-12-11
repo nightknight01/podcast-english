@@ -1,0 +1,1900 @@
+{
+ "id": "ar_9971214ac3af",
+ "source_id": "ar_9971214ac3af",
+ "kind": "article",
+ "title": "The market is starting to separate the AI winners from the losers",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers",
+ "apple": "",
+ "created": "2026-12-11T17:18:23+08:00",
+ "notice": "",
+ "topic": "科技",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "We're getting a closer peek behind the Jensen Huang circular financing curtain, and it ain't pretty.",
+   "p": 0,
+   "i": 1,
+   "zh": "我們正在更近距離地一窺黃仁勳的循環融資內幕，而且情況不太妙。",
+   "grammar": "and it ain't pretty 用口語否定帶出諷刺或糟糕的情況。",
+   "vocab": [
+    {
+     "term": "circular financing",
+     "zh": "循環融資"
+    },
+    {
+     "term": "peek behind the curtain",
+     "zh": "一窺內幕／揭開神秘面紗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "circular financing",
+     "kind": "fin"
+    },
+    {
+     "text": "and it ain't pretty",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia, in its quite-delayed quarterly financial update, warned this week that its sales growth increasingly relies on data center businesses that are struggling to raise money and secure building permits.",
+   "p": 0,
+   "i": 2,
+   "zh": "輝達在其延宕多時的季度財報更新中，於本週警告稱，其銷售成長日益依賴那些在籌資和取得建築許可方面陷入掙扎的資料中心企業。",
+   "grammar": "relies on + 名詞子句表達依賴的對象。",
+   "vocab": [
+    {
+     "term": "quarterly financial update",
+     "zh": "季度財務更新／財報"
+    },
+    {
+     "term": "building permits",
+     "zh": "建築許可證"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "relies on",
+     "kind": "phrase"
+    },
+    {
+     "text": "building permits",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "One of those businesses, Nscale, illustrated the problem perfectly this week: Nscale said it was hitting pause on a West Virginia data center that Anthropic had contracted it to build, because it couldn't secure financing for the massive, multibillion-dollar project.",
+   "p": 0,
+   "i": 3,
+   "zh": "其中一家企業 Nscale 本週完美地說明了這個問題：Nscale 表示它將暫停西維吉尼亞州一個資料中心的建設，該中心原本由 Anthropic 發包給它建造，因為它無法為這個高達數十億美元的龐大專案取得融資。",
+   "grammar": "hit pause on 用來表示「暫停」某項計畫或行動。",
+   "vocab": [
+    {
+     "term": "hit pause on",
+     "zh": "暫停"
+    },
+    {
+     "term": "secure financing",
+     "zh": "取得融資"
+    },
+    {
+     "term": "dollar",
+     "zh": "美元"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dollar",
+     "kind": "fin"
+    },
+    {
+     "text": "secure financing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Nscale's chief financier, by the way?",
+   "p": 0,
+   "i": 4,
+   "zh": "順便一提，Nscale 的主要金主是誰？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "financier",
+     "zh": "金主／融資者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "financier",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia.",
+   "p": 0,
+   "i": 5,
+   "zh": "輝達。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Raising money to support mammoth AI projects has become untenably expensive in recent months as bond investors have questioned the business models of some AI companies, and are demanding ever-higher returns for some of the riskiest bets.",
+   "p": 0,
+   "i": 6,
+   "zh": "近幾個月來，為龐大 AI 專案籌措資金變得貴得令人難以承受，因為債券投資人開始質疑某些 AI 公司的商業模式，並要求對一些風險最高的押注提供更高的回報。",
+   "grammar": "as 引導原因子句，解釋成本高昂的原因。",
+   "vocab": [
+    {
+     "term": "untenably expensive",
+     "zh": "貴得難以承受的"
+    },
+    {
+     "term": "bond investors",
+     "zh": "債券投資人"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "bond investors",
+     "kind": "fin"
+    },
+    {
+     "text": "untenably expensive",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "That has put the cost of borrowing out of reach for some AI companies that seemed like a sure bet earlier this year.",
+   "p": 0,
+   "i": 7,
+   "zh": "這使得借貸成本超出了某些今年稍早看似穩賺不賠的 AI 公司的能力範圍。",
+   "grammar": "out of reach 形容價格或成本超出負荷。",
+   "vocab": [
+    {
+     "term": "out of reach",
+     "zh": "高不可攀／無法企及"
+    },
+    {
+     "term": "sure bet",
+     "zh": "穩賺不賠的賭注／篤定的事"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "out of reach",
+     "kind": "phrase"
+    },
+    {
+     "text": "sure bet",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "In other words: The market is starting to separate the AI winners from the losers.",
+   "p": 0,
+   "i": 8,
+   "zh": "換句話說：市場開始將 AI 贏家與輸家區分開來。",
+   "grammar": "In other words 用於換句話說解釋前句。",
+   "vocab": [
+    {
+     "term": "In other words",
+     "zh": "換句話說"
+    },
+    {
+     "term": "separate ... from ...",
+     "zh": "把……與……區分開來"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "In other words",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "It's a sudden change for an industry that appeared boundless, with total spending in the literal trillions a year.",
+   "p": 0,
+   "i": 9,
+   "zh": "對於一個曾經看似無限寬廣、每年總支出高達數兆美元的產業來說，這是一個突如其來的轉變。",
+   "grammar": "with + 名詞 + 片語表達伴隨的狀況。",
+   "vocab": [
+    {
+     "term": "boundless",
+     "zh": "無邊無際的／無限的"
+    },
+    {
+     "term": "trillions",
+     "zh": "兆"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "boundless",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "When the AI rocket ship took off four years ago, every tech company that latched on got a ride to the stratosphere.",
+   "p": 0,
+   "i": 10,
+   "zh": "當 AI 火箭在四年前升空時，所有搭上便車的科技公司都一路直奔平流層。",
+   "grammar": "that latched on 為形容詞子句修飾 tech company。",
+   "vocab": [
+    {
+     "term": "take off",
+     "zh": "起飛／蓬勃發展"
+    },
+    {
+     "term": "stratosphere",
+     "zh": "平流層／最高境界"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Today, the rocket is still soaring.",
+   "p": 0,
+   "i": 11,
+   "zh": "今天，這枚火箭仍在高飛。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "soaring",
+     "zh": "飆升／高飛"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "soaring",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "But some AI businesses are barely hanging on.",
+   "p": 0,
+   "i": 12,
+   "zh": "但一些 AI 企業卻在苦苦支撐、勉強求生。",
+   "grammar": "barely hanging on 形容勉強維持、苦撐。",
+   "vocab": [
+    {
+     "term": "barely hanging on",
+     "zh": "勉力支撐"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "barely hanging on",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Credit spreads The cost of financing has gone up across the board this year because inflation sharply rebounded.",
+   "p": 0,
+   "i": 13,
+   "zh": "信用利差：由於通膨急劇反彈，今年各項融資成本全面上升。",
+   "grammar": "across the board 表示全面性、各個領域。",
+   "vocab": [
+    {
+     "term": "Credit spreads",
+     "zh": "信用利差"
+    },
+    {
+     "term": "across the board",
+     "zh": "全面性地"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "Credit spreads",
+     "kind": "fin"
+    },
+    {
+     "text": "across the board",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But it's hard to overstate just how much the AI boom has distorted the financial markets.",
+   "p": 0,
+   "i": 14,
+   "zh": "但很難過度誇大 AI 熱潮對金融市場造成的扭曲程度。",
+   "grammar": "It's hard to overstate 常用於強調某事極其嚴重或明顯。",
+   "vocab": [
+    {
+     "term": "overstate",
+     "zh": "誇大"
+    },
+    {
+     "term": "distorted",
+     "zh": "扭曲的"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "It's hard to overstate",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The AI race has sent demand for borrowing through the roof, forcing companies to offer higher bond rates to attract investors.",
+   "p": 0,
+   "i": 15,
+   "zh": "AI 競賽使借貸需求直線飆升，迫使企業提供更高的債券利率來吸引投資人。",
+   "grammar": "forcing companies to ... 用分詞構句表達結果。",
+   "vocab": [
+    {
+     "term": "through the roof",
+     "zh": "直衝雲霄／急遽飆升"
+    },
+    {
+     "term": "bond rates",
+     "zh": "債券利率"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "through the roof",
+     "kind": "phrase"
+    },
+    {
+     "text": "bond rates",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That squeezed all AI companies to a degree.",
+   "p": 0,
+   "i": 16,
+   "zh": "這在某種程度上對所有 AI 公司都造成了擠壓。",
+   "grammar": "to a degree 表示「在某種程度上」。",
+   "vocab": [
+    {
+     "term": "to a degree",
+     "zh": "在某種程度上"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "to a degree",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But it's only part of the story.",
+   "p": 0,
+   "i": 17,
+   "zh": "但這只是故事的一部分。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": []
+  },
+  {
+   "en": "Credit spreads – the difference between low-risk and high-risk bond yields, have widened this year, signaling investors are scrutinizing smaller companies with questionable balance sheets much more than the big guns like Microsoft, Amazon, Meta and Google.",
+   "p": 0,
+   "i": 18,
+   "zh": "信用利差——即低風險與高風險債券殖利率之間的差距——今年已經擴大，這表明投資人對資產負債表有問題的小型公司的審視力度，遠大於微軟、亞馬遜、Meta 和 Google 這樣的大企業。",
+   "grammar": "signaling 後面接省略that的名詞子句作分詞構句的結果。",
+   "vocab": [
+    {
+     "term": "bond yields",
+     "zh": "債券殖利率"
+    },
+    {
+     "term": "balance sheets",
+     "zh": "資產負債表"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "bond yields",
+     "kind": "fin"
+    },
+    {
+     "text": "balance sheets",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Investment-grade corporate US bonds, deemed to be relatively safe lending options, are paying out around 6% today.",
+   "p": 0,
+   "i": 19,
+   "zh": "被視為相對安全借貸選項的投資等級美國企業債券，目前的殖利率大約在 6%。",
+   "grammar": "deemed to be 作為分詞片語修飾 corporate bonds。",
+   "vocab": [
+    {
+     "term": "Investment-grade",
+     "zh": "投資等級的"
+    },
+    {
+     "term": "paying out",
+     "zh": "支付（利息／報酬）"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    },
+    {
+     "term": "options",
+     "zh": "選擇權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "options",
+     "kind": "fin"
+    },
+    {
+     "text": "Investment-grade",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Compared to the safest bet in town, US Treasury yields, that's around a point higher – the highest spread since April 2025, when President Donald Trump's \"Liberation Day\" tariff announcement roiled markets.",
+   "p": 0,
+   "i": 20,
+   "zh": "與城裡最安全的賭注——美國公債殖利率相比，這大約高出一個百分點——這是自 2025 年 4 月美國總統唐納·川普宣布「解放日」關稅震撼市場以來最高的利差。",
+   "grammar": "Compared to 引導分詞片語作比較。",
+   "vocab": [
+    {
+     "term": "US Treasury yields",
+     "zh": "美國公債殖利率"
+    },
+    {
+     "term": "roiled markets",
+     "zh": "攪動市場／引發市場動盪"
+    },
+    {
+     "term": "Treasury",
+     "zh": "美國公債"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    },
+    {
+     "term": "spread",
+     "zh": "利差"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Treasury",
+     "kind": "fin"
+    },
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "spread",
+     "kind": "fin"
+    },
+    {
+     "text": "tariff",
+     "kind": "fin"
+    },
+    {
+     "text": "US Treasury yields",
+     "kind": "fin"
+    },
+    {
+     "text": "roiled markets",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That spread between Treasuries and corporate bonds has widened by around 0.14 percentage points this year, according to Goldman Sachs.",
+   "p": 0,
+   "i": 21,
+   "zh": "根據高盛的數據，今年公債與企業債之間的利差已經擴大了約 0.14 個百分點。",
+   "grammar": "according to 引述數據或消息來源。",
+   "vocab": [
+    {
+     "term": "percentage points",
+     "zh": "百分點"
+    },
+    {
+     "term": "spread",
+     "zh": "利差"
+    },
+    {
+     "term": "Treasuries",
+     "zh": "美國公債"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spread",
+     "kind": "fin"
+    },
+    {
+     "text": "Treasuries",
+     "kind": "fin"
+    },
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "percentage points",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "But the high-yield junk bonds, the riskier bets, are yielding 8.6%, on average, around 3.5 percentage points higher than Treasuries.",
+   "p": 0,
+   "i": 22,
+   "zh": "但高收益垃圾債券（即風險較高的押注）平均殖利率達到 8.6%，比公債高出約 3.5 個百分點。",
+   "grammar": "the riskier bets 作為同位語補充說明 junk bonds。",
+   "vocab": [
+    {
+     "term": "high-yield junk bonds",
+     "zh": "高收益垃圾債券"
+    },
+    {
+     "term": "yielding",
+     "zh": "產生（殖利率）"
+    },
+    {
+     "term": "yield",
+     "zh": "殖利率"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    },
+    {
+     "term": "Treasuries",
+     "zh": "美國公債"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "yield",
+     "kind": "fin"
+    },
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "Treasuries",
+     "kind": "fin"
+    },
+    {
+     "text": "high-yield junk bonds",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That spread has grown 0.9 percentage points this year.",
+   "p": 0,
+   "i": 23,
+   "zh": "這個利差今年已經成長了 0.9 個百分點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "spread",
+     "zh": "利差"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spread",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "And the spreads really got out of whack – up an astounding 5.2 points – for the riskiest \"CCC-rated\" corporate bonds, whose yields have surged above 16% this year, according to Goldman.",
+   "p": 0,
+   "i": 24,
+   "zh": "根據高盛的數據，對於風險最高的「CCC 級」企業債券來說，這些利差真的失控了——激增了驚人的 5.2 個百分點，其殖利率今年已飆升至 16% 以上。",
+   "grammar": "whose yields have surged 形容詞子句所有格用法。",
+   "vocab": [
+    {
+     "term": "out of whack",
+     "zh": "失控／出問題"
+    },
+    {
+     "term": "CCC-rated",
+     "zh": "CCC級評等的"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "out of whack",
+     "kind": "phrase"
+    },
+    {
+     "text": "CCC-rated",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That's one of the biggest annual credit spread increases since the 2008 global financial crisis.",
+   "p": 0,
+   "i": 25,
+   "zh": "這是 2008 年全球金融海危機以來，年度信用利差最大幅度的增加之一。",
+   "grammar": "one of the biggest ... increases 表達「……之一」。",
+   "vocab": [
+    {
+     "term": "global financial crisis",
+     "zh": "全球金融危機"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    },
+    {
+     "term": "spread",
+     "zh": "利差"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "spread",
+     "kind": "fin"
+    },
+    {
+     "text": "global financial crisis",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Those spreads became a problem for Coreweave, a junk-rated \"neocloud\" company that builds AI data centers and rents out computing capacity.",
+   "p": 0,
+   "i": 26,
+   "zh": "對 Coreweave 來說，這些利差變成了大問題。Coreweave 是一家被評為垃圾級的「新雲端」公司，專門建造 AI 資料中心並出租運算能力。",
+   "grammar": "that builds ... 形容詞子句修飾 neocloud company。",
+   "vocab": [
+    {
+     "term": "junk-rated",
+     "zh": "垃圾級評等的"
+    },
+    {
+     "term": "neocloud",
+     "zh": "新雲端運算公司"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "junk-rated",
+     "kind": "fin"
+    },
+    {
+     "text": "neocloud",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "At one point in October, its bond yields hit 15%, when its return on investment was only around 9%.",
+   "p": 0,
+   "i": 27,
+   "zh": "在 10 月的某個時間點，當其投資報酬率僅約 9% 時，其債券殖利率卻觸及了 15%。",
+   "grammar": "At one point 表示「曾有一時／一度」。",
+   "vocab": [
+    {
+     "term": "return on investment",
+     "zh": "投資報酬率 (ROI)"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    },
+    {
+     "term": "yields",
+     "zh": "殖利率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "yields",
+     "kind": "fin"
+    },
+    {
+     "text": "return on investment",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "In other words, its cost to borrow money was nearly twice what it could make on the cash it spent – not exactly a winning business model.",
+   "p": 0,
+   "i": 28,
+   "zh": "換句話說，它借錢的成本幾乎是其所花費現金所能賺取利潤的兩倍——這絕對不是什麼賺錢的商業模式。",
+   "grammar": "nearly twice what it could make 使用倍數與先行詞 what引導的名詞子句。",
+   "vocab": [
+    {
+     "term": "cost to borrow",
+     "zh": "借貸成本"
+    },
+    {
+     "term": "winning business model",
+     "zh": "獲勝的商業模式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "winning business model",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Nscale is in the same line of business as Coreweave, but its bonds are investment-grade.",
+   "p": 0,
+   "i": 29,
+   "zh": "Nscale 的業務類型與 Coreweave 相同，但其債券屬於投資等級。",
+   "grammar": "in the same line of business as 與……屬於同一行業。",
+   "vocab": [
+    {
+     "term": "line of business",
+     "zh": "業務領域／行業"
+    },
+    {
+     "term": "bonds",
+     "zh": "債券"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bonds",
+     "kind": "fin"
+    },
+    {
+     "text": "line of business",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "That makes its financing breakdown with its lenders all the more concerning – for Nscale and the neocloud industry as a whole.",
+   "p": 0,
+   "i": 30,
+   "zh": "這使得它與放款機構之間的融資破裂，對 Nscale 以及整個新雲端產業而言，更加令人擔憂。",
+   "grammar": "all the more 形容詞用來加強語氣（更加……）。",
+   "vocab": [
+    {
+     "term": "financing breakdown",
+     "zh": "融資破裂／融資告吹"
+    },
+    {
+     "term": "as a whole",
+     "zh": "作為一個整體／全體"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "all the more",
+     "kind": "phrase"
+    },
+    {
+     "text": "as a whole",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "It shows investors are growing significantly more scrupulous, poring over companies' financial details before handing out loans.",
+   "p": 0,
+   "i": 31,
+   "zh": "這顯示投資人變得明顯更加謹慎，在放貸前會仔細審視公司的財務細節。",
+   "grammar": "are growing significantly more scrupulous, poring over",
+   "vocab": [
+    {
+     "term": "scrupulous",
+     "zh": "謹慎的、講究的（財經語境指審查嚴格）"
+    },
+    {
+     "term": "pore over",
+     "zh": "仔細研讀、審閱"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "scrupulous",
+     "kind": "vocab"
+    },
+    {
+     "text": "poring over",
+     "kind": "phrase"
+    },
+    {
+     "text": "financial details",
+     "kind": "fin"
+    },
+    {
+     "text": "are growing significantly more scrupulous, poring over",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "The bond market has decided that, for some companies, the math just doesn't math.",
+   "p": 0,
+   "i": 32,
+   "zh": "債券市場已經認定，對某些公司而言，這筆帳根本兜不攏。",
+   "grammar": "the math just doesn't math",
+   "vocab": [
+    {
+     "term": "bond market",
+     "zh": "債券市場"
+    },
+    {
+     "term": "math doesn't math",
+     "zh": "邏輯不通、數字兜不攏（網路慣用語）"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "bond market",
+     "kind": "fin"
+    },
+    {
+     "text": "the math just doesn't math",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The days when companies like SpaceX could simply give prospective investors a two-page report including a picture of a starfield and an arrow showing a possible location for its orbital data centers (according to a wild report from the Financial Times).",
+   "p": 0,
+   "i": 33,
+   "zh": "像 SpaceX 這樣的公司，過去只要給未來潛在投資人一份兩頁的報告，裡面包含一張星空圖和一個箭頭，標示其軌道資料中心可能的位置（根據《金融時報》的一篇驚人報導）。",
+   "grammar": "The days when ... could simply give",
+   "vocab": [
+    {
+     "term": "prospective investors",
+     "zh": "潛在投資人"
+    },
+    {
+     "term": "orbital data centers",
+     "zh": "軌道資料中心"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "prospective investors",
+     "kind": "phrase"
+    },
+    {
+     "text": "orbital data centers",
+     "kind": "fin"
+    },
+    {
+     "text": "The days when",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Those may not last.",
+   "p": 0,
+   "i": 34,
+   "zh": "這些日子可能不會持續太久。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "last",
+     "zh": "持續、持久"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "last",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Deflating, but not a bust Investor scrutiny at the moment is focused on the epicenter of AI financing: Nvidia.",
+   "p": 0,
+   "i": 35,
+   "zh": "令人洩氣但並非泡沫破裂：目前投資人的審查焦點集中在 AI 融資的震央：輝達（Nvidia）。",
+   "grammar": "Deflating, but not a bust",
+   "vocab": [
+    {
+     "term": "scrutiny",
+     "zh": "審查、仔細檢查"
+    },
+    {
+     "term": "bust",
+     "zh": "經濟蕭條、泡沫破裂"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "scrutiny",
+     "kind": "vocab"
+    },
+    {
+     "text": "bust",
+     "kind": "fin"
+    },
+    {
+     "text": "Deflating, but not a bust",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia noted this week that its sales to neoclouds grew nearly 200% over the past year and made up 41% of the company's revenue in the past quarter.",
+   "p": 0,
+   "i": 36,
+   "zh": "輝達本週指出，過去一年其對新雲端服務商（neoclouds）的銷售額成長了近 200%，佔該公司上一季營收的 41%。",
+   "grammar": "grew nearly 200% over the past year",
+   "vocab": [
+    {
+     "term": "neoclouds",
+     "zh": "新興雲端服務商"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "quarter",
+     "kind": "fin"
+    },
+    {
+     "text": "neoclouds",
+     "kind": "fin"
+    },
+    {
+     "text": "grew nearly 200%",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "That's up from just 28% a year ago.",
+   "p": 0,
+   "i": 37,
+   "zh": "這高於一年前的僅僅 28%。",
+   "grammar": "That's up from",
+   "vocab": [
+    {
+     "term": "up from",
+     "zh": "從...上升"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "up from",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Meanwhile, revenue growth from hyperscalers is slowing.",
+   "p": 0,
+   "i": 38,
+   "zh": "同時，來自大型雲端服務商（hyperscalers）的營收成長正在放緩。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "hyperscalers",
+     "zh": "超大型雲端業者（如 AWS、Azure 等）"
+    },
+    {
+     "term": "slowing",
+     "zh": "放緩"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "hyperscalers",
+     "kind": "fin"
+    },
+    {
+     "text": "revenue growth",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "That's a problem, Nvidia noted, because \"challenges have elevated\" for neoclouds to secure financing, land and permits for their data centers.",
+   "p": 0,
+   "i": 39,
+   "zh": "輝達指出這是一個問題，因為新雲端服務商要為其資料中心取得融資、土地和許可證的「挑戰已經升高」。",
+   "grammar": "challenges have elevated",
+   "vocab": [
+    {
+     "term": "secure financing",
+     "zh": "取得融資"
+    },
+    {
+     "term": "permits",
+     "zh": "許可證、執照"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "secure financing",
+     "kind": "phrase"
+    },
+    {
+     "text": "permits",
+     "kind": "vocab"
+    },
+    {
+     "text": "challenges have elevated",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Problems for Nvidia could easily spill over to the entire AI industry.",
+   "p": 0,
+   "i": 40,
+   "zh": "輝達的問題可能會輕易蔓延至整個 AI 產業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "spill over",
+     "zh": "溢出、波及"
+    },
+    {
+     "term": "entire AI industry",
+     "zh": "整個 AI 產業"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "spill over",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "CEO Jensen Huang is the architect of AI's circular financing operation, in which Nvidia invests in smaller companies to give them access to capital to finance AI infrastructure – including Nvidia's expensive chips.",
+   "p": 0,
+   "i": 41,
+   "zh": "執行長黃仁勳是 AI 循環融資操作的推手，在這種模式下，輝達投資較小型的公司，讓它們獲得資金來融資 AI 基礎設施——包括輝達昂貴的晶片。",
+   "grammar": "in which Nvidia invests",
+   "vocab": [
+    {
+     "term": "architect",
+     "zh": "設計師、推手"
+    },
+    {
+     "term": "circular financing",
+     "zh": "循環融資"
+    },
+    {
+     "term": "capital",
+     "zh": "資本、資金"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "chips",
+     "zh": "晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "chips",
+     "kind": "fin"
+    },
+    {
+     "text": "circular financing",
+     "kind": "fin"
+    },
+    {
+     "text": "capital",
+     "kind": "fin"
+    },
+    {
+     "text": "in which",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "If Nvidia starts to grow more conservative with its financing operation, that could have serious consequences for AI companies in need of borrowing.",
+   "p": 0,
+   "i": 42,
+   "zh": "如果輝達開始對其融資操作變得更加保守，這可能會對需要借貸的 AI 公司造成嚴重後果。",
+   "grammar": "that could have serious consequences",
+   "vocab": [
+    {
+     "term": "conservative",
+     "zh": "保守的"
+    },
+    {
+     "term": "consequences",
+     "zh": "後果"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "conservative",
+     "kind": "vocab"
+    },
+    {
+     "text": "consequences",
+     "kind": "vocab"
+    },
+    {
+     "text": "in need of borrowing",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"Circular financing isn't new; but what's becoming increasingly important is credit quality,\" said Lauren Cassidy, chief investment officer at Founder ETFs.",
+   "p": 0,
+   "i": 43,
+   "zh": "「循環融資並不新奇；但變得日益重要的是信用品質，」Founder ETFs 的首席投資官 Lauren Cassidy 表示。",
+   "grammar": "what's becoming increasingly important",
+   "vocab": [
+    {
+     "term": "credit quality",
+     "zh": "信用品質"
+    },
+    {
+     "term": "chief investment officer",
+     "zh": "首席投資官 (CIO)"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "credit quality",
+     "kind": "fin"
+    },
+    {
+     "text": "chief investment officer",
+     "kind": "phrase"
+    },
+    {
+     "text": "what's becoming increasingly important",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"Nvidia wants to know if it's putting bad money after good if part of its business is going to be slowing.\"",
+   "p": 0,
+   "i": 44,
+   "zh": "「如果輝達的一部分業務將要放緩，它會想知道自己是否是在拿好錢去追逐爛帳（得不償失）。」",
+   "grammar": "putting bad money after good",
+   "vocab": [
+    {
+     "term": "putting bad money after good",
+     "zh": "投下好錢追逐爛帳（白花冤枉錢）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "putting bad money after good",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Not every neocloud will survive, and even those with contracts in hand – like Nscale had – won't be guaranteed success until they get financing.",
+   "p": 0,
+   "i": 45,
+   "zh": "並非每一家新雲端服務商都能存活，甚至連那些手握合約的公司——像 Nscale 曾經有的一樣——在取得融資之前，也無法保證成功。",
+   "grammar": "won't be guaranteed success until",
+   "vocab": [
+    {
+     "term": "contracts in hand",
+     "zh": "手握合約"
+    },
+    {
+     "term": "guaranteed",
+     "zh": "保證的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "contracts in hand",
+     "kind": "phrase"
+    },
+    {
+     "text": "won't be guaranteed success until",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Just like the crypto boom or the dot-com boom before it, everyone looks like a winner at the start.",
+   "p": 0,
+   "i": 46,
+   "zh": "就像之前的加密貨幣狂潮或網路泡沫一樣，一開始每個人看起來都是贏家。",
+   "grammar": "Just like ... everyone looks like",
+   "vocab": [
+    {
+     "term": "crypto boom",
+     "zh": "加密貨幣狂潮"
+    },
+    {
+     "term": "dot-com boom",
+     "zh": "網路泡沫"
+    },
+    {
+     "term": "crypto",
+     "zh": "加密貨幣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "crypto",
+     "kind": "fin"
+    },
+    {
+     "text": "crypto boom",
+     "kind": "fin"
+    },
+    {
+     "text": "dot-com boom",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Then the market starts to wonder where the profits are going to come from, and some of the weak links start to give way.",
+   "p": 0,
+   "i": 47,
+   "zh": "然後市場開始懷疑利潤將從何而來，一些較弱的環節開始撐不住而垮台。",
+   "grammar": "start to wonder where",
+   "vocab": [
+    {
+     "term": "weak links",
+     "zh": "薄弱環節"
+    },
+    {
+     "term": "give way",
+     "zh": "垮台、崩潰、讓步"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "weak links",
+     "kind": "phrase"
+    },
+    {
+     "text": "give way",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Importantly, however, just because credit spreads are rising and investors are growing more scrupulous, that doesn't mean every AI company is in financial trouble or about to collapse.",
+   "p": 0,
+   "i": 48,
+   "zh": "然而，重要的是，僅僅因為信用利差正在擴大且投資人變得更加謹慎，並不代表每家 AI 公司都陷入財務困境或即將崩潰。",
+   "grammar": "just because ... that doesn't mean",
+   "vocab": [
+    {
+     "term": "credit spreads",
+     "zh": "信用利差"
+    },
+    {
+     "term": "financial trouble",
+     "zh": "財務困境"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    },
+    {
+     "term": "investors",
+     "zh": "投資人"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "investors",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "credit spreads",
+     "kind": "fin"
+    },
+    {
+     "text": "financial trouble",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Certainly, Nvidia is under heavy scrutiny, but its business is booming.",
+   "p": 0,
+   "i": 49,
+   "zh": "當然，輝達正受到嚴格審查，但其業務蓬勃發展。",
+   "grammar": "is under heavy scrutiny",
+   "vocab": [
+    {
+     "term": "heavy scrutiny",
+     "zh": "嚴格審查"
+    },
+    {
+     "term": "booming",
+     "zh": "蓬勃發展"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "heavy scrutiny",
+     "kind": "phrase"
+    },
+    {
+     "text": "booming",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Not every questionable company will fail, either.",
+   "p": 0,
+   "i": 50,
+   "zh": "也不是每一家有問題的公司都會失敗。",
+   "grammar": "Not every ... will fail",
+   "vocab": [
+    {
+     "term": "questionable",
+     "zh": "有疑問的、體質可疑的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "questionable",
+     "kind": "vocab"
+    },
+    {
+     "text": "Not every",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Some could simply get bought, as this moment could present an opportunity for some consolidation, noted Joe Brusuelas, chief economist for RSM US.",
+   "p": 0,
+   "i": 51,
+   "zh": "有些公司可能單純會被併購，因為這個時刻可能為某些整合提供機會，RSM US 首席經濟學家 Joe Brusuelas 指出。",
+   "grammar": "noted Joe Brusuelas",
+   "vocab": [
+    {
+     "term": "consolidation",
+     "zh": "產業整合、合併"
+    },
+    {
+     "term": "chief economist",
+     "zh": "首席經濟學家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consolidation",
+     "kind": "fin"
+    },
+    {
+     "text": "chief economist",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And the hyperscalers (Amazon, Google, Meta and Microsoft) and frontier model companies (Anthropic and OpenAI) are actively shopping for startups.",
+   "p": 0,
+   "i": 52,
+   "zh": "而且大型雲端業者（亞馬遜、Google、Meta 和微軟）以及前沿模型公司（Anthropic 和 OpenAI）正積極物色新創公司進行收購。",
+   "grammar": "are actively shopping for",
+   "vocab": [
+    {
+     "term": "frontier model companies",
+     "zh": "前沿模型公司"
+    },
+    {
+     "term": "shopping for",
+     "zh": "尋找、物色（收購對象）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "frontier model companies",
+     "kind": "fin"
+    },
+    {
+     "text": "shopping for",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "And more hopeful news: as wide as credit spreads have gotten in recent months, they're not historically large.",
+   "p": 0,
+   "i": 53,
+   "zh": "還有更讓人希望的消息：儘管近幾個月信用利差擴大，但以歷史標準來看，它們並不算大。",
+   "grammar": "as wide as ... have gotten",
+   "vocab": [
+    {
+     "term": "historically large",
+     "zh": "以歷史標準來看算大"
+    },
+    {
+     "term": "credit",
+     "zh": "信用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "credit",
+     "kind": "fin"
+    },
+    {
+     "text": "credit spreads",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Wall Street has certainly grown fearful that an AI bust could damage an economy that is heavily reliant on AI's success.",
+   "p": 0,
+   "i": 54,
+   "zh": "華爾街確實變得擔心，AI 泡沫破裂可能會損害高度依賴 AI 成功的經濟體。",
+   "grammar": "heavily reliant on",
+   "vocab": [
+    {
+     "term": "fearful",
+     "zh": "感到恐懼的、擔心的"
+    },
+    {
+     "term": "reliant on",
+     "zh": "依賴於"
+    },
+    {
+     "term": "Wall Street",
+     "zh": "華爾街"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Wall Street",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "reliant on",
+     "kind": "phrase"
+    },
+    {
+     "text": "AI bust",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "But as concerned as it is, it's not currently signaling worries about any major economic downturn.",
+   "p": 0,
+   "i": 55,
+   "zh": "但儘管如此擔憂，它目前並未發出任何重大經濟衰退的擔憂訊號。",
+   "grammar": "as concerned as it is",
+   "vocab": [
+    {
+     "term": "economic downturn",
+     "zh": "經濟衰退、低迷"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "economic downturn",
+     "kind": "fin"
+    },
+    {
+     "text": "as concerned as it is",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "\"Spreads are still low given the risks of an economic slowdown when the AI boom fades,\" said John Higgins, chief economic adviser for Capital Economics.",
+   "p": 0,
+   "i": 56,
+   "zh": "「考慮到 AI 熱潮消退時經濟放緩的風險，利差仍然偏低，」Capital Economics 首席經濟顧問 John Higgins 表示。",
+   "grammar": "given the risks of",
+   "vocab": [
+    {
+     "term": "economic slowdown",
+     "zh": "經濟放緩"
+    },
+    {
+     "term": "fades",
+     "zh": "消退、褪色"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "economic slowdown",
+     "kind": "fin"
+    },
+    {
+     "text": "given the risks of",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "\"The increase in US corporate bond spreads over the past six months or so isn't a precursor to a recession.\"",
+   "p": 0,
+   "i": 57,
+   "zh": "「過去六個月左右美國企業債券利差的增加，並不是經濟衰退的前兆。」",
+   "grammar": "isn't a precursor to",
+   "vocab": [
+    {
+     "term": "corporate bond spreads",
+     "zh": "企業債券利差"
+    },
+    {
+     "term": "precursor",
+     "zh": "前兆、先驅"
+    },
+    {
+     "term": "bond",
+     "zh": "債券"
+    },
+    {
+     "term": "recession",
+     "zh": "經濟衰退"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bond",
+     "kind": "fin"
+    },
+    {
+     "text": "recession",
+     "kind": "fin"
+    },
+    {
+     "text": "corporate bond spreads",
+     "kind": "fin"
+    },
+    {
+     "text": "precursor",
+     "kind": "vocab"
+    },
+    {
+     "text": "isn't a precursor to",
+     "kind": "grammar"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 2,
+  "prompt_tokens": 2115,
+  "completion_tokens": 9731,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 2,
+    "prompt_tokens": 2115,
+    "completion_tokens": 9731,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}

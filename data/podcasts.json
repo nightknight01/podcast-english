@@ -4,13 +4,16 @@
   "ep_fc1ed4e61662": 1,
   "ep_d22c5b177bf9": 1,
   "ep_39128d5ac104": 1,
-  "ep_826f5dfc2c81": 1
+  "ep_826f5dfc2c81": 1,
+  "ep_7223688d5c50": 1,
+  "ep_c3f45c8d10e3": 1,
+  "ep_2b2aea6b33ab": 1
  },
  "auto_day": {
-  "date": "2026-12-11",
-  "n": 2
+  "date": "2026-12-12",
+  "n": 3
  },
- "updated": "2026-12-10T23:39:08+08:00",
+ "updated": "2026-12-11T17:14:51+08:00",
  "shows": [
   {
    "id": "mad-money",
@@ -22,6 +25,16 @@
    "feed_url": "https://feeds.simplecast.com/TkQfZXMD",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/4d/57/e84d5746-50da-fb14-22a7-c5b218b9596a/mza_2643393047694258872.jpg/600x600bb.jpg",
    "episodes": [
+    {
+     "id": "ep_7223688d5c50",
+     "title": "Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy",
+     "date": "2026-12-11",
+     "duration": 2662.0,
+     "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/dd3c6111-ca0c-4bbc-950c-250b762e6074/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=dd3c6111-ca0c-4bbc-950c-250b762e6074&feed=TkQfZXMD",
+     "link": "https://podcasts.apple.com/us/podcast/cramers-exclusives-with-lowes-costco-helen-of-troy/id147247199?i=1000806873487&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cramers-exclusives-with-lowes-costco-helen-of-troy/id147247199?i=1000806873487&uo=4",
+     "published": "2026-12-11T00:44:36+00:00"
+    },
     {
      "id": "ep_b9a1ff6976db",
      "title": "Cramer’s Exclusive with Tapestry & Simon Property Group, plus Fed Hike Reaction",
@@ -311,16 +324,6 @@
      "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
      "published": "2026-10-29T11:25:43+00:00"
-    },
-    {
-     "id": "ep_8d980326e968",
-     "title": "Mad Money w/ Jim Cramer 10/27/26",
-     "date": "2026-10-27",
-     "duration": 2659.0,
-     "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/bace6196-eb5d-4c5f-8121-5f3eee8b9fba/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=bace6196-eb5d-4c5f-8121-5f3eee8b9fba&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-27-26/id147247199?i=1000798436776&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-27-26/id147247199?i=1000798436776&uo=4",
-     "published": "2026-10-27T23:15:32+00:00"
     }
    ]
   },
@@ -335,13 +338,23 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/85/c4/81/85c4817e-19f0-b146-72be-b99c490adc4b/mza_16220284286343366013.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_c3f45c8d10e3",
+     "title": "Light Calendar Leaves AI, Inflation Fears In-Focus",
+     "date": "2026-12-11",
+     "duration": 668.0,
+     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/051088d0-7da1-4f26-87b3-e0c555906deb/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=051088d0-7da1-4f26-87b3-e0c555906deb&feed=ehQdhOq1",
+     "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+     "apple": "",
+     "published": "2026-12-11T08:00:00+00:00"
+    },
+    {
      "id": "ep_39128d5ac104",
      "title": "CPI Next After Fed's Hawkish Tone, Broadcom Mulled",
      "date": "2026-12-10",
      "duration": 644.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/ac8285ef-293e-4e93-bcb7-40dd5c26048e/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=ac8285ef-293e-4e93-bcb7-40dd5c26048e&feed=ehQdhOq1",
      "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
-     "apple": "",
+     "apple": "https://podcasts.apple.com/us/podcast/cpi-next-after-feds-hawkish-tone-broadcom-mulled/id1421968445?i=1000806732446&uo=4",
      "published": "2026-12-10T08:00:00+00:00"
     },
     {
@@ -623,16 +636,6 @@
      "link": "https://www.schwab.com/learn/story/thursdays-schwab-market-update-podcast",
      "apple": "https://podcasts.apple.com/us/podcast/market-mulls-alphabet-microsoft-fed-before-pce/id1421968445?i=1000798660217&uo=4",
      "published": "2026-10-29T07:00:00+00:00"
-    },
-    {
-     "id": "ep_6dbf3745ac8b",
-     "title": "Fed Decision, Microsoft and Alphabet Results Ahead",
-     "date": "2026-10-28",
-     "duration": 662.0,
-     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/216d4512-20f2-494c-80e7-5758da2d9ce4/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=216d4512-20f2-494c-80e7-5758da2d9ce4&feed=ehQdhOq1",
-     "link": "https://www.schwab.com/learn/story/wednesdays-schwab-market-update-podcast",
-     "apple": "https://podcasts.apple.com/us/podcast/fed-decision-microsoft-and-alphabet-results-ahead/id1421968445?i=1000798479851&uo=4",
-     "published": "2026-10-28T07:00:00+00:00"
     }
    ]
   },
@@ -646,6 +649,26 @@
    "feed_url": "https://feeds.simplecast.com/GcylmXl7",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg",
    "episodes": [
+    {
+     "id": "ep_38fe6189a5d2",
+     "title": "Fed Rate Debate, AI Data Center Risk and Oil’s Slide",
+     "date": "2026-12-11",
+     "duration": 2569.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b9b28b22-1055-4aae-998c-b7e65935402c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b9b28b22-1055-4aae-998c-b7e65935402c&feed=GcylmXl7",
+     "link": "https://www.cnbc.com",
+     "apple": "",
+     "published": "2026-12-11T17:09:58+00:00"
+    },
+    {
+     "id": "ep_2b2aea6b33ab",
+     "title": "Markets and AI After the Sell-off, More Pain for NVIDIA and Oil Tumbles",
+     "date": "2026-12-11",
+     "duration": 2461.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/75b5b474-960e-435d-a4d8-115d82011488/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=75b5b474-960e-435d-a4d8-115d82011488&feed=GcylmXl7",
+     "link": "https://www.cnbc.com",
+     "apple": "",
+     "published": "2026-12-11T15:55:16+00:00"
+    },
     {
      "id": "ep_0863bf33b20c",
      "title": "AI Financing Fears, IBM CEO on Quantum & Jensen Huang Hearing Today",
@@ -925,26 +948,6 @@
      "link": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4",
      "published": "2026-11-30T18:21:38+00:00"
-    },
-    {
-     "id": "ep_de8b5771ed07",
-     "title": "Anthropic's New AI Message, Nvidia's Big Week and the Market Rally",
-     "date": "2026-11-30",
-     "duration": 2541.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b806248e-a292-4272-82a7-85197bbbf6fe/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b806248e-a292-4272-82a7-85197bbbf6fe&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/anthropics-new-ai-message-nvidias-big-week-and-the/id1475116211?i=1000804882520&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/anthropics-new-ai-message-nvidias-big-week-and-the/id1475116211?i=1000804882520&uo=4",
-     "published": "2026-11-30T15:50:20+00:00"
-    },
-    {
-     "id": "ep_6cb81b832c67",
-     "title": "Tanger CEO on Black Friday, AI Trade Volatility and Airline Tailwinds",
-     "date": "2026-11-27",
-     "duration": 2544.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/8a8e0d06-4d2f-4f3b-98dd-4ccba5539a93/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=8a8e0d06-4d2f-4f3b-98dd-4ccba5539a93&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/tanger-ceo-on-black-friday-ai-trade-volatility-and/id1475116211?i=1000804431775&uo=4",
-     "published": "2026-11-27T18:11:45+00:00"
     }
    ],
    "pick": "earliest_of_day",

@@ -1,0 +1,869 @@
+{
+ "id": "ar_5d803e773ed3",
+ "source_id": "ar_5d803e773ed3",
+ "kind": "article",
+ "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
+ "show": "",
+ "date": "",
+ "link": "https://lite.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+ "apple": "",
+ "created": "2026-12-11T17:16:04+08:00",
+ "notice": "",
+ "topic": "財經",
+ "provider": "openai",
+ "sentences": [
+  {
+   "en": "A sell-off in tech stocks extended globally Friday amid growing concerns that the Federal Reserve could derail the AI bonanza that has powered the bull market of recent years.",
+   "p": 0,
+   "i": 1,
+   "zh": "由於外界日益擔心聯準會可能會破壞近年來推動多頭市場的人工智慧狂熱，科技股的拋售潮週五在全球蔓延。",
+   "grammar": "使用 amid 表達「在…情況下」，連接背景與事件",
+   "vocab": [
+    {
+     "term": "sell-off",
+     "zh": "拋售潮"
+    },
+    {
+     "term": "derail",
+     "zh": "破壞、阻礙（原意為出軌）"
+    },
+    {
+     "term": "bonanza",
+     "zh": "狂熱、帶來好運的地方或盛況"
+    },
+    {
+     "term": "bull market",
+     "zh": "多頭市場、牛市"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sell-off",
+     "kind": "fin"
+    },
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "Federal Reserve",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "bull market",
+     "kind": "fin"
+    },
+    {
+     "text": "amid",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Major stock indexes in Asia fell sharply, following a sell-off in the US on Thursday that sent the Dow tumbling nearly 1,600 points.",
+   "p": 0,
+   "i": 2,
+   "zh": "亞洲主要股市指數急跌，此前美國股市週四出現拋售潮，導致道瓊指數暴跌近 1,600 點。",
+   "grammar": "使用分詞構句 following...表達緊接在後的因果關係",
+   "vocab": [
+    {
+     "term": "stock index",
+     "zh": "股市指數"
+    },
+    {
+     "term": "tumbling",
+     "zh": "暴跌、急跌"
+    },
+    {
+     "term": "stock",
+     "zh": "股票"
+    },
+    {
+     "term": "sell-off",
+     "zh": "賣壓、拋售"
+    },
+    {
+     "term": "Dow",
+     "zh": "道瓊指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stock",
+     "kind": "fin"
+    },
+    {
+     "text": "sell-off",
+     "kind": "fin"
+    },
+    {
+     "text": "Dow",
+     "kind": "fin"
+    },
+    {
+     "text": "following",
+     "kind": "grammar"
+    },
+    {
+     "text": "points",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "South Korea's Kospi index – dominated by memory chip makers SK Hynix and Samsung – tumbled 5.4%, while Japan's Nikkei 225 lost 3.8%.",
+   "p": 0,
+   "i": 3,
+   "zh": "南韓綜合股價指數（Kospi）——由記憶體晶片製造商 SK 海力士和三星主導——暴跌 5.4%，而日本日經 225 指數則下跌 3.8%。",
+   "grammar": "使用過去分詞片語 dominated by 做後置定語修飾前面的指數",
+   "vocab": [
+    {
+     "term": "memory chip",
+     "zh": "記憶體晶片"
+    },
+    {
+     "term": "tumbled",
+     "zh": "暴跌"
+    },
+    {
+     "term": "index",
+     "zh": "指數"
+    },
+    {
+     "term": "chip",
+     "zh": "晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "index",
+     "kind": "fin"
+    },
+    {
+     "text": "chip",
+     "kind": "fin"
+    },
+    {
+     "text": "dominated by",
+     "kind": "grammar"
+    },
+    {
+     "text": "Kospi",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Europe's benchmark Stoxx 600 fell 1%.",
+   "p": 0,
+   "i": 4,
+   "zh": "歐洲 Stoxx 600 基準指數下跌 1%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "benchmark",
+     "zh": "基準"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "benchmark",
+     "kind": "fin"
+    },
+    {
+     "text": "Stoxx 600",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "US stocks rose modestly Friday morning, stabilizing after the sell-off in Asia.",
+   "p": 0,
+   "i": 5,
+   "zh": "美股週五早盤微幅上揚，在亞洲拋售潮後趨於穩定。",
+   "grammar": "句尾使用現在分詞 stabilizing 表達伴隨狀況與結果",
+   "vocab": [
+    {
+     "term": "modestly",
+     "zh": "適度地、微幅地"
+    },
+    {
+     "term": "stabilizing",
+     "zh": "趨於穩定"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    },
+    {
+     "term": "sell-off",
+     "zh": "賣壓、拋售"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "sell-off",
+     "kind": "fin"
+    },
+    {
+     "text": "modestly",
+     "kind": "vocab"
+    },
+    {
+     "text": "stabilizing",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "The tech-focused Nasdaq Composite led the gains, rising about 1%.",
+   "p": 0,
+   "i": 6,
+   "zh": "以科技股為主的那斯達克綜合指數領漲，上漲約 1%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tech-focused",
+     "zh": "聚焦科技的"
+    },
+    {
+     "term": "led the gains",
+     "zh": "領漲"
+    },
+    {
+     "term": "Nasdaq",
+     "zh": "那斯達克"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Nasdaq",
+     "kind": "fin"
+    },
+    {
+     "text": "Nasdaq Composite",
+     "kind": "fin"
+    },
+    {
+     "text": "led the gains",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "The moves came after the Nasdaq and S&P 500 posted their worst days in almost three weeks on Thursday, and the Dow five weeks, as traders fretted that higher US interest rates could make financing the AI build-out more expensive and threaten the sustainability of the boom.",
+   "p": 0,
+   "i": 7,
+   "zh": "在此之前，那斯達克指數與標普 500 指數在週四創下近三週來最糟表現，道瓊指數則是五週來最糟，因為交易員擔憂美國利率走高會讓 AI 基礎建設的融資成本更高，並威脅到這波榮景的永續性。",
+   "grammar": "使用 as 引導原因子句，串聯多重背景",
+   "vocab": [
+    {
+     "term": "fretted",
+     "zh": "擔憂、煩惱"
+    },
+    {
+     "term": "build-out",
+     "zh": "基建、擴建"
+    },
+    {
+     "term": "sustainability",
+     "zh": "永續性"
+    },
+    {
+     "term": "Nasdaq",
+     "zh": "那斯達克"
+    },
+    {
+     "term": "S&P 500",
+     "zh": "標普 500 指數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Nasdaq",
+     "kind": "fin"
+    },
+    {
+     "text": "S&P 500",
+     "kind": "fin"
+    },
+    {
+     "text": "Dow",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    },
+    {
+     "text": "interest rates",
+     "kind": "fin"
+    },
+    {
+     "text": "financing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The US Federal Reserve raised interest rates Wednesday and indicated further hikes in 2027 to help tame stubborn levels of inflation.",
+   "p": 0,
+   "i": 8,
+   "zh": "美國聯準會週三升息，並暗示 2027 年將進一步升息，以助壓抑頑固的通膨水準。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "interest rates",
+     "zh": "利率"
+    },
+    {
+     "term": "hikes",
+     "zh": "升息、調高"
+    },
+    {
+     "term": "tame",
+     "zh": "抑制、控制"
+    },
+    {
+     "term": "inflation",
+     "zh": "通膨"
+    },
+    {
+     "term": "Federal Reserve",
+     "zh": "聯準會（美國央行）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Federal Reserve",
+     "kind": "fin"
+    },
+    {
+     "text": "inflation",
+     "kind": "fin"
+    },
+    {
+     "text": "interest rates",
+     "kind": "fin"
+    },
+    {
+     "text": "hikes",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Higher borrowing costs are fueling concerns about the robustness of the AI investment frenzy, much of which is financed by debt.",
+   "p": 0,
+   "i": 9,
+   "zh": "借貸成本上升正加劇外界對 AI 投資熱潮健全性的擔憂，而這波熱潮很大一部分是透過債務融資的。",
+   "grammar": "使用「much of which is...」引發的非限定關係子句補充說明",
+   "vocab": [
+    {
+     "term": "borrowing costs",
+     "zh": "借貸成本"
+    },
+    {
+     "term": "robustness",
+     "zh": "健全性、強韌度"
+    },
+    {
+     "term": "frenzy",
+     "zh": "狂熱"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "debt",
+     "zh": "債務"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "debt",
+     "kind": "fin"
+    },
+    {
+     "text": "borrowing costs",
+     "kind": "fin"
+    },
+    {
+     "text": "much of which is",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia — the roughly $3 trillion company at the center of the boom, providing the specialized chips that power its customers' AI models — has been rocked by scandal involving its CEO Jensen Huang.",
+   "p": 0,
+   "i": 10,
+   "zh": "輝達（Nvidia）——這家市值約 3 兆美元、處於這波榮景核心並提供驅動客戶 AI 模型專用晶的公司——因執行長黃仁勳（Jensen Huang）捲入醜聞而遭受震撼。",
+   "grammar": "使用破折號夾入同位語補充說明公司地位",
+   "vocab": [
+    {
+     "term": "specialized chips",
+     "zh": "專用晶片"
+    },
+    {
+     "term": "rocked by scandal",
+     "zh": "受醜聞震撼"
+    },
+    {
+     "term": "chips",
+     "zh": "晶片"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "chips",
+     "kind": "fin"
+    },
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "trillion",
+     "kind": "vocab"
+    },
+    {
+     "text": "rocked by scandal",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Its stock ticked up slightly Friday after falling 5.5% Thursday to effectively erase all gains since Huang was reinstated as CEO.",
+   "p": 0,
+   "i": 11,
+   "zh": "其股價在週四下跌 5.5% 後，週五盤中微幅回升，幾乎抹去了黃仁勳恢復執行長職務以來的所有漲幅。",
+   "grammar": "使用不定詞片語 to effectively erase 表達結果",
+   "vocab": [
+    {
+     "term": "ticked up",
+     "zh": "微幅上揚"
+    },
+    {
+     "term": "erase",
+     "zh": "抹去、抵消"
+    },
+    {
+     "term": "reinstated",
+     "zh": "恢復職務、復職"
+    },
+    {
+     "term": "stock",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stock",
+     "kind": "fin"
+    },
+    {
+     "text": "ticked up",
+     "kind": "phrase"
+    },
+    {
+     "text": "to effectively erase",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia's 10-Q filing to the Securities and Exchange Commission late Wednesday stoked anxiety among traders as it exposed a series of potential landmines for the company, including financing issues related to some of its neocloud company partners.",
+   "p": 0,
+   "i": 12,
+   "zh": "輝達週三晚間向美國證券交易委員會（SEC）提交的 10-Q 財報文件引發了交易員的焦慮，因為文件中揭露了一系列潛在的地雷，包括與其部分新雲端（neocloud）公司夥伴相關的融資問題。",
+   "grammar": "使用 as 引導原因子句解釋焦慮來源",
+   "vocab": [
+    {
+     "term": "10-Q filing",
+     "zh": "10-Q 季度財報"
+    },
+    {
+     "term": "stoked anxiety",
+     "zh": "激起焦慮"
+    },
+    {
+     "term": "landmines",
+     "zh": "地雷（比喻潛在危機）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "10-Q filing",
+     "kind": "fin"
+    },
+    {
+     "text": "Securities and Exchange Commission",
+     "kind": "fin"
+    },
+    {
+     "text": "as",
+     "kind": "grammar"
+    }
+   ]
+  },
+  {
+   "en": "Neoclouds are companies that rent out AI chips and computing power to other AI firms.",
+   "p": 0,
+   "i": 13,
+   "zh": "新雲端公司是指將 AI 晶片與運算能力出租給其他 AI 公司的企業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Neoclouds",
+     "zh": "新雲端公司"
+    },
+    {
+     "term": "rent out",
+     "zh": "出租"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    },
+    {
+     "term": "chips",
+     "zh": "晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "chips",
+     "kind": "fin"
+    },
+    {
+     "text": "Neoclouds",
+     "kind": "fin"
+    },
+    {
+     "text": "computing power",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Nvidia acknowledged that challenges for neoclouds are \"elevated\" and companies may face \"delays or changes\" in the ability to secure financing and complete projects.",
+   "p": 0,
+   "i": 14,
+   "zh": "輝達承認，新雲端公司面臨的挑戰「升高」，且這些公司在確保融資與完成專案的能力上，可能會面臨「延遲或變動」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "elevated"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "elevated",
+     "kind": "vocab"
+    },
+    {
+     "text": "financing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "Shares of neocloud companies Nebius and CoreWeave fell 9.9% and 6.4%, respectively, on Thursday.",
+   "p": 0,
+   "i": 15,
+   "zh": "新雲端公司 Nebius 與 CoreWeave 的股價在週四分別下跌 9.9% 與 6.4%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "respectively",
+     "zh": "分別地"
+    },
+    {
+     "term": "shares",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shares",
+     "kind": "fin"
+    },
+    {
+     "text": "respectively",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Losses for both stocks extended into Friday, with CoreWeave and Nebius each falling more than 5%.",
+   "p": 0,
+   "i": 16,
+   "zh": "這兩檔股票的跌勢延續到週五，CoreWeave 與 Nebius 跌幅均超過 5%。",
+   "grammar": "使用獨立分詞構句 with...each falling 表達伴隨狀況",
+   "vocab": [
+    {
+     "term": "extended into",
+     "zh": "延續至"
+    },
+    {
+     "term": "stocks",
+     "zh": "股票"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stocks",
+     "kind": "fin"
+    },
+    {
+     "text": "with",
+     "kind": "grammar"
+    },
+    {
+     "text": "extended into",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Nscale — an Nvidia-backed neocloud firm — also said Wednesday that it would pause construction on a data center project in West Virginia while it tries to address \"project financing.\"",
+   "p": 0,
+   "i": 17,
+   "zh": "獲得輝達支持的新雲端企業 Nscale 週三也表示，將暫停西維吉尼亞州一座資料中心專案的建設，同時試圖解決「專案融資」問題。",
+   "grammar": "使用 while 引導時間副詞子句表達同時發生",
+   "vocab": [
+    {
+     "term": "Nvidia-backed",
+     "zh": "獲輝達背書的"
+    },
+    {
+     "term": "pause construction",
+     "zh": "暫停建設"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Nvidia-backed",
+     "kind": "vocab"
+    },
+    {
+     "text": "while",
+     "kind": "grammar"
+    },
+    {
+     "text": "project financing",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"We see Neoclouds as the weakest link in the AI chain, mostly due to financing and leverage concerns,\" Mohit Kumar, chief European Economist at Jefferies, said in a Friday note.",
+   "p": 0,
+   "i": 18,
+   "zh": "傑富瑞（Jefferies）歐洲首席經濟學家莫希特·庫馬爾（Mohit Kumar）在週五的報告中表示：「我們視新雲端公司為 AI 產業鏈中最脆弱的環節，主要是由於融資與財務槓桿的疑慮。」",
+   "grammar": "使用 see A as B 句型表達視...為...",
+   "vocab": [
+    {
+     "term": "weakest link",
+     "zh": "最脆弱的環節"
+    },
+    {
+     "term": "leverage",
+     "zh": "財務槓桿、負債"
+    },
+    {
+     "term": "note",
+     "zh": "研究報告、筆記"
+    },
+    {
+     "term": "AI",
+     "zh": "人工智慧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI",
+     "kind": "fin"
+    },
+    {
+     "text": "leverage",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "\"Our view is that we would see 5-10% of the companies going bust in 2027,\" he added.",
+   "p": 0,
+   "i": 19,
+   "zh": "他補充道：「我們的看法是，我們將看到 5% 到 10% 的公司在 2027 年倒閉。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "going bust",
+     "zh": "倒閉、破產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "going bust",
+     "kind": "phrase"
+    }
+   ]
+  },
+  {
+   "en": "Kumar noted that larger tech firms would likely acquire some of these neoclouds, but the tumult would \"still create significant volatility for the markets.\"",
+   "p": 0,
+   "i": 20,
+   "zh": "庫馬爾指出，大型科技公司可能會併購其中部分新雲端公司，但這場動盪「仍會為市場創造顯著的波動性」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "acquire",
+     "zh": "併購、收購"
+    },
+    {
+     "term": "tumult",
+     "zh": "動盪"
+    },
+    {
+     "term": "volatility",
+     "zh": "波動性"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "volatility",
+     "kind": "fin"
+    },
+    {
+     "text": "acquire",
+     "kind": "vocab"
+    }
+   ]
+  },
+  {
+   "en": "Other riskier assets also retreated Friday, including bitcoin, which traded below $47,000, according to CoinDesk data.",
+   "p": 0,
+   "i": 21,
+   "zh": "根據 CoinDesk 的數據，其他風險較高的資產週五也全面回落，包括比特幣在內，其交易價格跌破 47,000 美元。",
+   "grammar": "使用分詞構句 including bitcoin, which traded... 做補充說明",
+   "vocab": [
+    {
+     "term": "riskier assets",
+     "zh": "風險較高的資產"
+    },
+    {
+     "term": "retreated",
+     "zh": "回落、走跌"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "riskier assets",
+     "kind": "fin"
+    },
+    {
+     "text": "retreated",
+     "kind": "vocab"
+    },
+    {
+     "text": "bitcoin",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "The cryptocurrency has lost more than half of its value since its high of nearly $97,000 earlier this year.",
+   "p": 0,
+   "i": 22,
+   "zh": "自今年稍早近 97,000 美元的歷史高點以來，該加密貨幣的價值已經腰斬超過一半。",
+   "grammar": "使用現在完成式 has lost 表達從過去持續至今的結果",
+   "vocab": [
+    {
+     "term": "cryptocurrency",
+     "zh": "加密貨幣"
+    },
+    {
+     "term": "value",
+     "zh": "價值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has lost",
+     "kind": "grammar"
+    },
+    {
+     "text": "cryptocurrency",
+     "kind": "fin"
+    }
+   ]
+  },
+  {
+   "en": "This story has been updated with additional content.",
+   "p": 0,
+   "i": 23,
+   "zh": "本文已更新並加入了更多內容。",
+   "grammar": "使用現在完成式被動語態 has been updated",
+   "vocab": [
+    {
+     "term": "additional content",
+     "zh": "額外內容"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "has been updated",
+     "kind": "grammar"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "requests": 1,
+  "prompt_tokens": 1000,
+  "completion_tokens": 4652,
+  "reasoning_tokens": 0,
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "requests": 1,
+    "prompt_tokens": 1000,
+    "completion_tokens": 4652,
+    "reasoning_tokens": 0
+   }
+  },
+  "model": "gemini-4-hydrogen",
+  "free": true,
+  "est_usd": 0.0
+ }
+}
