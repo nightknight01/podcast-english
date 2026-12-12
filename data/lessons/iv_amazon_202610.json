@@ -1,0 +1,5905 @@
+{
+ "id": "iv_amazon_202610",
+ "source_id": "yt_-YMMRQ1qscI",
+ "kind": "interview",
+ "title": "Amazon CEO Andy Jassy on Reinventing Amazon for the AI Era",
+ "show": "a16z",
+ "date": "2026-10-23",
+ "link": "https://www.youtube.com/watch?v=-YMMRQ1qscI",
+ "youtube": "https://www.youtube.com/watch?v=-YMMRQ1qscI",
+ "company_id": "amazon",
+ "company": "Amazon",
+ "speaker": "Andy Jassy",
+ "speaker_zh": "安迪·賈西",
+ "speaker_title": "President & CEO",
+ "month": "2026-10",
+ "created": "2026-12-12T20:00:00+08:00",
+ "provider": "hand-annotated",
+ "n": 199,
+ "sentences": [
+  {
+   "en": "And then we built the last mile transportation network the size of UPS in about 20 months.",
+   "p": 1,
+   "i": 1,
+   "zh": "然後我們在大約 20 個月內，建起了一個規模相當於 UPS 的末端配送網絡。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "last mile",
+     "zh": "最後一哩（末端配送）"
+    },
+    {
+     "term": "transportation network",
+     "zh": "運輸網絡"
+    },
+    {
+     "term": "the size of",
+     "zh": "…的規模"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "last mile",
+     "kind": "phrase"
+    },
+    {
+     "text": "transportation network",
+     "kind": "phrase"
+    },
+    {
+     "text": "the size of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 131.0,
+   "end": 135.6,
+   "aligned": 1
+  },
+  {
+   "en": "And whenever you build that quickly, you end up with all sorts of things that you don't have optimized.",
+   "p": 1,
+   "i": 2,
+   "zh": "只要建得這麼快，就一定會出現許多還沒最佳化的地方。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "optimized",
+     "zh": "最佳化的"
+    },
+    {
+     "term": "end up with",
+     "zh": "最終得到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "end up with",
+     "kind": "phrase"
+    },
+    {
+     "text": "optimized",
+     "kind": "vocab"
+    }
+   ],
+   "start": 136.16,
+   "end": 141.72,
+   "aligned": 1
+  },
+  {
+   "en": "And our cost to serve in our fulfillment network was not what we wanted.",
+   "p": 1,
+   "i": 3,
+   "zh": "我們的履約網絡的服務成本也不是我們想要的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cost to serve",
+     "zh": "服務成本"
+    },
+    {
+     "term": "fulfillment network",
+     "zh": "履約（出貨）網絡"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cost to serve",
+     "kind": "fin"
+    },
+    {
+     "text": "fulfillment network",
+     "kind": "phrase"
+    }
+   ],
+   "start": 142.0,
+   "end": 146.0,
+   "aligned": 1
+  },
+  {
+   "en": "People said, \"Boy, what a terrible time to start.\"",
+   "p": 1,
+   "i": 4,
+   "zh": "人們說：「天啊，這時候上任真是糟糕透了。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "terrible time",
+     "zh": "糟糕的時機"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "terrible time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 155.08,
+   "end": 157.08,
+   "aligned": 1
+  },
+  {
+   "en": "And I think in retrospect it was really a great time to start and a real blessing.",
+   "p": 1,
+   "i": 5,
+   "zh": "但回頭看，我認為那其實是個絕佳的時機，是真正的祝福。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in retrospect",
+     "zh": "回頭來看"
+    },
+    {
+     "term": "blessing",
+     "zh": "祝福"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in retrospect",
+     "kind": "phrase"
+    },
+    {
+     "text": "blessing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 158.6,
+   "end": 164.2,
+   "aligned": 1
+  },
+  {
+   "en": "Because it allowed us to consider a bunch of things that we probably wouldn't have considered for many years, but they were really good ideas for our customers and for the business.",
+   "p": 1,
+   "i": 6,
+   "zh": "因為它讓我們考慮了一些原本可能多年都不會考慮的事，但這些對客戶和業務都是很棒的點子。",
+   "grammar": "wouldn't have considered＝原本不會考慮（對過去的假設）",
+   "vocab": [
+    {
+     "term": "consider",
+     "zh": "考慮"
+    },
+    {
+     "term": "really good ideas",
+     "zh": "很棒的點子"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consider",
+     "kind": "vocab"
+    },
+    {
+     "text": "wouldn't have considered",
+     "kind": "grammar"
+    },
+    {
+     "text": "really good ideas",
+     "kind": "phrase"
+    }
+   ],
+   "start": 164.24,
+   "end": 174.36,
+   "aligned": 1
+  },
+  {
+   "en": "And the biggest of which, in our fulfillment network, ended up being that we regionalized a flat national fulfillment network in the US.",
+   "p": 1,
+   "i": 7,
+   "zh": "其中最大的一項，是我們把美國原本全國統一的履約網絡改成區域化。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "regionalize",
+     "zh": "區域化",
+     "surface": "regionalized"
+    },
+    {
+     "term": "flat",
+     "zh": "（組織／網絡）扁平的；單一的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "regionalized",
+     "kind": "vocab"
+    },
+    {
+     "text": "flat",
+     "kind": "vocab"
+    }
+   ],
+   "start": 174.44,
+   "end": 182.72,
+   "aligned": 1
+  },
+  {
+   "en": "We regionalized it so we got items much closer to customers which turned out to both lower our cost to serve because with shorter transportation distances while getting items to customers much more quickly.",
+   "p": 1,
+   "i": 8,
+   "zh": "我們把它區域化，讓商品離客戶更近，結果既降低了服務成本（運輸距離縮短），也讓商品更快送到客戶手上。",
+   "grammar": "turned out to…＝結果竟然…",
+   "vocab": [
+    {
+     "term": "shorter transportation distances",
+     "zh": "較短的運輸距離"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "turned out to both lower our cost to serve",
+     "kind": "grammar"
+    },
+    {
+     "text": "shorter transportation distances",
+     "kind": "phrase"
+    }
+   ],
+   "start": 182.68,
+   "end": 194.64,
+   "vocab_unaligned": [
+    {
+     "term": "turned out",
+     "zh": "結果是",
+     "reason": "covered",
+     "by": "turned out to both lower our cost to serve"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "And that reevaluation of our most closely held beliefs during that time when we were struggling on cost to serve really unleashed speed of delivery.",
+   "p": 1,
+   "i": 9,
+   "zh": "而在成本壓力下重新檢視我們最堅信的觀念，真正釋放了配送速度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "closely held beliefs",
+     "zh": "深信不疑的信念"
+    },
+    {
+     "term": "unleash",
+     "zh": "釋放",
+     "surface": "unleashed"
+    },
+    {
+     "term": "reevaluation",
+     "zh": "重新評估"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reevaluation",
+     "kind": "vocab"
+    },
+    {
+     "text": "closely held beliefs",
+     "kind": "phrase"
+    },
+    {
+     "text": "unleashed",
+     "kind": "vocab"
+    }
+   ],
+   "start": 194.68,
+   "end": 204.16,
+   "aligned": 1
+  },
+  {
+   "en": "You know, and of course pretty quickly thereafter just how AI exploded further on the scene.",
+   "p": 1,
+   "i": 10,
+   "zh": "而且沒過多久，AI 的出現又進一步爆發。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "explode",
+     "zh": "爆發；暴增",
+     "surface": "exploded"
+    },
+    {
+     "term": "thereafter",
+     "zh": "其後"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "thereafter",
+     "kind": "vocab"
+    },
+    {
+     "text": "exploded",
+     "kind": "vocab"
+    }
+   ],
+   "start": 209.32,
+   "end": 213.8,
+   "aligned": 1
+  },
+  {
+   "en": "It's not like AI was new.",
+   "p": 1,
+   "i": 11,
+   "zh": "AI 並不是什麼新東西。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 213.68,
+   "end": 215.12,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, we have been all doing machine learning for a long time and there've been lots of waves of AI that were supposed to be the real tipping points.",
+   "p": 1,
+   "i": 12,
+   "zh": "我是說，我們做機器學習已經很久了，過去也出現過好幾波被認為是真正轉捩點的 AI 浪潮。",
+   "grammar": "were supposed to be…＝原本被認為會是…（be supposed to）",
+   "vocab": [
+    {
+     "term": "machine learning",
+     "zh": "機器學習"
+    },
+    {
+     "term": "tipping point",
+     "zh": "轉捩點",
+     "surface": "tipping points"
+    },
+    {
+     "term": "waves",
+     "zh": "浪潮"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "machine learning",
+     "kind": "phrase"
+    },
+    {
+     "text": "waves",
+     "kind": "vocab"
+    },
+    {
+     "text": "tipping points",
+     "kind": "phrase"
+    }
+   ],
+   "start": 215.48,
+   "end": 223.24,
+   "aligned": 1
+  },
+  {
+   "en": "But you get to 2023 and you really see with generative AI a huge difference.",
+   "p": 1,
+   "i": 13,
+   "zh": "但到了 2023 年，生成式 AI 確實帶來了巨大的差異。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "generative AI",
+     "zh": "生成式 AI"
+    },
+    {
+     "term": "a huge difference",
+     "zh": "巨大的差異"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "generative AI",
+     "kind": "phrase"
+    },
+    {
+     "text": "a huge difference",
+     "kind": "phrase"
+    }
+   ],
+   "start": 223.24,
+   "end": 229.76,
+   "aligned": 1
+  },
+  {
+   "en": "And I would say our AWS business was growing really quickly at that point.",
+   "p": 1,
+   "i": 14,
+   "zh": "當時我們的 AWS 業務成長得非常快。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "growing really quickly",
+     "zh": "成長非常快速"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "growing really quickly",
+     "kind": "phrase"
+    }
+   ],
+   "start": 229.88,
+   "end": 234.52,
+   "aligned": 1
+  },
+  {
+   "en": "We have the broadest functionality by a fair bit, stronger operational performance and security, and, I think, a type of partner ecosystem that's different.",
+   "p": 1,
+   "i": 15,
+   "zh": "我們的功能最完整，領先一大截，營運表現與安全性更強，合作夥伴生態系也很不一樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "functionality",
+     "zh": "功能性"
+    },
+    {
+     "term": "operational performance",
+     "zh": "營運表現"
+    },
+    {
+     "term": "partner ecosystem",
+     "zh": "合作夥伴生態系"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "functionality",
+     "kind": "vocab"
+    },
+    {
+     "text": "operational performance",
+     "kind": "phrase"
+    },
+    {
+     "text": "partner ecosystem",
+     "kind": "phrase"
+    }
+   ],
+   "start": 235.12,
+   "end": 245.84,
+   "aligned": 1
+  },
+  {
+   "en": "We were the clear leader and we felt like that business could be a few hundred billion dollars of revenue over a long period of time, figure over 10 years.",
+   "p": 1,
+   "i": 16,
+   "zh": "我們是明確的領導者，我們認為這門生意長期可以達到數千億美元的營收，大約十年左右。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "clear leader",
+     "zh": "明確的領導者"
+    },
+    {
+     "term": "revenue",
+     "zh": "營收"
+    },
+    {
+     "term": "over a long period of time",
+     "zh": "長期而言"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "clear leader",
+     "kind": "phrase"
+    },
+    {
+     "text": "revenue",
+     "kind": "fin"
+    },
+    {
+     "text": "over a long period of time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 246.6,
+   "end": 255.32,
+   "aligned": 1
+  },
+  {
+   "en": "Now we look at what's happening with AI and how every customer experience we know of is going to be reinvented with inference and AI.",
+   "p": 1,
+   "i": 17,
+   "zh": "現在我們看到 AI 的發展，我們所知的每一種客戶體驗都將因推論與 AI 而被重新發明。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reinvent",
+     "zh": "重新發明",
+     "surface": "reinvented"
+    },
+    {
+     "term": "inference",
+     "zh": "（AI）推論"
+    },
+    {
+     "term": "customer experience",
+     "zh": "客戶體驗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "customer experience",
+     "kind": "phrase"
+    },
+    {
+     "text": "reinvented",
+     "kind": "vocab"
+    },
+    {
+     "text": "inference",
+     "kind": "vocab"
+    }
+   ],
+   "start": 256.0,
+   "end": 264.88,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, last quarter we grew 36.7% year-over-year on a $169 billion annual revenue run rate business.",
+   "p": 1,
+   "i": 18,
+   "zh": "上一季我們年增 36.7%，年化營收run rate 達 1,690 億美元。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "year-over-year",
+     "zh": "年增"
+    },
+    {
+     "term": "revenue run rate",
+     "zh": "年化營收運行率"
+    },
+    {
+     "term": "annual",
+     "zh": "年度的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "year-over-year",
+     "kind": "fin"
+    },
+    {
+     "text": "annual",
+     "kind": "vocab"
+    },
+    {
+     "text": "revenue run rate",
+     "kind": "fin"
+    }
+   ],
+   "start": 268.48,
+   "end": 276.84,
+   "aligned": 1
+  },
+  {
+   "en": "That mission of trying to make customers' lives better and easier every day really unifies everything we're doing across the company.",
+   "p": 1,
+   "i": 19,
+   "zh": "這個讓客戶生活每天更好、更輕鬆的使命，真正把我們公司所做的一切統合起來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "unify",
+     "zh": "統合",
+     "surface": "unifies"
+    },
+    {
+     "term": "mission",
+     "zh": "使命"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mission",
+     "kind": "vocab"
+    },
+    {
+     "text": "unifies",
+     "kind": "vocab"
+    }
+   ],
+   "start": 309.72,
+   "end": 319.48,
+   "aligned": 1
+  },
+  {
+   "en": "You know, Amazon's known for its excellence in operating efficiency, being frugal, all these kinds of things, but here you are going \"We're going to build UPS,\" and like that.",
+   "p": 1,
+   "i": 20,
+   "zh": "Amazon 以卓越的營運效率與節儉聞名，但你現在卻說「我們要蓋一個 UPS」之類的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "frugal",
+     "zh": "節儉的"
+    },
+    {
+     "term": "known for",
+     "zh": "以…聞名"
+    },
+    {
+     "term": "excellence",
+     "zh": "卓越"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "known for",
+     "kind": "phrase"
+    },
+    {
+     "text": "excellence",
+     "kind": "vocab"
+    },
+    {
+     "text": "frugal",
+     "kind": "vocab"
+    }
+   ],
+   "start": 349.04,
+   "end": 360.16,
+   "aligned": 1
+  },
+  {
+   "en": "And so, how do you reconcile those?",
+   "p": 1,
+   "i": 21,
+   "zh": "那你要怎麼調和這兩者？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reconcile",
+     "zh": "調和"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reconcile",
+     "kind": "vocab"
+    }
+   ],
+   "start": 361.16,
+   "end": 362.84,
+   "aligned": 1
+  },
+  {
+   "en": "Well, what's interesting is, we have this set of leadership principles that a lot of people know about.",
+   "p": 1,
+   "i": 22,
+   "zh": "有趣的是，我們有一套許多人都知道的領導原則。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "leadership principles",
+     "zh": "領導原則"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "leadership principles",
+     "kind": "phrase"
+    }
+   ],
+   "start": 363.4,
+   "end": 368.04,
+   "aligned": 1
+  },
+  {
+   "en": "We have the 16 leadership principles.",
+   "p": 1,
+   "i": 23,
+   "zh": "我們有 16 條領導原則。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 367.84,
+   "end": 369.44,
+   "aligned": 1
+  },
+  {
+   "en": "And a lot of these leadership principles, they're supposed to, and they do, govern the way we think about operating as a team and culturally, but there are several that are in tension with one another.",
+   "p": 1,
+   "i": 24,
+   "zh": "這些領導原則本應、也確實規範了我們作為團隊與文化上的運作方式，但其中有幾條彼此之間是有張力的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "govern",
+     "zh": "支配；規範"
+    },
+    {
+     "term": "in tension with",
+     "zh": "與…相互拉扯"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "govern",
+     "kind": "vocab"
+    },
+    {
+     "text": "in tension with",
+     "kind": "phrase"
+    }
+   ],
+   "start": 370.04,
+   "end": 382.04,
+   "aligned": 1
+  },
+  {
+   "en": "And sometimes people are confused about that, but the reality is it just reflects the way the real world works.",
+   "p": 1,
+   "i": 25,
+   "zh": "有時人們對此感到困惑，但事實上這只是反映了真實世界的運作方式。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "confused about",
+     "zh": "對…感到困惑"
+    },
+    {
+     "term": "reflect",
+     "zh": "反映",
+     "surface": "reflects"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "confused about",
+     "kind": "phrase"
+    },
+    {
+     "text": "reflects",
+     "kind": "vocab"
+    }
+   ],
+   "start": 382.08,
+   "end": 388.16,
+   "aligned": 1
+  },
+  {
+   "en": "And then we just kind of saw that skittishness in the CoreWeave debt market and equity markets and so forth.",
+   "p": 2,
+   "i": 26,
+   "zh": "接著我們看到了 CoreWeave 的債務市場和股票市場出現那種緊張不安。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "skittishness",
+     "zh": "緊張不安"
+    },
+    {
+     "term": "debt market",
+     "zh": "債券市場"
+    },
+    {
+     "term": "equity markets",
+     "zh": "股票市場"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "skittishness",
+     "kind": "vocab"
+    },
+    {
+     "text": "debt market",
+     "kind": "fin"
+    },
+    {
+     "text": "equity markets",
+     "kind": "fin"
+    }
+   ],
+   "start": 623.4,
+   "end": 631.68,
+   "aligned": 1
+  },
+  {
+   "en": "And so how do you know like how much is too much on that build out given the demand is so steep and you're growing so fast.",
+   "p": 2,
+   "i": 27,
+   "zh": "那你怎麼知道建設多少算太多，畢竟需求這麼陡峭，你們成長又這麼快？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "build out",
+     "zh": "擴建；建設"
+    },
+    {
+     "term": "steep",
+     "zh": "陡峭的"
+    },
+    {
+     "term": "how much is too much",
+     "zh": "多少算過多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "how much is too much",
+     "kind": "phrase"
+    },
+    {
+     "text": "build out",
+     "kind": "phrase"
+    },
+    {
+     "text": "steep",
+     "kind": "vocab"
+    }
+   ],
+   "start": 632.08,
+   "end": 640.6,
+   "aligned": 1
+  },
+  {
+   "en": "And then there's a contention for that supply chain that you're kind of fighting for to get, your cooling and power and chips and all that.",
+   "p": 2,
+   "i": 28,
+   "zh": "而且你們還得為供應鏈搶資源，包括冷卻、電力、晶片等等。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "supply chain",
+     "zh": "供應鏈"
+    },
+    {
+     "term": "contention",
+     "zh": "爭奪"
+    },
+    {
+     "term": "cooling",
+     "zh": "冷卻"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "contention",
+     "kind": "vocab"
+    },
+    {
+     "text": "supply chain",
+     "kind": "fin"
+    },
+    {
+     "text": "cooling",
+     "kind": "vocab"
+    }
+   ],
+   "start": 641.24,
+   "end": 649.96,
+   "aligned": 1
+  },
+  {
+   "en": "And even maybe 6-7 years before the generative AI wave, people felt like it was AI's time.",
+   "p": 3,
+   "i": 29,
+   "zh": "甚至在生成式 AI 浪潮前六七年，大家就覺得現在是 AI 的時刻。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "wave",
+     "zh": "浪潮"
+    },
+    {
+     "term": "felt like",
+     "zh": "覺得"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wave",
+     "kind": "vocab"
+    },
+    {
+     "text": "felt like",
+     "kind": "phrase"
+    }
+   ],
+   "start": 756.44,
+   "end": 765.04,
+   "aligned": 1
+  },
+  {
+   "en": "We built a whole bunch of AI services that actually was a pretty good business for us in the AWS side, but nothing like what we're seeing right now.",
+   "p": 3,
+   "i": 30,
+   "zh": "我們在 AWS 這邊打造了一大堆 AI 服務，那其實是門不錯的生意，但完全比不上我們現在看到的規模。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a whole bunch of",
+     "zh": "一大堆"
+    },
+    {
+     "term": "nothing like",
+     "zh": "完全不像"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a whole bunch of",
+     "kind": "phrase"
+    },
+    {
+     "text": "nothing like",
+     "kind": "phrase"
+    }
+   ],
+   "start": 765.16,
+   "end": 772.88,
+   "aligned": 1
+  },
+  {
+   "en": "Like in the early days of AWS, we felt like we were growing really fast and we felt good about it.",
+   "p": 3,
+   "i": 31,
+   "zh": "就像 AWS 早期一樣，我們覺得自己成長得非常快，也對此感覺不錯。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in the early days",
+     "zh": "早期"
+    },
+    {
+     "term": "felt good about",
+     "zh": "對…感覺良好"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in the early days",
+     "kind": "phrase"
+    },
+    {
+     "text": "felt good about",
+     "kind": "phrase"
+    }
+   ],
+   "start": 772.68,
+   "end": 779.76,
+   "aligned": 1
+  },
+  {
+   "en": "And we were about a $60 million annual run rate business after 3 years.",
+   "p": 3,
+   "i": 32,
+   "zh": "我們在三年後才達到約 6,000 萬美元的年化營收規模。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "annual run rate",
+     "zh": "年化營收運行率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "annual run rate",
+     "kind": "fin"
+    }
+   ],
+   "start": 779.48,
+   "end": 783.92,
+   "aligned": 1
+  },
+  {
+   "en": "In the first 3 years of this generative AI wave, our AI business in AWS is over $25 billion in run rate.",
+   "p": 3,
+   "i": 33,
+   "zh": "在這波生成式 AI 的頭三年，我們在 AWS 的 AI 業務年化營收就超過 250 億美元。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "run rate",
+     "zh": "營收運行率",
+     "surface": "in run rate"
+    },
+    {
+     "term": "in run rate",
+     "zh": "以運行率計"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in run rate",
+     "kind": "fin"
+    }
+   ],
+   "start": 784.32,
+   "end": 793.32,
+   "aligned": 1
+  },
+  {
+   "en": "So, it's several hundred times faster.",
+   "p": 3,
+   "i": 34,
+   "zh": "所以速度快了好幾百倍。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "several hundred times faster",
+     "zh": "快了好幾百倍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "several hundred times faster",
+     "kind": "phrase"
+    }
+   ],
+   "start": 793.56,
+   "end": 795.6,
+   "aligned": 1
+  },
+  {
+   "en": "So, we just haven't seen anything like it.",
+   "p": 3,
+   "i": 35,
+   "zh": "所以我們從沒見過這樣的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "haven't seen anything like it",
+     "zh": "從沒見過類似的事"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "haven't seen anything like it",
+     "kind": "phrase"
+    }
+   ],
+   "start": 795.84,
+   "end": 800.52,
+   "aligned": 1
+  },
+  {
+   "en": "And then the question becomes, how much capex do you want to invest to go after the opportunity.",
+   "p": 3,
+   "i": 36,
+   "zh": "接下來的問題就是，你想投入多少資本支出去抓住這個機會。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "capex",
+     "zh": "資本支出"
+    },
+    {
+     "term": "go after",
+     "zh": "追求；爭取"
+    },
+    {
+     "term": "opportunity",
+     "zh": "機會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "capex",
+     "kind": "fin"
+    },
+    {
+     "text": "go after",
+     "kind": "phrase"
+    },
+    {
+     "text": "opportunity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 800.4,
+   "end": 807.2,
+   "aligned": 1
+  },
+  {
+   "en": "And, what I would tell you is, we've said this year, in 2026, we expect to spend about $220 billion of capex.",
+   "p": 3,
+   "i": 37,
+   "zh": "我要告訴你的是，我們說過 2026 年預計花約 2,200 億美元的資本支出。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "expect to",
+     "zh": "預計"
+    },
+    {
+     "term": "spend",
+     "zh": "花費"
+    },
+    {
+     "term": "capex",
+     "zh": "資本支出"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "expect to",
+     "kind": "phrase"
+    },
+    {
+     "text": "spend",
+     "kind": "vocab"
+    },
+    {
+     "text": "capex",
+     "kind": "fin"
+    }
+   ],
+   "start": 808.12,
+   "end": 816.96,
+   "aligned": 1
+  },
+  {
+   "en": "By the way, I just tell you that I remember being at leadership team breakfast, 15 years ago when we couldn't believe a telco company spent $50 billion in capex.",
+   "p": 3,
+   "i": 38,
+   "zh": "順帶一提，我記得 15 年前在領導團隊的早餐會上，我們還不敢相信一家電信公司花了 500 億美元的資本支出。",
+   "grammar": "remember＋動名詞＝記得做過某事",
+   "vocab": [
+    {
+     "term": "telco",
+     "zh": "電信公司"
+    },
+    {
+     "term": "couldn't believe",
+     "zh": "不敢相信"
+    },
+    {
+     "term": "by the way",
+     "zh": "順帶一提"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "By the way",
+     "kind": "phrase"
+    },
+    {
+     "text": "I remember being at leadership team breakfast",
+     "kind": "grammar"
+    },
+    {
+     "text": "couldn't believe",
+     "kind": "phrase"
+    },
+    {
+     "text": "telco",
+     "kind": "vocab"
+    }
+   ],
+   "start": 816.96,
+   "end": 826.68,
+   "aligned": 1
+  },
+  {
+   "en": "The thing that helps us here is that we have really good visibility into customer demand.",
+   "p": 4,
+   "i": 39,
+   "zh": "讓我們有底氣的是，我們對客戶需求有非常好的能見度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "visibility",
+     "zh": "能見度；可預見性"
+    },
+    {
+     "term": "customer demand",
+     "zh": "客戶需求"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "visibility",
+     "kind": "vocab"
+    },
+    {
+     "text": "customer demand",
+     "kind": "phrase"
+    }
+   ],
+   "start": 842.56,
+   "end": 851.52,
+   "aligned": 1
+  },
+  {
+   "en": "And so, if you think about the capex investments in AWS and the way the cash cycle works, there's two macro areas.",
+   "p": 4,
+   "i": 40,
+   "zh": "以 AWS 的資本支出和現金週期來看，有兩大塊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cash cycle",
+     "zh": "現金週期"
+    },
+    {
+     "term": "macro",
+     "zh": "大塊的；總體的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cash cycle",
+     "kind": "fin"
+    },
+    {
+     "text": "macro",
+     "kind": "vocab"
+    }
+   ],
+   "start": 851.68,
+   "end": 860.08,
+   "aligned": 1
+  },
+  {
+   "en": "There's the investment for data centers, and then for servers and networking.",
+   "p": 4,
+   "i": 41,
+   "zh": "一是資料中心的投資，二是伺服器與網路設備。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "servers",
+     "zh": "伺服器"
+    },
+    {
+     "term": "networking",
+     "zh": "網路設備"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "servers",
+     "kind": "vocab"
+    },
+    {
+     "text": "networking",
+     "kind": "vocab"
+    }
+   ],
+   "start": 860.08,
+   "end": 866.24,
+   "aligned": 1
+  },
+  {
+   "en": "The data center piece, you have to invest, about 2 years in advance of when you can put servers in the data centers and start to monetize them.",
+   "p": 4,
+   "i": 42,
+   "zh": "資料中心部分，你必須在能放進伺服器並開始變現的約兩年前就先投資。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in advance of",
+     "zh": "在…之前"
+    },
+    {
+     "term": "monetize",
+     "zh": "變現"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in advance of",
+     "kind": "phrase"
+    },
+    {
+     "text": "monetize",
+     "kind": "fin"
+    }
+   ],
+   "start": 866.8,
+   "end": 875.16,
+   "aligned": 1
+  },
+  {
+   "en": "The good news is you only make that investment once.",
+   "p": 4,
+   "i": 43,
+   "zh": "好消息是這筆投資只需要做一次。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 875.28,
+   "end": 877.32,
+   "aligned": 1
+  },
+  {
+   "en": "It's a useful life asset that's about 30 years.",
+   "p": 4,
+   "i": 44,
+   "zh": "它是使用年限約 30 年的資產。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "useful life",
+     "zh": "使用年限"
+    },
+    {
+     "term": "asset",
+     "zh": "資產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "useful life",
+     "kind": "fin"
+    },
+    {
+     "text": "asset",
+     "kind": "fin"
+    }
+   ],
+   "start": 877.4,
+   "end": 879.8,
+   "aligned": 1
+  },
+  {
+   "en": "But you make that a couple years in advance.",
+   "p": 4,
+   "i": 45,
+   "zh": "但你得提前幾年投入。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a couple years in advance",
+     "zh": "提前幾年"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a couple years in advance",
+     "kind": "phrase"
+    }
+   ],
+   "start": 880.44,
+   "end": 883.24,
+   "aligned": 1
+  },
+  {
+   "en": "The server and networking gear, depending on the component, it's only a few months in advance.",
+   "p": 4,
+   "i": 46,
+   "zh": "伺服器與網路設備則視零件而定，只需提前幾個月。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "depending on",
+     "zh": "視…而定"
+    },
+    {
+     "term": "component",
+     "zh": "零件；組件"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "depending on",
+     "kind": "phrase"
+    },
+    {
+     "text": "component",
+     "kind": "vocab"
+    }
+   ],
+   "start": 883.6,
+   "end": 890.96,
+   "aligned": 1
+  },
+  {
+   "en": "So, you have very good visibility into customer demand before you pull that trigger.",
+   "p": 4,
+   "i": 47,
+   "zh": "所以在你扣下扳機之前，對客戶需求有很好的能見度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "pull that trigger",
+     "zh": "扣下扳機；做出決定"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pull that trigger",
+     "kind": "phrase"
+    }
+   ],
+   "start": 891.0,
+   "end": 895.04,
+   "aligned": 1
+  },
+  {
+   "en": "And if it turns out you don't actually need the capacity to fill those data centers, you won't buy the server networking gear.",
+   "p": 4,
+   "i": 48,
+   "zh": "如果結果發現你其實不需要那些容量來填滿資料中心，你就不會買伺服器網路設備。",
+   "grammar": "if it turns out…, you won't…＝如果結果是…，就不會…（條件句）",
+   "vocab": [
+    {
+     "term": "turns out",
+     "zh": "結果是"
+    },
+    {
+     "term": "capacity",
+     "zh": "容量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "turns out",
+     "kind": "phrase"
+    },
+    {
+     "text": "capacity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 895.04,
+   "end": 902.28,
+   "aligned": 1
+  },
+  {
+   "en": "And AI is the biggest technology transformation of our time, which I think is saying something since we lived through the internet and the cloud and mobile.",
+   "p": 5,
+   "i": 49,
+   "zh": "AI 是我們這個時代最大的科技轉型，這很不簡單，因為我們才剛經歷過網際網路、雲端與行動。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "transformation",
+     "zh": "轉型"
+    },
+    {
+     "term": "saying something",
+     "zh": "意義重大（不簡單）"
+    },
+    {
+     "term": "lived through",
+     "zh": "親身經歷"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "transformation",
+     "kind": "vocab"
+    },
+    {
+     "text": "saying something",
+     "kind": "phrase"
+    },
+    {
+     "text": "lived through",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1028.32,
+   "end": 1038.48,
+   "aligned": 1
+  },
+  {
+   "en": "And so, the reality is the type of infrastructure build-out we need to support the rapid growth we were just talking about on the AI side, there hasn't been anything like it in the world.",
+   "p": 5,
+   "i": 50,
+   "zh": "所以現實是，要支撐我們剛談到的 AI 快速成長所需的基礎設施建設，這在世界上前所未見。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "build-out",
+     "zh": "大規模建設"
+    },
+    {
+     "term": "rapid growth",
+     "zh": "快速成長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "build-out",
+     "kind": "vocab"
+    },
+    {
+     "text": "rapid growth",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1038.48,
+   "end": 1050.8,
+   "aligned": 1
+  },
+  {
+   "en": "And in this country, since maybe when we built out the highways and bridges, in the 1950s.",
+   "p": 5,
+   "i": 51,
+   "zh": "而在這個國家，大概自從 1950 年代蓋高速公路和橋梁以來就沒有過。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "highways",
+     "zh": "高速公路"
+    },
+    {
+     "term": "bridges",
+     "zh": "橋梁"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "highways",
+     "kind": "vocab"
+    },
+    {
+     "text": "bridges",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1050.84,
+   "end": 1055.76,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, that's the type of build-out we're going through.",
+   "p": 5,
+   "i": 52,
+   "zh": "我是說，我們正在經歷的就是那種規模的建設。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "type of",
+     "zh": "…類型的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "type of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1056.68,
+   "end": 1059.12,
+   "aligned": 1
+  },
+  {
+   "en": "And the country, I think the world in general, but I'll say the US specifically, cannot afford not to build data centers, or we will find that another country like China will establish all the leadership and all the norms there.",
+   "p": 5,
+   "i": 53,
+   "zh": "這個國家，我認為整個世界，但特別是美國，不能不蓋資料中心，否則我們會發現像中國這樣的國家將建立所有領導地位與規範。",
+   "grammar": "cannot afford not to…＝不能不…（雙重否定表示必須）",
+   "vocab": [
+    {
+     "term": "establish",
+     "zh": "建立"
+    },
+    {
+     "term": "norms",
+     "zh": "規範；準則"
+    },
+    {
+     "term": "leadership",
+     "zh": "領導地位"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cannot afford not to build data centers",
+     "kind": "grammar"
+    },
+    {
+     "text": "establish",
+     "kind": "vocab"
+    },
+    {
+     "text": "leadership",
+     "kind": "vocab"
+    },
+    {
+     "text": "norms",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1059.0,
+   "end": 1073.0,
+   "aligned": 1
+  },
+  {
+   "en": "And I don't think any of us are going to like that either domestically or globally.",
+   "p": 5,
+   "i": 54,
+   "zh": "而我不認為我們任何人會喜歡那樣，不論是在國內或全球。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "domestically",
+     "zh": "在國內"
+    },
+    {
+     "term": "globally",
+     "zh": "在全球"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "domestically",
+     "kind": "vocab"
+    },
+    {
+     "text": "globally",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1072.8,
+   "end": 1076.24,
+   "aligned": 1
+  },
+  {
+   "en": "So, we have to build data centers.",
+   "p": 5,
+   "i": 55,
+   "zh": "所以我們必須建資料中心。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 1076.32,
+   "end": 1078.52,
+   "aligned": 1
+  },
+  {
+   "en": "Now, do I think there are ways that we can be doing it better, all of us as an industry, than we have?",
+   "p": 5,
+   "i": 56,
+   "zh": "那麼，我認為我們整個產業有沒有辦法做得比現在更好？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "as an industry",
+     "zh": "作為一個產業"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as an industry",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1079.08,
+   "end": 1084.56,
+   "aligned": 1
+  },
+  {
+   "en": "You know, I think it's happening quickly, and I think everybody's learning together.",
+   "p": 5,
+   "i": 57,
+   "zh": "我認為進展很快，大家也在一起學習。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "learning together",
+     "zh": "一起學習"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "learning together",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1085.4,
+   "end": 1089.04,
+   "aligned": 1
+  },
+  {
+   "en": "But there are a number of what I would consider somewhere between, myths and mistruths right now being propagated because it's one of those issues where you have an easy villain.",
+   "p": 5,
+   "i": 58,
+   "zh": "但現在有一些我認為介於迷思與不實說法之間的東西被到處傳，因為這是那種有個現成壞人的議題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "myths",
+     "zh": "迷思"
+    },
+    {
+     "term": "mistruths",
+     "zh": "不實說法"
+    },
+    {
+     "term": "propagated",
+     "zh": "被散播"
+    },
+    {
+     "term": "villain",
+     "zh": "壞人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "myths",
+     "kind": "vocab"
+    },
+    {
+     "text": "mistruths",
+     "kind": "vocab"
+    },
+    {
+     "text": "propagated",
+     "kind": "vocab"
+    },
+    {
+     "text": "villain",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1089.12,
+   "end": 1102.52,
+   "aligned": 1
+  },
+  {
+   "en": "The golf industry or the almond, farming industry consume way more water than data centers do.",
+   "p": 6,
+   "i": 59,
+   "zh": "高爾夫產業或杏仁種植業消耗的水比資料中心多得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consume",
+     "zh": "消耗"
+    },
+    {
+     "term": "almond",
+     "zh": "杏仁"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "almond",
+     "kind": "vocab"
+    },
+    {
+     "text": "consume",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1111.08,
+   "end": 1117.44,
+   "aligned": 1
+  },
+  {
+   "en": "Just as a data point, golf courses consume 200 times more water than all our data centers.",
+   "p": 6,
+   "i": 60,
+   "zh": "舉個數據：高爾夫球場消耗的水比我們所有資料中心多 200 倍。",
+   "grammar": "倍數＋more…than＝比…多幾倍",
+   "vocab": [
+    {
+     "term": "data point",
+     "zh": "數據點"
+    },
+    {
+     "term": "times more",
+     "zh": "倍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "data point",
+     "kind": "phrase"
+    },
+    {
+     "text": "times more",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1117.2,
+   "end": 1125.04,
+   "aligned": 1
+  },
+  {
+   "en": "And they consume more in 2 days than we do in a year in our data centers.",
+   "p": 6,
+   "i": 61,
+   "zh": "而且它們兩天的用水量，比我們資料中心一整年還多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in a year",
+     "zh": "一年之內"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in a year",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1125.04,
+   "end": 1129.16,
+   "aligned": 1
+  },
+  {
+   "en": "Or you can talk about, people talk about pollution.",
+   "p": 6,
+   "i": 62,
+   "zh": "或者像大家談的污染。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "pollution",
+     "zh": "污染"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pollution",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1131.6,
+   "end": 1133.84,
+   "aligned": 1
+  },
+  {
+   "en": "And what happens is when you register new sites, and you have backup generators, you have to register and show the amount if you ran all of those generators full-time at full capacity.",
+   "p": 6,
+   "i": 63,
+   "zh": "當你登記新場址並有備用發電機時，你必須登記並說明如果所有發電機全天候滿載運轉的量。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "backup generators",
+     "zh": "備用發電機"
+    },
+    {
+     "term": "register",
+     "zh": "登記"
+    },
+    {
+     "term": "full capacity",
+     "zh": "滿載"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "register",
+     "kind": "vocab"
+    },
+    {
+     "text": "backup generators",
+     "kind": "phrase"
+    },
+    {
+     "text": "full capacity",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1134.16,
+   "end": 1146.64,
+   "aligned": 1
+  },
+  {
+   "en": "But, of course, it never happens.",
+   "p": 6,
+   "i": 64,
+   "zh": "但當然，這從來不會發生。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "of course",
+     "zh": "當然"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "of course",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1146.84,
+   "end": 1148.0,
+   "aligned": 1
+  },
+  {
+   "en": "You only run backup generators about 1% of the year, like 10 hours a year for maintenance.",
+   "p": 6,
+   "i": 65,
+   "zh": "備用發電機一年只運轉大約 1%，約每年 10 小時做維護。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "maintenance",
+     "zh": "維護"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "maintenance",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1148.44,
+   "end": 1153.48,
+   "aligned": 1
+  },
+  {
+   "en": "Or you talk about the energy rates. If you look in the different geographies in which we have a big data center presence, some of the energy rates have gone up.",
+   "p": 6,
+   "i": 66,
+   "zh": "或者談電價，如果你看我們有大型資料中心的不同地區，有些電價上漲了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "energy rates",
+     "zh": "電價"
+    },
+    {
+     "term": "geographies",
+     "zh": "地區"
+    },
+    {
+     "term": "presence",
+     "zh": "布局；據點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "energy rates",
+     "kind": "phrase"
+    },
+    {
+     "text": "geographies",
+     "kind": "vocab"
+    },
+    {
+     "text": "presence",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1153.56,
+   "end": 1164.52,
+   "aligned": 1
+  },
+  {
+   "en": "Some of the energy rates have gone down, but the real issue is that as a country, we have not invested in the infrastructure of our grids the way we've needed to, there's going to be meaningful growth.",
+   "p": 6,
+   "i": 67,
+   "zh": "有些電價下降，但真正的問題是，作為國家，我們沒有按需要投資電網基礎設施，而未來會有顯著成長。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "grids",
+     "zh": "電網"
+    },
+    {
+     "term": "meaningful growth",
+     "zh": "顯著成長"
+    },
+    {
+     "term": "invested in",
+     "zh": "投資於"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "invested in",
+     "kind": "phrase"
+    },
+    {
+     "text": "grids",
+     "kind": "vocab"
+    },
+    {
+     "text": "meaningful growth",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1164.32,
+   "end": 1175.16,
+   "aligned": 1
+  },
+  {
+   "en": "And so, something was going to push it over to investment, and it just turns out that AI, because it's growing so rapidly and so significantly, is the thing that pushed it over, but building it out, of course.",
+   "p": 6,
+   "i": 68,
+   "zh": "所以總要有東西把它推向投資，而剛好是 AI，因為成長得如此快速而巨大，成為推動它的力量，當然，前提是要建起來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "push it over",
+     "zh": "推動；促成"
+    },
+    {
+     "term": "significantly",
+     "zh": "顯著地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "push it over",
+     "kind": "phrase"
+    },
+    {
+     "text": "significantly",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1175.12,
+   "end": 1186.76,
+   "aligned": 1
+  },
+  {
+   "en": "Well, the first context piece is what I said earlier, which is just: I can't believe how big and fast AI has grown.",
+   "p": 7,
+   "i": 69,
+   "zh": "首先是背景：正如我之前所說，我難以相信 AI 成長得這麼大、這麼快。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "context",
+     "zh": "背景"
+    },
+    {
+     "term": "I can't believe",
+     "zh": "我真不敢相信"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "context",
+     "kind": "vocab"
+    },
+    {
+     "text": "I can't believe",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1275.4,
+   "end": 1286.6,
+   "aligned": 1
+  },
+  {
+   "en": "So, it's really large and yet it really is barbelled if you look at how demand is.",
+   "p": 7,
+   "i": 70,
+   "zh": "它規模很大，但需求其實呈槓鈴型分布。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "barbelled",
+     "zh": "槓鈴型的（兩端重、中間輕）"
+    },
+    {
+     "term": "demand",
+     "zh": "需求"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "barbelled",
+     "kind": "vocab"
+    },
+    {
+     "text": "demand",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1297.24,
+   "end": 1303.32,
+   "aligned": 1
+  },
+  {
+   "en": "And what I would say is on one end of the barbell are the AI labs who are consuming gobs and gobs of compute unlike anything I've seen.",
+   "p": 7,
+   "i": 71,
+   "zh": "我要說的是，槓鈴一端是 AI 實驗室，它們消耗大量運算力，是我從未見過的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "gobs and gobs of",
+     "zh": "大量的"
+    },
+    {
+     "term": "compute",
+     "zh": "運算力"
+    },
+    {
+     "term": "AI labs",
+     "zh": "AI 實驗室"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI labs",
+     "kind": "phrase"
+    },
+    {
+     "text": "gobs and gobs of",
+     "kind": "phrase"
+    },
+    {
+     "text": "compute",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1303.12,
+   "end": 1312.96,
+   "aligned": 1
+  },
+  {
+   "en": "And then a few runaway apps, like ChatGPT and Claude Code, things like that.",
+   "p": 7,
+   "i": 72,
+   "zh": "然後是少數爆紅的應用，像 ChatGPT 和 Claude Code 這類東西。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "runaway apps",
+     "zh": "爆紅的應用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "runaway apps",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1313.12,
+   "end": 1318.8,
+   "aligned": 1
+  },
+  {
+   "en": "On the other end of the barbell are enterprises who are largely using AI for cost avoidance and productivity.",
+   "p": 7,
+   "i": 73,
+   "zh": "槓鈴另一端是企業，主要用 AI 來降低成本和提升生產力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cost avoidance",
+     "zh": "成本規避"
+    },
+    {
+     "term": "productivity",
+     "zh": "生產力"
+    },
+    {
+     "term": "enterprises",
+     "zh": "企業"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "enterprises",
+     "kind": "vocab"
+    },
+    {
+     "text": "cost avoidance",
+     "kind": "fin"
+    },
+    {
+     "text": "productivity",
+     "kind": "fin"
+    }
+   ],
+   "start": 1319.28,
+   "end": 1327.24,
+   "aligned": 1
+  },
+  {
+   "en": "So, automating customer service or fraud or business process automation.",
+   "p": 7,
+   "i": 74,
+   "zh": "例如客服自動化、詐欺偵測或業務流程自動化。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fraud",
+     "zh": "詐欺"
+    },
+    {
+     "term": "business process automation",
+     "zh": "業務流程自動化"
+    },
+    {
+     "term": "customer service",
+     "zh": "客服"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "customer service",
+     "kind": "phrase"
+    },
+    {
+     "text": "fraud",
+     "kind": "vocab"
+    },
+    {
+     "text": "business process automation",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1327.56,
+   "end": 1331.52,
+   "aligned": 1
+  },
+  {
+   "en": "In the middle of the barbell are the current production workloads of enterprises.",
+   "p": 7,
+   "i": 75,
+   "zh": "槓鈴中間則是企業目前的正式生產工作負載。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "production workloads",
+     "zh": "正式生產的工作負載"
+    },
+    {
+     "term": "current",
+     "zh": "目前的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "current",
+     "kind": "vocab"
+    },
+    {
+     "text": "production workloads",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1332.32,
+   "end": 1338.32,
+   "aligned": 1
+  },
+  {
+   "en": "Many of which are using AWS and using inference today, but I would say the overwhelming majority of which still aren't in any pervasive way.",
+   "p": 7,
+   "i": 76,
+   "zh": "其中許多已在用 AWS 並使用推論，但我認為絕大多數仍沒有廣泛地使用。",
+   "grammar": "Many of which…＝其中許多…（of which 關係子句）",
+   "vocab": [
+    {
+     "term": "overwhelming majority",
+     "zh": "絕大多數"
+    },
+    {
+     "term": "in any pervasive way",
+     "zh": "以任何普及的方式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Many of which are using AWS",
+     "kind": "grammar"
+    },
+    {
+     "text": "overwhelming majority",
+     "kind": "phrase"
+    },
+    {
+     "text": "in any pervasive way",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1339.12,
+   "end": 1350.92,
+   "vocab_unaligned": [
+    {
+     "term": "pervasive",
+     "zh": "普遍的",
+     "reason": "covered",
+     "by": "in any pervasive way"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "And that, I think, is going to be the largest absolute segment of AI usage.",
+   "p": 7,
+   "i": 77,
+   "zh": "我認為那會是 AI 使用量中絕對規模最大的一塊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "absolute",
+     "zh": "絕對的"
+    },
+    {
+     "term": "segment",
+     "zh": "區塊；細分市場"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "absolute",
+     "kind": "vocab"
+    },
+    {
+     "text": "segment",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1350.8,
+   "end": 1356.56,
+   "aligned": 1
+  },
+  {
+   "en": "It's hard for me to predict the rate at which that'll happen.",
+   "p": 7,
+   "i": 78,
+   "zh": "我很難預測這會以多快的速度發生。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "predict",
+     "zh": "預測"
+    },
+    {
+     "term": "rate",
+     "zh": "速度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "predict",
+     "kind": "vocab"
+    },
+    {
+     "text": "rate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1356.68,
+   "end": 1361.84,
+   "aligned": 1
+  },
+  {
+   "en": "I think quite a few, if not most, of the enterprise applications that exist today are going to be using inference in a pervasive way.",
+   "p": 8,
+   "i": 79,
+   "zh": "我認為再過五到七年，我們今天使用、現存的企業應用，即使不是大多數，也有相當一部分將普遍使用推論。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "enterprise applications",
+     "zh": "企業應用"
+    },
+    {
+     "term": "exist",
+     "zh": "存在"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "enterprise applications",
+     "kind": "phrase"
+    },
+    {
+     "text": "exist",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1381.08,
+   "end": 1388.4,
+   "aligned": 1
+  },
+  {
+   "en": "And how do you think about it because there's kind of this impending data center chip, memory, everything shortage that's upon us in really 2027.",
+   "p": 8,
+   "i": 80,
+   "zh": "你怎麼看這個，因為眼前有種資料中心、晶片、記憶體什麼都短缺的情況，大概在 2027 年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "impending",
+     "zh": "即將來臨的"
+    },
+    {
+     "term": "shortage",
+     "zh": "短缺"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "impending",
+     "kind": "vocab"
+    },
+    {
+     "text": "shortage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1392.04,
+   "end": 1404.84,
+   "aligned": 1
+  },
+  {
+   "en": "Just because everybody's building now, but it's not going to be ready necessarily by the end of the year and demand's not slowing down at all.",
+   "p": 8,
+   "i": 81,
+   "zh": "因為大家現在都在蓋，但不一定能在年底準備好，而且需求完全沒有放緩。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "slowing down",
+     "zh": "放緩"
+    },
+    {
+     "term": "ready",
+     "zh": "就緒"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ready",
+     "kind": "vocab"
+    },
+    {
+     "text": "slowing down",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1405.8,
+   "end": 1414.28,
+   "aligned": 1
+  },
+  {
+   "en": "And then you've got these kind of old, been around a long time customers who are paying their regular rates to run their businesses.",
+   "p": 8,
+   "i": 82,
+   "zh": "然後你還有那些合作很久的老客戶，他們按一般價格付費來經營事業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "regular rates",
+     "zh": "一般價格"
+    },
+    {
+     "term": "been around a long time",
+     "zh": "存在很久"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "been around a long time",
+     "kind": "phrase"
+    },
+    {
+     "text": "regular rates",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1433.16,
+   "end": 1443.96,
+   "aligned": 1
+  },
+  {
+   "en": "Is there like any business pressure to go, \"Well, maybe we should buy out the old guys and sell them to the new guys because they'll pay us whatever.\"",
+   "p": 8,
+   "i": 83,
+   "zh": "有沒有任何商業壓力，讓你覺得，也許我們應該把老客戶買斷，把容量賣給新客戶，因為他們願意付任何價錢？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "business pressure",
+     "zh": "商業壓力"
+    },
+    {
+     "term": "buy out",
+     "zh": "買斷"
+    },
+    {
+     "term": "whatever",
+     "zh": "不論多少"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "business pressure",
+     "kind": "phrase"
+    },
+    {
+     "text": "buy out",
+     "kind": "phrase"
+    },
+    {
+     "text": "whatever",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1445.16,
+   "end": 1454.72,
+   "aligned": 1
+  },
+  {
+   "en": "And then you've got these new guys who are like insatiable they'll buy anything.",
+   "p": 8,
+   "i": 84,
+   "zh": "然後你還有這些新客戶，他們像是貪得無厭，什麼都買。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "insatiable",
+     "zh": "貪得無厭的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "insatiable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1470.68,
+   "end": 1476.0,
+   "aligned": 1
+  },
+  {
+   "en": "There's only so much memory and I don't think that that shortage ends in 2027.",
+   "p": 9,
+   "i": 85,
+   "zh": "記憶體也只有那麼多，而我不認為這個短缺會在 2027 年結束。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "memory",
+     "zh": "記憶體"
+    },
+    {
+     "term": "shortage",
+     "zh": "短缺"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "memory",
+     "kind": "vocab"
+    },
+    {
+     "text": "shortage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1490.68,
+   "end": 1494.6,
+   "aligned": 1
+  },
+  {
+   "en": "It wouldn't be a bad use of capital, because 2026 is obviously, at this point, sold out.",
+   "p": 9,
+   "i": 86,
+   "zh": "這筆資本支出並不算糟糕的資本運用，因為 2026 年到目前為止已經賣光了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sold out",
+     "zh": "賣光"
+    },
+    {
+     "term": "use of capital",
+     "zh": "資本運用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "use of capital",
+     "kind": "fin"
+    },
+    {
+     "text": "sold out",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1502.24,
+   "end": 1508.0,
+   "aligned": 1
+  },
+  {
+   "en": "2027 is largely sold out.",
+   "p": 9,
+   "i": 87,
+   "zh": "2027 年大部分也已賣光。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "largely",
+     "zh": "大部分"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "largely",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1507.8,
+   "end": 1510.12,
+   "aligned": 1
+  },
+  {
+   "en": "We always leave a certain amount for on demand and our inference service Bedrock or EC2, but largely sold out all the big chunks.",
+   "p": 9,
+   "i": 88,
+   "zh": "我們一向會為隨選需求保留一定數量，例如 Bedrock 推論服務或 EC2，但大型的容量幾乎都賣光了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "on demand",
+     "zh": "隨選"
+    },
+    {
+     "term": "leave",
+     "zh": "保留"
+    },
+    {
+     "term": "chunks",
+     "zh": "大塊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "leave",
+     "kind": "vocab"
+    },
+    {
+     "text": "on demand",
+     "kind": "phrase"
+    },
+    {
+     "text": "chunks",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1509.8,
+   "end": 1516.96,
+   "aligned": 1
+  },
+  {
+   "en": "A good chunk of 2028 is sold out.",
+   "p": 9,
+   "i": 89,
+   "zh": "2028 年也有很大一部分已賣光。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a good chunk",
+     "zh": "相當大一部分"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "A good chunk",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1517.04,
+   "end": 1519.84,
+   "aligned": 1
+  },
+  {
+   "en": "So it's these are real tradeoffs you have to make, but I would say that where we start on this issue is being customer focused.",
+   "p": 9,
+   "i": 90,
+   "zh": "所以這些都是你必須做的真實取捨，但我要說我們的出發點是以客戶為重。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tradeoffs",
+     "zh": "取捨"
+    },
+    {
+     "term": "customer focused",
+     "zh": "以客戶為中心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tradeoffs",
+     "kind": "vocab"
+    },
+    {
+     "text": "customer focused",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1550.68,
+   "end": 1559.88,
+   "aligned": 1
+  },
+  {
+   "en": "We're not going to squeeze our customers and we're going to make sure they can scale.",
+   "p": 10,
+   "i": 91,
+   "zh": "我們不會擠壓客戶，我們會確保他們能擴展規模。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "squeeze",
+     "zh": "擠壓"
+    },
+    {
+     "term": "scale",
+     "zh": "擴展規模"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "squeeze",
+     "kind": "vocab"
+    },
+    {
+     "text": "scale",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1621.08,
+   "end": 1624.6,
+   "aligned": 1
+  },
+  {
+   "en": "And then, our job is to try to figure out how to have as much capacity as we can to allow not just our core customers, but all of our customers who want to use us in the AI side.",
+   "p": 10,
+   "i": 92,
+   "zh": "接著，我們的工作是設法盡可能擁有足夠容量，讓所有想用我們 AI 服務的客戶，不只是核心客戶，都能使用。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "figure out",
+     "zh": "想辦法"
+    },
+    {
+     "term": "capacity",
+     "zh": "容量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "figure out",
+     "kind": "phrase"
+    },
+    {
+     "text": "capacity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1625.4,
+   "end": 1637.08,
+   "aligned": 1
+  },
+  {
+   "en": "And so, I wish I could tell you that I thought that the supply constraints would be just a 2027 issue.",
+   "p": 10,
+   "i": 93,
+   "zh": "所以我真希望能告訴你，我認為供給限制只是 2027 年的問題。",
+   "grammar": "I wish I could tell you…＝真希望能告訴你…（與事實相反的願望）",
+   "vocab": [
+    {
+     "term": "supply constraints",
+     "zh": "供給限制"
+    },
+    {
+     "term": "wish I could",
+     "zh": "真希望我能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wish I could",
+     "kind": "phrase"
+    },
+    {
+     "text": "supply constraints",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1648.64,
+   "end": 1656.4,
+   "aligned": 1
+  },
+  {
+   "en": "I think we'll see them in different components for several years.",
+   "p": 10,
+   "i": 94,
+   "zh": "我認為不同零組件的短缺會持續好幾年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "components",
+     "zh": "零組件"
+    },
+    {
+     "term": "for several years",
+     "zh": "好幾年"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "components",
+     "kind": "vocab"
+    },
+    {
+     "text": "for several years",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1656.48,
+   "end": 1659.68,
+   "aligned": 1
+  },
+  {
+   "en": "We're probably putting more capacity in than anybody else, because we are very passionate about continuing to be the significant leader in the infrastructure and AI space like we've been.",
+   "p": 10,
+   "i": 95,
+   "zh": "我們投入的容量大概比任何人都多，因為我們非常熱衷於繼續成為基礎設施與 AI 領域的重要領導者，就像過去一樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "passionate about",
+     "zh": "熱衷於"
+    },
+    {
+     "term": "significant leader",
+     "zh": "重要的領導者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "passionate about",
+     "kind": "phrase"
+    },
+    {
+     "text": "significant leader",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1660.36,
+   "end": 1672.96,
+   "aligned": 1
+  },
+  {
+   "en": "But as I said, we're spending $220 billion this year, and we could spend a lot more, and it wouldn't be a bad use of capital.",
+   "p": 10,
+   "i": 96,
+   "zh": "但如我所說，我們今年要花 2,200 億美元，而且可以花得更多，這並不是糟糕的資本運用。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a lot more",
+     "zh": "多得多"
+    },
+    {
+     "term": "bad use of capital",
+     "zh": "糟糕的資本運用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a lot more",
+     "kind": "phrase"
+    },
+    {
+     "text": "bad use of capital",
+     "kind": "fin"
+    }
+   ],
+   "start": 1673.56,
+   "end": 1682.28,
+   "aligned": 1
+  },
+  {
+   "en": "Even then, I think we still probably wouldn't satisfy all the demand.",
+   "p": 10,
+   "i": 97,
+   "zh": "即便如此，我認為我們可能還是無法滿足所有需求。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "satisfy",
+     "zh": "滿足"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "satisfy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1682.48,
+   "end": 1688.68,
+   "aligned": 1
+  },
+  {
+   "en": "There is just an incredible demand right now.",
+   "p": 10,
+   "i": 98,
+   "zh": "現在的需求就是極其龐大。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "incredible",
+     "zh": "難以置信的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "incredible",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1688.72,
+   "end": 1690.72,
+   "aligned": 1
+  },
+  {
+   "en": "So, you did something back in 2015, when you bought Annapurna Labs, before there was much AI demand.",
+   "p": 10,
+   "i": 99,
+   "zh": "你在 2015 年做了一件事，收購 Annapurna Labs，當時 AI 需求還不大。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bought",
+     "zh": "收購"
+    },
+    {
+     "term": "Annapurna Labs",
+     "zh": "Annapurna Labs（Amazon 收購的晶片設計公司）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bought",
+     "kind": "vocab"
+    },
+    {
+     "text": "Annapurna Labs",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1692.4,
+   "end": 1703.96,
+   "aligned": 1
+  },
+  {
+   "en": "So, kind of what drove that decision and then how is it kind of paid off in this new world?",
+   "p": 10,
+   "i": 100,
+   "zh": "那麼是什麼促使你做這個決定，而它在這個新世界又如何得到回報？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "drove that decision",
+     "zh": "促成那個決定"
+    },
+    {
+     "term": "paid off",
+     "zh": "得到回報"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "drove that decision",
+     "kind": "phrase"
+    },
+    {
+     "text": "paid off",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1711.76,
+   "end": 1718.56,
+   "aligned": 1
+  },
+  {
+   "en": "I think the Annapurna team is one of the most talented teams and set of people I've ever had a chance to work with.",
+   "p": 10,
+   "i": 101,
+   "zh": "Annapurna 團隊是我共事過最有才華的團隊之一。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "talented",
+     "zh": "有才華的"
+    },
+    {
+     "term": "had a chance to",
+     "zh": "有機會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "talented",
+     "kind": "vocab"
+    },
+    {
+     "text": "had a chance to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1719.88,
+   "end": 1727.52,
+   "aligned": 1
+  },
+  {
+   "en": "It's one of the very best acquisitions we've done at Amazon in the history of the company, if not the best.",
+   "p": 10,
+   "i": 102,
+   "zh": "這是我們在 Amazon 史上最好的收購之一，甚至可能是最好的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "acquisition",
+     "zh": "收購",
+     "surface": "acquisitions"
+    },
+    {
+     "term": "if not the best",
+     "zh": "甚至可能是最好"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "acquisitions",
+     "kind": "fin"
+    },
+    {
+     "text": "if not the best",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1727.44,
+   "end": 1733.48,
+   "aligned": 1
+  },
+  {
+   "en": "We foresaw some pieces, but we did not make the Annapurna purchase for AI chips per se.",
+   "p": 10,
+   "i": 103,
+   "zh": "我們預見了一些部分，但收購 Annapurna 本身並不是為了 AI 晶片。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "per se",
+     "zh": "本身"
+    },
+    {
+     "term": "foresaw",
+     "zh": "預見（過去式）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "foresaw",
+     "kind": "vocab"
+    },
+    {
+     "text": "per se",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1733.84,
+   "end": 1742.8,
+   "aligned": 1
+  },
+  {
+   "en": "When you get to a certain scale, you start to have visibility to patterns of customers at very large scale that you realize.",
+   "p": 10,
+   "i": 104,
+   "zh": "當你規模大到某個程度，就會看到非常大規模下的客戶模式，進而意識到這件事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "patterns",
+     "zh": "模式"
+    },
+    {
+     "term": "at very large scale",
+     "zh": "大規模"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "patterns",
+     "kind": "vocab"
+    },
+    {
+     "text": "at very large scale",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1742.64,
+   "end": 1755.72,
+   "aligned": 1
+  },
+  {
+   "en": "If you can vertically integrate and you could build, certain capabilities yourself, you'll be able to provide more value for customers and better economics for the business itself.",
+   "p": 10,
+   "i": 105,
+   "zh": "如果你能垂直整合，自己打造某些能力，就能為客戶提供更多價值，也為公司本身帶來更好的經濟效益。",
+   "grammar": "If you can…, you'll be able to…＝如果你能…，你就能…",
+   "vocab": [
+    {
+     "term": "vertically integrate",
+     "zh": "垂直整合"
+    },
+    {
+     "term": "economics",
+     "zh": "經濟效益"
+    },
+    {
+     "term": "provide more value",
+     "zh": "提供價值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "vertically integrate",
+     "kind": "phrase"
+    },
+    {
+     "text": "provide more value",
+     "kind": "phrase"
+    },
+    {
+     "text": "economics",
+     "kind": "fin"
+    }
+   ],
+   "start": 1755.92,
+   "end": 1768.88,
+   "aligned": 1
+  },
+  {
+   "en": "So, what Annapurna started as for us was just on the kind of core EC2 server.",
+   "p": 10,
+   "i": 106,
+   "zh": "Annapurna 起初對我們來說，只是用在核心的 EC2 伺服器上。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "started as",
+     "zh": "起初是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "started as",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1768.92,
+   "end": 1776.0,
+   "aligned": 1
+  },
+  {
+   "en": "We felt like we were using too much of the server for virtualization and for networking and for security and for storage.",
+   "p": 10,
+   "i": 107,
+   "zh": "我們覺得伺服器有太多資源花在虛擬化、網路、安全和儲存上。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "virtualization",
+     "zh": "虛擬化"
+    },
+    {
+     "term": "storage",
+     "zh": "儲存"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "virtualization",
+     "kind": "vocab"
+    },
+    {
+     "text": "storage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1776.76,
+   "end": 1783.4,
+   "aligned": 1
+  },
+  {
+   "en": "And we wanted to be able to use as nearly 100% of the server for compute for customers.",
+   "p": 10,
+   "i": 108,
+   "zh": "我們希望能把伺服器幾乎 100% 都用於客戶的運算。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "nearly",
+     "zh": "幾乎"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "nearly",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1784.24,
+   "end": 1790.16,
+   "aligned": 1
+  },
+  {
+   "en": "And so, we had been working with Annapurna before we acquired them on this NIC that offloaded those components to the NIC to allow us to have as much of the server for compute as possible.",
+   "p": 10,
+   "i": 109,
+   "zh": "所以我們在收購之前就與 Annapurna 合作，用這張網卡把那些功能卸載掉，讓伺服器能有盡可能多的資源用於運算。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "offload",
+     "zh": "卸載",
+     "surface": "offloaded"
+    },
+    {
+     "term": "NIC",
+     "zh": "網路介面卡"
+    },
+    {
+     "term": "acquire",
+     "zh": "收購",
+     "surface": "acquired"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "acquired",
+     "kind": "vocab"
+    },
+    {
+     "text": "NIC",
+     "kind": "vocab"
+    },
+    {
+     "text": "offloaded",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1790.84,
+   "end": 1802.32,
+   "aligned": 1
+  },
+  {
+   "en": "And we really liked the team, and we really liked the product that we collaborate with them on together.",
+   "p": 10,
+   "i": 110,
+   "zh": "我們很喜歡這個團隊，也很喜歡我們合作開發的產品。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "collaborate",
+     "zh": "合作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "collaborate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1802.44,
+   "end": 1807.84,
+   "aligned": 1
+  },
+  {
+   "en": "And they built Graviton, which 99% of our top 1,000 EC2 customers use very pervasively today.",
+   "p": 11,
+   "i": 111,
+   "zh": "後來他們打造了 Graviton，我們前 1,000 大 EC2 客戶中有 99% 現在都廣泛使用。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "top 1,000",
+     "zh": "前一千大"
+    },
+    {
+     "term": "pervasively",
+     "zh": "普遍地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "top 1,000",
+     "kind": "phrase"
+    },
+    {
+     "text": "pervasively",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1878.68,
+   "end": 1887.96,
+   "aligned": 1
+  },
+  {
+   "en": "It's about 40% more price performance than other x86 processors.",
+   "p": 11,
+   "i": 112,
+   "zh": "它的價格效能比其他 x86 處理器好約 40%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "price performance",
+     "zh": "價格效能比"
+    },
+    {
+     "term": "processors",
+     "zh": "處理器"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "price performance",
+     "kind": "fin"
+    },
+    {
+     "text": "processors",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1887.84,
+   "end": 1892.56,
+   "aligned": 1
+  },
+  {
+   "en": "And so, that has been hugely impactful for our customers and for our business.",
+   "p": 11,
+   "i": 113,
+   "zh": "這對我們的客戶與我們的業務都有極大的影響。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "hugely impactful",
+     "zh": "影響巨大"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hugely impactful",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1892.92,
+   "end": 1898.08,
+   "aligned": 1
+  },
+  {
+   "en": "And a few years ago, we saw that same movie in the AI space, where you really had one dominant provider who's very good and that we had a deep partnership with.",
+   "p": 11,
+   "i": 114,
+   "zh": "而幾年前，我們在 AI 領域看到同一幕：有一家非常強、我們有深厚合作的主導供應商。",
+   "grammar": "saw that same movie＝（比喻）看到同樣的劇情重演",
+   "vocab": [
+    {
+     "term": "dominant provider",
+     "zh": "主導的供應商"
+    },
+    {
+     "term": "deep partnership",
+     "zh": "深厚的合作關係"
+    },
+    {
+     "term": "saw that same movie",
+     "zh": "看到同樣的劇情重演"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "saw that same movie",
+     "kind": "phrase"
+    },
+    {
+     "text": "dominant provider",
+     "kind": "phrase"
+    },
+    {
+     "text": "deep partnership",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1898.92,
+   "end": 1910.44,
+   "aligned": 1
+  },
+  {
+   "en": "But, they have giant markets and lots of different products they're building and priorities and we knew our customers needed better price performance.",
+   "p": 11,
+   "i": 115,
+   "zh": "但他們有龐大的市場和許多產品與優先事項，而我們知道客戶需要更好的價格效能。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "priorities",
+     "zh": "優先事項"
+    },
+    {
+     "term": "giant markets",
+     "zh": "龐大的市場"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "giant markets",
+     "kind": "phrase"
+    },
+    {
+     "text": "priorities",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1914.68,
+   "end": 1925.2,
+   "aligned": 1
+  },
+  {
+   "en": "And that's why we spun out a separate team in Annapurna to build an AI accelerator, which we call Trainium, which is also about 30 to 40% more price performance than the other comparable processors.",
+   "p": 11,
+   "i": 116,
+   "zh": "這就是為什麼我們在 Annapurna 內另外成立團隊，打造我們稱為 Trainium 的 AI 加速器，價格效能也比同類處理器好約 30% 到 40%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "spun out",
+     "zh": "分拆出"
+    },
+    {
+     "term": "AI accelerator",
+     "zh": "AI 加速器"
+    },
+    {
+     "term": "Trainium",
+     "zh": "Trainium（AWS 自研 AI 訓練晶片）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "spun out",
+     "kind": "phrase"
+    },
+    {
+     "text": "AI accelerator",
+     "kind": "phrase"
+    },
+    {
+     "text": "Trainium",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1925.4,
+   "end": 1937.76,
+   "aligned": 1
+  },
+  {
+   "en": "If you ask what are the things that will change that middle of the barbell to have more of those current enterprise production apps using inference, there are a couple things.",
+   "p": 11,
+   "i": 117,
+   "zh": "如果你問什麼能讓槓鈴中間，也就是目前的企業正式應用更多使用推論，有幾件事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "production apps",
+     "zh": "正式上線的應用"
+    },
+    {
+     "term": "middle of the barbell",
+     "zh": "槓鈴中間"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "middle of the barbell",
+     "kind": "phrase"
+    },
+    {
+     "text": "production apps",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1942.96,
+   "end": 1954.04,
+   "aligned": 1
+  },
+  {
+   "en": "So, that is a really important part for customers to being able to use AI pervasively is driving the cost of inference down and our chips business is a big piece of that.",
+   "p": 12,
+   "i": 118,
+   "zh": "客戶要能普遍使用 AI，很重要的一環就是把推論成本降下來，而我們的晶片業務是其中很大一部分。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "driving the cost of inference down",
+     "zh": "壓低"
+    },
+    {
+     "term": "pervasively",
+     "zh": "普遍地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pervasively",
+     "kind": "vocab"
+    },
+    {
+     "text": "driving the cost of inference down",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2007.28,
+   "end": 2015.76,
+   "vocab_unaligned": [
+    {
+     "term": "cost of inference",
+     "zh": "推論成本",
+     "reason": "covered",
+     "by": "driving the cost of inference down"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "I can tell you from our own firm that it can get very expensive.",
+   "p": 12,
+   "i": 119,
+   "zh": "從我們自己公司來看，它可能變得非常昂貴。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "expensive",
+     "zh": "昂貴的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "expensive",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2016.52,
+   "end": 2022.96,
+   "aligned": 1
+  },
+  {
+   "en": "So, one of the things that you've done is you've made some investments, particularly in Anthropic and OpenAI, like very large investments, I think, of like 18 billion in Anthropic and like 50 billion in OpenAI or something like that.",
+   "p": 12,
+   "i": 120,
+   "zh": "你們做了一些投資，特別是在 Anthropic 和 OpenAI，非常大的投資，我想大約 Anthropic 180 億美元、OpenAI 500 億美元之類的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "investments",
+     "zh": "投資"
+    },
+    {
+     "term": "particularly",
+     "zh": "特別是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "investments",
+     "kind": "vocab"
+    },
+    {
+     "text": "particularly",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2036.72,
+   "end": 2052.04,
+   "aligned": 1
+  },
+  {
+   "en": "And so, kind of what got you to want to do that?",
+   "p": 12,
+   "i": 121,
+   "zh": "那是什麼讓你想這麼做？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "what got you to",
+     "zh": "是什麼讓你想去"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what got you to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2051.96,
+   "end": 2057.76,
+   "aligned": 1
+  },
+  {
+   "en": "That, and similar investments from NVIDIA, got Wall Street up in a tizzy, because it reminded them of the bad old days of the dot-com boom.",
+   "p": 12,
+   "i": 122,
+   "zh": "那些，加上 NVIDIA 類似的投資，讓華爾街緊張起來，因為這讓他們想起網路泡沫時代的糟糕舊日。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dot-com boom",
+     "zh": "網路泡沫"
+    },
+    {
+     "term": "tizzy",
+     "zh": "慌亂"
+    },
+    {
+     "term": "bad old days",
+     "zh": "糟糕的舊時光"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tizzy",
+     "kind": "vocab"
+    },
+    {
+     "text": "bad old days",
+     "kind": "phrase"
+    },
+    {
+     "text": "dot-com boom",
+     "kind": "fin"
+    }
+   ],
+   "start": 2062.76,
+   "end": 2072.0,
+   "aligned": 1
+  },
+  {
+   "en": "How did you think about that, particularly since they are also customers and why did that make sense?",
+   "p": 12,
+   "i": 123,
+   "zh": "你怎麼想，尤其他們也是你們的客戶，為什麼這樣說得通？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "customers",
+     "zh": "客戶"
+    },
+    {
+     "term": "make sense",
+     "zh": "說得通"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "customers",
+     "kind": "vocab"
+    },
+    {
+     "text": "make sense",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2072.44,
+   "end": 2079.6,
+   "aligned": 1
+  },
+  {
+   "en": "Both of those companies are really impressive teams and really impressive companies and the rate at which they've grown their businesses, at least in the top line, I don't know if we've ever seen anything like it. It's really unbelievable.",
+   "p": 12,
+   "i": 124,
+   "zh": "這兩家都是非常出色的團隊與公司，他們發展業務的速度，至少在營收端，我不知道我們是否見過類似的，真的令人難以置信。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "top line",
+     "zh": "營收（損益表最上面一行）"
+    },
+    {
+     "term": "impressive",
+     "zh": "令人印象深刻的"
+    },
+    {
+     "term": "unbelievable",
+     "zh": "難以置信的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "impressive",
+     "kind": "vocab"
+    },
+    {
+     "text": "top line",
+     "kind": "fin"
+    },
+    {
+     "text": "unbelievable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2079.72,
+   "end": 2094.24,
+   "aligned": 1
+  },
+  {
+   "en": "And so to us, it's a combination of, who these teams are, the technology and the models that they've built, and some of the applications they've built.",
+   "p": 12,
+   "i": 125,
+   "zh": "所以對我們而言，這是團隊是誰、他們打造的技術與模型，以及一些應用的綜合考量。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "combination",
+     "zh": "結合"
+    },
+    {
+     "term": "applications",
+     "zh": "應用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "combination",
+     "kind": "vocab"
+    },
+    {
+     "text": "applications",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2094.76,
+   "end": 2106.16,
+   "aligned": 1
+  },
+  {
+   "en": "Our belief in how transformative AI is, the fact that we believe these are going to be two of the most successful companies in the space over a long period of time.",
+   "p": 12,
+   "i": 126,
+   "zh": "我們相信 AI 的變革性，也相信這兩家會是這個領域長期最成功的公司之二。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "transformative",
+     "zh": "變革性的"
+    },
+    {
+     "term": "successful",
+     "zh": "成功的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "transformative",
+     "kind": "vocab"
+    },
+    {
+     "text": "successful",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2106.72,
+   "end": 2116.12,
+   "aligned": 1
+  },
+  {
+   "en": "So, we have a deep partnership with them where both our belief in the future of AI, the belief of those companies and the partnership it made sense for us to make investments as part of those partnerships.",
+   "p": 13,
+   "i": 127,
+   "zh": "所以我們與他們有深厚的合作，因為我們對 AI 未來的信念、那些公司的信念與合作夥伴關係，使得我們做這些投資成為這些合作的一部分是說得通的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "it made sense",
+     "zh": "說得通"
+    },
+    {
+     "term": "as part of",
+     "zh": "作為…的一部分"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "it made sense",
+     "kind": "phrase"
+    },
+    {
+     "text": "as part of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2161.2,
+   "end": 2174.84,
+   "aligned": 1
+  },
+  {
+   "en": "You know, and then on the OpenAI side, we just had so many customers who wanted to use OpenAI in AWS and they weren't able to do so because of their prior business arrangements that they had.",
+   "p": 13,
+   "i": 128,
+   "zh": "在 OpenAI 這邊，我們有很多客戶想在 AWS 上使用 OpenAI，卻因為他們先前的商業安排而無法做到。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "prior business arrangements",
+     "zh": "先前的商業安排"
+    },
+    {
+     "term": "weren't able to",
+     "zh": "無法"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "weren't able to",
+     "kind": "phrase"
+    },
+    {
+     "text": "prior business arrangements",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2175.68,
+   "end": 2188.04,
+   "aligned": 1
+  },
+  {
+   "en": "And for a long time I think the companies had a lot of mutual respect and desire to work together.",
+   "p": 13,
+   "i": 129,
+   "zh": "而且長久以來，我認為這兩家公司彼此十分尊重，也希望合作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "mutual respect",
+     "zh": "互相尊重"
+    },
+    {
+     "term": "desire",
+     "zh": "意願"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mutual respect",
+     "kind": "phrase"
+    },
+    {
+     "text": "desire",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2188.56,
+   "end": 2197.64,
+   "aligned": 1
+  },
+  {
+   "en": "And so this is another one of those where over a series of conversations and months the ability to be able to run OpenAI in Bedrock.",
+   "p": 13,
+   "i": 130,
+   "zh": "所以這又是其中一例：經過幾個月的一連串對話，終於能在 Bedrock 上執行 OpenAI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "over a series of conversations",
+     "zh": "經過一連串對話"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "over a series of conversations",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2197.64,
+   "end": 2207.96,
+   "aligned": 1
+  },
+  {
+   "en": "You know, we built a unique product together in the stateful runtime environment, which is how I think all agents are going to be built moving forward.",
+   "p": 13,
+   "i": 131,
+   "zh": "我們一起打造了一個獨特的產品，叫做有狀態執行環境，我認為所有代理未來都會這樣建。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "stateful",
+     "zh": "有狀態的"
+    },
+    {
+     "term": "runtime environment",
+     "zh": "執行環境"
+    },
+    {
+     "term": "moving forward",
+     "zh": "往後"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "stateful",
+     "kind": "vocab"
+    },
+    {
+     "text": "runtime environment",
+     "kind": "phrase"
+    },
+    {
+     "text": "moving forward",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2208.84,
+   "end": 2215.48,
+   "aligned": 1
+  },
+  {
+   "en": "You're going to need state.",
+   "p": 13,
+   "i": 132,
+   "zh": "你會需要狀態。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "state",
+     "zh": "狀態"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "state",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2215.48,
+   "end": 2216.48,
+   "aligned": 1
+  },
+  {
+   "en": "Like Anthropic, they made a multi-year multi-gigawatt commitment to Trainium.",
+   "p": 13,
+   "i": 133,
+   "zh": "像 Anthropic，他們對 Trainium 做出了多年、數個千兆瓦的承諾。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "multi-year",
+     "zh": "多年期"
+    },
+    {
+     "term": "multi-gigawatt",
+     "zh": "多千兆瓦"
+    },
+    {
+     "term": "commitment",
+     "zh": "承諾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "multi-year",
+     "kind": "vocab"
+    },
+    {
+     "text": "multi-gigawatt",
+     "kind": "vocab"
+    },
+    {
+     "text": "commitment",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2217.24,
+   "end": 2222.0,
+   "aligned": 1
+  },
+  {
+   "en": "And we just believe that that is going to be one of the most successful companies in the space over a long period of time.",
+   "p": 13,
+   "i": 134,
+   "zh": "而我們就是相信那會是這個領域長期最成功的公司之一。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "believe",
+     "zh": "相信"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "believe",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2222.76,
+   "end": 2229.24,
+   "aligned": 1
+  },
+  {
+   "en": "All those made it make sense for us to have deeper partnerships and investments.",
+   "p": 13,
+   "i": 135,
+   "zh": "這一切讓我們有理由建立更深的合作與投資。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "deeper partnerships",
+     "zh": "更深的合作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deeper partnerships",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2229.88,
+   "end": 2233.76,
+   "aligned": 1
+  },
+  {
+   "en": "So I think you said the Bedrock team rebuilt your inference engine with six engineers in 76 days.",
+   "p": 13,
+   "i": 136,
+   "zh": "我想你說過，Bedrock 團隊用六名工程師、76 天就重建了你們的推論引擎。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "rebuilt",
+     "zh": "重建（過去式）"
+    },
+    {
+     "term": "inference engine",
+     "zh": "推論引擎"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rebuilt",
+     "kind": "vocab"
+    },
+    {
+     "text": "inference engine",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2239.12,
+   "end": 2248.52,
+   "aligned": 1
+  },
+  {
+   "en": "I think that the Bedrock experience that you alluded to was very eye-opening for everybody here.",
+   "p": 14,
+   "i": 137,
+   "zh": "你提到的 Bedrock 經驗，讓這裡所有人都大開眼界。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "eye-opening",
+     "zh": "大開眼界的"
+    },
+    {
+     "term": "alluded to",
+     "zh": "提到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "alluded to",
+     "kind": "phrase"
+    },
+    {
+     "text": "eye-opening",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2294.28,
+   "end": 2300.88,
+   "aligned": 1
+  },
+  {
+   "en": "I started as an assistant product manager and I was the product manager for I don't know five products.",
+   "p": 14,
+   "i": 138,
+   "zh": "我是從助理產品經理做起的，當時我同時負責大概五個產品。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "assistant product manager",
+     "zh": "助理產品經理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "assistant product manager",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2315.12,
+   "end": 2321.04,
+   "aligned": 1
+  },
+  {
+   "en": "Today when companies get successful and they get bigger and the products get bigger you end up where you know a product manager works on one product and they just own one slice of it.",
+   "p": 14,
+   "i": 139,
+   "zh": "今天公司成功、規模變大、產品也變大後，一位產品經理只負責一個產品，而且只擁有其中一小塊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "slice",
+     "zh": "一小塊"
+    },
+    {
+     "term": "get bigger",
+     "zh": "變大"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "get bigger",
+     "kind": "phrase"
+    },
+    {
+     "text": "slice",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2321.52,
+   "end": 2332.44,
+   "aligned": 1
+  },
+  {
+   "en": "We had four or five people who, over the weekend, had it operating in a 80% shippable way by Sunday.",
+   "p": 14,
+   "i": 140,
+   "zh": "結果我們有四五個人在週末把它做到週日就有 80% 可以上線的程度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "shippable",
+     "zh": "可出貨的；可上線的"
+    },
+    {
+     "term": "over the weekend",
+     "zh": "在週末"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "over the weekend",
+     "kind": "phrase"
+    },
+    {
+     "text": "shippable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2369.12,
+   "end": 2378.88,
+   "aligned": 1
+  },
+  {
+   "en": "So I think what it means for the future of organizations is that we're going to have fewer humans doing the work that they're doing today in the future than we have today.",
+   "p": 14,
+   "i": 141,
+   "zh": "所以我認為這對未來組織的意義是：我們未來做這些工作的人會比今天少。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fewer humans",
+     "zh": "更少的人"
+    },
+    {
+     "term": "organizations",
+     "zh": "組織"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "organizations",
+     "kind": "vocab"
+    },
+    {
+     "text": "fewer humans",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2383.2,
+   "end": 2399.96,
+   "aligned": 1
+  },
+  {
+   "en": "You're not going to have no people, but you're not going to have as many humans as we've all thrown at scale as businesses have gotten bigger in the future.",
+   "p": 14,
+   "i": 142,
+   "zh": "你不會完全沒有人，但也不會像企業規模越來越大時我們投入那麼多人力。",
+   "grammar": "not as many…as…＝沒有…那麼多",
+   "vocab": [
+    {
+     "term": "thrown at",
+     "zh": "投入"
+    },
+    {
+     "term": "as businesses have gotten bigger",
+     "zh": "隨著企業變大"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "thrown at",
+     "kind": "phrase"
+    },
+    {
+     "text": "as businesses have gotten bigger",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2418.32,
+   "end": 2425.64,
+   "aligned": 1
+  },
+  {
+   "en": "There are going to be different jobs and new jobs, some of which we know about, some of which we don't know about, that will, arise as AI.",
+   "p": 14,
+   "i": 143,
+   "zh": "會有不同的新工作，有些我們已經知道，有些還不知道，會隨著 AI 出現。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "arise",
+     "zh": "出現"
+    },
+    {
+     "term": "jobs",
+     "zh": "工作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "jobs",
+     "kind": "vocab"
+    },
+    {
+     "text": "arise",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2425.72,
+   "end": 2433.84,
+   "aligned": 1
+  },
+  {
+   "en": "And robotics and space develop there going to be all sorts of new jobs but we're going to have fewer humans doing what they've done today.",
+   "p": 14,
+   "i": 144,
+   "zh": "隨著機器人與太空發展，會出現各式各樣新工作，但從事我們今天這些事情的人會更少。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "robotics",
+     "zh": "機器人學"
+    },
+    {
+     "term": "space",
+     "zh": "太空"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "robotics",
+     "kind": "vocab"
+    },
+    {
+     "text": "space",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2434.08,
+   "end": 2441.72,
+   "aligned": 1
+  },
+  {
+   "en": "I think the teams will be much smaller than they are right now.",
+   "p": 14,
+   "i": 145,
+   "zh": "我認為團隊會比現在小得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "much smaller",
+     "zh": "小得多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "much smaller",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2442.0,
+   "end": 2446.44,
+   "aligned": 1
+  },
+  {
+   "en": "You know, I think you're going to have smaller teams with people who can work cross-functionally.",
+   "p": 14,
+   "i": 146,
+   "zh": "我認為你會有更小的團隊，由能跨職能工作的人組成。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cross-functionally",
+     "zh": "跨職能地"
+    },
+    {
+     "term": "smaller teams",
+     "zh": "更小的團隊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "smaller teams",
+     "kind": "phrase"
+    },
+    {
+     "text": "cross-functionally",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2446.4,
+   "end": 2456.52,
+   "aligned": 1
+  },
+  {
+   "en": "They don't only own one sliver, because the models are going to be able to get them 80% of the way there on a lot of these different functions.",
+   "p": 14,
+   "i": 147,
+   "zh": "他們不再只擁有一小塊，因為模型能在很多不同職能上幫他們完成八成。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sliver",
+     "zh": "一小片"
+    },
+    {
+     "term": "80% of the way there",
+     "zh": "完成八成"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sliver",
+     "kind": "vocab"
+    },
+    {
+     "text": "80% of the way there",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2457.68,
+   "end": 2465.88,
+   "aligned": 1
+  },
+  {
+   "en": "I think that every team will start at a much more advanced stage than we have in the past.",
+   "p": 14,
+   "i": 148,
+   "zh": "我認為每個團隊的起點都會比過去先進得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "advanced stage",
+     "zh": "更進階的階段"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advanced stage",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2466.76,
+   "end": 2472.64,
+   "aligned": 1
+  },
+  {
+   "en": "And so, I think you're going to be able to invent much more expansively and much more quickly.",
+   "p": 14,
+   "i": 149,
+   "zh": "所以我認為你將能更廣泛、更快速地發明。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "expansively",
+     "zh": "廣泛地"
+    },
+    {
+     "term": "invent",
+     "zh": "發明"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "invent",
+     "kind": "vocab"
+    },
+    {
+     "text": "expansively",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2473.16,
+   "end": 2477.24,
+   "aligned": 1
+  },
+  {
+   "en": "I do think there's a bunch of things that have to change.",
+   "p": 14,
+   "i": 150,
+   "zh": "我確實認為有很多事必須改變。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a bunch of things",
+     "zh": "一堆事"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a bunch of things",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2477.84,
+   "end": 2480.64,
+   "aligned": 1
+  },
+  {
+   "en": "I think that the startups starting today, most of them are starting agentically and AI native right from the start.",
+   "p": 14,
+   "i": 151,
+   "zh": "我認為如今新創大多一開始就以代理導向與 AI 原生的方式起步。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "agentically",
+     "zh": "以代理方式"
+    },
+    {
+     "term": "AI native",
+     "zh": "AI 原生"
+    },
+    {
+     "term": "startups",
+     "zh": "新創"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "startups",
+     "kind": "vocab"
+    },
+    {
+     "text": "agentically",
+     "kind": "vocab"
+    },
+    {
+     "text": "AI native",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2480.68,
+   "end": 2494.6,
+   "aligned": 1
+  },
+  {
+   "en": "All the larger companies who've been in business for a while are going to have to figure out how to actually build at that same pace.",
+   "p": 14,
+   "i": 152,
+   "zh": "所有已經營運一段時間的大公司，都得想辦法以同樣速度打造。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "figure out",
+     "zh": "想辦法"
+    },
+    {
+     "term": "at that same pace",
+     "zh": "以同樣的速度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "figure out",
+     "kind": "phrase"
+    },
+    {
+     "text": "at that same pace",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2494.96,
+   "end": 2502.0,
+   "aligned": 1
+  },
+  {
+   "en": "But, the thing that's interesting is that I don't think that there is enough discussion about the more immediate term risks, which are really around cybersecurity.",
+   "p": 15,
+   "i": 153,
+   "zh": "但有趣的是，我認為對近期風險的討論不夠，這些風險主要在資安。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cybersecurity",
+     "zh": "資安"
+    },
+    {
+     "term": "more immediate term risks",
+     "zh": "較近期的風險"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "more immediate term risks",
+     "kind": "phrase"
+    },
+    {
+     "text": "cybersecurity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2574.56,
+   "end": 2585.68,
+   "aligned": 1
+  },
+  {
+   "en": "These models find so many more vulnerabilities than you did before, ones that humans weren't finding.",
+   "p": 15,
+   "i": 154,
+   "zh": "這些模型能找到的漏洞比以前多得多，是人類原本找不到的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "vulnerabilities",
+     "zh": "漏洞"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "vulnerabilities",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2586.72,
+   "end": 2594.88,
+   "aligned": 1
+  },
+  {
+   "en": "And maybe you could argue if they could or couldn't, but they just weren't finding.",
+   "p": 15,
+   "i": 155,
+   "zh": "也許你可以爭論它們能不能，但人類就是沒找到。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "argue",
+     "zh": "爭論"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "argue",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2595.0,
+   "end": 2597.88,
+   "aligned": 1
+  },
+  {
+   "en": "And so, if you fast forward then, I think that the way that applications are going to have to be able to respond to imminent security threats is going to be in minutes.",
+   "p": 15,
+   "i": 156,
+   "zh": "所以快轉來看，我認為應用程式回應迫在眉睫的資安威脅的方式，將必須在幾分鐘內完成。",
+   "grammar": "the way (that)＋子句＝…的方式",
+   "vocab": [
+    {
+     "term": "fast forward",
+     "zh": "快轉"
+    },
+    {
+     "term": "imminent",
+     "zh": "迫在眉睫的"
+    },
+    {
+     "term": "security threats",
+     "zh": "資安威脅"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fast forward",
+     "kind": "phrase"
+    },
+    {
+     "text": "the way that applications are going to have to be able to respond",
+     "kind": "grammar"
+    },
+    {
+     "text": "imminent",
+     "kind": "vocab"
+    },
+    {
+     "text": "security threats",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2598.6,
+   "end": 2611.6,
+   "aligned": 1
+  },
+  {
+   "en": "Today, if you think about it, you find vulnerabilities, people classify the vulnerabilities, people develop patches.",
+   "p": 15,
+   "i": 157,
+   "zh": "今天你找到漏洞，人們把漏洞分類，人們開發補丁。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "classify",
+     "zh": "分類"
+    },
+    {
+     "term": "patches",
+     "zh": "修補程式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "classify",
+     "kind": "vocab"
+    },
+    {
+     "text": "patches",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2611.92,
+   "end": 2618.44,
+   "aligned": 1
+  },
+  {
+   "en": "And then, even if you do that part quick, most companies take a long time to deploy because there are all these dependencies.",
+   "p": 15,
+   "i": 158,
+   "zh": "即使這部分很快，大多數公司還是要花很長時間部署，因為有一大堆相依性。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dependencies",
+     "zh": "相依性"
+    },
+    {
+     "term": "take a long time",
+     "zh": "花很長時間"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "take a long time",
+     "kind": "phrase"
+    },
+    {
+     "text": "dependencies",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2619.16,
+   "end": 2625.48,
+   "aligned": 1
+  },
+  {
+   "en": "You're going to have to deploy in minutes.",
+   "p": 15,
+   "i": 159,
+   "zh": "你將必須在幾分鐘內部署。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "deploy",
+     "zh": "部署"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deploy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2626.16,
+   "end": 2627.76,
+   "aligned": 1
+  },
+  {
+   "en": "And so, if you don't actually have your applications rewritten to be able to be updated by agents, you're going to have no chance in that new world.",
+   "p": 15,
+   "i": 160,
+   "zh": "如果你的應用程式沒有被重寫成能由代理更新，在新世界你就沒有機會。",
+   "grammar": "if you don't…, you're going to…＝如果沒有…，你就會…",
+   "vocab": [
+    {
+     "term": "updated by agents",
+     "zh": "由代理更新"
+    },
+    {
+     "term": "no chance",
+     "zh": "沒有機會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "if you don't actually have your applications rewritten",
+     "kind": "grammar"
+    },
+    {
+     "text": "updated by agents",
+     "kind": "phrase"
+    },
+    {
+     "text": "no chance",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2627.76,
+   "end": 2635.4,
+   "vocab_unaligned": [
+    {
+     "term": "rewritten",
+     "zh": "被重寫",
+     "reason": "covered",
+     "by": "if you don't actually have your applications rewritten"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "And so, I just think, all organizations are going to be reinvented, and I think the companies that prioritize it are going to be in much better shape than those that don't.",
+   "p": 15,
+   "i": 161,
+   "zh": "所以我認為所有組織都將被重塑，而優先重視這件事的公司，會比不重視的公司處境好得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reinvented",
+     "zh": "被重新塑造"
+    },
+    {
+     "term": "prioritize",
+     "zh": "優先考量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reinvented",
+     "kind": "vocab"
+    },
+    {
+     "text": "prioritize",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2635.32,
+   "end": 2644.44,
+   "aligned": 1
+  },
+  {
+   "en": "And I think that organizations, as we just talked about, are going to really change and get more streamlined.",
+   "p": 16,
+   "i": 162,
+   "zh": "我認為組織就像我們剛談的，會有很大的改變，並變得更精簡。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "streamlined",
+     "zh": "更精簡的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "streamlined",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2855.96,
+   "end": 2861.84,
+   "aligned": 1
+  },
+  {
+   "en": "And if you do it right, it will enable your really good builders and these small teams to build that second bucket you talked about, which are things that people haven't seen before.",
+   "p": 16,
+   "i": 163,
+   "zh": "如果做得對，這會讓你最優秀的打造者與這些小團隊能打造你剛提到的第二類：人們從未見過的東西。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "builders",
+     "zh": "打造者"
+    },
+    {
+     "term": "bucket",
+     "zh": "（分類）類別"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "builders",
+     "kind": "vocab"
+    },
+    {
+     "text": "bucket",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2862.2,
+   "end": 2872.28,
+   "aligned": 1
+  },
+  {
+   "en": "And when you have experiences, like I was talking about earlier, where in 4 days you completely build a new idea that's, 80% of the way there.",
+   "p": 16,
+   "i": 164,
+   "zh": "當你有像我之前說的那種經驗，四天就完整做出一個已完成八成的新點子。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "completely",
+     "zh": "完整地"
+    },
+    {
+     "term": "new idea",
+     "zh": "新點子"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "completely",
+     "kind": "vocab"
+    },
+    {
+     "text": "new idea",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2872.28,
+   "end": 2880.92,
+   "aligned": 1
+  },
+  {
+   "en": "It's so inspiring to people that they actually spend more of their free time and free thought cycles thinking about new ideas.",
+   "p": 16,
+   "i": 165,
+   "zh": "這對人們非常有啟發，讓他們花更多空閒時間和心力去思考新點子。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inspiring",
+     "zh": "鼓舞人心的"
+    },
+    {
+     "term": "free time",
+     "zh": "空閒時間"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inspiring",
+     "kind": "vocab"
+    },
+    {
+     "text": "free time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2880.76,
+   "end": 2886.72,
+   "aligned": 1
+  },
+  {
+   "en": "That, to me, is one of the most exciting parts of what's happening with AI.",
+   "p": 16,
+   "i": 166,
+   "zh": "對我來說，這是 AI 正在發生的事裡最令人興奮的部分之一。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "exciting",
+     "zh": "令人興奮的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exciting",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2886.72,
+   "end": 2892.0,
+   "aligned": 1
+  },
+  {
+   "en": "But I also think that for existing companies who have successful customer experiences at scale, that if they think about AI as primarily just incrementally improving the experience, they will very likely not have the winning experiences three to five years from now.",
+   "p": 16,
+   "i": 167,
+   "zh": "但我也認為，對已經在大規模上擁有成功客戶體驗的現有公司，如果只把 AI 看成漸進改善體驗，三到五年後很可能就不會有勝出的體驗。",
+   "grammar": "if they think about AI as…, they will very likely not…＝條件句",
+   "vocab": [
+    {
+     "term": "winning experiences",
+     "zh": "勝出的體驗"
+    },
+    {
+     "term": "at scale",
+     "zh": "大規模"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "at scale",
+     "kind": "phrase"
+    },
+    {
+     "text": "if they think about AI as primarily just incrementally improving the experience",
+     "kind": "grammar"
+    },
+    {
+     "text": "winning experiences",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2891.92,
+   "end": 2913.6,
+   "vocab_unaligned": [
+    {
+     "term": "incrementally",
+     "zh": "漸進地",
+     "reason": "covered",
+     "by": "if they think about AI as primarily just incrementally improving the experience"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Because I think every single one of these experiences we know, even the ones that seem the most difficult to imagine changing are going to be meaningfully different with AI in a few years.",
+   "p": 16,
+   "i": 168,
+   "zh": "因為我認為我們知道的每一種體驗，即使是看似最難想像會改變的，幾年內也會因 AI 而大不相同。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "meaningfully different",
+     "zh": "明顯不同"
+    },
+    {
+     "term": "imagine",
+     "zh": "想像"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "imagine",
+     "kind": "vocab"
+    },
+    {
+     "text": "meaningfully different",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2913.36,
+   "end": 2923.8,
+   "aligned": 1
+  },
+  {
+   "en": "And so, it means that if you want to think more than incrementally, you have to find a way to get teams to reimagine from scratch what those applications look like if you were building it today with all the new technology available like AI.",
+   "p": 16,
+   "i": 169,
+   "zh": "所以，如果你想要超越漸進式的思考，就必須讓團隊從零開始重新構想，如果今天用所有新技術來打造，這些應用會是什麼樣子。",
+   "grammar": "if you were building it today＝假設語氣（與現況相反）",
+   "vocab": [
+    {
+     "term": "from scratch",
+     "zh": "從零開始"
+    },
+    {
+     "term": "reimagine",
+     "zh": "重新構想"
+    },
+    {
+     "term": "think more than incrementally",
+     "zh": "不只漸進地思考"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "think more than incrementally",
+     "kind": "phrase"
+    },
+    {
+     "text": "reimagine",
+     "kind": "vocab"
+    },
+    {
+     "text": "from scratch",
+     "kind": "phrase"
+    },
+    {
+     "text": "if you were building it today",
+     "kind": "grammar"
+    }
+   ],
+   "start": 2923.76,
+   "end": 2941.96,
+   "aligned": 1
+  },
+  {
+   "en": "And in some cases, like Alexa, I felt it was fairly obvious that we had to do that.",
+   "p": 16,
+   "i": 170,
+   "zh": "有些情況下，像 Alexa，我覺得顯然我們必須這樣做。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fairly obvious",
+     "zh": "相當明顯"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fairly obvious",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2942.48,
+   "end": 2948.88,
+   "aligned": 1
+  },
+  {
+   "en": "The brains of Alexa were really inventive at the time it was built, but the capabilities of what the brains could be were so different.",
+   "p": 16,
+   "i": 171,
+   "zh": "Alexa 的大腦在打造當時非常有創意，但大腦可能達到的能力卻截然不同。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inventive",
+     "zh": "有創意的"
+    },
+    {
+     "term": "capabilities",
+     "zh": "能力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inventive",
+     "kind": "vocab"
+    },
+    {
+     "text": "capabilities",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2948.72,
+   "end": 2957.48,
+   "aligned": 1
+  },
+  {
+   "en": "Because of generative AI that you had to rewire the brains of Alexa if you wanted to be, provide great customer experiences, be relevant over a long period of time.",
+   "p": 16,
+   "i": 172,
+   "zh": "因為有了生成式 AI，如果你想提供優秀的客戶體驗並長期保持相關性，就必須重新改造 Alexa 的大腦。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "rewire",
+     "zh": "重新佈線；重新改造"
+    },
+    {
+     "term": "relevant",
+     "zh": "切題的；有競爭力的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rewire",
+     "kind": "vocab"
+    },
+    {
+     "text": "relevant",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2957.56,
+   "end": 2967.88,
+   "aligned": 1
+  },
+  {
+   "en": "You've said how, AI makes building easier, but young people still need to learn, real expertise.",
+   "p": 17,
+   "i": 173,
+   "zh": "你說過 AI 讓打造更容易，但年輕人仍需要學習真正的專業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "expertise",
+     "zh": "專業"
+    },
+    {
+     "term": "makes building easier",
+     "zh": "讓打造更容易"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "makes building easier",
+     "kind": "phrase"
+    },
+    {
+     "text": "expertise",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3194.76,
+   "end": 3200.28,
+   "aligned": 1
+  },
+  {
+   "en": "I'm curious if you were 18 in 2026, what advice might you have for yourself about how to prepare for this transformation that we're entering?",
+   "p": 17,
+   "i": 174,
+   "zh": "我很好奇如果你在 2026 年是 18 歲，你會給自己什麼建議，如何為我們正在進入的這場轉型做準備？",
+   "grammar": "if you were 18 in 2026＝假設語氣：如果你是 18 歲",
+   "vocab": [
+    {
+     "term": "what advice might you have",
+     "zh": "你會有什麼建議"
+    },
+    {
+     "term": "prepare for",
+     "zh": "為…做準備"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "if you were 18 in 2026",
+     "kind": "grammar"
+    },
+    {
+     "text": "what advice might you have",
+     "kind": "phrase"
+    },
+    {
+     "text": "prepare for",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3200.92,
+   "end": 3208.56,
+   "aligned": 1
+  },
+  {
+   "en": "Well, I have a 25 and a 22-year-old.",
+   "p": 17,
+   "i": 175,
+   "zh": "我有一個 25 歲和一個 22 歲的孩子。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 3209.24,
+   "end": 3211.44,
+   "aligned": 1
+  },
+  {
+   "en": "And so, I guess the 22-year-old was 19 when this was starting to really take off and I learned very quickly that you can't tell them not to use AI in education.",
+   "p": 17,
+   "i": 176,
+   "zh": "那個 22 歲的在這波開始真正起飛時才 19 歲，我很快學到，你沒辦法叫他們在教育中不要用 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "take off",
+     "zh": "起飛；爆紅"
+    },
+    {
+     "term": "tell them not to",
+     "zh": "叫他們不要"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "take off",
+     "kind": "phrase"
+    },
+    {
+     "text": "tell them not to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3212.32,
+   "end": 3222.48,
+   "aligned": 1
+  },
+  {
+   "en": "That ship has left the station, or that train has left the station and I think universities would be wise not to fight it.",
+   "p": 17,
+   "i": 177,
+   "zh": "那艘船已經開走了，或說那班火車已經開走了，我認為大學最好不要與之對抗。",
+   "grammar": "would be wise not to…＝最好不要…",
+   "vocab": [
+    {
+     "term": "ship has left the station",
+     "zh": "（比喻）木已成舟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ship has left the station",
+     "kind": "phrase"
+    },
+    {
+     "text": "would be wise not to fight it",
+     "kind": "grammar"
+    }
+   ],
+   "start": 3222.72,
+   "end": 3231.52,
+   "vocab_unaligned": [
+    {
+     "term": "would be wise not to",
+     "zh": "最好不要",
+     "reason": "covered",
+     "by": "would be wise not to fight it"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "I just think it's a tool that people are going to use.",
+   "p": 17,
+   "i": 178,
+   "zh": "我只是認為它是一個大家都會使用的工具。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tool",
+     "zh": "工具"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tool",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3231.4,
+   "end": 3234.0,
+   "aligned": 1
+  },
+  {
+   "en": "You can tell when something's been written by AI.",
+   "p": 17,
+   "i": 179,
+   "zh": "你看得出某樣東西是不是由 AI 寫的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "written by AI",
+     "zh": "由 AI 寫成"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "written by AI",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3245.36,
+   "end": 3247.6,
+   "aligned": 1
+  },
+  {
+   "en": "In many ways, if I think about business schools as an example, you would get these three cases that you had had to analyze every day.",
+   "p": 18,
+   "i": 180,
+   "zh": "以商學院為例，你每天會拿到三個要分析的案例。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "business schools",
+     "zh": "商學院"
+    },
+    {
+     "term": "cases",
+     "zh": "個案"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "business schools",
+     "kind": "phrase"
+    },
+    {
+     "text": "cases",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3312.72,
+   "end": 3322.8,
+   "aligned": 1
+  },
+  {
+   "en": "And you had to do a lot of reading, and you had to take notes, and you had to figure out what the key issues were.",
+   "p": 18,
+   "i": 181,
+   "zh": "你必須閱讀很多、做筆記，並找出關鍵議題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "take notes",
+     "zh": "做筆記"
+    },
+    {
+     "term": "key issues",
+     "zh": "關鍵議題"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "take notes",
+     "kind": "phrase"
+    },
+    {
+     "text": "key issues",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3323.8,
+   "end": 3327.92,
+   "aligned": 1
+  },
+  {
+   "en": "And then you got all these exhibits, and you took notes on those, and then you had to kind of put together what you thought the plan should be for that company.",
+   "p": 18,
+   "i": 182,
+   "zh": "然後你拿到所有附件，做筆記，再把你認為這家公司該有的計畫整合起來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "exhibits",
+     "zh": "附件；附表"
+    },
+    {
+     "term": "put together",
+     "zh": "整合"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exhibits",
+     "kind": "vocab"
+    },
+    {
+     "text": "put together",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3328.32,
+   "end": 3335.72,
+   "aligned": 1
+  },
+  {
+   "en": "And oftentimes there were a bunch of people who just didn't do the work.",
+   "p": 18,
+   "i": 183,
+   "zh": "而常常有一群人根本沒做功課。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "didn't do the work",
+     "zh": "沒做功課"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "didn't do the work",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3336.4,
+   "end": 3340.24,
+   "aligned": 1
+  },
+  {
+   "en": "And they just didn't do the reading or the research or the note-taking.",
+   "p": 18,
+   "i": 184,
+   "zh": "他們根本沒做閱讀、研究或筆記。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "research",
+     "zh": "研究"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "research",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3340.32,
+   "end": 3343.0,
+   "aligned": 1
+  },
+  {
+   "en": "And that all that kind of goes away with AI.",
+   "p": 18,
+   "i": 185,
+   "zh": "而這一切在 AI 面前都會消失。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "goes away",
+     "zh": "消失"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "goes away",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3343.28,
+   "end": 3346.56,
+   "aligned": 1
+  },
+  {
+   "en": "AI is going to be able to kind of get everybody to that advanced starting spot much more quickly.",
+   "p": 18,
+   "i": 186,
+   "zh": "AI 能讓每個人更快抵達那個進階的起跑點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "starting spot",
+     "zh": "起跑點"
+    },
+    {
+     "term": "advanced",
+     "zh": "進階的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advanced",
+     "kind": "vocab"
+    },
+    {
+     "text": "starting spot",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3346.6,
+   "end": 3352.28,
+   "aligned": 1
+  },
+  {
+   "en": "But, I would also say that the actual putting the dots and the pieces together either to build a strategy or an approach or a plan or a new product or a new customer experience.",
+   "p": 18,
+   "i": 187,
+   "zh": "但我也要說，把各個點和各個片段串起來，無論是建立策略、方法、計畫、新產品或新的客戶體驗。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "putting the dots and the pieces together",
+     "zh": "把點串連起來"
+    },
+    {
+     "term": "strategy",
+     "zh": "策略"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "putting the dots and the pieces together",
+     "kind": "phrase"
+    },
+    {
+     "text": "strategy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3352.32,
+   "end": 3363.2,
+   "aligned": 1
+  },
+  {
+   "en": "I don't think AI is going to, do that for most people most of the time.",
+   "p": 18,
+   "i": 188,
+   "zh": "我不認為 AI 在多數時候會替多數人做這件事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "most of the time",
+     "zh": "多數時候"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "most of the time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3364.12,
+   "end": 3368.12,
+   "aligned": 1
+  },
+  {
+   "en": "It's not that it'll never happen.",
+   "p": 18,
+   "i": 189,
+   "zh": "並不是說它永遠不會發生。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "never happen",
+     "zh": "永遠不會發生"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "never happen",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3368.08,
+   "end": 3369.6,
+   "aligned": 1
+  },
+  {
+   "en": "I still think you're going to need human judgment and ingenuity and invention and experimentation and thinking about how all the pieces come together to end up building amazing experiences and businesses.",
+   "p": 18,
+   "i": 190,
+   "zh": "我仍認為你需要人類的判斷力、巧思、發明、實驗，以及思考所有部分如何組合，才能打造出了不起的體驗與事業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "judgment",
+     "zh": "判斷力"
+    },
+    {
+     "term": "ingenuity",
+     "zh": "巧思"
+    },
+    {
+     "term": "experimentation",
+     "zh": "實驗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "judgment",
+     "kind": "vocab"
+    },
+    {
+     "text": "ingenuity",
+     "kind": "vocab"
+    },
+    {
+     "text": "experimentation",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3370.04,
+   "end": 3385.16,
+   "aligned": 1
+  },
+  {
+   "en": "And so, I think you want to use the tools and they're going to be huge aids, but I still think critical reasoning and thinking is going to be very important in everything we do.",
+   "p": 18,
+   "i": 191,
+   "zh": "所以我認為你會想使用這些工具，它們會是很大的助力，但我仍認為批判性推理與思考，在我們所做的一切中都非常重要。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "aids",
+     "zh": "輔助工具"
+    },
+    {
+     "term": "critical reasoning",
+     "zh": "批判性推理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "aids",
+     "kind": "vocab"
+    },
+    {
+     "text": "critical reasoning",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3385.44,
+   "end": 3394.64,
+   "aligned": 1
+  },
+  {
+   "en": "You know, first, I think we are living in an era of three of the biggest transformations in our lifetime and maybe ever between AI, robotics, and space development.",
+   "p": 19,
+   "i": 192,
+   "zh": "首先，我認為我們正處在一個有三大轉型的時代，這可能是我們有生之年甚至有史以來最大的，也就是 AI、機器人與太空開發。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in our lifetime",
+     "zh": "在我們有生之年"
+    },
+    {
+     "term": "transformations",
+     "zh": "轉型"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "transformations",
+     "kind": "vocab"
+    },
+    {
+     "text": "in our lifetime",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3433.04,
+   "end": 3447.16,
+   "aligned": 1
+  },
+  {
+   "en": "And they're all huge and they all are going to completely change a number of customer experiences that we all encounter and we are in the middle of all three of those big transformations.",
+   "p": 19,
+   "i": 193,
+   "zh": "它們都非常龐大，都將徹底改變我們所有人遇到的許多客戶體驗，而我們正處於這三大轉型的中心。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in the middle of",
+     "zh": "處於…之中"
+    },
+    {
+     "term": "completely",
+     "zh": "徹底地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "completely",
+     "kind": "vocab"
+    },
+    {
+     "text": "in the middle of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3447.44,
+   "end": 3460.08,
+   "aligned": 1
+  },
+  {
+   "en": "There's an incredible set of transformations that are happening that we have a chance to help customers leverage in a way that makes their lives better.",
+   "p": 19,
+   "i": 194,
+   "zh": "有一整套驚人的轉型正在發生，我們有機會幫助客戶運用，讓他們的生活更好。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "leverage",
+     "zh": "運用；善加利用"
+    },
+    {
+     "term": "a chance to",
+     "zh": "有機會"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a chance to",
+     "kind": "phrase"
+    },
+    {
+     "text": "leverage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3489.36,
+   "end": 3501.76,
+   "aligned": 1
+  },
+  {
+   "en": "And we do it in a way that helps customers but also leads to long-term sustainable businesses for ourselves as well.",
+   "p": 19,
+   "i": 195,
+   "zh": "而我們以幫助客戶、同時也帶來長期可持續事業的方式來做這件事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sustainable",
+     "zh": "可持續的"
+    },
+    {
+     "term": "long-term",
+     "zh": "長期的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "long-term",
+     "kind": "vocab"
+    },
+    {
+     "text": "sustainable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3501.72,
+   "end": 3510.6,
+   "aligned": 1
+  },
+  {
+   "en": "And I think we have a chance to be much more relevant in helping customers across many more areas.",
+   "p": 19,
+   "i": 196,
+   "zh": "我認為我們有機會在更多領域與客戶更緊密相關。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "relevant",
+     "zh": "切題的；有關聯的"
+    },
+    {
+     "term": "across many more areas",
+     "zh": "橫跨更多領域"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "relevant",
+     "kind": "vocab"
+    },
+    {
+     "text": "across many more areas",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3510.48,
+   "end": 3519.12,
+   "aligned": 1
+  },
+  {
+   "en": "I'm not even mentioning what we're doing in grocery and what we're doing in autonomous driving, ride hailing, and health care.",
+   "p": 19,
+   "i": 197,
+   "zh": "我甚至還沒提我們在生鮮雜貨、自動駕駛、叫車服務與醫療方面做的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "grocery",
+     "zh": "生鮮雜貨"
+    },
+    {
+     "term": "autonomous driving",
+     "zh": "自動駕駛"
+    },
+    {
+     "term": "health care",
+     "zh": "醫療"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "grocery",
+     "kind": "vocab"
+    },
+    {
+     "text": "autonomous driving",
+     "kind": "phrase"
+    },
+    {
+     "text": "health care",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3518.88,
+   "end": 3525.32,
+   "aligned": 1
+  },
+  {
+   "en": "And the way we organize, we've often had this internal debate over the years, but also a lot of external folks have asked the same type of question, which is: are we being spread too thin?",
+   "p": 19,
+   "i": 198,
+   "zh": "至於我們的組織方式，多年來內部一直有這種辯論，外界也有很多人問同樣的問題，就是我們是不是攤得太薄。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "spread too thin",
+     "zh": "攤得太薄"
+    },
+    {
+     "term": "internal debate",
+     "zh": "內部辯論"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "internal debate",
+     "kind": "phrase"
+    },
+    {
+     "text": "spread too thin",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3525.48,
+   "end": 3540.72,
+   "aligned": 1
+  },
+  {
+   "en": "I think some of that depends on a combination of how you organize yourself and what you're willing to invest.",
+   "p": 19,
+   "i": 199,
+   "zh": "我認為這部分取決於你怎麼組織自己，以及你願意投資多少。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "depends on",
+     "zh": "取決於"
+    },
+    {
+     "term": "organize",
+     "zh": "組織"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "depends on",
+     "kind": "phrase"
+    },
+    {
+     "text": "organize",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3541.52,
+   "end": 3548.48,
+   "aligned": 1
+  }
+ ],
+ "ai_pending": 0
+}

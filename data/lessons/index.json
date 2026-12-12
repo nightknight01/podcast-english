@@ -95,6 +95,28 @@
   "n": 196
  },
  {
+  "id": "iv_microsoft_202611",
+  "source_id": "yt_MsZmV9wzEZ8",
+  "kind": "interview",
+  "title": "Satya Nadella on the New Algorithm",
+  "show": "DealBook Summit 2026 (New York Times Events)",
+  "date": "2026-11-20",
+  "provider": "hand-annotated",
+  "created": "2026-12-12T20:00:00+08:00",
+  "n": 176
+ },
+ {
+  "id": "iv_amazon_202610",
+  "source_id": "yt_-YMMRQ1qscI",
+  "kind": "interview",
+  "title": "Amazon CEO Andy Jassy on Reinventing Amazon for the AI Era",
+  "show": "a16z",
+  "date": "2026-10-23",
+  "provider": "hand-annotated",
+  "created": "2026-12-12T20:00:00+08:00",
+  "n": 199
+ },
+ {
   "id": "ep_c3f45c8d10e3",
   "source_id": "pod_2b0e1983838e",
   "kind": "audio",
