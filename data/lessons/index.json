@@ -1,5 +1,38 @@
 [
  {
+  "id": "iv_xai_202612",
+  "source_id": "yt_JtqP8AufO64",
+  "kind": "interview",
+  "title": "The Singularity is Here with Elon Musk",
+  "show": "The Tim Pool Show",
+  "date": "2026-12-07",
+  "provider": "hand-annotated",
+  "created": "2026-12-12T20:00:00+08:00",
+  "n": 174
+ },
+ {
+  "id": "iv_anthropic_202612",
+  "source_id": "yt_owfR2IAV-dk",
+  "kind": "interview",
+  "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+  "show": "TIME",
+  "date": "2026-12-10",
+  "provider": "hand-annotated",
+  "created": "2026-12-12T20:00:00+08:00",
+  "n": 188
+ },
+ {
+  "id": "iv_nvidia_202609",
+  "source_id": "yt_xCUala5j7aQ",
+  "kind": "interview",
+  "title": "Extended interview: Nvidia CEO explains why he disagrees with AI warnings",
+  "show": "CBS Sunday Morning",
+  "date": "2026-09-20",
+  "provider": "hand-annotated",
+  "created": "2026-12-12T20:00:00+08:00",
+  "n": 196
+ },
+ {
   "id": "ep_2b2aea6b33ab",
   "source_id": "pe_2b2aea6b33ab",
   "kind": "audio",

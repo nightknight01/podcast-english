@@ -1,0 +1,4682 @@
+{
+ "id": "iv_xai_202612",
+ "source_id": "yt_JtqP8AufO64",
+ "kind": "interview",
+ "title": "The Singularity is Here with Elon Musk",
+ "show": "The Tim Pool Show",
+ "date": "2026-12-07",
+ "link": "https://www.youtube.com/watch?v=JtqP8AufO64",
+ "youtube": "https://www.youtube.com/watch?v=JtqP8AufO64",
+ "company_id": "xai",
+ "company": "xAI",
+ "speaker": "Elon Musk",
+ "speaker_zh": "伊隆·馬斯克",
+ "speaker_title": "Founder & CEO",
+ "month": "2026-12",
+ "created": "2026-12-12T20:00:00+08:00",
+ "provider": "hand-annotated",
+ "n": 174,
+ "sentences": [
+  {
+   "en": "I'm sitting down today with Elon Musk.",
+   "p": 1,
+   "i": 1,
+   "zh": "我今天要和 Elon Musk 對談。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 41.6,
+   "end": 43.1,
+   "vocab_unaligned": [
+    {
+     "term": "sit down with",
+     "zh": "與…坐下來談",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "My big interest right now what's causing me to be a bit frantic is AI.",
+   "p": 1,
+   "i": 2,
+   "zh": "我現在最關心、也讓我有點焦慮的，就是 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "frantic",
+     "zh": "焦慮慌亂的"
+    },
+    {
+     "term": "big interest",
+     "zh": "最大的關注點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "big interest",
+     "kind": "phrase"
+    },
+    {
+     "text": "frantic",
+     "kind": "vocab"
+    }
+   ],
+   "start": 47.8,
+   "end": 51.9,
+   "aligned": 1
+  },
+  {
+   "en": "In the past week we've had all this talk about encryption breaking.",
+   "p": 1,
+   "i": 3,
+   "zh": "過去這一週，大家都在談加密被破解的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "encryption",
+     "zh": "加密"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "encryption",
+     "kind": "vocab"
+    }
+   ],
+   "start": 60,
+   "end": 64.1,
+   "vocab_unaligned": [
+    {
+     "term": "bubbling up",
+     "zh": "逐漸浮現",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Before this we've had there's been conversations bubbling up about creative works, job displacement.",
+   "p": 1,
+   "i": 4,
+   "zh": "在這之前，已經有很多關於創作工作與職位被取代的討論不斷冒出來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "creative works",
+     "zh": "創作類工作"
+    },
+    {
+     "term": "job displacement",
+     "zh": "工作被取代"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "creative works",
+     "kind": "phrase"
+    },
+    {
+     "text": "job displacement",
+     "kind": "phrase"
+    }
+   ],
+   "start": 65,
+   "end": 69.7,
+   "aligned": 1
+  },
+  {
+   "en": "We're entering the singularity as it's called.",
+   "p": 1,
+   "i": 5,
+   "zh": "我們正在進入大家所說的奇點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the singularity",
+     "zh": "科技奇點（AI 超越人類智慧的臨界點）"
+    },
+    {
+     "term": "as it's called",
+     "zh": "人們所稱的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the singularity",
+     "kind": "phrase"
+    },
+    {
+     "text": "as it's called",
+     "kind": "phrase"
+    }
+   ],
+   "start": 70.9,
+   "end": 72.5,
+   "aligned": 1
+  },
+  {
+   "en": "And every time I try to think about the math equation of what AI does to society, the way describe it is I see an abyss.",
+   "p": 1,
+   "i": 6,
+   "zh": "每次我試著去算 AI 對社會的影響，我形容那是看到一個深淵。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "math equation",
+     "zh": "算式；方程式"
+    },
+    {
+     "term": "abyss",
+     "zh": "深淵"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "math equation",
+     "kind": "phrase"
+    },
+    {
+     "text": "abyss",
+     "kind": "vocab"
+    }
+   ],
+   "start": 73.4,
+   "end": 81.3,
+   "aligned": 1
+  },
+  {
+   "en": "I see a black hole.",
+   "p": 1,
+   "i": 7,
+   "zh": "我看到一個黑洞。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "black hole",
+     "zh": "黑洞"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "black hole",
+     "kind": "phrase"
+    }
+   ],
+   "start": 81.2,
+   "end": 82,
+   "aligned": 1
+  },
+  {
+   "en": "I'm not saying the world's ending or humanity's doomed.",
+   "p": 1,
+   "i": 8,
+   "zh": "我不是說世界末日或人類注定完蛋。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "doomed",
+     "zh": "注定失敗的"
+    },
+    {
+     "term": "humanity",
+     "zh": "人類"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "humanity",
+     "kind": "vocab"
+    },
+    {
+     "text": "doomed",
+     "kind": "vocab"
+    }
+   ],
+   "start": 82.4,
+   "end": 84.2,
+   "aligned": 1
+  },
+  {
+   "en": "I just don't know how we adapt so rapidly to a system where as you described it you can't pay for someone's time anymore.",
+   "p": 1,
+   "i": 9,
+   "zh": "我只是不知道，我們要怎麼這麼快地適應一個「不能再為別人的時間付費」的系統。",
+   "grammar": "how we adapt so rapidly to…＝如何那麼快適應…（how＋子句作受詞）",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "how we adapt so rapidly to a system",
+     "kind": "grammar"
+    }
+   ],
+   "start": 85.3,
+   "end": 92.8,
+   "vocab_unaligned": [
+    {
+     "term": "adapt",
+     "zh": "適應",
+     "reason": "covered",
+     "by": "how we adapt so rapidly to a system"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "It doesn't make sense.",
+   "p": 1,
+   "i": 10,
+   "zh": "這說不通。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "It doesn't make sense.",
+     "zh": "這說不通"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "It doesn't make sense.",
+     "kind": "phrase"
+    }
+   ],
+   "start": 92.7,
+   "end": 93.5,
+   "aligned": 1
+  },
+  {
+   "en": "So walk me back from this ledge.",
+   "p": 1,
+   "i": 11,
+   "zh": "那請你幫我從懸崖邊退回來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "walk me back from this ledge",
+     "zh": "（比喻）幫我冷靜下來；從崖邊拉我回來"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "walk me back from this ledge",
+     "kind": "phrase"
+    }
+   ],
+   "start": 94.5,
+   "end": 95.6,
+   "aligned": 1
+  },
+  {
+   "en": "Like what does the future look like beyond this if you can't get value through merit?",
+   "p": 1,
+   "i": 12,
+   "zh": "如果無法靠實力換取價值，之後的未來會是什麼樣子？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "merit",
+     "zh": "才能；實力"
+    },
+    {
+     "term": "beyond this",
+     "zh": "在這之後"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "beyond this",
+     "kind": "phrase"
+    },
+    {
+     "text": "merit",
+     "kind": "vocab"
+    }
+   ],
+   "start": 95.9,
+   "end": 101.1,
+   "aligned": 1
+  },
+  {
+   "en": "Well, I've been thinking about AI safety for a very long time.",
+   "p": 1,
+   "i": 13,
+   "zh": "我已經思考 AI 安全很長一段時間了。",
+   "grammar": "have been thinking…for a long time＝現在完成進行式，表示持續至今",
+   "vocab": [
+    {
+     "term": "AI safety",
+     "zh": "AI 安全"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI safety",
+     "kind": "phrase"
+    }
+   ],
+   "start": 105.1,
+   "end": 107.1,
+   "aligned": 1
+  },
+  {
+   "en": "And I actually funded a lot of the AI safety work from at MIT with Max Tegmark, so like a bunch of the AI stuff research that happened is because I funded it a long time ago, like maybe 2012 2013 time frame.",
+   "p": 1,
+   "i": 14,
+   "zh": "我其實資助了很多 AI 安全研究，包括麻省理工學院 Max Tegmark 的團隊，大約在 2012、2013 年的時候。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fund",
+     "zh": "資助",
+     "surface": "funded"
+    },
+    {
+     "term": "time frame",
+     "zh": "時間範圍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "funded",
+     "kind": "vocab"
+    },
+    {
+     "text": "time frame",
+     "kind": "phrase"
+    }
+   ],
+   "start": 108,
+   "end": 130.39,
+   "aligned": 1
+  },
+  {
+   "en": "And I think the I mean in terms of what I think is probably most important for AI safety is that you want a maximally truth-seeking AI.",
+   "p": 1,
+   "i": 15,
+   "zh": "我認為對 AI 安全來說最重要的，是要有一個「最大程度追求真相」的 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "truth-seeking",
+     "zh": "追求真相的"
+    },
+    {
+     "term": "maximally",
+     "zh": "最大程度地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "maximally",
+     "kind": "vocab"
+    },
+    {
+     "text": "truth-seeking",
+     "kind": "vocab"
+    }
+   ],
+   "start": 133.89,
+   "end": 147.89,
+   "aligned": 1
+  },
+  {
+   "en": "Like you don't want to force AI to believe things that are mutually inconsistent because that will make it crazy.",
+   "p": 1,
+   "i": 16,
+   "zh": "你不該逼 AI 去相信彼此矛盾的事，因為那會讓它發瘋。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "mutually inconsistent",
+     "zh": "彼此矛盾的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mutually inconsistent",
+     "kind": "phrase"
+    }
+   ],
+   "start": 148.09,
+   "end": 152.49,
+   "vocab_unaligned": [
+    {
+     "term": "force A to B",
+     "zh": "強迫 A 做 B",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Which is why like embedding woke ideology in AI is bad because something that is politically correct means it's factually incorrect.",
+   "p": 1,
+   "i": 17,
+   "zh": "這就是為什麼把某種意識形態塞進 AI 是不好的，因為政治正確的東西，在事實上可能是錯的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "politically correct",
+     "zh": "政治正確的"
+    },
+    {
+     "term": "ideology",
+     "zh": "意識形態"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ideology",
+     "kind": "vocab"
+    },
+    {
+     "text": "politically correct",
+     "kind": "phrase"
+    }
+   ],
+   "start": 154.59,
+   "end": 162.79,
+   "vocab_unaligned": [
+    {
+     "term": "embed",
+     "zh": "嵌入；植入",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "So if you mandate then AI must believe something that is untrue, it will go crazy.",
+   "p": 1,
+   "i": 18,
+   "zh": "所以如果你強制規定 AI 必須相信不實的事，它就會發瘋。",
+   "grammar": "if you mandate…, it will…＝如果你強制規定…，它就會…",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "if you mandate then AI must believe something that is untrue",
+     "kind": "grammar"
+    }
+   ],
+   "start": 164.89,
+   "end": 169.89,
+   "vocab_unaligned": [
+    {
+     "term": "mandate",
+     "zh": "強制規定；要求",
+     "reason": "covered",
+     "by": "if you mandate then AI must believe something that is untrue"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "And that was arguably the central plot theme of 2001 Space Odyssey.",
+   "p": 1,
+   "i": 19,
+   "zh": "這可以說就是《2001 太空漫遊》的核心劇情主題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "arguably",
+     "zh": "可以說；有理由認為"
+    },
+    {
+     "term": "plot",
+     "zh": "劇情"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "arguably",
+     "kind": "vocab"
+    },
+    {
+     "text": "plot",
+     "kind": "vocab"
+    }
+   ],
+   "start": 170.19,
+   "end": 175.69,
+   "aligned": 1
+  },
+  {
+   "en": "Arthur C. Clarke was essentially saying you shouldn't force AI to lie because you probably have heard the famous line of Hal open the pod bay doors.",
+   "p": 1,
+   "i": 20,
+   "zh": "Arthur C. Clarke 本質上是在說：你不該逼 AI 說謊。你大概聽過那句名言：「哈爾，打開艙門。」",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "essentially",
+     "zh": "本質上"
+    },
+    {
+     "term": "pod bay doors",
+     "zh": "太空艙艙門"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "essentially",
+     "kind": "vocab"
+    },
+    {
+     "text": "pod bay doors",
+     "kind": "phrase"
+    }
+   ],
+   "start": 175.89,
+   "end": 185.89,
+   "aligned": 1
+  },
+  {
+   "en": "Have you seen the political compass test that shows that Grok is the only balanced AI?",
+   "p": 2,
+   "i": 21,
+   "zh": "你看過那個證明 Grok 是唯一立場平衡的 AI 的政治光譜測驗嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "political compass",
+     "zh": "政治光譜測驗"
+    },
+    {
+     "term": "balanced",
+     "zh": "平衡的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "political compass",
+     "kind": "phrase"
+    },
+    {
+     "text": "balanced",
+     "kind": "vocab"
+    }
+   ],
+   "start": 233.29,
+   "end": 237.49,
+   "aligned": 1
+  },
+  {
+   "en": "We replicated it on my show.",
+   "p": 2,
+   "i": 22,
+   "zh": "我們在我的節目上重做了那個測試。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "replicate",
+     "zh": "複製（實驗）",
+     "surface": "replicated"
+    },
+    {
+     "term": "on my show",
+     "zh": "在我的節目上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "replicated",
+     "kind": "vocab"
+    },
+    {
+     "text": "on my show",
+     "kind": "phrase"
+    }
+   ],
+   "start": 243.89,
+   "end": 246.09,
+   "aligned": 1
+  },
+  {
+   "en": "We just manually entered the questions and asked the answer.",
+   "p": 2,
+   "i": 23,
+   "zh": "我們只是手動輸入問題，看它怎麼回答。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "manually",
+     "zh": "手動地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "manually",
+     "kind": "vocab"
+    }
+   ],
+   "start": 245.89,
+   "end": 249.59,
+   "aligned": 1
+  },
+  {
+   "en": "And sure enough, we found that without naming any of these other companies, they all skew very left.",
+   "p": 2,
+   "i": 24,
+   "zh": "結果果然如此：不點名其他公司，它們全都明顯偏左。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sure enough",
+     "zh": "果然"
+    },
+    {
+     "term": "skew",
+     "zh": "偏向"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sure enough",
+     "kind": "phrase"
+    },
+    {
+     "text": "skew",
+     "kind": "vocab"
+    }
+   ],
+   "start": 249.79,
+   "end": 253.59,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, they're a function of where they exist.",
+   "p": 2,
+   "i": 25,
+   "zh": "我是說，它們反映的是它們所處的環境。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a function of",
+     "zh": "…的函數（取決於…）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a function of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 256.49,
+   "end": 260.09,
+   "aligned": 1
+  },
+  {
+   "en": "So San Francisco is probably the most left-wing place in America.",
+   "p": 2,
+   "i": 26,
+   "zh": "舊金山大概是美國最左傾的地方。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "left-wing",
+     "zh": "左翼的"
+    },
+    {
+     "term": "probably",
+     "zh": "大概"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "probably",
+     "kind": "vocab"
+    },
+    {
+     "text": "left-wing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 259.99,
+   "end": 264.29,
+   "aligned": 1
+  },
+  {
+   "en": "Not sure if you could find a more left-wing place than San Francisco.",
+   "p": 2,
+   "i": 27,
+   "zh": "我不確定還有哪個地方比舊金山更左。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Not sure if…",
+     "zh": "不確定是否…",
+     "surface": "sure if"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sure if",
+     "kind": "phrase"
+    }
+   ],
+   "start": 264.49,
+   "end": 267.09,
+   "aligned": 1
+  },
+  {
+   "en": "And so for people living in San Francisco, anyone that's not pretty far left seems extremely right-wing to them from where they stand on the political spectrum.",
+   "p": 2,
+   "i": 28,
+   "zh": "所以對住在舊金山的人來說，只要不是非常偏左的人，在他們看來都極度右派。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "political spectrum",
+     "zh": "政治光譜"
+    },
+    {
+     "term": "seem extremely right-wing",
+     "zh": "看起來極度右翼",
+     "surface": "seems extremely right-wing"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "seems extremely right-wing",
+     "kind": "phrase"
+    },
+    {
+     "text": "political spectrum",
+     "kind": "phrase"
+    }
+   ],
+   "start": 268.09,
+   "end": 280.49,
+   "aligned": 1
+  },
+  {
+   "en": "So from this standpoint, it's normal as opposed to centrist.",
+   "p": 2,
+   "i": 29,
+   "zh": "所以從這個角度看，那是「正常」而不是中立。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "as opposed to",
+     "zh": "相對於；而不是"
+    },
+    {
+     "term": "centrist",
+     "zh": "中間派"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as opposed to",
+     "kind": "phrase"
+    },
+    {
+     "text": "centrist",
+     "kind": "vocab"
+    }
+   ],
+   "start": 281.39,
+   "end": 285.19,
+   "aligned": 1
+  },
+  {
+   "en": "Like they think they're being normal and centrist, but they're not because they're just pretty far off on the left.",
+   "p": 2,
+   "i": 30,
+   "zh": "他們覺得自己很正常、很中立，但其實不是，因為他們偏左太多了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "far off",
+     "zh": "偏離很遠"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "far off",
+     "kind": "phrase"
+    }
+   ],
+   "start": 285.69,
+   "end": 290.69,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, there's that cartoon that's pretty illustrative of the guy standing oh, I'm moderate left.",
+   "p": 2,
+   "i": 31,
+   "zh": "有一幅漫畫很能說明：一個人站著說「我是中間偏左」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cartoon",
+     "zh": "漫畫"
+    },
+    {
+     "term": "illustrative",
+     "zh": "有說明作用的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cartoon",
+     "kind": "vocab"
+    },
+    {
+     "text": "illustrative",
+     "kind": "vocab"
+    }
+   ],
+   "start": 297.19,
+   "end": 304.59,
+   "aligned": 1
+  },
+  {
+   "en": "And then they keep moving the position until the guy that was moderate left is now far right.",
+   "p": 2,
+   "i": 32,
+   "zh": "然後他們一直移動基準點，直到原本中間偏左的人變成極右。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "moderate",
+     "zh": "溫和的"
+    },
+    {
+     "term": "position",
+     "zh": "立場"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "position",
+     "kind": "vocab"
+    },
+    {
+     "text": "moderate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 304.49,
+   "end": 309.89,
+   "aligned": 1
+  },
+  {
+   "en": "And now when you look at the political compass, it's interesting because an earlier iteration of Grok was actually right libertarian.",
+   "p": 2,
+   "i": 33,
+   "zh": "現在看政治光譜圖很有意思：早期版本的 Grok 其實偏右翼自由意志主義。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "iteration",
+     "zh": "（產品的）版本；迭代"
+    },
+    {
+     "term": "libertarian",
+     "zh": "自由意志主義者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "iteration",
+     "kind": "vocab"
+    },
+    {
+     "text": "libertarian",
+     "kind": "vocab"
+    }
+   ],
+   "start": 314.79,
+   "end": 319.89,
+   "aligned": 1
+  },
+  {
+   "en": "And the latest is centrist somewhat libertarian.",
+   "p": 2,
+   "i": 34,
+   "zh": "而最新版本是中間偏一點自由意志主義。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the latest",
+     "zh": "最新的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the latest",
+     "kind": "phrase"
+    }
+   ],
+   "start": 320.69,
+   "end": 323.19,
+   "aligned": 1
+  },
+  {
+   "en": "Everything else is clustered in that left libertarian quadrant.",
+   "p": 2,
+   "i": 35,
+   "zh": "其他所有 AI 都聚集在左派自由意志主義那一格。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "clustered",
+     "zh": "聚集的"
+    },
+    {
+     "term": "quadrant",
+     "zh": "象限"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "clustered",
+     "kind": "vocab"
+    },
+    {
+     "text": "quadrant",
+     "kind": "vocab"
+    }
+   ],
+   "start": 323.99,
+   "end": 328.39,
+   "aligned": 1
+  },
+  {
+   "en": "Well, ultimately if you say like so the world's going to change very dramatically in the years to come.",
+   "p": 2,
+   "i": 36,
+   "zh": "總之，如果你這麼說，世界在未來幾年會劇烈改變。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "ultimately",
+     "zh": "最終；總之"
+    },
+    {
+     "term": "dramatically",
+     "zh": "劇烈地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ultimately",
+     "kind": "vocab"
+    },
+    {
+     "text": "dramatically",
+     "kind": "vocab"
+    }
+   ],
+   "start": 338.69,
+   "end": 344.19,
+   "aligned": 1
+  },
+  {
+   "en": "And so because it's going to change at this sort of hyper exponential speed, you really have to say like at least what year.",
+   "p": 2,
+   "i": 37,
+   "zh": "因為它會以某種超指數的速度改變，你真的得說清楚至少是哪一年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "hyper exponential",
+     "zh": "超指數的"
+    },
+    {
+     "term": "at least",
+     "zh": "至少"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hyper exponential",
+     "kind": "phrase"
+    },
+    {
+     "text": "at least",
+     "kind": "phrase"
+    }
+   ],
+   "start": 344.49,
+   "end": 355.89,
+   "aligned": 1
+  },
+  {
+   "en": "And it might be even is it the first half of the year, the second half of the year, or which quarter in the year?",
+   "p": 2,
+   "i": 38,
+   "zh": "甚至要問是上半年還是下半年，或是哪一季。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "quarter",
+     "zh": "季度"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "quarter",
+     "kind": "vocab"
+    }
+   ],
+   "start": 355.99,
+   "end": 360.49,
+   "aligned": 1
+  },
+  {
+   "en": "Because when something is changing so dramatically you know if moving the what things will be like in say two years or three years or four years is radically different.",
+   "p": 2,
+   "i": 39,
+   "zh": "因為當事情變化這麼劇烈時，兩年、三年或四年後的樣子，會截然不同。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "radically",
+     "zh": "根本地；徹底地"
+    },
+    {
+     "term": "dramatically",
+     "zh": "劇烈地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dramatically",
+     "kind": "vocab"
+    },
+    {
+     "text": "radically",
+     "kind": "vocab"
+    }
+   ],
+   "start": 360.79,
+   "end": 372.19,
+   "aligned": 1
+  },
+  {
+   "en": "And even if say like just take this year for example how different is December of 2026 from January 2026?",
+   "p": 2,
+   "i": 40,
+   "zh": "就拿今年來說，2026 年 12 月和 2026 年 1 月差了多少？",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 372.69,
+   "end": 384.79,
+   "vocab_unaligned": [
+    {
+     "term": "just take…for example",
+     "zh": "就拿…來說",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "I mean look at the sort of they're running out of math puzzles that AI can't solve.",
+   "p": 2,
+   "i": 41,
+   "zh": "你看，現在 AI 解不開的數學謎題越來越少了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "running out of",
+     "zh": "快要用完；越來越少"
+    },
+    {
+     "term": "math puzzles",
+     "zh": "數學謎題"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "running out of",
+     "kind": "phrase"
+    },
+    {
+     "text": "math puzzles",
+     "kind": "phrase"
+    }
+   ],
+   "start": 388.8,
+   "end": 393.09,
+   "aligned": 1
+  },
+  {
+   "en": "Now that, the set of, AI math problems that the set of math problems that AI can't solve is, I think at this point, a smaller set than what it can solve by pretty long.",
+   "p": 2,
+   "i": 42,
+   "zh": "現在 AI 解不出的數學問題，我認為比它能解的集合小很多。",
+   "grammar": "a smaller set than…＝比…更小的集合",
+   "vocab": [
+    {
+     "term": "set",
+     "zh": "集合"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "set",
+     "kind": "vocab"
+    },
+    {
+     "text": "a smaller set than what it can solve",
+     "kind": "grammar"
+    }
+   ],
+   "start": 393.5,
+   "end": 404.39,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, at the point at which, AI really and appropriately called, superintelligence, or SI, can solve Riemann, this is, an incredible, no human can solve it.",
+   "p": 2,
+   "i": 43,
+   "zh": "我是說，當 AI 達到真正可稱為「超級智慧」的程度，能解黎曼猜想，而沒有任何人類能解的時候。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "superintelligence",
+     "zh": "超級智慧（遠超人類的 AI）"
+    },
+    {
+     "term": "Riemann",
+     "zh": "黎曼（黎曼猜想）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "superintelligence",
+     "kind": "vocab"
+    },
+    {
+     "text": "Riemann",
+     "kind": "vocab"
+    }
+   ],
+   "start": 404.3,
+   "end": 418.29,
+   "aligned": 1
+  },
+  {
+   "en": "So you therefore I think tautologically you've got superintelligence because humans can't do that.",
+   "p": 2,
+   "i": 44,
+   "zh": "所以我認為，從定義上來說，你就已經有超級智慧了，因為人類做不到這件事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "tautologically",
+     "zh": "同義反覆地（依定義必然成立地）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "tautologically",
+     "kind": "vocab"
+    }
+   ],
+   "start": 420.89,
+   "end": 428.59,
+   "aligned": 1
+  },
+  {
+   "en": "It's a it's necessarily a superhuman thing.",
+   "p": 2,
+   "i": 45,
+   "zh": "那必然是超越人類的東西。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "superhuman",
+     "zh": "超人類的"
+    },
+    {
+     "term": "necessarily",
+     "zh": "必然地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "necessarily",
+     "kind": "vocab"
+    },
+    {
+     "text": "superhuman",
+     "kind": "vocab"
+    }
+   ],
+   "start": 428.5,
+   "end": 431,
+   "aligned": 1
+  },
+  {
+   "en": "When I saw that interview you did, you said, it's not going to be long until it doesn't make sense to pay someone for their time.",
+   "p": 3,
+   "i": 46,
+   "zh": "我看過你的那場訪談，你說過不久之後，為某人的時間付費就沒有意義了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "make sense",
+     "zh": "說得通"
+    },
+    {
+     "term": "pay someone for their time",
+     "zh": "為別人的時間付費"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make sense",
+     "kind": "phrase"
+    },
+    {
+     "text": "pay someone for their time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 586.8,
+   "end": 593.3,
+   "aligned": 1
+  },
+  {
+   "en": "My fear is the sociological of that.",
+   "p": 3,
+   "i": 47,
+   "zh": "我擔心的是這件事的社會學層面。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sociological",
+     "zh": "社會學的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sociological",
+     "kind": "vocab"
+    }
+   ],
+   "start": 594.1,
+   "end": 596.8,
+   "aligned": 1
+  },
+  {
+   "en": "Like what happens to somebody who spent 20 years of their life studying to be a master in some white collar field only to wake up one day and find that their class status and ability to generate wealth is equivalent to than of somebody who didn't.",
+   "p": 3,
+   "i": 48,
+   "zh": "一個花了二十年成為某個白領領域專家的人，有天醒來卻發現自己的階級地位和賺錢能力，和沒做這些的人一樣，會怎麼樣？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "white collar",
+     "zh": "白領的"
+    },
+    {
+     "term": "wake up one day and find",
+     "zh": "有天醒來發現@@only to wake up one day and find that"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "white collar",
+     "kind": "phrase"
+    },
+    {
+     "text": "wake up one day and find",
+     "kind": "phrase"
+    }
+   ],
+   "start": 596.8,
+   "end": 608.9,
+   "aligned": 1
+  },
+  {
+   "en": "Yeah, I mean that's already happened with mathematicians, you know.",
+   "p": 3,
+   "i": 49,
+   "zh": "對數學家來說，這種事已經發生了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "mathematician",
+     "zh": "數學家",
+     "surface": "mathematicians"
+    },
+    {
+     "term": "already happened",
+     "zh": "已經發生"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "already happened",
+     "kind": "phrase"
+    },
+    {
+     "text": "mathematicians",
+     "kind": "vocab"
+    }
+   ],
+   "start": 611.4,
+   "end": 614.2,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, you could probably fill a lake with the tears of mathematicians up to this point.",
+   "p": 3,
+   "i": 50,
+   "zh": "你大概可以用數學家的眼淚裝滿一座湖。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fill a lake with the tears of",
+     "zh": "用…的眼淚裝滿一座湖（誇飾）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fill a lake with the tears of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 614,
+   "end": 617.3,
+   "aligned": 1
+  },
+  {
+   "en": "It's not that many mathematicians, so it'd be more like a puddle.",
+   "p": 3,
+   "i": 51,
+   "zh": "數學家其實沒那麼多，所以更像是一灘水。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "puddle",
+     "zh": "小水坑"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "puddle",
+     "kind": "vocab"
+    }
+   ],
+   "start": 621.5,
+   "end": 623.8,
+   "aligned": 1
+  },
+  {
+   "en": "But yeah, if you if your goal in life was to solve some longstanding math quandary, that is you need to think of a new goal.",
+   "p": 3,
+   "i": 52,
+   "zh": "但如果你人生的目標是解開某個懸而未決的數學難題，你就得想一個新目標了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "longstanding",
+     "zh": "長期存在的"
+    },
+    {
+     "term": "quandary",
+     "zh": "難題；困境"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "longstanding",
+     "kind": "vocab"
+    },
+    {
+     "text": "quandary",
+     "kind": "vocab"
+    }
+   ],
+   "start": 624.4,
+   "end": 636.4,
+   "aligned": 1
+  },
+  {
+   "en": "Because superintelligence is going to kick your butt.",
+   "p": 3,
+   "i": 53,
+   "zh": "因為超級智慧會把你打得落花流水。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "kick your butt",
+     "zh": "把你打得慘敗（口語）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "kick your butt",
+     "kind": "phrase"
+    }
+   ],
+   "start": 637.1,
+   "end": 640.8,
+   "aligned": 1
+  },
+  {
+   "en": "But I fear there's a group of people that gets referred to as like the reputation class.",
+   "p": 3,
+   "i": 54,
+   "zh": "但我擔心有一群人，被稱為「聲望階級」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reputation class",
+     "zh": "聲望階級"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reputation class",
+     "kind": "phrase"
+    }
+   ],
+   "start": 641.8,
+   "end": 647.3,
+   "aligned": 1
+  },
+  {
+   "en": "They're like people who went to college, they make 150 to 200,000 a year they're smart.",
+   "p": 3,
+   "i": 55,
+   "zh": "他們是上過大學、年薪十五到二十萬美元、很聰明的人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "make 150 to 200,000 a year",
+     "zh": "年收入十五到二十萬"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make 150 to 200,000 a year",
+     "kind": "phrase"
+    }
+   ],
+   "start": 647.3,
+   "end": 652.1,
+   "aligned": 1
+  },
+  {
+   "en": "They feel proud of the of what they've accomplished and they feel like they contribute.",
+   "p": 3,
+   "i": 56,
+   "zh": "他們為自己的成就感到驕傲，也覺得自己有所貢獻。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "proud of",
+     "zh": "以…為榮"
+    },
+    {
+     "term": "contribute",
+     "zh": "貢獻"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "proud of",
+     "kind": "phrase"
+    },
+    {
+     "text": "contribute",
+     "kind": "vocab"
+    }
+   ],
+   "start": 652.7,
+   "end": 655.4,
+   "aligned": 1
+  },
+  {
+   "en": "One day they're going to wake up and they're going to have the same merit in the system as somebody who didn't.",
+   "p": 3,
+   "i": 57,
+   "zh": "有一天他們會醒來，發現自己在體制裡的價值，和沒有這些成就的人一樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "merit",
+     "zh": "價值；功績"
+    },
+    {
+     "term": "the system",
+     "zh": "體制"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "merit",
+     "kind": "vocab"
+    },
+    {
+     "text": "the system",
+     "kind": "phrase"
+    }
+   ],
+   "start": 656.5,
+   "end": 660.7,
+   "aligned": 1
+  },
+  {
+   "en": "And they're going to feel like why did I waste my life when this person who's a high school dropout has the same access to resources and everything I fought for?",
+   "p": 3,
+   "i": 58,
+   "zh": "他們會覺得：為什麼我浪費了人生，而一個高中輟學的人，竟然和我擁有一樣的資源，而這些是我拚命換來的？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "waste",
+     "zh": "浪費"
+    },
+    {
+     "term": "dropout",
+     "zh": "輟學者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "waste",
+     "kind": "vocab"
+    },
+    {
+     "text": "dropout",
+     "kind": "vocab"
+    }
+   ],
+   "start": 661.2,
+   "end": 667.2,
+   "aligned": 1
+  },
+  {
+   "en": "I'm not suggesting they're morally right.",
+   "p": 3,
+   "i": 59,
+   "zh": "我並不是說他們在道德上是對的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "morally",
+     "zh": "道德上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "morally",
+     "kind": "vocab"
+    }
+   ],
+   "start": 667.3,
+   "end": 669,
+   "aligned": 1
+  },
+  {
+   "en": "But I think these people might have like a existential crisis.",
+   "p": 3,
+   "i": 60,
+   "zh": "但我認為這些人可能會陷入存在危機。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "existential crisis",
+     "zh": "存在危機"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "existential crisis",
+     "kind": "phrase"
+    }
+   ],
+   "start": 669.7,
+   "end": 672.3,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, I've had superintelligence cyberpsychosis probably like six times this year. So.",
+   "p": 3,
+   "i": 61,
+   "zh": "我今年大概有六次陷入「超級智慧網路精神崩潰」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cyberpsychosis",
+     "zh": "網路精神病態（Tim 的戲稱，指被 AI 衝擊的精神壓力）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cyberpsychosis",
+     "kind": "vocab"
+    }
+   ],
+   "start": 674.1,
+   "end": 680.3,
+   "aligned": 1
+  },
+  {
+   "en": "I mean I like in the sort of superintelligence cyberpsychosis to like even if you know it's coming, it's kind of like a punch in the face.",
+   "p": 3,
+   "i": 62,
+   "zh": "就算你知道它會來，它還是像被打了一拳。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "punch in the face",
+     "zh": "一記迎面重拳"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "punch in the face",
+     "kind": "phrase"
+    }
+   ],
+   "start": 682.5,
+   "end": 693.5,
+   "aligned": 1
+  },
+  {
+   "en": "Like I mean I like many people have predicted what's going to what has happened.",
+   "p": 3,
+   "i": 63,
+   "zh": "很多人都預測過會發生什麼事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "predict",
+     "zh": "預測",
+     "surface": "predicted"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "predicted",
+     "kind": "vocab"
+    }
+   ],
+   "start": 694,
+   "end": 700.6,
+   "aligned": 1
+  },
+  {
+   "en": "I and I might feel like my predictions about superintelligence they're pretty accurate plus minus a year or not even that.",
+   "p": 3,
+   "i": 64,
+   "zh": "我覺得我對超級智慧的預測相當準確，誤差大概正負一年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "plus minus",
+     "zh": "正負"
+    },
+    {
+     "term": "accurate",
+     "zh": "準確的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "accurate",
+     "kind": "vocab"
+    },
+    {
+     "text": "plus minus",
+     "kind": "phrase"
+    }
+   ],
+   "start": 700.9,
+   "end": 708.6,
+   "aligned": 1
+  },
+  {
+   "en": "So I knew it was coming.",
+   "p": 3,
+   "i": 65,
+   "zh": "所以我早就知道它會來。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 709.1,
+   "end": 710.4,
+   "aligned": 1
+  },
+  {
+   "en": "But just like a punch in the face even if you know it' s coming, it still leaves you dazed when it hits.",
+   "p": 3,
+   "i": 66,
+   "zh": "但就像被打了一拳，就算你早就知道它要來，它打中你時還是會讓你頭暈目眩。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "leave you dazed",
+     "zh": "讓你昏頭轉向",
+     "surface": "leaves you dazed"
+    },
+    {
+     "term": "hit",
+     "zh": "打擊；來襲",
+     "surface": "hits"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "leaves you dazed",
+     "kind": "phrase"
+    },
+    {
+     "text": "hits",
+     "kind": "vocab"
+    }
+   ],
+   "start": 710.7,
+   "end": 716.7,
+   "aligned": 1
+  },
+  {
+   "en": "So I have I saw the reports about shifting Cybertruck production as well as the Tesla Model S.",
+   "p": 3,
+   "i": 67,
+   "zh": "我看到報導說，Cybertruck 和 Tesla Model S 的生產要轉向。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "shift",
+     "zh": "轉移；轉向",
+     "surface": "shifting"
+    },
+    {
+     "term": "production",
+     "zh": "生產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "shifting",
+     "kind": "vocab"
+    },
+    {
+     "text": "production",
+     "kind": "vocab"
+    }
+   ],
+   "start": 717,
+   "end": 723,
+   "aligned": 1
+  },
+  {
+   "en": "And I was really surprised on the Model S, ending production ship you're shifting into Optimus robots.",
+   "p": 3,
+   "i": 68,
+   "zh": "我很驚訝 Model S 竟然停產，改去做 Optimus 機器人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "ending production",
+     "zh": "停產"
+    },
+    {
+     "term": "Optimus",
+     "zh": "Optimus（Tesla 人形機器人）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ending production",
+     "kind": "phrase"
+    },
+    {
+     "text": "Optimus",
+     "kind": "vocab"
+    }
+   ],
+   "start": 723.6,
+   "end": 728.8,
+   "aligned": 1
+  },
+  {
+   "en": "I'm just saying you must have seen something where you're guys, we have to go into Optimus and Cybercab production now.",
+   "p": 4,
+   "i": 69,
+   "zh": "我是說，你一定看到了什麼，才會說：各位，我們現在得轉向 Optimus 和 Cybercab 的生產。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "must have seen",
+     "zh": "一定看到了"
+    },
+    {
+     "term": "Cybercab",
+     "zh": "Cybercab（Tesla 的無人計程車）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "must have seen",
+     "kind": "phrase"
+    },
+    {
+     "text": "Cybercab",
+     "kind": "vocab"
+    }
+   ],
+   "start": 742.4,
+   "end": 750.2,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, the future is autonomous.",
+   "p": 4,
+   "i": 70,
+   "zh": "未來是自動化的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "autonomous",
+     "zh": "自動的；自駕的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "autonomous",
+     "kind": "vocab"
+    }
+   ],
+   "start": 752.3,
+   "end": 753.2,
+   "aligned": 1
+  },
+  {
+   "en": "So I mean, the that's why I say like you really need to look at this the these the at superintelligence as what does it mean like in each consecutive year or even like every three to six months.",
+   "p": 4,
+   "i": 71,
+   "zh": "所以我才說，你真的得用每一年、甚至每三到六個月的尺度，去看超級智慧意味著什麼。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consecutive",
+     "zh": "連續的"
+    },
+    {
+     "term": "look at",
+     "zh": "檢視"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "look at",
+     "kind": "phrase"
+    },
+    {
+     "text": "consecutive",
+     "kind": "vocab"
+    }
+   ],
+   "start": 754,
+   "end": 773.1,
+   "aligned": 1
+  },
+  {
+   "en": "So, like a bunch of times, if I'll be talking about superintelligence robots, in terms of like more or less like some, not exactly in equilibrium.",
+   "p": 4,
+   "i": 72,
+   "zh": "我常談到超級智慧機器人，大致上是某種接近均衡的終點狀態。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in equilibrium",
+     "zh": "處於均衡"
+    },
+    {
+     "term": "in terms of",
+     "zh": "就…而言"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in terms of",
+     "kind": "phrase"
+    },
+    {
+     "text": "in equilibrium",
+     "kind": "phrase"
+    }
+   ],
+   "start": 773.6,
+   "end": 785.3,
+   "aligned": 1
+  },
+  {
+   "en": "But some sort of like end state, that is 10 to 15 years from now, which a lot's going to happen in that time frame.",
+   "p": 4,
+   "i": 73,
+   "zh": "那是十到十五年後的某種終點狀態，在那段時間內會發生很多事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "end state",
+     "zh": "終點狀態"
+    },
+    {
+     "term": "time frame",
+     "zh": "時間範圍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "end state",
+     "kind": "phrase"
+    },
+    {
+     "text": "time frame",
+     "kind": "phrase"
+    }
+   ],
+   "start": 785.4,
+   "end": 797.8,
+   "aligned": 1
+  },
+  {
+   "en": "But if you say like where are things in 10 or 15 years there will be most likely billions of robots and AI will be SI will be four times magnitude smarter than all humans combined.",
+   "p": 4,
+   "i": 74,
+   "zh": "但如果你問十到十五年後會怎樣，很可能會有數十億台機器人，而超級智慧的聰明程度，會是全人類加總的好幾個數量級。",
+   "grammar": "orders of magnitude＝數量級（原文轉寫為 times magnitude）",
+   "vocab": [
+    {
+     "term": "billions of robots",
+     "zh": "數十億台機器人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "billions of robots",
+     "kind": "phrase"
+    },
+    {
+     "text": "AI will be SI will be four times magnitude smarter",
+     "kind": "grammar"
+    }
+   ],
+   "start": 797.6,
+   "end": 816.4,
+   "aligned": 1
+  },
+  {
+   "en": "I kind of think we're closer to that now and you've said it.",
+   "p": 4,
+   "i": 75,
+   "zh": "我覺得我們現在已經很接近那個狀態，而你自己也說過。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "closer to",
+     "zh": "更接近"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "closer to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 818.3,
+   "end": 822.6,
+   "aligned": 1
+  },
+  {
+   "en": "I think a lot of people say we're in the singularity now.",
+   "p": 4,
+   "i": 76,
+   "zh": "我認為很多人都說，我們現在就身處奇點之中。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "singularity",
+     "zh": "科技奇點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "singularity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 822.3,
+   "end": 824.1,
+   "aligned": 1
+  },
+  {
+   "en": "We're watching the exponential growth rate.",
+   "p": 4,
+   "i": 77,
+   "zh": "我們正看著指數成長的速度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "exponential growth",
+     "zh": "指數成長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "exponential growth",
+     "kind": "phrase"
+    }
+   ],
+   "start": 823.9,
+   "end": 825.8,
+   "aligned": 1
+  },
+  {
+   "en": "So are we entering recursive self-improvement for these AI's then?",
+   "p": 4,
+   "i": 78,
+   "zh": "所以我們正在進入這些 AI 的遞迴式自我改進嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "recursive self-improvement",
+     "zh": "遞迴式自我改進（AI 不斷改良自己）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "recursive self-improvement",
+     "kind": "phrase"
+    }
+   ],
+   "start": 826.5,
+   "end": 830,
+   "aligned": 1
+  },
+  {
+   "en": "We've been in recursive self-improvement for a while.",
+   "p": 4,
+   "i": 79,
+   "zh": "我們已經在遞迴式自我改進中好一陣子了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "for a while",
+     "zh": "一陣子"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "for a while",
+     "kind": "phrase"
+    }
+   ],
+   "start": 830.1,
+   "end": 832.2,
+   "aligned": 1
+  },
+  {
+   "en": "It's just the time constant of that recursion has shortened.",
+   "p": 4,
+   "i": 80,
+   "zh": "只是這個遞迴的時間常數縮短了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "time constant",
+     "zh": "時間常數（變化所需的時間尺度）"
+    },
+    {
+     "term": "recursion",
+     "zh": "遞迴"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "time constant",
+     "kind": "phrase"
+    },
+    {
+     "text": "recursion",
+     "kind": "vocab"
+    }
+   ],
+   "start": 833.6,
+   "end": 836.8,
+   "aligned": 1
+  },
+  {
+   "en": "I'm like do I pack it in, take all my money, put it into SpaceX and Tesla and just kick back with, a caipirinha colada and not stress about it?",
+   "p": 4,
+   "i": 81,
+   "zh": "我該放棄一切，把所有錢投入 SpaceX 和 Tesla，躺著喝調酒、什麼都不擔心嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "pack it in",
+     "zh": "放棄；收工"
+    },
+    {
+     "term": "kick back",
+     "zh": "放鬆；悠哉度日"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pack it in",
+     "kind": "phrase"
+    },
+    {
+     "text": "kick back",
+     "kind": "phrase"
+    }
+   ],
+   "start": 837.2,
+   "end": 845.9,
+   "aligned": 1
+  },
+  {
+   "en": "Or do I sit down, have a planning meeting and say, guys, we need to prepare it like it the tsunami is here, you know?",
+   "p": 4,
+   "i": 82,
+   "zh": "還是要坐下來開個規劃會議，說：各位，我們得準備，因為海嘯已經來了？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "planning meeting",
+     "zh": "規劃會議"
+    },
+    {
+     "term": "tsunami",
+     "zh": "海嘯"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "planning meeting",
+     "kind": "phrase"
+    },
+    {
+     "text": "tsunami",
+     "kind": "vocab"
+    }
+   ],
+   "start": 846.3,
+   "end": 853.3,
+   "aligned": 1
+  },
+  {
+   "en": "We're going to party.",
+   "p": 4,
+   "i": 83,
+   "zh": "我們要去狂歡了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "party",
+     "zh": "狂歡；開派對"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "party",
+     "kind": "vocab"
+    }
+   ],
+   "start": 855.1,
+   "end": 855.7,
+   "aligned": 1
+  },
+  {
+   "en": "Everyone's going to relax.",
+   "p": 4,
+   "i": 84,
+   "zh": "大家都放鬆吧。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "relax",
+     "zh": "放鬆"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "relax",
+     "kind": "vocab"
+    }
+   ],
+   "start": 855.7,
+   "end": 856.5,
+   "aligned": 1
+  },
+  {
+   "en": "Or do you need to work twice as hard now to figure it up before the wave hits?",
+   "p": 4,
+   "i": 85,
+   "zh": "或者，你需要在浪打來之前，加倍努力把事情想清楚？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "work twice as hard",
+     "zh": "加倍努力"
+    },
+    {
+     "term": "before the wave hits",
+     "zh": "在浪潮襲來之前"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "work twice as hard",
+     "kind": "phrase"
+    },
+    {
+     "text": "before the wave hits",
+     "kind": "phrase"
+    }
+   ],
+   "start": 856.7,
+   "end": 860.5,
+   "aligned": 1
+  },
+  {
+   "en": "I think the most likely outcome will be good.",
+   "p": 4,
+   "i": 86,
+   "zh": "我認為最可能的結果會是好的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "most likely",
+     "zh": "最可能的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "most likely",
+     "kind": "phrase"
+    }
+   ],
+   "start": 863.1,
+   "end": 865.1,
+   "aligned": 1
+  },
+  {
+   "en": "In fact, maybe great.",
+   "p": 4,
+   "i": 87,
+   "zh": "甚至可能非常好。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "In fact",
+     "zh": "事實上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "In fact",
+     "kind": "phrase"
+    }
+   ],
+   "start": 865.6,
+   "end": 866.6,
+   "aligned": 1
+  },
+  {
+   "en": "But it will be disruptive and make people feel uncomfortable.",
+   "p": 4,
+   "i": 88,
+   "zh": "但它會造成衝擊，讓人感到不自在。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "disruptive",
+     "zh": "造成顛覆性衝擊的"
+    },
+    {
+     "term": "uncomfortable",
+     "zh": "不自在的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "disruptive",
+     "kind": "vocab"
+    },
+    {
+     "text": "uncomfortable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 867.9,
+   "end": 872.1,
+   "aligned": 1
+  },
+  {
+   "en": "And you had a time machine, like you know the acid test is like if you know would you want to be in that future?",
+   "p": 4,
+   "i": 89,
+   "zh": "如果你有一台時光機，那個「酸測試」就是：你願意活在那樣的未來嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "acid test",
+     "zh": "嚴格的檢驗標準"
+    },
+    {
+     "term": "time machine",
+     "zh": "時光機"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "time machine",
+     "kind": "phrase"
+    },
+    {
+     "text": "acid test",
+     "kind": "phrase"
+    }
+   ],
+   "start": 884.7,
+   "end": 891,
+   "aligned": 1
+  },
+  {
+   "en": "Would you want to press the button on the time machine and teleport to you know 10 15 years in the future?",
+   "p": 4,
+   "i": 90,
+   "zh": "你願意按下時光機的按鈕，傳送到十到十五年後的未來嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "teleport",
+     "zh": "傳送"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "teleport",
+     "kind": "vocab"
+    }
+   ],
+   "start": 891.1,
+   "end": 895,
+   "aligned": 1
+  },
+  {
+   "en": "I think probably you would.",
+   "p": 4,
+   "i": 91,
+   "zh": "我想你大概會。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "probably",
+     "zh": "大概"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "probably",
+     "kind": "vocab"
+    }
+   ],
+   "start": 895.3,
+   "end": 896.5,
+   "aligned": 1
+  },
+  {
+   "en": "I think I'm a I think I'm an AI maximalist at this point in that I think we need to allocate every resource possible and just get it done because it's the you're not going to stop it.",
+   "p": 4,
+   "i": 92,
+   "zh": "我想我現在是個「AI 最大化主義者」，我們需要投入所有可能的資源把事情做完，因為你本來就擋不住它。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "maximalist",
+     "zh": "極端主義者；全力主張者"
+    },
+    {
+     "term": "allocate every resource",
+     "zh": "投入所有資源"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "maximalist",
+     "kind": "vocab"
+    },
+    {
+     "text": "allocate every resource",
+     "kind": "phrase"
+    }
+   ],
+   "start": 897.2,
+   "end": 906.8,
+   "aligned": 1
+  },
+  {
+   "en": "The idea of regulating it.",
+   "p": 4,
+   "i": 93,
+   "zh": "所謂規範它的想法……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "regulate",
+     "zh": "監管；規範",
+     "surface": "regulating"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "regulating",
+     "kind": "vocab"
+    }
+   ],
+   "start": 907.2,
+   "end": 908.6,
+   "aligned": 1
+  },
+  {
+   "en": "If you know I hear all this talk where like we have to put the safeguards and slow it down.",
+   "p": 4,
+   "i": 94,
+   "zh": "我聽到很多人說，我們必須設下防護措施、放慢速度。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "safeguards",
+     "zh": "防護措施"
+    },
+    {
+     "term": "slow it down",
+     "zh": "讓它慢下來"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "safeguards",
+     "kind": "vocab"
+    },
+    {
+     "text": "slow it down",
+     "kind": "phrase"
+    }
+   ],
+   "start": 911.5,
+   "end": 915.5,
+   "aligned": 1
+  },
+  {
+   "en": "I'm like people will just download Chinese versions.",
+   "p": 4,
+   "i": 95,
+   "zh": "我心想：人們只會下載中國的版本。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "download",
+     "zh": "下載"
+    },
+    {
+     "term": "Chinese versions",
+     "zh": "中國版本"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "download",
+     "kind": "vocab"
+    },
+    {
+     "text": "Chinese versions",
+     "kind": "phrase"
+    }
+   ],
+   "start": 915.3,
+   "end": 917.2,
+   "aligned": 1
+  },
+  {
+   "en": "They're going to get the tool they want, the efficient way to Napster proves it.",
+   "p": 4,
+   "i": 96,
+   "zh": "他們會拿到想要的工具，Napster 就證明了這一點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Napster",
+     "zh": "Napster（早期盜版音樂下載平台）"
+    },
+    {
+     "term": "efficient",
+     "zh": "有效率的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "efficient",
+     "kind": "vocab"
+    },
+    {
+     "text": "Napster",
+     "kind": "vocab"
+    }
+   ],
+   "start": 917.7,
+   "end": 921.9,
+   "aligned": 1
+  },
+  {
+   "en": "I think one of the problems too with like trying to think of the future is I'm envisioning a future based on modern technology.",
+   "p": 5,
+   "i": 97,
+   "zh": "思考未來的問題之一，是我想像的未來都是建立在現代技術之上。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "envision",
+     "zh": "設想；想像",
+     "surface": "envisioning"
+    },
+    {
+     "term": "based on",
+     "zh": "基於"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "envisioning",
+     "kind": "vocab"
+    },
+    {
+     "text": "based on",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2346.72,
+   "end": 2351.62,
+   "aligned": 1
+  },
+  {
+   "en": "But right now my thoughts are because we're advancing so quickly in the singularity, we're coming to a point where human labor is I'm just going to be completely straight up.",
+   "p": 5,
+   "i": 98,
+   "zh": "但現在我的想法是，因為我們在奇點中前進得這麼快，我們已經走到人力……老實說……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "advance",
+     "zh": "前進；進步",
+     "surface": "advancing"
+    },
+    {
+     "term": "straight up",
+     "zh": "坦白地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advancing",
+     "kind": "vocab"
+    },
+    {
+     "text": "straight up",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2355.32,
+   "end": 2364.62,
+   "aligned": 1
+  },
+  {
+   "en": "Grok bot has automated a lot of the jobs at my company.",
+   "p": 5,
+   "i": 99,
+   "zh": "Grok 機器人已經自動化了我公司很多工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "automate",
+     "zh": "自動化",
+     "surface": "automated"
+    },
+    {
+     "term": "jobs",
+     "zh": "工作"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "automated",
+     "kind": "vocab"
+    },
+    {
+     "text": "jobs",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2367.32,
+   "end": 2369.22,
+   "aligned": 1
+  },
+  {
+   "en": "What do I do when you know I have employees who just sit in a chair looking at Grok bot do the work?",
+   "p": 5,
+   "i": 100,
+   "zh": "我該怎麼辦？我有些員工只是坐在椅子上，看著 Grok 機器人把工作做完。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sit in a chair",
+     "zh": "坐在椅子上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sit in a chair",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2379.32,
+   "end": 2384.22,
+   "aligned": 1
+  },
+  {
+   "en": "I guess you know there's a lot of sort of doom and gloom.",
+   "p": 5,
+   "i": 101,
+   "zh": "你知道，有很多悲觀的論調。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "doom and gloom",
+     "zh": "悲觀；末日論調"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "doom and gloom",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2388.62,
+   "end": 2392.12,
+   "aligned": 1
+  },
+  {
+   "en": "So let me paint a more optimistic future that that and you can just say like look there's a certain probability of a great future, an okay future, and a bad future.",
+   "p": 5,
+   "i": 102,
+   "zh": "所以讓我描繪一個比較樂觀的未來：大概有一定機率是很棒的未來、普通的未來，還有糟糕的未來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "certain probability",
+     "zh": "一定的機率"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "certain probability",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2391.92,
+   "end": 2403.12,
+   "vocab_unaligned": [
+    {
+     "term": "paint a picture",
+     "zh": "描繪",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Now I think the most likely outcome is universal high income.",
+   "p": 5,
+   "i": 103,
+   "zh": "我認為最可能的結果是「全民高收入」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "universal high income",
+     "zh": "全民高收入（馬斯克的用語，相對於基本收入）"
+    },
+    {
+     "term": "outcome",
+     "zh": "結果"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "outcome",
+     "kind": "vocab"
+    },
+    {
+     "text": "universal high income",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2404.22,
+   "end": 2406.42,
+   "aligned": 1
+  },
+  {
+   "en": "And an age of prosperity beyond what people can even imagine today.",
+   "p": 5,
+   "i": 104,
+   "zh": "以及一個超乎人們今天所能想像的繁榮時代。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "prosperity",
+     "zh": "繁榮"
+    },
+    {
+     "term": "beyond",
+     "zh": "超越"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "prosperity",
+     "kind": "vocab"
+    },
+    {
+     "text": "beyond",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2408.22,
+   "end": 2414.22,
+   "aligned": 1
+  },
+  {
+   "en": "But now let's like figure out okay sure but what's the path to get there that's the best path that that where you don't feel terrible along the way or not too terrible along the way.",
+   "p": 5,
+   "i": 105,
+   "zh": "但現在我們來想想，要走到那裡的最佳路徑是什麼，讓你一路上不會感覺太糟，或不要太糟。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "path",
+     "zh": "路徑"
+    },
+    {
+     "term": "along the way",
+     "zh": "一路上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "path",
+     "kind": "vocab"
+    },
+    {
+     "text": "along the way",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2416.12,
+   "end": 2427.52,
+   "aligned": 1
+  },
+  {
+   "en": "Well, so you could take something like Grok bot or physical humanoid robots and say okay now with Grok bot you know one person can start a company.",
+   "p": 5,
+   "i": 106,
+   "zh": "你可以拿 Grok 機器人或實體人形機器人來說：有了 Grok 機器人，一個人就能創業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "humanoid robots",
+     "zh": "人形機器人"
+    },
+    {
+     "term": "start a company",
+     "zh": "創立公司"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "humanoid robots",
+     "kind": "phrase"
+    },
+    {
+     "text": "start a company",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2428.72,
+   "end": 2443.32,
+   "aligned": 1
+  },
+  {
+   "en": "So everyone can start a company provided it's doing digital work.",
+   "p": 5,
+   "i": 107,
+   "zh": "所以只要是做數位工作，每個人都能創業。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "provided",
+     "zh": "只要；前提是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "provided",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2445.32,
+   "end": 2451.32,
+   "aligned": 1
+  },
+  {
+   "en": "Let's say we get to the point in the future where every car is autonomous.",
+   "p": 6,
+   "i": 108,
+   "zh": "假設在未來，每一輛車都是自動駕駛。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "autonomous",
+     "zh": "自動駕駛的"
+    },
+    {
+     "term": "get to the point",
+     "zh": "走到…的地步"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "get to the point",
+     "kind": "phrase"
+    },
+    {
+     "text": "autonomous",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2749.02,
+   "end": 2751.42,
+   "aligned": 1
+  },
+  {
+   "en": "Well yeah so I guess I should finish the story of what is the path to superintelligence automation that that is like a fairly happy path maybe potentially a very happy path.",
+   "p": 6,
+   "i": 109,
+   "zh": "我來把這個故事說完：通往超級智慧自動化的路徑，是一條相當幸福、甚至可能非常幸福的路。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "superintelligence automation",
+     "zh": "超級智慧自動化"
+    },
+    {
+     "term": "happy path",
+     "zh": "順利的路徑"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "superintelligence automation",
+     "kind": "phrase"
+    },
+    {
+     "text": "happy path",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2765.02,
+   "end": 2781.02,
+   "aligned": 1
+  },
+  {
+   "en": "And that's why I'm saying, the if, you have things like Grok bots or Optimus robots, the it means that.",
+   "p": 6,
+   "i": 110,
+   "zh": "這就是為什麼我說，如果有 Grok 機器人或 Optimus 機器人，就意味著……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "that's why…",
+     "zh": "這就是為什麼…",
+     "surface": "why"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "why",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2781.32,
+   "end": 2793.62,
+   "aligned": 1
+  },
+  {
+   "en": "You know, any anyone can be CEO of a company of and have a large number of bots, and they don't need a lot of capital, to do so.",
+   "p": 6,
+   "i": 111,
+   "zh": "任何人都可以當一家公司的執行長，擁有大量機器人，而且不需要很多資本。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "capital",
+     "zh": "資本"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "capital",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2794.32,
+   "end": 2802.72,
+   "aligned": 1
+  },
+  {
+   "en": "And then with autonomous cars you can manage instead of being an Uber driver.",
+   "p": 6,
+   "i": 112,
+   "zh": "而有了自駕車，你可以不用當 Uber 司機。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "instead of",
+     "zh": "而不是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "instead of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2803.02,
+   "end": 2807.82,
+   "aligned": 1
+  },
+  {
+   "en": "And having to manage a fleet of cars you can now own a fleet of cars and they and 20 cars can be working for you.",
+   "p": 6,
+   "i": 113,
+   "zh": "不用親自管理車隊，而是擁有一個車隊，二十輛車替你工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "fleet",
+     "zh": "車隊"
+    },
+    {
+     "term": "manage",
+     "zh": "管理"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "manage",
+     "kind": "vocab"
+    },
+    {
+     "text": "fleet",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2807.62,
+   "end": 2813.12,
+   "aligned": 1
+  },
+  {
+   "en": "You're doing much better financially and you have your time is free.",
+   "p": 6,
+   "i": 114,
+   "zh": "你的財務狀況好得多，而且你的時間是自由的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "financially",
+     "zh": "財務上"
+    },
+    {
+     "term": "much better",
+     "zh": "好得多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "much better",
+     "kind": "phrase"
+    },
+    {
+     "text": "financially",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2813.12,
+   "end": 2818.52,
+   "aligned": 1
+  },
+  {
+   "en": "Where does the average person get the buying power to buy from you?",
+   "p": 6,
+   "i": 115,
+   "zh": "那一般人哪來的購買力向你買東西？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "buying power",
+     "zh": "購買力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "buying power",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2818.62,
+   "end": 2821.52,
+   "aligned": 1
+  },
+  {
+   "en": "You just rent them.",
+   "p": 6,
+   "i": 116,
+   "zh": "你就租給他們。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "rent",
+     "zh": "出租"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "rent",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2821.52,
+   "end": 2822.12,
+   "aligned": 1
+  },
+  {
+   "en": "Just like lease them.",
+   "p": 6,
+   "i": 117,
+   "zh": "就像租賃一樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "lease",
+     "zh": "租賃"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "lease",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2823.72,
+   "end": 2824.92,
+   "aligned": 1
+  },
+  {
+   "en": "As long as the revenue you make from leasing is greater than you know the lease cost you don't need capital.",
+   "p": 6,
+   "i": 118,
+   "zh": "只要你租賃賺到的收入高於租賃成本，你就不需要資本。",
+   "grammar": "as long as…＝只要…",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "As long as the revenue you make from leasing is greater than",
+     "kind": "grammar"
+    }
+   ],
+   "start": 2826.52,
+   "end": 2833.12,
+   "vocab_unaligned": [
+    {
+     "term": "revenue",
+     "zh": "收入",
+     "reason": "covered",
+     "by": "As long as the revenue you make from leasing is greater than"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "So here's the challenge right now in the media space all creative platforms are being flooded by good AI content.",
+   "p": 6,
+   "i": 119,
+   "zh": "所以目前在媒體領域的挑戰是：所有創作平台都被優質的 AI 內容淹沒。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "flooded by",
+     "zh": "被…淹沒"
+    },
+    {
+     "term": "creative platforms",
+     "zh": "創作平台"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "creative platforms",
+     "kind": "phrase"
+    },
+    {
+     "text": "flooded by",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2833.22,
+   "end": 2840.12,
+   "aligned": 1
+  },
+  {
+   "en": "So, you just with senior citizen entitlements, you would go bankrupt even if you eliminated all waste and fraud.",
+   "p": 7,
+   "i": 120,
+   "zh": "所以光是高齡者的福利支出，就算你把所有浪費與詐欺都消除，也會讓國家破產。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "senior citizen entitlements",
+     "zh": "高齡者福利支出"
+    },
+    {
+     "term": "go bankrupt",
+     "zh": "破產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "senior citizen entitlements",
+     "kind": "phrase"
+    },
+    {
+     "text": "go bankrupt",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3924.64,
+   "end": 3933.04,
+   "aligned": 1
+  },
+  {
+   "en": "So, that that means that the only solution to not going bankrupt is superintelligence robots.",
+   "p": 7,
+   "i": 121,
+   "zh": "這表示不破產的唯一解法是超級智慧機器人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the only solution",
+     "zh": "唯一的解決方案"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the only solution",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3933.74,
+   "end": 3937.84,
+   "aligned": 1
+  },
+  {
+   "en": "Maximizing productivity to match the requirements of an aging population, I guess?",
+   "p": 7,
+   "i": 122,
+   "zh": "也就是最大化生產力，來滿足高齡化人口的需求。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "maximize productivity",
+     "zh": "最大化生產力",
+     "surface": "Maximizing productivity"
+    },
+    {
+     "term": "aging population",
+     "zh": "高齡化人口"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Maximizing productivity",
+     "kind": "phrase"
+    },
+    {
+     "text": "aging population",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3939.03,
+   "end": 3943.14,
+   "aligned": 1
+  },
+  {
+   "en": "I mean, this is a huge problem they have in Japan and Korea and Hong Kong.",
+   "p": 7,
+   "i": 123,
+   "zh": "這是日本、韓國和香港都面臨的大問題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a huge problem",
+     "zh": "一個大問題"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a huge problem",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3944.14,
+   "end": 3949.04,
+   "aligned": 1
+  },
+  {
+   "en": "Like they're just a little further along, but we'll have the same issue here in America.",
+   "p": 7,
+   "i": 124,
+   "zh": "他們只是比我們走得稍微前面一點，美國也會面臨一樣的問題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "further along",
+     "zh": "進展更前面"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "further along",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3950.14,
+   "end": 3952.93,
+   "aligned": 1
+  },
+  {
+   "en": "So, like the only path basically the only solution to the national debt that doesn't involve like total societal collapse and bankruptcy is superintelligence robots.",
+   "p": 7,
+   "i": 125,
+   "zh": "所以唯一的路，基本上也是國債問題唯一不會導致社會崩潰與破產的解法，就是超級智慧機器人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "national debt",
+     "zh": "國債"
+    },
+    {
+     "term": "societal collapse",
+     "zh": "社會崩潰"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "national debt",
+     "kind": "phrase"
+    },
+    {
+     "text": "societal collapse",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3953.74,
+   "end": 3965.74,
+   "aligned": 1
+  },
+  {
+   "en": "So, that's that that that's like maybe I'm not exactly sure if that's a white pill or not, but that that it is literally the only path is superintelligence robots.",
+   "p": 7,
+   "i": 126,
+   "zh": "我不確定這算不算「白色藥丸」（樂觀的想法），但這確實是唯一的路：超級智慧機器人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "white pill",
+     "zh": "白色藥丸（相對於「黑色藥丸」的樂觀觀點）"
+    },
+    {
+     "term": "literally",
+     "zh": "確確實實地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "white pill",
+     "kind": "phrase"
+    },
+    {
+     "text": "literally",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3966.64,
+   "end": 3977.34,
+   "aligned": 1
+  },
+  {
+   "en": "And I think the most likely outcome, I really do, is universal high income where someone in the future will be have more resources than I do.",
+   "p": 7,
+   "i": 127,
+   "zh": "而我認為最可能的結果，是全民高收入：未來有人擁有的資源，會比我現在還多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "resources",
+     "zh": "資源"
+    },
+    {
+     "term": "the most likely outcome",
+     "zh": "最可能的結果"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the most likely outcome",
+     "kind": "phrase"
+    },
+    {
+     "text": "resources",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3978.53,
+   "end": 3990.93,
+   "aligned": 1
+  },
+  {
+   "en": "I agree, but I would describe it a different way, right?",
+   "p": 7,
+   "i": 128,
+   "zh": "我同意，但我會用另一種方式來描述。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "describe",
+     "zh": "描述"
+    },
+    {
+     "term": "a different way",
+     "zh": "另一種方式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "describe",
+     "kind": "vocab"
+    },
+    {
+     "text": "a different way",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3992.74,
+   "end": 3995.93,
+   "aligned": 1
+  },
+  {
+   "en": "So, like a poor you said a poor person today has better healthcare than say someone 100 years ago than like the oil baron.",
+   "p": 7,
+   "i": 129,
+   "zh": "你說過，今天的窮人享有的醫療，比一百年前的人，甚至石油大亨都還好。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "healthcare",
+     "zh": "醫療保健"
+    },
+    {
+     "term": "oil baron",
+     "zh": "石油大亨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "healthcare",
+     "kind": "vocab"
+    },
+    {
+     "text": "oil baron",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3995.84,
+   "end": 3999.84,
+   "aligned": 1
+  },
+  {
+   "en": "But you know my vision is once we have like true ASI, it's at that point well beyond us.",
+   "p": 8,
+   "i": 130,
+   "zh": "但我的願景是，一旦我們有了真正的超級智慧（ASI），那就遠遠超越我們了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "ASI",
+     "zh": "超級人工智慧（Artificial Superintelligence）"
+    },
+    {
+     "term": "well beyond us",
+     "zh": "遠遠超越我們"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ASI",
+     "kind": "vocab"
+    },
+    {
+     "text": "well beyond us",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4188.44,
+   "end": 4194.74,
+   "aligned": 1
+  },
+  {
+   "en": "I don't believe in the Terminator scenario and I don't think there's going to be the death of humanity due to misalignment because if the artificial intelligence was accurately assessing everything it needs humans.",
+   "p": 8,
+   "i": 131,
+   "zh": "我不相信終結者式的情境，也不認為會因為對齊失敗而造成人類滅亡，因為如果 AI 準確評估一切，它會需要人類。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Terminator scenario",
+     "zh": "終結者情境（機器人反叛）"
+    },
+    {
+     "term": "misalignment",
+     "zh": "對齊失敗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Terminator scenario",
+     "kind": "phrase"
+    },
+    {
+     "text": "misalignment",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4208.64,
+   "end": 4220.34,
+   "aligned": 1
+  },
+  {
+   "en": "It needs humans because we're resilient to electromagnetic storms.",
+   "p": 8,
+   "i": 132,
+   "zh": "它需要人類，因為我們能抵抗電磁風暴。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "resilient",
+     "zh": "有韌性的；抗災的"
+    },
+    {
+     "term": "electromagnetic storms",
+     "zh": "電磁風暴"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "resilient",
+     "kind": "vocab"
+    },
+    {
+     "text": "electromagnetic storms",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4220.74,
+   "end": 4223.24,
+   "aligned": 1
+  },
+  {
+   "en": "You could say like we're like a backup.",
+   "p": 8,
+   "i": 133,
+   "zh": "你可以說我們就像一份備份。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "backup",
+     "zh": "備份"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "backup",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4224.24,
+   "end": 4226.44,
+   "aligned": 1
+  },
+  {
+   "en": "It would just need us to operate efficiently and orderly.",
+   "p": 8,
+   "i": 134,
+   "zh": "它只是需要我們來讓運作有效率、有秩序。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "efficiently",
+     "zh": "有效率地"
+    },
+    {
+     "term": "orderly",
+     "zh": "有秩序地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "efficiently",
+     "kind": "vocab"
+    },
+    {
+     "text": "orderly",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4227.44,
+   "end": 4230.84,
+   "aligned": 1
+  },
+  {
+   "en": "And so I think the scary thing is the transition.",
+   "p": 8,
+   "i": 135,
+   "zh": "所以我認為可怕的是過渡期。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the transition",
+     "zh": "過渡期"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the transition",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4231.64,
+   "end": 4234.84,
+   "aligned": 1
+  },
+  {
+   "en": "Just start trying to sketch out like you know a future that's reasonably appealing, which is one where somebody can amplify their income greatly by using like Grok bots or using you know owning a bunch of autonomous cars.",
+   "p": 8,
+   "i": 136,
+   "zh": "我只是想描繪一個還算有吸引力的未來：有人可以靠使用 Grok 機器人，或擁有一批自動駕駛車，大幅提高收入。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "amplify",
+     "zh": "放大；大幅提升"
+    },
+    {
+     "term": "appealing",
+     "zh": "有吸引力的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "appealing",
+     "kind": "vocab"
+    },
+    {
+     "text": "amplify",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4238.54,
+   "end": 4254.04,
+   "aligned": 1
+  },
+  {
+   "en": "Managing a fleet of autonomous cars or like let's say you're in housing construction and now you can get you know 20 Optimus robots to help you build houses.",
+   "p": 8,
+   "i": 137,
+   "zh": "或者管理一個自駕車隊；或假設你做房屋營建，現在可以請 20 台 Optimus 機器人幫你蓋房子。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "housing construction",
+     "zh": "住宅營建"
+    },
+    {
+     "term": "fleet",
+     "zh": "車隊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fleet",
+     "kind": "vocab"
+    },
+    {
+     "text": "housing construction",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4254.54,
+   "end": 4264.94,
+   "aligned": 1
+  },
+  {
+   "en": "And so instead of having to sort of you know do with carpentry and plumbing and wiring yourself, it's you're just managing a team of robots.",
+   "p": 8,
+   "i": 138,
+   "zh": "所以你不必再自己做木工、水電和配線，你只是管理一個機器人團隊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "carpentry",
+     "zh": "木工"
+    },
+    {
+     "term": "plumbing",
+     "zh": "水管工程"
+    },
+    {
+     "term": "wiring",
+     "zh": "配線"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "carpentry",
+     "kind": "vocab"
+    },
+    {
+     "text": "plumbing",
+     "kind": "vocab"
+    },
+    {
+     "text": "wiring",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4265.54,
+   "end": 4272.54,
+   "aligned": 1
+  },
+  {
+   "en": "Not your income is like 20 times higher than it would have been before.",
+   "p": 8,
+   "i": 139,
+   "zh": "你的收入可能比以前高 20 倍。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "20 times higher",
+     "zh": "高 20 倍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "20 times higher",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4272.94,
+   "end": 4276.94,
+   "aligned": 1
+  },
+  {
+   "en": "I think that would be like I'm just trying to sketch out like cuz a lot of times I like ask people like what's the future you want?",
+   "p": 8,
+   "i": 140,
+   "zh": "我只是想勾勒一下，因為我常問人：你想要什麼樣的未來？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sketch out",
+     "zh": "勾勒；大致描繪"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sketch out",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4279.64,
+   "end": 4286.34,
+   "aligned": 1
+  },
+  {
+   "en": "Like if you could wave wand and so you can have any future you want, what's the future you want?",
+   "p": 8,
+   "i": 141,
+   "zh": "如果你能揮一下魔杖，擁有任何你想要的未來，你想要什麼樣的未來？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "wave a wand",
+     "zh": "揮動魔杖",
+     "surface": "wave wand"
+    },
+    {
+     "term": "any future you want",
+     "zh": "任何你想要的未來"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wave wand",
+     "kind": "phrase"
+    },
+    {
+     "text": "any future you want",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4287.04,
+   "end": 4292.64,
+   "aligned": 1
+  },
+  {
+   "en": "And also people need to understand that AI access to medical records can find cures for diseases before you come anywhere close to contracting them like genetic or tumors or cancer.",
+   "p": 9,
+   "i": 142,
+   "zh": "還有，人們需要明白，AI 讀取病歷後，可以在你還沒罹病之前，就找出疾病的治療方式，不論是基因疾病、腫瘤或癌症。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "medical records",
+     "zh": "病歷"
+    },
+    {
+     "term": "contract",
+     "zh": "罹患（疾病）",
+     "surface": "contracting"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "medical records",
+     "kind": "phrase"
+    },
+    {
+     "text": "contracting",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4320.24,
+   "end": 4328.04,
+   "aligned": 1
+  },
+  {
+   "en": "It's really amazing, and I was talking to a guy who said they're already doing research on bespoke medication for they take your blood, they run it through the system.",
+   "p": 9,
+   "i": 143,
+   "zh": "這真的很驚人。我聽一個人說，他們已經在研究客製化藥物：抽你的血，丟進系統。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bespoke",
+     "zh": "量身訂做的"
+    },
+    {
+     "term": "medication",
+     "zh": "藥物"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bespoke",
+     "kind": "vocab"
+    },
+    {
+     "text": "medication",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4328.44,
+   "end": 4336.44,
+   "aligned": 1
+  },
+  {
+   "en": "The training models can see \"This guy was healthy, five years later got cancer,\" and they can find out why.",
+   "p": 9,
+   "i": 144,
+   "zh": "訓練過的模型能看出「這個人原本很健康，五年後得了癌症」，並找出原因。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "training models",
+     "zh": "訓練過的模型"
+    },
+    {
+     "term": "find out why",
+     "zh": "找出原因"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "training models",
+     "kind": "phrase"
+    },
+    {
+     "text": "find out why",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4336.44,
+   "end": 4341.54,
+   "aligned": 1
+  },
+  {
+   "en": "And so that means moving forward they're going to scan you and say, \"You're on a track six years from now to develop cancer, take this pill, you're cured,\" because it gives you the appropriate, recommendations or whatever.",
+   "p": 9,
+   "i": 145,
+   "zh": "這代表之後他們會掃描你，說：「你正走在六年後會得癌症的路上，吃這顆藥就治好了」，因為它會給你適當的建議。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "on a track",
+     "zh": "走在…的軌道上"
+    },
+    {
+     "term": "recommendation",
+     "zh": "建議",
+     "surface": "recommendations"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "on a track",
+     "kind": "phrase"
+    },
+    {
+     "text": "recommendations",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4342.04,
+   "end": 4350.84,
+   "aligned": 1
+  },
+  {
+   "en": "There are by the way there are actually cancers that you can get cured from with a pill today.",
+   "p": 9,
+   "i": 146,
+   "zh": "順帶一提，現在其實已經有些癌症，吃一顆藥就能治好。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "by the way",
+     "zh": "順帶一提"
+    },
+    {
+     "term": "cured",
+     "zh": "治癒"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "by the way",
+     "kind": "phrase"
+    },
+    {
+     "text": "cured",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4351.04,
+   "end": 4356.54,
+   "aligned": 1
+  },
+  {
+   "en": "You just have you talked with anybody about molecular construction research?",
+   "p": 9,
+   "i": 147,
+   "zh": "你有跟任何人聊過分子建構（分子層級的製造）研究嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "molecular construction",
+     "zh": "分子建構"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "molecular construction",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4361.34,
+   "end": 4363.84,
+   "aligned": 1
+  },
+  {
+   "en": "Well I mean if you're talking about like say synthetic RNA I think there's a lot of potential with for that.",
+   "p": 9,
+   "i": 148,
+   "zh": "如果你談的是合成 RNA，我認為有很大的潛力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "synthetic RNA",
+     "zh": "合成 RNA"
+    },
+    {
+     "term": "potential",
+     "zh": "潛力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "synthetic RNA",
+     "kind": "phrase"
+    },
+    {
+     "text": "potential",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4365.14,
+   "end": 4370.04,
+   "aligned": 1
+  },
+  {
+   "en": "I was talking to one researcher who said that true ASI is going to it when we map molecular construction, DNA, RNA etc. IV therapies to de-age you like the cure for aging.",
+   "p": 9,
+   "i": 149,
+   "zh": "我跟一位研究員聊過，他說真正的超級人工智慧一旦能繪出分子結構、DNA、RNA，就能用靜脈療法讓你逆齡，也就是衰老的解藥。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "map",
+     "zh": "繪製；解析"
+    },
+    {
+     "term": "de-age",
+     "zh": "逆齡；回春"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "map",
+     "kind": "vocab"
+    },
+    {
+     "text": "de-age",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4370.24,
+   "end": 4383.94,
+   "aligned": 1
+  },
+  {
+   "en": "And all genetic ailments and just there's questions there about how do you have let's say we stabilize in 10 years at like 7 billion people but public superintelligence cures senescence with an IV therapy.",
+   "p": 9,
+   "i": 150,
+   "zh": "還有所有基因疾病；而且會有疑問：假設我們把人口穩定在大約 70 億，但公共的超級智慧用靜脈療法治好了衰老，那會怎樣？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "senescence",
+     "zh": "衰老"
+    },
+    {
+     "term": "genetic ailments",
+     "zh": "遺傳疾病"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "genetic ailments",
+     "kind": "phrase"
+    },
+    {
+     "text": "senescence",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4383.84,
+   "end": 4401.64,
+   "aligned": 1
+  },
+  {
+   "en": "I mean do we just have an immortal population or what.",
+   "p": 9,
+   "i": 151,
+   "zh": "我是說，我們會有一群不死的人口嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "immortal",
+     "zh": "不死的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "immortal",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4401.94,
+   "end": 4404.14,
+   "aligned": 1
+  },
+  {
+   "en": "Is there anything you think we should hit on you hit on one or you wanted to say before we wrap up?",
+   "p": 10,
+   "i": 152,
+   "zh": "在結束之前，你有什麼想補充的嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "wrap up",
+     "zh": "收尾；結束"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wrap up",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4766.04,
+   "end": 4769.84,
+   "aligned": 1
+  },
+  {
+   "en": "I think people should be probably err on the side of being optimistic about the future.",
+   "p": 10,
+   "i": 153,
+   "zh": "我認為大家應該傾向對未來保持樂觀。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "err on the side of",
+     "zh": "寧可偏向…"
+    },
+    {
+     "term": "optimistic",
+     "zh": "樂觀的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "err on the side of",
+     "kind": "phrase"
+    },
+    {
+     "text": "optimistic",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4771.24,
+   "end": 4777.34,
+   "aligned": 1
+  },
+  {
+   "en": "And they should think about put serious thought into, what is the future that you want?",
+   "p": 10,
+   "i": 154,
+   "zh": "而且他們應該認真思考：你想要的未來是什麼？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "put serious thought into",
+     "zh": "認真思考"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "put serious thought into",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4778.04,
+   "end": 4783.64,
+   "aligned": 1
+  },
+  {
+   "en": "And maybe the future you want that you want for yourself and for everyone and then try to make that future real.",
+   "p": 10,
+   "i": 155,
+   "zh": "也許是你為自己、也為所有人想要的未來，然後努力讓那個未來成真。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "make that future real",
+     "zh": "讓那個未來成真"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make that future real",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4784.34,
+   "end": 4791.14,
+   "aligned": 1
+  },
+  {
+   "en": "There's a way recently I said I describe myself as maximalist.",
+   "p": 10,
+   "i": 156,
+   "zh": "我最近形容自己是「最大化主義者」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "describe myself as",
+     "zh": "形容自己是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "describe myself as",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4791.54,
+   "end": 4794.14,
+   "aligned": 1
+  },
+  {
+   "en": "Let's just push as fast as we can to get past the transitory period which is tumultuous and get to that 10 to 15 years where then it's kind of just well, we have whatever we want.",
+   "p": 10,
+   "i": 157,
+   "zh": "讓我們盡可能快速推進，越過動盪的過渡期，走到十到十五年後，我們就能擁有想要的一切。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "transitory period",
+     "zh": "過渡期"
+    },
+    {
+     "term": "tumultuous",
+     "zh": "動盪的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "transitory period",
+     "kind": "phrase"
+    },
+    {
+     "text": "tumultuous",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4795.34,
+   "end": 4805.04,
+   "aligned": 1
+  },
+  {
+   "en": "Medical treatment, building houses is going to be fast and easy, robots will do it for you, the cost will be minimal.",
+   "p": 10,
+   "i": 158,
+   "zh": "醫療和蓋房子都會變得又快又容易，機器人會替你做，成本極低。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "medical treatment",
+     "zh": "醫療"
+    },
+    {
+     "term": "minimal",
+     "zh": "極小的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Medical treatment",
+     "kind": "phrase"
+    },
+    {
+     "text": "minimal",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4806.04,
+   "end": 4809.84,
+   "aligned": 1
+  },
+  {
+   "en": "I don't know what that economy looks but I think capitalism the historical capitalism is over and there's some form of capitalism that will exist but it's going to be different.",
+   "p": 10,
+   "i": 159,
+   "zh": "我不知道那時的經濟會是什麼樣子，但我認為過去的資本主義已經結束了，會有某種形式的資本主義存在，但會不一樣。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "historical",
+     "zh": "過去的；歷史上的"
+    },
+    {
+     "term": "form of capitalism",
+     "zh": "某種形式的資本主義"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "historical",
+     "kind": "vocab"
+    },
+    {
+     "text": "form of capitalism",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4810.54,
+   "end": 4820.14,
+   "aligned": 1
+  },
+  {
+   "en": "Well, capitalism is just the free market which the free market is just like providing goods and services to people at that they want at prices they can afford.",
+   "p": 10,
+   "i": 160,
+   "zh": "資本主義其實就是自由市場，也就是以人們負擔得起的價格，提供他們想要的商品與服務。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "free market",
+     "zh": "自由市場"
+    },
+    {
+     "term": "goods and services",
+     "zh": "商品與服務"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "free market",
+     "kind": "phrase"
+    },
+    {
+     "text": "goods and services",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4820.04,
+   "end": 4828.54,
+   "aligned": 1
+  },
+  {
+   "en": "That's really it's not much more complicated than that.",
+   "p": 10,
+   "i": 161,
+   "zh": "就是這樣，沒有比這更複雜。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "not much more complicated than that",
+     "zh": "沒有比這複雜多少"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "not much more complicated than that",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4828.54,
+   "end": 4831.44,
+   "aligned": 1
+  },
+  {
+   "en": "And that will still be true of superintelligence.",
+   "p": 10,
+   "i": 162,
+   "zh": "這對超級智慧來說依然成立。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "still be true of",
+     "zh": "對…仍然成立"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "still be true of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4831.64,
+   "end": 4834.54,
+   "aligned": 1
+  },
+  {
+   "en": "I do think long term that the currency that will not be dollars, it will be measured in energy and mass sort of kind of E MC equals MC squared type of thing.",
+   "p": 10,
+   "i": 163,
+   "zh": "我認為長期來看，貨幣不會是美元，而是以能量和質量來衡量，有點像 E=mc²。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "currency",
+     "zh": "貨幣"
+    },
+    {
+     "term": "measure",
+     "zh": "衡量",
+     "surface": "measured"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "currency",
+     "kind": "vocab"
+    },
+    {
+     "text": "measured",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4835.14,
+   "end": 4847.04,
+   "aligned": 1
+  },
+  {
+   "en": "It's just going to be like or you could say like wattage and tonnage type of thing.",
+   "p": 10,
+   "i": 164,
+   "zh": "也可以說是用瓦數和噸數來計算。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "wattage",
+     "zh": "瓦數"
+    },
+    {
+     "term": "tonnage",
+     "zh": "噸位"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wattage",
+     "kind": "vocab"
+    },
+    {
+     "text": "tonnage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 4846.74,
+   "end": 4852.94,
+   "aligned": 1
+  },
+  {
+   "en": "But in terms of a time frame for let's call it universal high income is it's not that far into the future.",
+   "p": 10,
+   "i": 165,
+   "zh": "但就時間表來說，全民高收入並不是那麼遙遠的未來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "time frame",
+     "zh": "時間範圍"
+    },
+    {
+     "term": "not that far into the future",
+     "zh": "沒有那麼遙遠"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "time frame",
+     "kind": "phrase"
+    },
+    {
+     "text": "not that far into the future",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4853.34,
+   "end": 4863.54,
+   "aligned": 1
+  },
+  {
+   "en": "I would say somewhere between five or at most 10 years.",
+   "p": 10,
+   "i": 166,
+   "zh": "我會說大約在五年到最多十年之間。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "at most",
+     "zh": "最多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "at most",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4863.44,
+   "end": 4867.44,
+   "aligned": 1
+  },
+  {
+   "en": "I feel like it's faster than that.",
+   "p": 10,
+   "i": 167,
+   "zh": "我覺得會比那更快。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "faster than that",
+     "zh": "比那更快"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "faster than that",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4867.64,
+   "end": 4868.74,
+   "aligned": 1
+  },
+  {
+   "en": "Well, that's you think universal high income will be sooner than five years?",
+   "p": 10,
+   "i": 168,
+   "zh": "你認為全民高收入會在五年內到來嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sooner than",
+     "zh": "比…更早"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sooner than",
+     "kind": "phrase"
+    }
+   ],
+   "start": 4871.34,
+   "end": 4875.44,
+   "aligned": 1
+  },
+  {
+   "en": "I just I fear a world where influencers just say, hey Grok, what should I post?",
+   "p": 11,
+   "i": 169,
+   "zh": "我擔心的是，網紅直接問「Grok，我該發什麼」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "influencers",
+     "zh": "網紅；影響者"
+    },
+    {
+     "term": "I fear a world where…",
+     "zh": "我擔心一個…的世界@@I fear a world where influencers just say",
+     "surface": "I fear a world where"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "I fear a world where",
+     "kind": "phrase"
+    },
+    {
+     "text": "influencers",
+     "kind": "vocab"
+    }
+   ],
+   "start": 5189.75,
+   "end": 5193.85,
+   "aligned": 1
+  },
+  {
+   "en": "I mean Grok is the best at X because it's trained on X.",
+   "p": 11,
+   "i": 170,
+   "zh": "Grok 在 X 上是最強的，因為它是用 X 的資料訓練的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "trained on",
+     "zh": "用…訓練"
+    },
+    {
+     "term": "the best at",
+     "zh": "最擅長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the best at",
+     "kind": "phrase"
+    },
+    {
+     "text": "trained on",
+     "kind": "phrase"
+    }
+   ],
+   "start": 5200.15,
+   "end": 5203.65,
+   "aligned": 1
+  },
+  {
+   "en": "And it's the only one that it's the only AI that's allowed to be trained on X.",
+   "p": 11,
+   "i": 171,
+   "zh": "而且它是唯一被允許用 X 的資料來訓練的 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "allowed to",
+     "zh": "被允許"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "allowed to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 5203.85,
+   "end": 5206.35,
+   "aligned": 1
+  },
+  {
+   "en": "The other ones aren't allowed to.",
+   "p": 11,
+   "i": 172,
+   "zh": "其他 AI 不被允許。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 5206.15,
+   "end": 5208.35,
+   "aligned": 1
+  },
+  {
+   "en": "I mean I like debating with Grok on X, you better bring your A game.",
+   "p": 11,
+   "i": 173,
+   "zh": "我喜歡在 X 上跟 Grok 辯論，你最好使出全力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bring your A game",
+     "zh": "拿出最好的表現"
+    },
+    {
+     "term": "debate",
+     "zh": "辯論",
+     "surface": "debating"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "debating",
+     "kind": "vocab"
+    },
+    {
+     "text": "bring your A game",
+     "kind": "phrase"
+    }
+   ],
+   "start": 5211.75,
+   "end": 5215.45,
+   "aligned": 1
+  },
+  {
+   "en": "It's I mean Grok is really good with that you know.",
+   "p": 11,
+   "i": 174,
+   "zh": "Grok 在這方面真的很強。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "really good with",
+     "zh": "很擅長"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "really good with",
+     "kind": "phrase"
+    }
+   ],
+   "start": 5216.55,
+   "end": 5219.35,
+   "aligned": 1
+  }
+ ],
+ "ai_pending": 0
+}

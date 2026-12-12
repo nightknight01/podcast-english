@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "doc": "每月精選訪談：AI 七巨頭，每家每月一集。companies = 固定的七家（含尚未有訪談的）；interviews = 已做好的課程（同一公司取最新月份顯示）。",
+ "companies": [
+  {
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "logo": "nvidia",
+   "ceo": "Jensen Huang",
+   "order": 1
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "logo": "anthropic",
+   "ceo": "Dario Amodei",
+   "order": 2
+  },
+  {
+   "id": "xai",
+   "name": "xAI",
+   "logo": "xai",
+   "ceo": "Elon Musk",
+   "order": 3
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "logo": "openai",
+   "ceo": "Sam Altman",
+   "order": 4
+  },
+  {
+   "id": "google",
+   "name": "Google",
+   "logo": "google",
+   "ceo": "Sundar Pichai",
+   "order": 5
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "logo": "meta",
+   "ceo": "Mark Zuckerberg",
+   "order": 6
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "logo": "microsoft",
+   "ceo": "Satya Nadella",
+   "order": 7
+  }
+ ],
+ "interviews": [
+  {
+   "id": "iv_nvidia_202609",
+   "company_id": "nvidia",
+   "company": "NVIDIA",
+   "speaker": "Jensen Huang",
+   "speaker_zh": "黃仁勳",
+   "speaker_title": "Founder & CEO",
+   "month": "2026-09",
+   "date": "2026-09-20",
+   "title": "Extended interview: Nvidia CEO explains why he disagrees with AI warnings",
+   "show": "CBS Sunday Morning",
+   "url": "https://www.youtube.com/watch?v=xCUala5j7aQ",
+   "video_id": "xCUala5j7aQ",
+   "lesson_id": "iv_nvidia_202609",
+   "sentences": 196
+  },
+  {
+   "id": "iv_anthropic_202612",
+   "company_id": "anthropic",
+   "company": "Anthropic",
+   "speaker": "Dario Amodei",
+   "speaker_zh": "達里奧·阿莫迪",
+   "speaker_title": "Co-founder & CEO",
+   "month": "2026-12",
+   "date": "2026-12-10",
+   "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+   "show": "TIME",
+   "url": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+   "video_id": "owfR2IAV-dk",
+   "lesson_id": "iv_anthropic_202612",
+   "sentences": 188
+  },
+  {
+   "id": "iv_xai_202612",
+   "company_id": "xai",
+   "company": "xAI",
+   "speaker": "Elon Musk",
+   "speaker_zh": "伊隆·馬斯克",
+   "speaker_title": "Founder & CEO",
+   "month": "2026-12",
+   "date": "2026-12-07",
+   "title": "The Singularity is Here with Elon Musk",
+   "show": "The Tim Pool Show",
+   "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
+   "video_id": "JtqP8AufO64",
+   "lesson_id": "iv_xai_202612",
+   "sentences": 174
+  }
+ ]
+}

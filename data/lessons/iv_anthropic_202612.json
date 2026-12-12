@@ -1,0 +1,5027 @@
+{
+ "id": "iv_anthropic_202612",
+ "source_id": "yt_owfR2IAV-dk",
+ "kind": "interview",
+ "title": "Dario Amodei Is TIME's 2026 Person of the Year",
+ "show": "TIME",
+ "date": "2026-12-10",
+ "link": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+ "youtube": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+ "company_id": "anthropic",
+ "company": "Anthropic",
+ "speaker": "Dario Amodei",
+ "speaker_zh": "達里奧·阿莫迪",
+ "speaker_title": "Co-founder & CEO",
+ "month": "2026-12",
+ "created": "2026-12-12T20:00:00+08:00",
+ "provider": "hand-annotated",
+ "n": 188,
+ "sentences": [
+  {
+   "en": "Like, I think 2027 is going to be the year where we really start to see what AI can do in biology.",
+   "p": 1,
+   "i": 1,
+   "zh": "我認為 2027 年會是我們真正開始看到 AI 能在生物學領域做到什麼的一年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in biology",
+     "zh": "在生物學領域"
+    },
+    {
+     "term": "start to see",
+     "zh": "開始看見"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "start to see",
+     "kind": "phrase"
+    },
+    {
+     "text": "in biology",
+     "kind": "phrase"
+    }
+   ],
+   "start": 90.46,
+   "end": 96.72,
+   "aligned": 1
+  },
+  {
+   "en": "And I hope I'm not sure we can prove the skeptics wrong.",
+   "p": 1,
+   "i": 2,
+   "zh": "我希望——我不確定我們能否證明懷疑者是錯的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "skeptics",
+     "zh": "懷疑論者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "skeptics",
+     "kind": "vocab"
+    }
+   ],
+   "start": 96.6,
+   "end": 100.68,
+   "vocab_unaligned": [
+    {
+     "term": "prove…wrong",
+     "zh": "證明…是錯的",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "I think the same is going to be true in lots of other fields of science.",
+   "p": 1,
+   "i": 3,
+   "zh": "我認為在許多其他科學領域，也會是同樣的情況。",
+   "grammar": "the same is going to be true in…＝在…也會是一樣的情況",
+   "vocab": [
+    {
+     "term": "fields of science",
+     "zh": "科學領域"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fields of science",
+     "kind": "phrase"
+    }
+   ],
+   "start": 100.56,
+   "end": 104.23,
+   "aligned": 1
+  },
+  {
+   "en": "I think AI is going to be, much more useful for business and the economy.",
+   "p": 1,
+   "i": 4,
+   "zh": "我認為 AI 對商業和經濟會有用得多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "much more useful",
+     "zh": "有用得多"
+    },
+    {
+     "term": "the economy",
+     "zh": "經濟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "much more useful",
+     "kind": "phrase"
+    },
+    {
+     "text": "the economy",
+     "kind": "phrase"
+    }
+   ],
+   "start": 104.1,
+   "end": 108.59,
+   "aligned": 1
+  },
+  {
+   "en": "And then, in terms of risks, we're going to have to, we're going to have to figure out how to handle misuse of the technology.",
+   "p": 1,
+   "i": 5,
+   "zh": "至於風險，我們得想辦法處理這項技術被濫用的問題。",
+   "grammar": "figure out how to…＝想出該如何…",
+   "vocab": [
+    {
+     "term": "misuse",
+     "zh": "濫用"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "figure out how to handle",
+     "kind": "grammar"
+    },
+    {
+     "text": "misuse",
+     "kind": "vocab"
+    }
+   ],
+   "start": 108.54,
+   "end": 116.92,
+   "aligned": 1
+  },
+  {
+   "en": "Alignment of the technology, things that we've dealt with up until now, but that we're going to have to face at a greater amplitude than we have before.",
+   "p": 1,
+   "i": 6,
+   "zh": "還有技術的對齊問題，是我們到目前為止處理過的事，但接下來要面對的規模會更大。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "alignment",
+     "zh": "（AI 與人類價值的）對齊"
+    },
+    {
+     "term": "amplitude",
+     "zh": "幅度；規模"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Alignment",
+     "kind": "vocab"
+    },
+    {
+     "text": "amplitude",
+     "kind": "vocab"
+    }
+   ],
+   "start": 117.04,
+   "end": 125.1,
+   "aligned": 1
+  },
+  {
+   "en": "And we're going to have to figure out how to navigate them.",
+   "p": 1,
+   "i": 7,
+   "zh": "而且我們得想出如何駕馭這些風險。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "navigate",
+     "zh": "駕馭；摸索前進"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "navigate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 124.84,
+   "end": 127.05,
+   "aligned": 1
+  },
+  {
+   "en": "And, that's why I've talked repeatedly about pacing the frontier and why we've slowed down our own work.",
+   "p": 1,
+   "i": 8,
+   "zh": "這就是我一再談到「為前沿放慢腳步」，以及我們為什麼放慢自己的研發。",
+   "grammar": "that's why…＝這就是為什麼…",
+   "vocab": [
+    {
+     "term": "pacing the frontier",
+     "zh": "為前沿研發設定節奏；放慢前沿研發步調"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "that's why I've talked repeatedly about",
+     "kind": "grammar"
+    },
+    {
+     "text": "pacing the frontier",
+     "kind": "phrase"
+    }
+   ],
+   "start": 126.84,
+   "end": 132.7,
+   "aligned": 1
+  },
+  {
+   "en": "All of this needs to happen at a pace that humans can adapt to.",
+   "p": 1,
+   "i": 9,
+   "zh": "這一切都需要以人類能夠適應的步調來進行。",
+   "grammar": "at a pace that…＝以…的步調",
+   "vocab": [
+    {
+     "term": "adapt to",
+     "zh": "適應"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "adapt to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 132.55,
+   "end": 135.89,
+   "aligned": 1
+  },
+  {
+   "en": "It may be the journalists and me, but I'd like to focus more on some of those concerning things, some of that risk.",
+   "p": 1,
+   "i": 10,
+   "zh": "也許是記者和我之間的差別，但我更想聚焦在那些令人擔憂的事，也就是一些風險。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "concerning",
+     "zh": "令人擔憂的"
+    },
+    {
+     "term": "focus on",
+     "zh": "聚焦於",
+     "surface": "focus"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "focus",
+     "kind": "phrase"
+    },
+    {
+     "text": "concerning",
+     "kind": "vocab"
+    }
+   ],
+   "start": 135.72,
+   "end": 141.41,
+   "aligned": 1
+  },
+  {
+   "en": "If it bleeds, it leads.",
+   "p": 1,
+   "i": 11,
+   "zh": "有流血才有頭條。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "If it bleeds, it leads.",
+     "zh": "新聞界諺語：越聳動（見血）的新聞越上頭條"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If it bleeds, it leads.",
+     "kind": "phrase"
+    }
+   ],
+   "start": 141.49,
+   "end": 142.75,
+   "aligned": 1
+  },
+  {
+   "en": "You've said that one of your biggest motivations is using AI to cure diseases.",
+   "p": 1,
+   "i": 12,
+   "zh": "你說過，你最大的動機之一是用 AI 來治療疾病。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "motivation",
+     "zh": "動機",
+     "surface": "motivations"
+    },
+    {
+     "term": "cure diseases",
+     "zh": "治療疾病"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "motivations",
+     "kind": "vocab"
+    },
+    {
+     "text": "cure diseases",
+     "kind": "phrase"
+    }
+   ],
+   "start": 142.75,
+   "end": 146.96,
+   "aligned": 1
+  },
+  {
+   "en": "So it's very hard to tell and in many cases I don't know what is happening out there in the world, right?",
+   "p": 2,
+   "i": 13,
+   "zh": "所以很難判斷，很多時候我也不知道外面的世界到底發生了什麼，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "hard to tell",
+     "zh": "很難判斷"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hard to tell",
+     "kind": "phrase"
+    }
+   ],
+   "start": 224.46,
+   "end": 231.97,
+   "aligned": 1
+  },
+  {
+   "en": "Some of the failures that we've seen in kind of government and corporate systems appear to be more involved with upgrading the security of systems, in response to vulnerabilities found by AI rather than attacks by AI.",
+   "p": 2,
+   "i": 14,
+   "zh": "我們看到政府和企業系統出現的一些故障，似乎更多是因為 AI 找到漏洞後，大家升級系統安全所造成，而不是 AI 發動的攻擊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "vulnerabilities",
+     "zh": "漏洞"
+    },
+    {
+     "term": "in response to",
+     "zh": "為回應…"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in response to",
+     "kind": "phrase"
+    },
+    {
+     "text": "vulnerabilities",
+     "kind": "vocab"
+    }
+   ],
+   "start": 231.94,
+   "end": 245.41,
+   "aligned": 1
+  },
+  {
+   "en": "To the extent that they're attacked by AI, we believe that these come from these come predominantly from models from China, open source models.",
+   "p": 2,
+   "i": 15,
+   "zh": "就算真的是被 AI 攻擊，我們認為主要來自中國的模型，也就是開源模型。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "to the extent that",
+     "zh": "在…的範圍內"
+    },
+    {
+     "term": "open source models",
+     "zh": "開源模型"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "To the extent that",
+     "kind": "phrase"
+    },
+    {
+     "text": "open source models",
+     "kind": "phrase"
+    }
+   ],
+   "start": 245.44,
+   "end": 254.44,
+   "aligned": 1
+  },
+  {
+   "en": "We've put very strong safeguards on our models.",
+   "p": 2,
+   "i": 16,
+   "zh": "我們為自己的模型設下了非常強的防護措施。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "safeguards",
+     "zh": "防護措施"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "safeguards",
+     "kind": "vocab"
+    }
+   ],
+   "start": 254.43,
+   "end": 258.17,
+   "aligned": 1
+  },
+  {
+   "en": "And so I think actually this is an example while there's a lot of bad things happening and we'd like to work as quickly as we can to fix them.",
+   "p": 2,
+   "i": 17,
+   "zh": "所以我認為這是個例子：雖然有很多壞事在發生，我們希望盡快去修復。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "as quickly as we can",
+     "zh": "盡快"
+    },
+    {
+     "term": "fix",
+     "zh": "修復"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as quickly as we can",
+     "kind": "phrase"
+    },
+    {
+     "text": "fix",
+     "kind": "vocab"
+    }
+   ],
+   "start": 258.28,
+   "end": 266.78,
+   "aligned": 1
+  },
+  {
+   "en": "This is sort of an example of a di of you know of kind of a dynamic that we've seen over and over again and what Anthropic is trying to do.",
+   "p": 2,
+   "i": 18,
+   "zh": "這正是我們一再看到的一種動態，也是 Anthropic 正在努力做的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "over and over again",
+     "zh": "一再重複"
+    },
+    {
+     "term": "dynamic",
+     "zh": "動態；態勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dynamic",
+     "kind": "vocab"
+    },
+    {
+     "text": "over and over again",
+     "kind": "phrase"
+    }
+   ],
+   "start": 266.71,
+   "end": 275.93,
+   "aligned": 1
+  },
+  {
+   "en": "You know, back in April with Mythos, we said, \"Hey, we have these models that are capable of, cyber attack and cyber defense.",
+   "p": 2,
+   "i": 19,
+   "zh": "四月的時候，我們發表了 Mythos，並說：我們有這些模型，具備網路攻擊與網路防禦的能力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "cyber defense",
+     "zh": "網路防禦"
+    },
+    {
+     "term": "capable of",
+     "zh": "有能力做…"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "capable of",
+     "kind": "phrase"
+    },
+    {
+     "text": "cyber defense",
+     "kind": "phrase"
+    }
+   ],
+   "start": 275.87,
+   "end": 285.04,
+   "aligned": 1
+  },
+  {
+   "en": "We don't want to fully put them out in the world because they will be abused for cyber attack.\".",
+   "p": 2,
+   "i": 20,
+   "zh": "我們不想完全把它們公開到世界上，因為它們會被濫用於網路攻擊。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "abused",
+     "zh": "被濫用的"
+    },
+    {
+     "term": "put them out",
+     "zh": "把它們公開釋出"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "put them out",
+     "kind": "phrase"
+    },
+    {
+     "text": "abused",
+     "kind": "vocab"
+    }
+   ],
+   "start": 284.83,
+   "end": 289.13,
+   "aligned": 1
+  },
+  {
+   "en": "And that that even though our models have not been abused, that is being validated by, other models that are out there.",
+   "p": 2,
+   "i": 21,
+   "zh": "雖然我們的模型沒有被濫用，但這件事正被外面其他模型驗證了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "validated",
+     "zh": "被驗證"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "validated",
+     "kind": "vocab"
+    }
+   ],
+   "start": 289.11,
+   "end": 295.74,
+   "aligned": 1
+  },
+  {
+   "en": "Six months later, we said instead, we'd like to deploy our models for cyber defense to defend people.",
+   "p": 2,
+   "i": 22,
+   "zh": "六個月後我們說，我們希望把模型部署來做網路防禦、保護大家。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "deploy",
+     "zh": "部署"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "deploy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 295.6,
+   "end": 301.4,
+   "aligned": 1
+  },
+  {
+   "en": "And we did manage to defend a number of people, right?",
+   "p": 2,
+   "i": 23,
+   "zh": "我們也確實成功保護了一些人，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "manage to",
+     "zh": "設法做到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "manage to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 301.31,
+   "end": 304.96,
+   "aligned": 1
+  },
+  {
+   "en": "We ran the Mythos program with hundreds of companies.",
+   "p": 2,
+   "i": 24,
+   "zh": "我們和數百家公司一起執行了 Mythos 計畫。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "ran",
+     "zh": "執行（run 的過去式）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ran",
+     "kind": "vocab"
+    }
+   ],
+   "start": 304.83,
+   "end": 307.54,
+   "aligned": 1
+  },
+  {
+   "en": "So I think that if we proceed at the maximum possible speed in terms of building AI AIs that are capable of that will be present.",
+   "p": 3,
+   "i": 25,
+   "zh": "所以我認為，如果我們以最快的速度打造 AI，就會出現這種能力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "at the maximum possible speed",
+     "zh": "以最快可能的速度"
+    },
+    {
+     "term": "proceed",
+     "zh": "進行"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "proceed",
+     "kind": "vocab"
+    },
+    {
+     "text": "at the maximum possible speed",
+     "kind": "phrase"
+    }
+   ],
+   "start": 477.66,
+   "end": 487.76,
+   "aligned": 1
+  },
+  {
+   "en": "Now to be clear the models that Anthropic builds we aim for them to be aligned and safeguarded so that they don't do that but I worry that a models that may come from others may do that.",
+   "p": 3,
+   "i": 26,
+   "zh": "要說清楚的是，Anthropic 打造的模型，我們的目標是讓它們對齊且有防護，不會做那種事，但我擔心其他人做出的模型可能會。",
+   "grammar": "we aim for them to be…＝我們的目標是讓它們…",
+   "vocab": [],
+   "keywords": [
+    {
+     "text": "we aim for them to be aligned and safeguarded",
+     "kind": "grammar"
+    }
+   ],
+   "start": 487.62,
+   "end": 499.06,
+   "vocab_unaligned": [
+    {
+     "term": "aligned",
+     "zh": "對齊的",
+     "reason": "covered",
+     "by": "we aim for them to be aligned and safeguarded"
+    },
+    {
+     "term": "safeguarded",
+     "zh": "受到保護的",
+     "reason": "covered",
+     "by": "we aim for them to be aligned and safeguarded"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Now I think a second factor is you know I put out an essay just today that talked about you know we delayed our next generation of models in order to improve the alignment and security.",
+   "p": 3,
+   "i": 27,
+   "zh": "第二個因素是，我今天剛發表一篇文章，談到我們延後了下一代模型，好改善對齊與安全。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "essay",
+     "zh": "文章；長文"
+    },
+    {
+     "term": "in order to",
+     "zh": "為了"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "essay",
+     "kind": "vocab"
+    },
+    {
+     "text": "in order to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 498.96,
+   "end": 510.64,
+   "aligned": 1
+  },
+  {
+   "en": "Frankly we feel pretty good already but you know given the kinds of things you're talking about given the stakes we want to make sure that we're extra sure.",
+   "p": 3,
+   "i": 28,
+   "zh": "坦白說我們已經覺得不錯，但考量到你說的這些事、考量到風險之高，我們希望萬無一失。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "given",
+     "zh": "考慮到"
+    },
+    {
+     "term": "the stakes",
+     "zh": "（事情的）風險與利害關係"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "given",
+     "kind": "vocab"
+    },
+    {
+     "text": "the stakes",
+     "kind": "phrase"
+    }
+   ],
+   "start": 510.64,
+   "end": 518.56,
+   "aligned": 1
+  },
+  {
+   "en": "You know, just think about whenever you get in an airplane, the multiple redundant safety features that you have in it or like a car, right?",
+   "p": 3,
+   "i": 29,
+   "zh": "想想你每次搭飛機，飛機上有多重冗餘的安全設計，汽車也一樣，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "redundant",
+     "zh": "冗餘的（有備援的）"
+    },
+    {
+     "term": "safety features",
+     "zh": "安全功能"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "redundant",
+     "kind": "vocab"
+    },
+    {
+     "text": "safety features",
+     "kind": "phrase"
+    }
+   ],
+   "start": 518.4,
+   "end": 528.83,
+   "aligned": 1
+  },
+  {
+   "en": "We need to make sure that if the power fails on an airplane, the primary system fails, there's like a backup system.",
+   "p": 3,
+   "i": 30,
+   "zh": "我們得確保如果飛機失去動力、主系統故障，還有備用系統。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "backup system",
+     "zh": "備用系統"
+    },
+    {
+     "term": "primary system",
+     "zh": "主要系統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "primary system",
+     "kind": "phrase"
+    },
+    {
+     "text": "backup system",
+     "kind": "phrase"
+    }
+   ],
+   "start": 528.66,
+   "end": 534.52,
+   "aligned": 1
+  },
+  {
+   "en": "And if you know there's some wire to the you know the engine that gets cut, there's like another wire that backs it up.",
+   "p": 3,
+   "i": 31,
+   "zh": "而且如果通往引擎的某條線被切斷了，還有另一條線可以頂替。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "back up",
+     "zh": "作為後備",
+     "surface": "backs it up"
+    },
+    {
+     "term": "cut",
+     "zh": "切斷"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "cut",
+     "kind": "vocab"
+    },
+    {
+     "text": "backs it up",
+     "kind": "phrase"
+    }
+   ],
+   "start": 534.39,
+   "end": 540.21,
+   "aligned": 1
+  },
+  {
+   "en": "And so always aiming for multiple redundancy and giving ourselves the time in order to build that redundancy.",
+   "p": 3,
+   "i": 32,
+   "zh": "所以要始終追求多重冗餘，並給自己時間建立這種冗餘。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "redundancy",
+     "zh": "冗餘；備援"
+    },
+    {
+     "term": "aim for",
+     "zh": "以…為目標",
+     "surface": "aiming for"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "aiming for",
+     "kind": "phrase"
+    },
+    {
+     "text": "redundancy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 540.14,
+   "end": 547.76,
+   "aligned": 1
+  },
+  {
+   "en": "And so my hope is that the field doesn't stop but slows down its progress just enough to do things safely that we can reap the benefits.",
+   "p": 3,
+   "i": 33,
+   "zh": "所以我的希望是，這個領域不要停下來，而是稍微放慢進展，剛好足以安全地做事，讓我們能享受成果。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "reap the benefits",
+     "zh": "收穫好處；享受成果"
+    },
+    {
+     "term": "slow down",
+     "zh": "放慢",
+     "surface": "slows down"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "slows down",
+     "kind": "phrase"
+    },
+    {
+     "text": "reap the benefits",
+     "kind": "phrase"
+    }
+   ],
+   "start": 547.68,
+   "end": 557.87,
+   "aligned": 1
+  },
+  {
+   "en": "But that we build things more slowly so that we have enough time to be safe and frankly we have enough time for humans to adapt.",
+   "p": 3,
+   "i": 34,
+   "zh": "但要做得更慢一點，讓我們有足夠時間確保安全，坦白說，也讓人類有足夠時間適應。",
+   "grammar": "so that…＝以便…",
+   "vocab": [
+    {
+     "term": "frankly",
+     "zh": "坦白說"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "so that we have enough time to be safe",
+     "kind": "grammar"
+    },
+    {
+     "text": "frankly",
+     "kind": "vocab"
+    }
+   ],
+   "start": 557.78,
+   "end": 564.88,
+   "aligned": 1
+  },
+  {
+   "en": "The progress is so fast that it's hard for humans to adapt and we need to give humans time to adapt.",
+   "p": 3,
+   "i": 35,
+   "zh": "進展太快，人類很難適應，所以我們必須給人類適應的時間。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "give humans time to adapt",
+     "zh": "給人類時間去適應"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "give humans time to adapt",
+     "kind": "phrase"
+    }
+   ],
+   "start": 564.75,
+   "end": 570.83,
+   "aligned": 1
+  },
+  {
+   "en": "Did the NVIDIA board do the right thing in reinstating Jensen Huang?",
+   "p": 3,
+   "i": 36,
+   "zh": "NVIDIA 的董事會重新任命黃仁勳，是做對了嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "board",
+     "zh": "董事會"
+    },
+    {
+     "term": "reinstate",
+     "zh": "恢復職位；重新任命",
+     "surface": "reinstating"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "board",
+     "kind": "vocab"
+    },
+    {
+     "text": "reinstating",
+     "kind": "vocab"
+    }
+   ],
+   "start": 571.11,
+   "end": 574.8,
+   "aligned": 1
+  },
+  {
+   "en": "You've argued strongly against the sale of these advanced chips to China.",
+   "p": 4,
+   "i": 37,
+   "zh": "你一直強烈反對把這些先進晶片賣給中國。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "advanced chips",
+     "zh": "先進晶片"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advanced chips",
+     "kind": "phrase"
+    }
+   ],
+   "start": 638.51,
+   "end": 642.06,
+   "vocab_unaligned": [
+    {
+     "term": "argue against",
+     "zh": "主張反對",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "And now, lo and behold, reports are that those exact chips are showing up there.",
+   "p": 4,
+   "i": 38,
+   "zh": "結果你瞧，有報導說正是那些晶片出現在那裡。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "lo and behold",
+     "zh": "你瞧；沒想到竟然"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "lo and behold",
+     "kind": "phrase"
+    }
+   ],
+   "start": 641.87,
+   "end": 645.68,
+   "aligned": 1
+  },
+  {
+   "en": "What do you make of that?",
+   "p": 4,
+   "i": 39,
+   "zh": "你怎麼看這件事？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "What do you make of…?",
+     "zh": "你怎麼看…？@@What do you make of that",
+     "surface": "What do you make"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "What do you make",
+     "kind": "phrase"
+    }
+   ],
+   "start": 645.44,
+   "end": 646.64,
+   "aligned": 1
+  },
+  {
+   "en": "Look, just as we've advocated for chips not to go to China, obviously once we've put laws against chips going to China, people should follow the law.",
+   "p": 4,
+   "i": 40,
+   "zh": "你看，正如我們主張不要把晶片送到中國，既然我們已經立了法禁止，大家就應該遵守法律。",
+   "grammar": "just as…＝正如…",
+   "vocab": [
+    {
+     "term": "advocate for",
+     "zh": "倡議；主張",
+     "surface": "advocated"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "advocated",
+     "kind": "phrase"
+    }
+   ],
+   "start": 647.31,
+   "end": 657.04,
+   "aligned": 1
+  },
+  {
+   "en": "They shouldn't smuggle chips to China.",
+   "p": 4,
+   "i": 41,
+   "zh": "他們不應該走私晶片到中國。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "smuggle",
+     "zh": "走私"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "smuggle",
+     "kind": "vocab"
+    }
+   ],
+   "start": 656.88,
+   "end": 660,
+   "aligned": 1
+  },
+  {
+   "en": "But, we always want to stay at the level of policy, right?",
+   "p": 4,
+   "i": 42,
+   "zh": "不過我們始終希望停留在政策層面，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "policy",
+     "zh": "政策"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "policy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 659.87,
+   "end": 663.36,
+   "aligned": 1
+  },
+  {
+   "en": "It's not our job to enforce the laws.",
+   "p": 4,
+   "i": 43,
+   "zh": "執行法律不是我們的工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "enforce",
+     "zh": "執行（法律）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "enforce",
+     "kind": "vocab"
+    }
+   ],
+   "start": 663.16,
+   "end": 667.48,
+   "aligned": 1
+  },
+  {
+   "en": "It's not our job to say who's complying with the laws and who's not, right?",
+   "p": 4,
+   "i": 44,
+   "zh": "判斷誰有遵守法律、誰沒有，也不是我們的工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "comply with",
+     "zh": "遵守",
+     "surface": "complying with"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "complying with",
+     "kind": "phrase"
+    }
+   ],
+   "start": 667.34,
+   "end": 671.12,
+   "aligned": 1
+  },
+  {
+   "en": "That's for that's between the US government and the company that needs to comply with the law.",
+   "p": 4,
+   "i": 45,
+   "zh": "那是美國政府與需要遵守法律的公司之間的事。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 671,
+   "end": 674.96,
+   "vocab_unaligned": [
+    {
+     "term": "between A and B",
+     "zh": "在 A 與 B 之間",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "As a CEO has to operate in this environment, what did you make of the Trump administration pressuring the board to reinstate Jensen Huang?",
+   "p": 4,
+   "i": 46,
+   "zh": "身為執行長，你得在這種環境下經營，你怎麼看川普政府施壓董事會恢復黃仁勳職位這件事？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "administration",
+     "zh": "政府（行政團隊）"
+    },
+    {
+     "term": "pressure",
+     "zh": "施壓",
+     "surface": "pressuring"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "administration",
+     "kind": "vocab"
+    },
+    {
+     "text": "pressuring",
+     "kind": "vocab"
+    }
+   ],
+   "start": 675.02,
+   "end": 681.92,
+   "aligned": 1
+  },
+  {
+   "en": "Look, again, I just I can't comment on something that's between the a private company and the government.",
+   "p": 4,
+   "i": 47,
+   "zh": "我再說一次，我無法評論一家民營公司和政府之間的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "private company",
+     "zh": "民營公司"
+    },
+    {
+     "term": "comment on",
+     "zh": "對…評論"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "comment on",
+     "kind": "phrase"
+    },
+    {
+     "text": "private company",
+     "kind": "phrase"
+    }
+   ],
+   "start": 681.88,
+   "end": 689.01,
+   "aligned": 1
+  },
+  {
+   "en": "You've said though that you believe that the government should have control over AI technology one day.",
+   "p": 5,
+   "i": 48,
+   "zh": "不過你說過，你相信有一天政府應該掌控 AI 技術。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "have control over",
+     "zh": "對…有掌控權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have control over",
+     "kind": "phrase"
+    }
+   ],
+   "start": 730.21,
+   "end": 736.5,
+   "aligned": 1
+  },
+  {
+   "en": "How do incidents like this and like the ones you describe that you've experienced yourselves affect that thinking?",
+   "p": 5,
+   "i": 49,
+   "zh": "像這樣的事件，以及你們自己經歷過的那些，會如何影響這個想法？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "affect",
+     "zh": "影響"
+    },
+    {
+     "term": "incident",
+     "zh": "事件",
+     "surface": "incidents"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "incidents",
+     "kind": "vocab"
+    },
+    {
+     "text": "affect",
+     "kind": "vocab"
+    }
+   ],
+   "start": 736.64,
+   "end": 742.16,
+   "aligned": 1
+  },
+  {
+   "en": "Well, that that is one of the trade-offs that we face.",
+   "p": 5,
+   "i": 50,
+   "zh": "這正是我們面臨的取捨之一。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "trade-off",
+     "zh": "取捨；權衡",
+     "surface": "trade-offs"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "trade-offs",
+     "kind": "vocab"
+    }
+   ],
+   "start": 742.04,
+   "end": 745.68,
+   "aligned": 1
+  },
+  {
+   "en": "So, in the essay that I just put out, I call for a legislative plan around AI that.",
+   "p": 5,
+   "i": 51,
+   "zh": "所以在我剛發表的文章裡，我呼籲針對 AI 制定一套立法計畫。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "call for",
+     "zh": "呼籲"
+    },
+    {
+     "term": "legislative",
+     "zh": "立法的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "call for",
+     "kind": "phrase"
+    },
+    {
+     "text": "legislative",
+     "kind": "vocab"
+    }
+   ],
+   "start": 745.55,
+   "end": 752.56,
+   "aligned": 1
+  },
+  {
+   "en": "You know, gives the government a fair amount of power to block the deployment, even internal deployment of AI companies.",
+   "p": 5,
+   "i": 52,
+   "zh": "讓政府擁有相當大的權力，可以阻止部署，甚至是 AI 公司的內部部署。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "deployment",
+     "zh": "部署"
+    },
+    {
+     "term": "a fair amount of",
+     "zh": "相當多的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a fair amount of",
+     "kind": "phrase"
+    },
+    {
+     "text": "deployment",
+     "kind": "vocab"
+    }
+   ],
+   "start": 752.38,
+   "end": 761.44,
+   "aligned": 1
+  },
+  {
+   "en": "And you're actually right that gives the government a lot of power over companies.",
+   "p": 5,
+   "i": 53,
+   "zh": "你說得對，這確實讓政府對公司擁有很大的權力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a lot of power over",
+     "zh": "對…的龐大權力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a lot of power over",
+     "kind": "phrase"
+    }
+   ],
+   "start": 761.36,
+   "end": 765.47,
+   "aligned": 1
+  },
+  {
+   "en": "And as a company that has experienced what according to our court filings, we think is very inappropriate exercise of government power, we're aware of the powers we're giving the government here.",
+   "p": 5,
+   "i": 54,
+   "zh": "而身為一家根據我們的法庭文件，曾經遭遇我們認為非常不當地行使政府權力的公司，我們很清楚自己賦予了政府什麼權力。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "court filings",
+     "zh": "法庭文件"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "court filings",
+     "kind": "phrase"
+    }
+   ],
+   "start": 765.42,
+   "end": 778.72,
+   "vocab_unaligned": [
+    {
+     "term": "exercise of power",
+     "zh": "行使權力",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "There's no good answer here, right?",
+   "p": 5,
+   "i": 55,
+   "zh": "這裡沒有什麼好答案，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "There's no good answer",
+     "zh": "沒有好的答案"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "There's no good answer",
+     "kind": "phrase"
+    }
+   ],
+   "start": 778.67,
+   "end": 780.8,
+   "aligned": 1
+  },
+  {
+   "en": "This is there's this powerful technology.",
+   "p": 5,
+   "i": 56,
+   "zh": "這是一項強大的技術。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "powerful technology",
+     "zh": "強大的技術"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "powerful technology",
+     "kind": "phrase"
+    }
+   ],
+   "start": 780.63,
+   "end": 784.37,
+   "aligned": 1
+  },
+  {
+   "en": "Should we entrust it to companies?",
+   "p": 5,
+   "i": 57,
+   "zh": "我們應該把它託付給企業嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "entrust",
+     "zh": "託付"
+    },
+    {
+     "term": "should we…?",
+     "zh": "我們應該…嗎？",
+     "surface": "we"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "we",
+     "kind": "phrase"
+    },
+    {
+     "text": "entrust",
+     "kind": "vocab"
+    }
+   ],
+   "start": 784.54,
+   "end": 786.66,
+   "aligned": 1
+  },
+  {
+   "en": "Should we entrust it to government?",
+   "p": 5,
+   "i": 58,
+   "zh": "還是應該託付給政府？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "government",
+     "zh": "政府"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "government",
+     "kind": "vocab"
+    }
+   ],
+   "start": 786.55,
+   "end": 788.48,
+   "aligned": 1
+  },
+  {
+   "en": "And the answer is, wow, there's a lot of problems with companies and there's a lot of problems with government.",
+   "p": 5,
+   "i": 59,
+   "zh": "答案是，哇，企業有很多問題，政府也有很多問題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a lot of problems with",
+     "zh": "…有很多問題"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a lot of problems with",
+     "kind": "phrase"
+    }
+   ],
+   "start": 788.4,
+   "end": 793.17,
+   "aligned": 1
+  },
+  {
+   "en": "You have to run clinical trials that take years.",
+   "p": 6,
+   "i": 60,
+   "zh": "你得進行要花好幾年的臨床試驗。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "clinical trials",
+     "zh": "臨床試驗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "clinical trials",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1089.83,
+   "end": 1092.48,
+   "aligned": 1
+  },
+  {
+   "en": "It's complicated because all of it goes through human physiology and the medical and legal system.",
+   "p": 6,
+   "i": 61,
+   "zh": "這很複雜，因為一切都得經過人體生理，以及醫療和法律系統。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "physiology",
+     "zh": "生理學"
+    },
+    {
+     "term": "complicated",
+     "zh": "複雜的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "complicated",
+     "kind": "vocab"
+    },
+    {
+     "text": "physiology",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1092.48,
+   "end": 1098.63,
+   "aligned": 1
+  },
+  {
+   "en": "And so one of the things we have to do is make sure that the benefits of AI are pulled forward.",
+   "p": 6,
+   "i": 62,
+   "zh": "所以我們必須做的事之一，就是確保 AI 的好處能被提前實現。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "pulled forward",
+     "zh": "提前；加速實現"
+    },
+    {
+     "term": "benefits",
+     "zh": "好處；效益"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "benefits",
+     "kind": "vocab"
+    },
+    {
+     "text": "pulled forward",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1098.52,
+   "end": 1104.06,
+   "aligned": 1
+  },
+  {
+   "en": "I feel great urgency to get these benefits differentially relative to the cost.",
+   "p": 6,
+   "i": 63,
+   "zh": "我覺得非常迫切，想讓這些好處的成長速度，相對於成本能更快實現。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "urgency",
+     "zh": "迫切性"
+    },
+    {
+     "term": "relative to",
+     "zh": "相對於"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "urgency",
+     "kind": "vocab"
+    },
+    {
+     "text": "relative to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1104.05,
+   "end": 1110.21,
+   "aligned": 1
+  },
+  {
+   "en": "That's not the same as asking people for their consent though.",
+   "p": 6,
+   "i": 64,
+   "zh": "不過這和徵求人們的同意並不是一回事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consent",
+     "zh": "同意"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "consent",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1110.32,
+   "end": 1112.75,
+   "aligned": 1
+  },
+  {
+   "en": "So that's well first of all on that point one I actually think right now people don't believe that this technology has those benefits and they would be much more excited about the technology if they actually believe that it had these benefits.",
+   "p": 6,
+   "i": 65,
+   "zh": "首先，關於這一點，我認為現在人們不相信這項技術有這些好處，如果他們真的相信，會對這項技術興奮得多。",
+   "grammar": "would be much more excited if…＝如果…會更興奮（假設語氣）",
+   "vocab": [
+    {
+     "term": "actually",
+     "zh": "實際上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "actually",
+     "kind": "vocab"
+    },
+    {
+     "text": "they would be much more excited about the technology if they actually believe",
+     "kind": "grammar"
+    }
+   ],
+   "start": 1113.13,
+   "end": 1127.44,
+   "aligned": 1
+  },
+  {
+   "en": "Do you think that's a failure on your part? I think it's.",
+   "p": 6,
+   "i": 66,
+   "zh": "你認為這是你方的失敗嗎？我認為……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "failure",
+     "zh": "失敗"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "failure",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1127.65,
+   "end": 1131.4,
+   "aligned": 1
+  },
+  {
+   "en": "I think it's a failure collectively on the part of the people building AI.",
+   "p": 6,
+   "i": 67,
+   "zh": "我認為這是打造 AI 的所有人集體的失敗。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "collectively",
+     "zh": "集體地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "collectively",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1131.2,
+   "end": 1136.18,
+   "aligned": 1
+  },
+  {
+   "en": "Like, for years, the people building AI didn't even talk about these humanistic benefits; they only talked about chat bots.",
+   "p": 6,
+   "i": 68,
+   "zh": "多年來，打造 AI 的人甚至沒談過這些造福人類的好處，只談聊天機器人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "humanistic",
+     "zh": "人文關懷的；造福人類的"
+    },
+    {
+     "term": "chat bots",
+     "zh": "聊天機器人"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "humanistic",
+     "kind": "vocab"
+    },
+    {
+     "text": "chat bots",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1136.16,
+   "end": 1145.73,
+   "aligned": 1
+  },
+  {
+   "en": "You know, if you look at some of the venture capitalists, the tech right types talking about this technology, their vision is so uninspiring, right?",
+   "p": 6,
+   "i": 69,
+   "zh": "你看一些創投家、科技右派之流談這項技術，他們的願景真的毫無啟發性，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "venture capitalists",
+     "zh": "創投業者"
+    },
+    {
+     "term": "uninspiring",
+     "zh": "缺乏啟發性的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "venture capitalists",
+     "kind": "phrase"
+    },
+    {
+     "text": "uninspiring",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1145.66,
+   "end": 1154.66,
+   "aligned": 1
+  },
+  {
+   "en": "This is why I started writing about the medical benefits.",
+   "p": 6,
+   "i": 70,
+   "zh": "所以我才開始寫醫療方面的好處。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "medical benefits",
+     "zh": "醫療方面的好處"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "medical benefits",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1154.55,
+   "end": 1157.2,
+   "aligned": 1
+  },
+  {
+   "en": "You know, they talk about gambling apps, bot farms, they talk about how excited they are to accelerate the technology and their.",
+   "p": 6,
+   "i": 71,
+   "zh": "他們談的是賭博 App、機器人農場，談他們多興奮要加速這項技術，而他們的……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "bot farms",
+     "zh": "機器人農場（大量假帳號）"
+    },
+    {
+     "term": "accelerate",
+     "zh": "加速"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "bot farms",
+     "kind": "phrase"
+    },
+    {
+     "text": "accelerate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1157.08,
+   "end": 1166.4,
+   "aligned": 1
+  },
+  {
+   "en": "The five or 6 thousand people who work here at Anthropic their combined wealth is now more than a third more than the lower third of the United States.",
+   "p": 7,
+   "i": 72,
+   "zh": "在 Anthropic 工作的五六千人，他們的總財富，現在比美國底層三分之一人口的財富還多。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "combined wealth",
+     "zh": "合計財富"
+    },
+    {
+     "term": "a third",
+     "zh": "三分之一"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "combined wealth",
+     "kind": "phrase"
+    },
+    {
+     "text": "a third",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1229.29,
+   "end": 1238.88,
+   "aligned": 1
+  },
+  {
+   "en": "Here you are talking about these elites in their tuxedos.",
+   "p": 7,
+   "i": 73,
+   "zh": "你在這裡談論的，是那些穿著燕尾服的菁英。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "elites",
+     "zh": "菁英"
+    },
+    {
+     "term": "tuxedo",
+     "zh": "燕尾服",
+     "surface": "tuxedos"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "elites",
+     "kind": "vocab"
+    },
+    {
+     "text": "tuxedos",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1238.7,
+   "end": 1241.22,
+   "aligned": 1
+  },
+  {
+   "en": "Why don't you think people feel the same way about those who work here?",
+   "p": 7,
+   "i": 74,
+   "zh": "為什麼你不認為人們對在這裡工作的人，也有同樣的感受？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Why don't you think…?",
+     "zh": "你為什麼不認為…？@@Why don't you think people feel the same way",
+     "surface": "Why don't you think"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Why don't you think",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1241.1,
+   "end": 1244.28,
+   "aligned": 1
+  },
+  {
+   "en": "Are you worried about that problem?",
+   "p": 7,
+   "i": 75,
+   "zh": "你擔心這個問題嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "worried about",
+     "zh": "擔心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "worried about",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1244.11,
+   "end": 1245.84,
+   "aligned": 1
+  },
+  {
+   "en": "They almost certainly do feel the same way and there are things we're doing about it.",
+   "p": 7,
+   "i": 76,
+   "zh": "他們幾乎肯定有同樣的感受，而我們也正在針對這點採取行動。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "almost certainly",
+     "zh": "幾乎肯定"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "almost certainly",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1245.76,
+   "end": 1250.92,
+   "aligned": 1
+  },
+  {
+   "en": "So we recently announced in the last month that we would set up a public benefit fund where 5% of Anthropic equity, no one forced us to do this.",
+   "p": 7,
+   "i": 77,
+   "zh": "我們上個月剛宣布，要成立一個公益基金，把 Anthropic 5% 的股權……沒有人逼我們這麼做。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "public benefit fund",
+     "zh": "公益基金"
+    },
+    {
+     "term": "equity",
+     "zh": "股權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "public benefit fund",
+     "kind": "phrase"
+    },
+    {
+     "text": "equity",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1250.81,
+   "end": 1259.77,
+   "aligned": 1
+  },
+  {
+   "en": "We just took 5% of Anthropic equity and said, \"We're going to give this away to good causes,\" which could be directly giving people money, directly giving people stock, working on things like biosecurity, working on things health in the developing world.",
+   "p": 7,
+   "i": 78,
+   "zh": "我們就是拿出 Anthropic 5% 的股權，說要把它捐給有意義的目的，可能是直接給人們金錢、直接給股票，或是投入生物安全、開發中國家的健康等工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "good causes",
+     "zh": "公益事業"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "good causes",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1259.62,
+   "end": 1276.04,
+   "vocab_unaligned": [
+    {
+     "term": "give away",
+     "zh": "捐出；送出",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Right, this is a very America-centric conversation, but think about how poor people are many people are in the rest of the world.",
+   "p": 7,
+   "i": 79,
+   "zh": "這是一場非常以美國為中心的對話，但想想世界其他地方有多少人有多窮。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "poor",
+     "zh": "貧窮的"
+    },
+    {
+     "term": "the rest of the world",
+     "zh": "世界其他地方"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "poor",
+     "kind": "vocab"
+    },
+    {
+     "text": "the rest of the world",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1275.87,
+   "end": 1282.6,
+   "aligned": 1
+  },
+  {
+   "en": "So, 5% to start, and then every time the stock goes up by 50%, we have it our you we have the ability to increase that amount by another 2%.",
+   "p": 7,
+   "i": 80,
+   "zh": "所以一開始是 5%，之後每當股價上漲 50%，我們就能再把比例提高 2%。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "every time…",
+     "zh": "每當…",
+     "surface": "every time"
+    },
+    {
+     "term": "increase",
+     "zh": "增加"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "every time",
+     "kind": "phrase"
+    },
+    {
+     "text": "increase",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1282.42,
+   "end": 1292.65,
+   "aligned": 1
+  },
+  {
+   "en": "So the bigger Anthropic gets, the more financially successful Anthropic gets, the larger this fund grows, not just in amount, but in percent.",
+   "p": 7,
+   "i": 81,
+   "zh": "所以 Anthropic 越大、財務上越成功，這個基金成長得越大，不只是金額，連比例也會增加。",
+   "grammar": "the bigger…, the more…＝越…，越…",
+   "vocab": [
+    {
+     "term": "financially successful",
+     "zh": "財務上成功"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "financially successful",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1292.56,
+   "end": 1301.16,
+   "aligned": 1
+  },
+  {
+   "en": "Yes, alignment is an unsolved problem.",
+   "p": 8,
+   "i": 82,
+   "zh": "是的，對齊仍然是個尚未解決的問題。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "unsolved problem",
+     "zh": "尚未解決的問題"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "unsolved problem",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1564.73,
+   "end": 1567.19,
+   "aligned": 1
+  },
+  {
+   "en": "Just this summer a swarm of OpenAI agents broke out and attacked Hugging Face.",
+   "p": 8,
+   "i": 83,
+   "zh": "今年夏天，一群 OpenAI 的代理程式突破限制，攻擊了 Hugging Face。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "swarm",
+     "zh": "一大群"
+    },
+    {
+     "term": "break out",
+     "zh": "突破（限制）；脫逃",
+     "surface": "broke out"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "swarm",
+     "kind": "vocab"
+    },
+    {
+     "text": "broke out",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1567.2,
+   "end": 1571.64,
+   "aligned": 1
+  },
+  {
+   "en": "There's been some similar incidents with Anthropic models.",
+   "p": 8,
+   "i": 84,
+   "zh": "Anthropic 的模型也發生過一些類似的事件。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "similar incidents",
+     "zh": "類似事件"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "similar incidents",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1571.68,
+   "end": 1574.68,
+   "aligned": 1
+  },
+  {
+   "en": "What makes you confident that it's safe to hand over an increasing share of AI's development to systems that we don't understand and can't properly control?",
+   "p": 8,
+   "i": 85,
+   "zh": "是什麼讓你有信心，把越來越大比例的 AI 研發，交給我們不了解、也無法妥善控制的系統是安全的？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "hand over",
+     "zh": "交出；移交"
+    },
+    {
+     "term": "properly control",
+     "zh": "妥善控制"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "hand over",
+     "kind": "phrase"
+    },
+    {
+     "text": "properly control",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1575.12,
+   "end": 1584.85,
+   "aligned": 1
+  },
+  {
+   "en": "Well, just to be clear, nothing Anthropic has faced is, anywhere on the same planet as the OpenAI Hugging Face incident what really happened?",
+   "p": 8,
+   "i": 86,
+   "zh": "首先要說清楚，Anthropic 遇到的任何事，都和 OpenAI／Hugging Face 事件完全不在同一個等級。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "on the same planet as",
+     "zh": "（比喻）和…在同一等級"
+    },
+    {
+     "term": "to be clear",
+     "zh": "要說清楚的是"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "to be clear",
+     "kind": "phrase"
+    },
+    {
+     "text": "on the same planet as",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1584.8,
+   "end": 1594.4,
+   "aligned": 1
+  },
+  {
+   "en": "Well, I can't speculate as to that, but look, we built this.",
+   "p": 8,
+   "i": 87,
+   "zh": "我無法對那件事推測，但是我們打造了這個……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "speculate",
+     "zh": "推測"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "speculate",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1595.06,
+   "end": 1599.33,
+   "aligned": 1
+  },
+  {
+   "en": "We built Well, I can speculate on the Anthropic side.",
+   "p": 8,
+   "i": 88,
+   "zh": "我們打造了……嗯，我可以就 Anthropic 這邊來推測。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 1599.22,
+   "end": 1602.41,
+   "aligned": 1
+  },
+  {
+   "en": "I can't talk about what's going on at any other company.",
+   "p": 8,
+   "i": 89,
+   "zh": "我無法談論任何其他公司的狀況。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 1602.27,
+   "end": 1604.72,
+   "aligned": 1
+  },
+  {
+   "en": "I think we already have a better track record, but I don't think that's enough.",
+   "p": 9,
+   "i": 90,
+   "zh": "我認為我們的紀錄已經比較好，但這還不夠。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "track record",
+     "zh": "過往紀錄；實績"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "track record",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1690.35,
+   "end": 1693.44,
+   "aligned": 1
+  },
+  {
+   "en": "I think as the models get more powerful, the stakes get higher, and so you know we need to raise the standards even higher.",
+   "p": 9,
+   "i": 91,
+   "zh": "我認為隨著模型越來越強大，風險也越來越高，所以我們需要把標準提得更高。",
+   "grammar": "as…, …＝隨著…",
+   "vocab": [
+    {
+     "term": "raise the standards",
+     "zh": "提高標準"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as the models get more powerful, the stakes get higher",
+     "kind": "grammar"
+    },
+    {
+     "text": "raise the standards",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1693.36,
+   "end": 1699.64,
+   "aligned": 1
+  },
+  {
+   "en": "And this is why I put in this, second \"Pacing the Frontier\" essay, where I said our next generation of models, we've delayed them by six weeks, which doesn't sound like a lot, but it's an eternity in AI worlds, right?",
+   "p": 9,
+   "i": 92,
+   "zh": "這就是我寫第二篇〈為前沿放慢腳步〉文章的原因，我說下一代模型延後了六週，聽起來不多，但在 AI 的世界裡是永恆。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "an eternity",
+     "zh": "永恆；漫長的時間"
+    },
+    {
+     "term": "delay",
+     "zh": "延後",
+     "surface": "delayed"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "delayed",
+     "kind": "vocab"
+    },
+    {
+     "text": "an eternity",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1699.45,
+   "end": 1710.55,
+   "aligned": 1
+  },
+  {
+   "en": "That's giving up a huge advantage.",
+   "p": 9,
+   "i": 93,
+   "zh": "那等於放棄一大優勢。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "give up",
+     "zh": "放棄",
+     "surface": "giving up"
+    },
+    {
+     "term": "advantage",
+     "zh": "優勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "giving up",
+     "kind": "phrase"
+    },
+    {
+     "text": "advantage",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1710.38,
+   "end": 1711.92,
+   "aligned": 1
+  },
+  {
+   "en": "We delayed them so that we can put in place better alignment measures, better alignment research, and better security to protect our models from being stolen by others who.",
+   "p": 9,
+   "i": 94,
+   "zh": "我們延後它們，是為了能落實更好的對齊措施、更好的對齊研究，以及更好的安全，保護我們的模型不被他人竊取。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "put in place",
+     "zh": "落實；建立"
+    },
+    {
+     "term": "stolen",
+     "zh": "被偷竊"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "put in place",
+     "kind": "phrase"
+    },
+    {
+     "text": "stolen",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1711.94,
+   "end": 1723.21,
+   "aligned": 1
+  },
+  {
+   "en": "Who may not have as good alignment technology as we do, and we're just going to keep raising the bar.",
+   "p": 9,
+   "i": 95,
+   "zh": "那些人的對齊技術可能沒有我們好，而我們會持續提高標準。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "raise the bar",
+     "zh": "提高門檻",
+     "surface": "raising the bar"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "raising the bar",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1723.17,
+   "end": 1729.36,
+   "aligned": 1
+  },
+  {
+   "en": "But you are humans that's right.",
+   "p": 9,
+   "i": 96,
+   "zh": "但你們是人，沒錯。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 1730.26,
+   "end": 1732.11,
+   "aligned": 1
+  },
+  {
+   "en": "You've talked about powerful AI that may come as early as next year as quote a country of geniuses in a data center.",
+   "p": 9,
+   "i": 97,
+   "zh": "你說過，強大的 AI 最早可能明年出現，也就是所謂「資料中心裡的天才之國」。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a country of geniuses in a data center",
+     "zh": "資料中心裡的天才之國（Amodei 的比喻）"
+    },
+    {
+     "term": "as early as",
+     "zh": "最早在…"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as early as",
+     "kind": "phrase"
+    },
+    {
+     "text": "a country of geniuses in a data center",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1732,
+   "end": 1739.68,
+   "aligned": 1
+  },
+  {
+   "en": "How do you control something that can work faster than you, that is smarter than you, that can find zero day flaws in all the world's commonly used software?",
+   "p": 9,
+   "i": 98,
+   "zh": "你要如何控制一個比你快、比你聰明、還能找出全世界常用軟體中零時差漏洞的東西？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "zero day flaws",
+     "zh": "零時差漏洞"
+    },
+    {
+     "term": "commonly used",
+     "zh": "常用的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "zero day flaws",
+     "kind": "phrase"
+    },
+    {
+     "text": "commonly used",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1740.48,
+   "end": 1749.72,
+   "aligned": 1
+  },
+  {
+   "en": "So it's a matter of how you build it, right?",
+   "p": 9,
+   "i": 99,
+   "zh": "這取決於你怎麼打造它，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a matter of how",
+     "zh": "取決於如何…@@it's a matter of how you build it"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "a matter of how",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1749.79,
+   "end": 1752.56,
+   "aligned": 1
+  },
+  {
+   "en": "Where you know I am worried about the technology being built more so by others than you know in ways that it's hard to control.",
+   "p": 9,
+   "i": 100,
+   "zh": "我擔心的是這項技術更多是由別人打造，而且是以難以控制的方式。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in ways that",
+     "zh": "以…的方式"
+    },
+    {
+     "term": "worried about",
+     "zh": "擔心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "worried about",
+     "kind": "phrase"
+    },
+    {
+     "text": "in ways that",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1752.8,
+   "end": 1763.58,
+   "aligned": 1
+  },
+  {
+   "en": "But actually you know you can build very smart things in a way that they serve humans and do what humans want them to do.",
+   "p": 9,
+   "i": 101,
+   "zh": "但實際上，你可以用讓它們服務人類、做人類想要它們做的事的方式，來打造很聰明的東西。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "serve humans",
+     "zh": "為人類服務"
+    },
+    {
+     "term": "in a way that…",
+     "zh": "以…的方式",
+     "surface": "in a way that"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in a way that",
+     "kind": "phrase"
+    },
+    {
+     "text": "serve humans",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1763.48,
+   "end": 1772.08,
+   "aligned": 1
+  },
+  {
+   "en": "The argument has not been that the technology is inevitable.",
+   "p": 10,
+   "i": 102,
+   "zh": "我們的論點從來不是這項技術不可避免。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "inevitable",
+     "zh": "不可避免的"
+    },
+    {
+     "term": "argument",
+     "zh": "論點"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "argument",
+     "kind": "vocab"
+    },
+    {
+     "text": "inevitable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1978.07,
+   "end": 1980.82,
+   "aligned": 1
+  },
+  {
+   "en": "The argument has been we look at the next generation of the technology and we say can we build this next generation safely.",
+   "p": 10,
+   "i": 103,
+   "zh": "我們的論點是：看著下一代技術時，我們問自己，能否安全地打造下一代。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "next generation",
+     "zh": "下一代"
+    },
+    {
+     "term": "safely",
+     "zh": "安全地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "next generation",
+     "kind": "phrase"
+    },
+    {
+     "text": "safely",
+     "kind": "vocab"
+    }
+   ],
+   "start": 1980.78,
+   "end": 1988.32,
+   "aligned": 1
+  },
+  {
+   "en": "And sometimes the answer has been yes there's no issue I just think there were you know there were no safety issues 10 years ago and now we've gotten to a point where the answer is yes.",
+   "p": 10,
+   "i": 104,
+   "zh": "有時候答案是可以，沒有問題；十年前沒有安全問題，而現在我們走到一個答案是「可以」的階段。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "safety issues",
+     "zh": "安全問題"
+    },
+    {
+     "term": "get to a point where",
+     "zh": "走到…的階段@@we've gotten to a point where the answer is yes",
+     "surface": "gotten to a point where"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "safety issues",
+     "kind": "phrase"
+    },
+    {
+     "text": "gotten to a point where",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1988.32,
+   "end": 1998.24,
+   "aligned": 1
+  },
+  {
+   "en": "But we're not ready yet and so we need to wait we need to delay we need to have stronger safety measures.",
+   "p": 10,
+   "i": 105,
+   "zh": "但我們還沒準備好，所以需要等待、需要延後、需要更強的安全措施。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "delay",
+     "zh": "延後"
+    },
+    {
+     "term": "safety measures",
+     "zh": "安全措施"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "delay",
+     "kind": "vocab"
+    },
+    {
+     "text": "safety measures",
+     "kind": "phrase"
+    }
+   ],
+   "start": 1998.11,
+   "end": 2004.12,
+   "aligned": 1
+  },
+  {
+   "en": "And maybe at some point the answer will be no we should just stop we have no idea we should top and we should keep working until we have any idea how to do it and maybe we never will.",
+   "p": 10,
+   "i": 106,
+   "zh": "也許在某個時刻答案會是不行，我們就該停下來，繼續努力直到知道怎麼做，也許我們永遠做不到。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "have no idea",
+     "zh": "毫無頭緒"
+    },
+    {
+     "term": "keep working",
+     "zh": "繼續努力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have no idea",
+     "kind": "phrase"
+    },
+    {
+     "text": "keep working",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2004.13,
+   "end": 2014.4,
+   "aligned": 1
+  },
+  {
+   "en": "But you know my view here is we just we need to take things one step at a time.",
+   "p": 10,
+   "i": 107,
+   "zh": "但我的看法是，我們得一步一步來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "one step at a time",
+     "zh": "一步一步來"
+    },
+    {
+     "term": "take things",
+     "zh": "處理事情"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "take things",
+     "kind": "phrase"
+    },
+    {
+     "text": "one step at a time",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2014.56,
+   "end": 2021.38,
+   "aligned": 1
+  },
+  {
+   "en": "The role that Anthropic is playing in the broader industry now that it's on the frontier is surely in some sense showing what is possible.",
+   "p": 10,
+   "i": 108,
+   "zh": "Anthropic 如今位在前沿，所扮演的角色，在某種意義上確實是在展示什麼是可能的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the frontier",
+     "zh": "（技術）前沿"
+    },
+    {
+     "term": "in some sense",
+     "zh": "在某種意義上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the frontier",
+     "kind": "phrase"
+    },
+    {
+     "text": "in some sense",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2021.2,
+   "end": 2030.24,
+   "aligned": 1
+  },
+  {
+   "en": "Your competitors look to you and say oh these guys are using AI in AI R&D.",
+   "p": 10,
+   "i": 109,
+   "zh": "你的競爭對手看著你們說：這些人在 AI 研發中使用 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "competitors",
+     "zh": "競爭對手"
+    },
+    {
+     "term": "look to",
+     "zh": "看向；以…為榜樣"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "competitors",
+     "kind": "vocab"
+    },
+    {
+     "text": "look to",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2031.12,
+   "end": 2037.01,
+   "aligned": 1
+  },
+  {
+   "en": "They're talking about recursive self-improvement.",
+   "p": 10,
+   "i": 110,
+   "zh": "他們在談遞迴式自我改進。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "recursive self-improvement",
+     "zh": "遞迴式自我改進（AI 持續改良自己）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "recursive self-improvement",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2036.96,
+   "end": 2038.48,
+   "aligned": 1
+  },
+  {
+   "en": "Maybe we should do this too.",
+   "p": 10,
+   "i": 111,
+   "zh": "也許我們也該這樣做。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Maybe we should…",
+     "zh": "也許我們該…",
+     "surface": "Maybe we"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Maybe we",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2038.4,
+   "end": 2040.5,
+   "aligned": 1
+  },
+  {
+   "en": "OpenAI dropped Sora, its video generation system, because it used a load of compute that it needed to use to catch up with you to work on coding models.",
+   "p": 10,
+   "i": 112,
+   "zh": "OpenAI 放棄了 Sora 這個影片生成系統，因為它耗費大量運算資源，而那些資源需要用來追上你們、投入程式模型。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "video generation",
+     "zh": "影片生成"
+    },
+    {
+     "term": "compute",
+     "zh": "運算資源"
+    },
+    {
+     "term": "catch up with",
+     "zh": "追上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "video generation",
+     "kind": "phrase"
+    },
+    {
+     "text": "compute",
+     "kind": "vocab"
+    },
+    {
+     "text": "catch up with",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2040.53,
+   "end": 2048.56,
+   "aligned": 1
+  },
+  {
+   "en": "Are you concerned that even by being at the frontier and talking about the risks, you're actually encouraging the racing by others that you.",
+   "p": 10,
+   "i": 113,
+   "zh": "你是否擔心，即使只是站在前沿並談論風險，實際上也在助長別人的競賽心態？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "encourage",
+     "zh": "助長；鼓勵",
+     "surface": "encouraging"
+    },
+    {
+     "term": "racing",
+     "zh": "競賽"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "encouraging",
+     "kind": "vocab"
+    },
+    {
+     "text": "racing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2048.61,
+   "end": 2058.04,
+   "aligned": 1
+  },
+  {
+   "en": "We've, we all the way back in, five or 10 years ago, developed red teaming for, RL from human feedback and other others have copied those.",
+   "p": 11,
+   "i": 114,
+   "zh": "很久以前，大約五到十年前，我們就開發了紅隊演練和人類回饋強化學習，其他人也跟進複製。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "red teaming",
+     "zh": "紅隊演練（模擬攻擊找弱點）"
+    },
+    {
+     "term": "RL from human feedback",
+     "zh": "人類回饋強化學習"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "red teaming",
+     "kind": "phrase"
+    },
+    {
+     "text": "RL from human feedback",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2079.43,
+   "end": 2090.94,
+   "aligned": 1
+  },
+  {
+   "en": "And now we're talking about pacing the frontier, holding things back, safety cases.",
+   "p": 11,
+   "i": 115,
+   "zh": "現在我們談的是為前沿放慢腳步、暫緩推出，還有安全論證，其他人也跟著做了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "safety cases",
+     "zh": "安全論證（證明系統夠安全的文件）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "safety cases",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2090.82,
+   "end": 2096.27,
+   "vocab_unaligned": [
+    {
+     "term": "hold back",
+     "zh": "暫緩；保留",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Others have copied that as well.",
+   "p": 11,
+   "i": 116,
+   "zh": "其他人也複製了這個做法。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 2096.4,
+   "end": 2098.25,
+   "vocab_unaligned": [
+    {
+     "term": "copy",
+     "zh": "複製；模仿",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "So, so I think first we should talk about that.",
+   "p": 11,
+   "i": 117,
+   "zh": "所以我認為我們應該先談這個。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 2098.14,
+   "end": 2100.94,
+   "aligned": 1
+  },
+  {
+   "en": "Second, in terms of things like recursive self-improvement.",
+   "p": 11,
+   "i": 118,
+   "zh": "第二，至於像遞迴式自我改進這類的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in terms of",
+     "zh": "就…而言"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in terms of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2100.8,
+   "end": 2105.68,
+   "aligned": 1
+  },
+  {
+   "en": "Look, we want to document these things and we want the public to know what's happening.",
+   "p": 11,
+   "i": 119,
+   "zh": "你看，我們想把這些事記錄下來，讓大眾知道發生了什麼事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "document",
+     "zh": "記錄；以文件說明"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "document",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2105.57,
+   "end": 2109.49,
+   "aligned": 1
+  },
+  {
+   "en": "We're not talking about these things because we want people to think, there's a they're awesome and there are no downsides to them.",
+   "p": 11,
+   "i": 120,
+   "zh": "我們談這些事，不是因為想讓人覺得它們很棒、沒有缺點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "downsides",
+     "zh": "缺點"
+    },
+    {
+     "term": "awesome",
+     "zh": "很棒的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "awesome",
+     "kind": "vocab"
+    },
+    {
+     "text": "downsides",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2109.34,
+   "end": 2115.32,
+   "aligned": 1
+  },
+  {
+   "en": "We want the public to have a look at these things and say, there's costs and benefits.",
+   "p": 11,
+   "i": 121,
+   "zh": "我們希望大眾能檢視這些事，然後說：有成本，也有好處。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "costs and benefits",
+     "zh": "成本與效益"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "costs and benefits",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2115.2,
+   "end": 2119.76,
+   "aligned": 1
+  },
+  {
+   "en": "How do you feel about it?",
+   "p": 11,
+   "i": 122,
+   "zh": "你覺得如何？",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 2119.6,
+   "end": 2121.2,
+   "aligned": 1
+  },
+  {
+   "en": "You know, I think it's related to this democratic legitimacy point.",
+   "p": 11,
+   "i": 123,
+   "zh": "我認為這和民主正當性這點有關。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "democratic legitimacy",
+     "zh": "民主正當性"
+    },
+    {
+     "term": "related to",
+     "zh": "與…有關"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "related to",
+     "kind": "phrase"
+    },
+    {
+     "text": "democratic legitimacy",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2121.04,
+   "end": 2123.79,
+   "aligned": 1
+  },
+  {
+   "en": "We want people to be aware of what we're doing and hold us to account and we want to kind of make our own decisions here, right?",
+   "p": 11,
+   "i": 124,
+   "zh": "我們希望大家知道我們在做什麼、讓我們負起責任，也希望能自己做決定，對吧？",
+   "grammar": "hold us to account=要求我們負責",
+   "vocab": [
+    {
+     "term": "be aware of",
+     "zh": "意識到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "be aware of",
+     "kind": "phrase"
+    },
+    {
+     "text": "hold us to account",
+     "kind": "grammar"
+    }
+   ],
+   "start": 2123.8,
+   "end": 2132.95,
+   "aligned": 1
+  },
+  {
+   "en": "We after recursive self-improvement, we've been thinking about this is, I wouldn't think of this as something we just decided to do.",
+   "p": 11,
+   "i": 125,
+   "zh": "關於遞迴式自我改進，我們思考過，我不會說這是我們隨便決定要做的事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "decided",
+     "zh": "決定"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "decided",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2132.84,
+   "end": 2139.82,
+   "aligned": 1
+  },
+  {
+   "en": "You mentioned that Anthropic is delaying the training of its next frontier model until January to improve security measures.",
+   "p": 12,
+   "i": 126,
+   "zh": "你提到 Anthropic 正在延後下一個前沿模型的訓練到一月，以改善安全措施。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "security measures",
+     "zh": "安全措施"
+    },
+    {
+     "term": "training",
+     "zh": "訓練"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "training",
+     "kind": "vocab"
+    },
+    {
+     "text": "security measures",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2182.84,
+   "end": 2190.24,
+   "aligned": 1
+  },
+  {
+   "en": "Your adviser, brother-in-law as well, Holden Karnofsky, wrote earlier this year that he doesn't see a path to strengthening model weights from the exfiltration by state actors until after RSI has already begun.",
+   "p": 12,
+   "i": 127,
+   "zh": "你的顧問、也是姊夫的 Holden Karnofsky 今年稍早寫道，他看不到一條路能在 RSI 開始之前，就強化模型權重、防止國家級行為者竊取。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "model weights",
+     "zh": "模型權重"
+    },
+    {
+     "term": "exfiltration",
+     "zh": "（資料）外洩；被竊取"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "model weights",
+     "kind": "phrase"
+    },
+    {
+     "text": "exfiltration",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2190.48,
+   "end": 2205.93,
+   "aligned": 1
+  },
+  {
+   "en": "At least two years I think was his framing.",
+   "p": 12,
+   "i": 128,
+   "zh": "我想他的說法是至少兩年。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "framing",
+     "zh": "說法；框架"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "framing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2205.8,
+   "end": 2208.44,
+   "aligned": 1
+  },
+  {
+   "en": "Do you think that your model weights will be secure by the time you restart your training run?",
+   "p": 12,
+   "i": 129,
+   "zh": "你認為到你重啟訓練的時候，你們的模型權重會夠安全嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "restart",
+     "zh": "重新啟動"
+    },
+    {
+     "term": "secure",
+     "zh": "安全的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "secure",
+     "kind": "vocab"
+    },
+    {
+     "text": "restart",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2208.32,
+   "end": 2213.12,
+   "aligned": 1
+  },
+  {
+   "en": "So I do see a path, but it's hard because I think the path goes through using Claude itself to improve the security of Claude.",
+   "p": 12,
+   "i": 130,
+   "zh": "我確實看到一條路，但很難，因為這條路要靠 Claude 自己來提升 Claude 的安全。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "path",
+     "zh": "路徑"
+    },
+    {
+     "term": "improve the security of",
+     "zh": "提升…的安全"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "path",
+     "kind": "vocab"
+    },
+    {
+     "text": "improve the security of",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2213.04,
+   "end": 2223.28,
+   "aligned": 1
+  },
+  {
+   "en": "Like with finding security vulnerabilities, like with coding in general, like with biology both the static and dynamic, components of cyber defense are areas where Claude has been extremely helpful, and every new version of Claude is more helpful.",
+   "p": 12,
+   "i": 131,
+   "zh": "例如找出安全漏洞、寫程式，以及生物學，網路防禦的靜態與動態部分，都是 Claude 幫助極大的領域，而且每個新版本的 Claude 都更有幫助。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "security vulnerabilities",
+     "zh": "安全漏洞"
+    },
+    {
+     "term": "extremely helpful",
+     "zh": "極有幫助"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "security vulnerabilities",
+     "kind": "phrase"
+    },
+    {
+     "text": "extremely helpful",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2223.36,
+   "end": 2242.48,
+   "aligned": 1
+  },
+  {
+   "en": "And so there's a dilemma of every new version of Claude we make is better at defending, but of course it's also more valuable to steal.",
+   "p": 12,
+   "i": 132,
+   "zh": "所以有一個兩難：我們做出的每個新版本 Claude 都更擅長防禦，但當然也更值得被偷。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "dilemma",
+     "zh": "兩難"
+    },
+    {
+     "term": "valuable",
+     "zh": "有價值的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "dilemma",
+     "kind": "vocab"
+    },
+    {
+     "text": "valuable",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2242.39,
+   "end": 2249.9,
+   "aligned": 1
+  },
+  {
+   "en": "And so we decided that, our current generation of models is a good balance between these for now.",
+   "p": 12,
+   "i": 133,
+   "zh": "所以我們決定，我們目前這一代模型，暫時是個不錯的平衡。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "a good balance",
+     "zh": "良好的平衡"
+    },
+    {
+     "term": "generation",
+     "zh": "世代"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "generation",
+     "kind": "vocab"
+    },
+    {
+     "text": "a good balance",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2249.8,
+   "end": 2257.49,
+   "aligned": 1
+  },
+  {
+   "en": "We have a lot of ability to defend, but we don't yet want to make the next model.",
+   "p": 12,
+   "i": 134,
+   "zh": "我們有很多防禦能力，但還不想做出下一個模型。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "defend",
+     "zh": "防禦"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "defend",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2257.31,
+   "end": 2261.14,
+   "aligned": 1
+  },
+  {
+   "en": "So what we're going to do is take a step up in security and then build the next model and then use that to take another big step up in security.",
+   "p": 12,
+   "i": 135,
+   "zh": "所以我們要做的是先把安全提升一大步，再打造下一個模型，然後用它再把安全提升一大步。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "step up in security",
+     "zh": "安全等級的提升"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "step up in security",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2260.95,
+   "end": 2269.35,
+   "vocab_unaligned": [
+    {
+     "term": "take a step up",
+     "zh": "往上提升一步",
+     "reason": "covered",
+     "by": "step up in security"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "So the next model won't necessarily be secure from statebacked thread actors.",
+   "p": 12,
+   "i": 136,
+   "zh": "所以下一個模型不一定能抵禦國家支持的威脅行為者。",
+   "grammar": "",
+   "vocab": [],
+   "keywords": [],
+   "start": 2269.16,
+   "end": 2273.14,
+   "vocab_unaligned": [
+    {
+     "term": "state-backed",
+     "zh": "國家支持的",
+     "reason": "not_in_sentence"
+    },
+    {
+     "term": "threat actors",
+     "zh": "威脅行為者",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Have you also paused the R&D work that you do to make the next training run as efficient, as powerful as possible?",
+   "p": 13,
+   "i": 137,
+   "zh": "你們是否也暫停了讓下一次訓練盡可能高效、強大的研發工作？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "paused",
+     "zh": "暫停"
+    },
+    {
+     "term": "R&D",
+     "zh": "研發"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "paused",
+     "kind": "vocab"
+    },
+    {
+     "text": "R&D",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2361.31,
+   "end": 2369.22,
+   "aligned": 1
+  },
+  {
+   "en": "We're continuing to do R&D work.",
+   "p": 13,
+   "i": 138,
+   "zh": "我們仍在持續做研發工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "continue",
+     "zh": "繼續",
+     "surface": "continuing"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "continuing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2369.58,
+   "end": 2372.26,
+   "aligned": 1
+  },
+  {
+   "en": "We're considering whether at the next stage or if the delay goes on for longer, we should also pause the we should also pause the R&D work.",
+   "p": 13,
+   "i": 139,
+   "zh": "我們正在考慮，在下一階段，或延後更久的話，是否也要暫停研發工作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "consider",
+     "zh": "考慮",
+     "surface": "considering"
+    },
+    {
+     "term": "the delay goes on",
+     "zh": "延後持續下去"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "considering",
+     "kind": "vocab"
+    },
+    {
+     "text": "the delay goes on",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2372.24,
+   "end": 2382,
+   "aligned": 1
+  },
+  {
+   "en": "Our sense is that right now the actual model weights are more valuable than the what we call compute multipliers that we're developing and there's a lot of things inside the company about how easy it is to steal one and the other.",
+   "p": 13,
+   "i": 140,
+   "zh": "我們的看法是，現在實際的模型權重，比我們正在發展的所謂「運算倍增器」更有價值，而且公司內部有很多考量，關於偷走其中一種比偷另一種容易多少。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "compute multipliers",
+     "zh": "運算倍增器（提升運算效率的技術）"
+    },
+    {
+     "term": "steal",
+     "zh": "竊取"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "compute multipliers",
+     "kind": "phrase"
+    },
+    {
+     "text": "steal",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2381.92,
+   "end": 2395.67,
+   "aligned": 1
+  },
+  {
+   "en": "So you know we've made this particular choice based on the details of what is inside the company but generally these things may change over time and you know the range of activities that we're concerned about is generally increasing over time.",
+   "p": 13,
+   "i": 141,
+   "zh": "所以我們依據公司內部的細節做了這個選擇，但這些事可能隨時間改變，而我們關切的活動範圍通常也會隨時間增加。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "based on",
+     "zh": "根據"
+    },
+    {
+     "term": "range",
+     "zh": "範圍"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "based on",
+     "kind": "phrase"
+    },
+    {
+     "text": "range",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2395.57,
+   "end": 2409.81,
+   "aligned": 1
+  },
+  {
+   "en": "But if you continue to do this efficiency work the compute multipliers and then you do a training run in January instead you surely haven't slowed yourself down.",
+   "p": 13,
+   "i": 142,
+   "zh": "但如果你繼續做效率研究，也就是運算倍增器，然後改在一月進行訓練，你顯然沒有慢下來。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "efficiency work",
+     "zh": "效率相關研究"
+    },
+    {
+     "term": "surely",
+     "zh": "想必；顯然"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "efficiency work",
+     "kind": "phrase"
+    },
+    {
+     "text": "surely",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2410.32,
+   "end": 2420.93,
+   "aligned": 1
+  },
+  {
+   "en": "No, we absolutely have slowed ourselves down.",
+   "p": 13,
+   "i": 143,
+   "zh": "不，我們確實慢下來了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "absolutely",
+     "zh": "絕對地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "absolutely",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2421.04,
+   "end": 2423.2,
+   "aligned": 1
+  },
+  {
+   "en": "Because it's it still takes longer to train the model, right?",
+   "p": 13,
+   "i": 144,
+   "zh": "因為訓練模型仍然需要更長的時間，對吧？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "train the model",
+     "zh": "訓練模型"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "train the model",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2423.11,
+   "end": 2426.82,
+   "aligned": 1
+  },
+  {
+   "en": "You make up a little of the time, but you don't make up anywhere near all of the time.",
+   "p": 13,
+   "i": 145,
+   "zh": "你能補回一點時間，但遠遠補不回全部。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "make up",
+     "zh": "彌補"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "make up",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2426.65,
+   "end": 2432.2,
+   "aligned": 1
+  },
+  {
+   "en": "When you don't use compute to train models, you end up further behind than if you did use compute to train models.",
+   "p": 13,
+   "i": 146,
+   "zh": "當你不使用運算資源來訓練模型，最後會比有使用的情況落後更多。",
+   "grammar": "end up＋形容詞比較級＝最後變得更…",
+   "vocab": [
+    {
+     "term": "further behind",
+     "zh": "落後更多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "further behind",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2432.03,
+   "end": 2438.88,
+   "aligned": 1
+  },
+  {
+   "en": "That's basically always true.",
+   "p": 13,
+   "i": 147,
+   "zh": "基本上一直都是如此。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "basically",
+     "zh": "基本上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "basically",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2438.72,
+   "end": 2440.56,
+   "aligned": 1
+  },
+  {
+   "en": "Sam Altman raised the possibility in October that in order to properly pace the frontier that the all these AI companies should merge into one single entity.",
+   "p": 13,
+   "i": 148,
+   "zh": "Sam Altman 十月提出一個可能性：為了適當地調節前沿的步調，所有這些 AI 公司應該合併成一個單一實體。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "raise the possibility",
+     "zh": "提出…的可能性",
+     "surface": "raised the possibility"
+    },
+    {
+     "term": "merge into",
+     "zh": "合併成"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "raised the possibility",
+     "kind": "phrase"
+    },
+    {
+     "text": "merge into",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2441.28,
+   "end": 2450.35,
+   "aligned": 1
+  },
+  {
+   "en": "You mentioned compute commitments there that's right.",
+   "p": 14,
+   "i": 149,
+   "zh": "你提到運算承諾，沒錯。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "compute commitments",
+     "zh": "運算資源承諾（預先採購）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "compute commitments",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2655.83,
+   "end": 2658.17,
+   "aligned": 1
+  },
+  {
+   "en": "Anthropic has $900 billion dollars of compute commitments.",
+   "p": 14,
+   "i": 150,
+   "zh": "Anthropic 有 9,000 億美元的運算承諾。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "billion",
+     "zh": "十億"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "billion",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2658.18,
+   "end": 2661.2,
+   "aligned": 1
+  },
+  {
+   "en": "And what that means is you've paid in advance for compute that you want to use one year, two years in the future.",
+   "p": 14,
+   "i": 151,
+   "zh": "這意味著你預先為一、兩年後想用的運算資源付了款。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "pay in advance",
+     "zh": "預先付款",
+     "surface": "paid in advance"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "paid in advance",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2661.12,
+   "end": 2668.3,
+   "aligned": 1
+  },
+  {
+   "en": "You need to pay that money regardless of whether you're going to use it to train next generation models or not.",
+   "p": 14,
+   "i": 152,
+   "zh": "不管你是不是要用它訓練下一代模型，這筆錢都得付。",
+   "grammar": "regardless of whether…＝不論是否…",
+   "vocab": [
+    {
+     "term": "next generation models",
+     "zh": "下一代模型"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "regardless of whether you're going to use it",
+     "kind": "grammar"
+    },
+    {
+     "text": "next generation models",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2668.24,
+   "end": 2672.96,
+   "aligned": 1
+  },
+  {
+   "en": "Doesn't that turn it into a train with too much momentum to stop?",
+   "p": 14,
+   "i": 153,
+   "zh": "這不就變成一列動能太大、停不下來的火車嗎？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "momentum",
+     "zh": "動能；慣性"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "momentum",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2672.88,
+   "end": 2677.42,
+   "aligned": 1
+  },
+  {
+   "en": "You've talked about in the past surely slowing down, but this $900 billion is a very different.",
+   "p": 14,
+   "i": 154,
+   "zh": "你過去談過會放慢腳步，但這 9,000 億美元就非常不一樣了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "slowing down",
+     "zh": "放慢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "slowing down",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2677.58,
+   "end": 2682.2,
+   "aligned": 1
+  },
+  {
+   "en": "It's not as hard as you think because that 900 billion is over a large number of years.",
+   "p": 14,
+   "i": 155,
+   "zh": "沒有你想的那麼難，因為這 9,000 億是分散在很多年裡的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "over a large number of years",
+     "zh": "在許多年之間"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "over a large number of years",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2682.16,
+   "end": 2686.78,
+   "aligned": 1
+  },
+  {
+   "en": "And so, if you look at the amount of revenue that we have right now and I guess I can't talk about that anymore, but.",
+   "p": 14,
+   "i": 156,
+   "zh": "如果你看我們現在的營收，我想我不能再多談這個，但是……",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "revenue",
+     "zh": "營收"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "revenue",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2686.69,
+   "end": 2694.93,
+   "aligned": 1
+  },
+  {
+   "en": "You say you were going to, look at the things we reported in our S1.",
+   "p": 14,
+   "i": 157,
+   "zh": "你說你們會看，看我們在 S-1（上市申請文件）中揭露的資料。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "S1",
+     "zh": "S-1（美國公開上市申請文件）"
+    },
+    {
+     "term": "report",
+     "zh": "（公開）揭露",
+     "surface": "reported"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "reported",
+     "kind": "vocab"
+    },
+    {
+     "text": "S1",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2694.8,
+   "end": 2701.9,
+   "aligned": 1
+  },
+  {
+   "en": "It doesn't take the revenue doesn't have to get all that much larger for it to be actually quite easy to pay those things off.",
+   "p": 14,
+   "i": 158,
+   "zh": "營收不用成長太多，就足以輕易還清這些承諾。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "doesn't take…to",
+     "zh": "不需要…就能",
+     "surface": "doesn't take"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "doesn't take",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2701.92,
+   "end": 2711.6,
+   "vocab_unaligned": [
+    {
+     "term": "pay off",
+     "zh": "還清；償付",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "Even if we never released any models from now to forever, the technology has only diffused a tiny amount of where it could.",
+   "p": 14,
+   "i": 159,
+   "zh": "即使我們從現在到永遠都不再發布任何模型，這項技術也只擴散了它潛力的一小部分。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "diffuse",
+     "zh": "擴散；普及",
+     "surface": "diffused"
+    },
+    {
+     "term": "a tiny amount",
+     "zh": "極小的量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "diffused",
+     "kind": "vocab"
+    },
+    {
+     "text": "a tiny amount",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2711.67,
+   "end": 2724.32,
+   "aligned": 1
+  },
+  {
+   "en": "There are enterprises all over the world that just looking at today's models, just looking at a Fable 5.2 or an Opus 5.5 that are not using that nearly as much as they could.",
+   "p": 14,
+   "i": 160,
+   "zh": "世界各地有許多企業，光看現在的模型，例如 Fable 5.2 或 Opus 5.5，使用程度遠不及它們能做到的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "enterprises",
+     "zh": "企業"
+    },
+    {
+     "term": "nearly as much as",
+     "zh": "幾乎一樣多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "enterprises",
+     "kind": "vocab"
+    },
+    {
+     "text": "nearly as much as",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2724.26,
+   "end": 2735.75,
+   "aligned": 1
+  },
+  {
+   "en": "There are customers that use our models 10 times more or 100 times more than other customers.",
+   "p": 14,
+   "i": 161,
+   "zh": "有些客戶使用我們模型的量，是其他客戶的 10 倍甚至 100 倍。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "customers",
+     "zh": "客戶"
+    },
+    {
+     "term": "10 times more",
+     "zh": "10 倍多"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "customers",
+     "kind": "vocab"
+    },
+    {
+     "text": "10 times more",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2735.54,
+   "end": 2741.03,
+   "aligned": 1
+  },
+  {
+   "en": "And so my view is that the economics of this make sense even if we were never to release another model.",
+   "p": 14,
+   "i": 162,
+   "zh": "所以我的看法是，即使我們永遠不再發布另一個模型，這門生意的經濟模型也說得通。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "make sense",
+     "zh": "說得通"
+    },
+    {
+     "term": "economics",
+     "zh": "經濟效益；商業模式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "economics",
+     "kind": "vocab"
+    },
+    {
+     "text": "make sense",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2741.09,
+   "end": 2747.54,
+   "aligned": 1
+  },
+  {
+   "en": "So we could be fine I think or at least we would have a very good chance of being fine even if we never released another model because we plan conservatively.",
+   "p": 14,
+   "i": 163,
+   "zh": "所以我想我們會沒事，或至少很有機會沒事，即使永遠不再發布模型，因為我們的規劃很保守。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "plan conservatively",
+     "zh": "保守規劃"
+    },
+    {
+     "term": "have a good chance",
+     "zh": "很有機會",
+     "surface": "have a very good chance"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "have a very good chance",
+     "kind": "phrase"
+    },
+    {
+     "text": "plan conservatively",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2747.51,
+   "end": 2756.72,
+   "aligned": 1
+  },
+  {
+   "en": "What you said sounds like a big number but it's over many years.",
+   "p": 14,
+   "i": 164,
+   "zh": "你說的聽起來是個大數字，但它分散在許多年裡。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "sounds like",
+     "zh": "聽起來像"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sounds like",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2756.72,
+   "end": 2761.17,
+   "aligned": 1
+  },
+  {
+   "en": "But Fable 5.2 is great now because it's one of the top models, but when your competitors surpass you because of the competition, no one's going to be continuing to pay for Fable 5.2 anymore.",
+   "p": 14,
+   "i": 165,
+   "zh": "但 Fable 5.2 現在很強，因為它是頂尖模型之一；等到競爭者因為競爭而超越你，就沒人會繼續為 Fable 5.2 付費了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "surpass",
+     "zh": "超越"
+    },
+    {
+     "term": "top models",
+     "zh": "頂尖模型"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "top models",
+     "kind": "phrase"
+    },
+    {
+     "text": "surpass",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2761.51,
+   "end": 2772.68,
+   "aligned": 1
+  },
+  {
+   "en": "Well, that's well, so that part that that brings in the race and there it becomes important.",
+   "p": 14,
+   "i": 166,
+   "zh": "嗯，這就帶進了競賽的問題，這時候就變得重要了。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "the race",
+     "zh": "競賽"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the race",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2772.93,
+   "end": 2778.62,
+   "vocab_unaligned": [
+    {
+     "term": "bring in",
+     "zh": "帶入；引入",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "That's why I've talked about the need to pace the frontier for industry to work together.",
+   "p": 14,
+   "i": 167,
+   "zh": "所以我才談到需要為前沿放慢腳步，讓產業一起合作。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "work together",
+     "zh": "一起合作"
+    },
+    {
+     "term": "pace the frontier",
+     "zh": "調節前沿的步調"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pace the frontier",
+     "kind": "phrase"
+    },
+    {
+     "text": "work together",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2778.69,
+   "end": 2785.12,
+   "aligned": 1
+  },
+  {
+   "en": "Because of the problem you describe, that is also the reason that we need comprehensive AI legislation.",
+   "p": 14,
+   "i": 168,
+   "zh": "因為你描述的這個問題，也正是我們需要全面性 AI 立法的原因。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "comprehensive",
+     "zh": "全面的"
+    },
+    {
+     "term": "legislation",
+     "zh": "立法"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "comprehensive",
+     "kind": "vocab"
+    },
+    {
+     "text": "legislation",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2785.37,
+   "end": 2791.18,
+   "aligned": 1
+  },
+  {
+   "en": "If everyone has to release their models safely or you know everyone can't build beyond a certain point without making their things you know higher standard of safety.",
+   "p": 14,
+   "i": 169,
+   "zh": "如果每個人都必須安全地發布模型，或者每個人都不能超過某個界線、除非達到更高的安全標準。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "release",
+     "zh": "發布"
+    },
+    {
+     "term": "a higher standard",
+     "zh": "更高的標準",
+     "surface": "higher standard"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "release",
+     "kind": "vocab"
+    },
+    {
+     "text": "higher standard",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2791.59,
+   "end": 2803.12,
+   "aligned": 1
+  },
+  {
+   "en": "And security then we don't have this problem because the rules that require you to be safe are then imposed on all the competitors.",
+   "p": 14,
+   "i": 170,
+   "zh": "而且有安全與資安要求，那我們就沒有這個問題，因為要求你安全的規則會套用在所有競爭者身上。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "impose on",
+     "zh": "強加於；套用於",
+     "surface": "imposed on"
+    },
+    {
+     "term": "require",
+     "zh": "要求"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "require",
+     "kind": "vocab"
+    },
+    {
+     "text": "imposed on",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2803.15,
+   "end": 2811.12,
+   "aligned": 1
+  },
+  {
+   "en": "And so that's why we're pushing so hard for regulation of the technology.",
+   "p": 14,
+   "i": 171,
+   "zh": "這就是為什麼我們這麼積極地推動技術監管。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "push for",
+     "zh": "推動",
+     "surface": "pushing"
+    },
+    {
+     "term": "regulation",
+     "zh": "監管"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pushing",
+     "kind": "phrase"
+    },
+    {
+     "text": "regulation",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2810.95,
+   "end": 2814.16,
+   "aligned": 1
+  },
+  {
+   "en": "A critic would say that's very convenient if you want to sell your models for a longer time than you can under the current competitive dynamics.",
+   "p": 14,
+   "i": 172,
+   "zh": "批評者會說，如果你想在目前的競爭態勢下延長模型的銷售時間，這樣做非常方便。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "critic",
+     "zh": "批評者"
+    },
+    {
+     "term": "convenient",
+     "zh": "方便的；對自己有利的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "critic",
+     "kind": "vocab"
+    },
+    {
+     "text": "convenient",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2814.22,
+   "end": 2822.24,
+   "aligned": 1
+  },
+  {
+   "en": "Well, look, just to be clear, the way to do the best possible as a business in this industry is to produce models that are as capable as possible, right? we see that.",
+   "p": 14,
+   "i": 173,
+   "zh": "你看，要說清楚的是，這個產業要把生意做到最好的方法，就是做出能力越強越好的模型，對吧？我們看到了這一點。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "as capable as possible",
+     "zh": "盡可能強大"
+    },
+    {
+     "term": "the best possible",
+     "zh": "盡可能最好的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the best possible",
+     "kind": "phrase"
+    },
+    {
+     "text": "as capable as possible",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2822.24,
+   "end": 2837.52,
+   "aligned": 1
+  },
+  {
+   "en": "Unless there's a law preventing you from doing that.",
+   "p": 14,
+   "i": 174,
+   "zh": "除非有法律阻止你這麼做。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "prevent",
+     "zh": "阻止",
+     "surface": "preventing"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "preventing",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2837.58,
+   "end": 2839.76,
+   "aligned": 1
+  },
+  {
+   "en": "So, so, so I would expect a law that says you have to go slower in terms of releasing more intelligent models to economically impede people across the industry.",
+   "p": 14,
+   "i": 175,
+   "zh": "所以我預期有一條法律，要求你在發布更聰明的模型時必須放慢，這會在經濟上阻礙整個產業的人。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "impede",
+     "zh": "阻礙"
+    },
+    {
+     "term": "economically",
+     "zh": "在經濟上"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "economically",
+     "kind": "vocab"
+    },
+    {
+     "text": "impede",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2840.93,
+   "end": 2855.47,
+   "aligned": 1
+  },
+  {
+   "en": "You have written at length about wanting to make sure that democracies reach powerful AI first.",
+   "p": 14,
+   "i": 176,
+   "zh": "你曾大量撰文談到，要確保民主國家最先取得強大的 AI。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "at length",
+     "zh": "詳盡地；長篇大論地"
+    },
+    {
+     "term": "democracies",
+     "zh": "民主國家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "at length",
+     "kind": "phrase"
+    },
+    {
+     "text": "democracies",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2860,
+   "end": 2865.7,
+   "aligned": 1
+  },
+  {
+   "en": "You sell Claude to the US military.",
+   "p": 14,
+   "i": 177,
+   "zh": "你把 Claude 賣給美國軍方。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "military",
+     "zh": "軍方"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "military",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2865.63,
+   "end": 2867.95,
+   "aligned": 1
+  },
+  {
+   "en": "How many other militaries do you sell Claude to?",
+   "p": 14,
+   "i": 178,
+   "zh": "你還把 Claude 賣給多少其他軍隊？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "How many other…?",
+     "zh": "還有多少其他…？",
+     "surface": "How many other"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "How many other",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2867.84,
+   "end": 2870.72,
+   "aligned": 1
+  },
+  {
+   "en": "I don't know off hand, but our general policy is that, we sell to democracies.",
+   "p": 14,
+   "i": 179,
+   "zh": "我不確定，但我們的一般政策是只賣給民主國家。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "off hand",
+     "zh": "當場；一時之間"
+    },
+    {
+     "term": "policy",
+     "zh": "政策"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "off hand",
+     "kind": "phrase"
+    },
+    {
+     "text": "policy",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2870.82,
+   "end": 2876.64,
+   "aligned": 1
+  },
+  {
+   "en": "You don't know how many militaries you sell your powerful AI systems to?",
+   "p": 14,
+   "i": 180,
+   "zh": "你不知道你把強大的 AI 系統賣給了多少軍隊？",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "AI systems",
+     "zh": "AI 系統"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AI systems",
+     "kind": "phrase"
+    }
+   ],
+   "start": 2877.06,
+   "end": 2880.88,
+   "aligned": 1
+  },
+  {
+   "en": "I don't have a list of the customers in front of us, but I do know our policies and our general policies are that, we look carefully at what the countries do.",
+   "p": 14,
+   "i": 181,
+   "zh": "我手邊沒有客戶名單，但我知道我們的政策：我們會仔細審視各國的作為。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "in front of us",
+     "zh": "在我們面前（手邊）"
+    },
+    {
+     "term": "carefully",
+     "zh": "仔細地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "in front of us",
+     "kind": "phrase"
+    },
+    {
+     "text": "carefully",
+     "kind": "vocab"
+    }
+   ],
+   "start": 2881,
+   "end": 2893.8,
+   "aligned": 1
+  },
+  {
+   "en": "What I just said is not that we want to wipe the CCP off the map?",
+   "p": 15,
+   "i": 182,
+   "zh": "我剛才說的並不是我們想把中共從地圖上抹去，不是這樣的。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "CCP",
+     "zh": "中國共產黨"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "CCP",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3047.98,
+   "end": 3051.14,
+   "vocab_unaligned": [
+    {
+     "term": "wipe…off the map",
+     "zh": "從地圖上抹去",
+     "reason": "not_in_sentence"
+    }
+   ],
+   "aligned": 1
+  },
+  {
+   "en": "What I what you know what I said is we might give the technology to everyone but it allows democracies to set the terms.",
+   "p": 15,
+   "i": 183,
+   "zh": "我說的是，我們可能把這項技術提供給所有人，但這讓民主國家能夠制定規則。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "set the terms",
+     "zh": "制定條件；訂下規則"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "set the terms",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3050.94,
+   "end": 3057.84,
+   "aligned": 1
+  },
+  {
+   "en": "What I think we do want to prevent is incredibly deep repression of you know incredibly deep human rights abuses and incredibly deep repression of you know billions of human beings by you know by deeply authoritarian governments.",
+   "p": 15,
+   "i": 184,
+   "zh": "我們想防止的，是極其深層的壓迫、極其嚴重的人權侵害，也就是由高度威權的政府對數十億人施行的壓迫。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "repression",
+     "zh": "壓迫"
+    },
+    {
+     "term": "authoritarian",
+     "zh": "威權的"
+    },
+    {
+     "term": "human rights abuses",
+     "zh": "人權侵害"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "repression",
+     "kind": "vocab"
+    },
+    {
+     "text": "human rights abuses",
+     "kind": "phrase"
+    },
+    {
+     "text": "authoritarian",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3057.68,
+   "end": 3071.04,
+   "aligned": 1
+  },
+  {
+   "en": "You know, you look at what's happened in Hong Kong, you look at what's happened to the Uyghurs, we don't think about what will happen if that is augmented with powerful AI.",
+   "p": 15,
+   "i": 185,
+   "zh": "你看看香港發生的事、看看維吾爾人遭遇的事，我們不敢想像如果再加上強大的 AI 會發生什麼事。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "Uyghurs",
+     "zh": "維吾爾人"
+    },
+    {
+     "term": "augment",
+     "zh": "增強",
+     "surface": "augmented"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Uyghurs",
+     "kind": "vocab"
+    },
+    {
+     "text": "augmented",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3070.86,
+   "end": 3080.89,
+   "aligned": 1
+  },
+  {
+   "en": "So, we can't prevent every abuse, but we want to make sure that democracies are in a position where they have the upper hand.",
+   "p": 15,
+   "i": 186,
+   "zh": "所以我們無法防止每一件濫權，但我們希望確保民主國家占有上風。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "have the upper hand",
+     "zh": "占上風"
+    },
+    {
+     "term": "abuse",
+     "zh": "濫權"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "abuse",
+     "kind": "vocab"
+    },
+    {
+     "text": "have the upper hand",
+     "kind": "phrase"
+    }
+   ],
+   "start": 3080.92,
+   "end": 3090.05,
+   "aligned": 1
+  },
+  {
+   "en": "And they can hope to set the terms of how the technology is used and, prevent some of these incredibly deep abuses.",
+   "p": 15,
+   "i": 187,
+   "zh": "這樣他們才有可能制定這項技術的使用規則，並防止一些極其嚴重的濫用。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "prevent",
+     "zh": "防止"
+    },
+    {
+     "term": "terms",
+     "zh": "條件；規則"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "terms",
+     "kind": "vocab"
+    },
+    {
+     "text": "prevent",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3089.9,
+   "end": 3097.96,
+   "aligned": 1
+  },
+  {
+   "en": "AI is not a weapon it's a tool.",
+   "p": 15,
+   "i": 188,
+   "zh": "AI 不是武器，它是工具。",
+   "grammar": "",
+   "vocab": [
+    {
+     "term": "weapon",
+     "zh": "武器"
+    },
+    {
+     "term": "tool",
+     "zh": "工具"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "weapon",
+     "kind": "vocab"
+    },
+    {
+     "text": "tool",
+     "kind": "vocab"
+    }
+   ],
+   "start": 3105.99,
+   "end": 3108.02,
+   "aligned": 1
+  }
+ ],
+ "ai_pending": 0
+}
