@@ -8,7 +8,7 @@
  "link": "https://podcasts.apple.com/tw/podcast/squawk-on-the-street/id1475116211",
  "apple": "",
  "created": "2026-12-11T18:08:41+08:00",
- "notice": "有 1 批句子的 AI 解釋失敗，可重新處理。 AI 免費額度用完：還有 30 句沒有翻譯與解釋，已標記為待補，額度恢復後的每日更新會自動接著做。",
+ "notice": "",
  "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/75b5b474-960e-435d-a4d8-115d82011488/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=75b5b474-960e-435d-a4d8-115d82011488&feed=GcylmXl7",
  "duration": 2461.94,
  "asr_model": "faster-whisper small cpu int8",
@@ -13118,207 +13118,400 @@
    "start": 2003.72,
    "end": 2004.32,
    "i": 631,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我只是想澄清一下。",
+   "grammar": "用 just wanted 表明目前的意圖，語氣較委婉。",
+   "vocab": [
+    {
+     "term": "clarify",
+     "zh": "澄清、說明"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "clarify",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Okay.",
    "start": 2004.64,
    "end": 2004.88,
    "i": 632,
-   "zh": "",
+   "zh": "好的。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "Okay",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Good.",
    "start": 2005.66,
    "end": 2005.78,
    "i": 633,
-   "zh": "",
+   "zh": "很好。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "Good",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I'm sorry.",
    "start": 2005.9,
    "end": 2006.14,
    "i": 634,
-   "zh": "",
+   "zh": "不好意思。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "I'm sorry",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "No, that's okay.",
    "start": 2006.42,
    "end": 2007.0,
    "i": 635,
-   "zh": "",
+   "zh": "不，沒關係。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "that's okay",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And you can see what's happened just during one week to these names.",
    "start": 2007.24,
    "end": 2010.28,
    "i": 636,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "你可以看到僅僅一週內，這些標的發生了什麼變化。",
+   "grammar": "what's happened 引導名詞子句作 see 的受詞。",
+   "vocab": [
+    {
+     "term": "names",
+     "zh": "標的、股票名稱"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what's happened",
+     "kind": "grammar"
+    },
+    {
+     "text": "names",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "I think he may have gone a little further than he intended to in some of his comments.",
    "start": 2010.74,
    "end": 2015.4,
    "i": 637,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我覺得他有些評論可能比原本打算的要說得更過頭一些。",
+   "grammar": "may have done 表對過去事物的推測。",
+   "vocab": [
+    {
+     "term": "intend",
+     "zh": "打算、意圖"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "may have gone",
+     "kind": "grammar"
+    },
+    {
+     "text": "comments",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Oh, he was firing.",
    "start": 2015.4,
    "end": 2016.42,
    "i": 638,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "哦，他砲火猛烈。",
+   "grammar": "用 fire 形容言論犀利、猛烈攻擊。",
+   "vocab": [
+    {
+     "term": "firing",
+     "zh": "開火、砲轟"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "firing",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "He was really fiery, Jim.",
    "start": 2016.64,
    "end": 2018.2,
    "i": 639,
-   "zh": "",
+   "zh": "他真的很激動且言辭犀利，Jim。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "fiery",
+     "zh": "激烈的、火爆的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "fiery",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And, you know, he was referring to sort of small operations in the Caymans and how their business model is dependent on sort of this capital R. But take a listen to Rowan because that was the response.",
    "start": 2019.62,
    "end": 2030.66,
    "i": 640,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而且，你知道的，他當時指的是開曼群島的一些小型運作，以及他們的商業模式如何依賴這種資本套利。但聽聽 Rowan 怎麼說，因為那是他的回應。",
+   "grammar": "be dependent on 表「依賴於……」。",
+   "vocab": [
+    {
+     "term": "business model",
+     "zh": "商業模式"
+    },
+    {
+     "term": "capital ARB",
+     "zh": "資本套利（Capital Arbitrage）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "business model",
+     "kind": "fin"
+    },
+    {
+     "text": "dependent on",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "The only reason they're in business is because they've been doing capital R and taking capital offshore.",
    "start": 2032.81,
    "end": 2038.31,
    "i": 641,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "他們能繼續營業的唯一原因，就是因為他們一直在搞資本套利並把資金轉移到海外。",
+   "grammar": "The only reason is because... 常用句型。",
+   "vocab": [
+    {
+     "term": "offshore",
+     "zh": "境外、海外"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "The only reason",
+     "kind": "phrase"
+    },
+    {
+     "text": "offshore",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "I think we're going to see this whole wave of initial insurance companies collapse.",
    "start": 2039.05,
    "end": 2043.35,
    "i": 642,
-   "zh": "",
+   "zh": "我想我們會看到整波新創保險公司倒閉。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "collapse",
+     "zh": "倒閉、崩潰"
+    },
+    {
+     "term": "insurance companies",
+     "zh": "保險公司"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "insurance companies",
+     "kind": "fin"
+    },
+    {
+     "text": "collapse",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And that doesn't mean insolvency collapse.",
    "start": 2044.11,
    "end": 2046.51,
    "i": 643,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但这并不意味着无力偿债的倒闭。",
+   "grammar": "not meaning insolvency collapse 區分倒閉的不同類型。",
+   "vocab": [
+    {
+     "term": "insolvency",
+     "zh": "無力償債、破產"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "insolvency",
+     "kind": "fin"
+    },
+    {
+     "text": "collapse",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "But right now, to make it work, the asset managers who are backing these are basically throwing their asset management fees in for free.",
    "start": 2046.73,
    "end": 2054.45,
    "i": 644,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但眼下，為了讓這行得通，支持這些公司的資產管理公司基本上是免費提供他們的資產管理費。",
+   "grammar": "to make it work 不定詞片語表目的。",
+   "vocab": [
+    {
+     "term": "asset managers",
+     "zh": "資產管理公司"
+    },
+    {
+     "term": "management fees",
+     "zh": "管理費"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "asset managers",
+     "kind": "fin"
+    },
+    {
+     "text": "management fees",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "That doesn't sound like a great business model.",
    "start": 2055.89,
    "end": 2057.93,
    "i": 645,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "這聽起來不像是個絕佳的商業模式。",
+   "grammar": "sound like + 名詞片語。",
+   "vocab": [
+    {
+     "term": "business model",
+     "zh": "商業模式"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sound like",
+     "kind": "phrase"
+    },
+    {
+     "text": "business model",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And I think common sense is going to prevail.",
    "start": 2059.27,
    "end": 2061.77,
    "i": 646,
-   "zh": "",
+   "zh": "而且我認為常識終將勝出。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "prevail",
+     "zh": "獲勝、盛行"
+    },
+    {
+     "term": "common sense",
+     "zh": "常識"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "common sense",
+     "kind": "phrase"
+    },
+    {
+     "text": "prevail",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And maybe some will, you know, figure it out.",
    "start": 2062.05,
    "end": 2064.51,
    "i": 647,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "或許有些人會想通吧。",
+   "grammar": "figure it out 是實用的動詞片語。",
+   "vocab": [
+    {
+     "term": "figure out",
+     "zh": "想出、搞懂"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "figure it out",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "But I think very few.",
    "start": 2064.99,
    "end": 2066.19,
    "i": 648,
-   "zh": "",
+   "zh": "但我認為非常少。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "very few",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And I think we've seen as much spread tightening as we've seen, as we're going to see.",
    "start": 2066.71,
    "end": 2070.85,
    "i": 649,
-   "zh": "",
-   "grammar": "",
+   "zh": "而且我覺得我們已經見證了該有的信用利差收窄幅度。",
+   "grammar": "as much... as... 的比較句型。",
    "vocab": [
+    {
+     "term": "spread tightening",
+     "zh": "利差收窄"
+    },
     {
      "term": "spread",
      "zh": "利差"
@@ -13328,130 +13521,262 @@
     {
      "text": "spread",
      "kind": "fin"
+    },
+    {
+     "text": "spread tightening",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Should have run that yesterday because yesterday is when we saw the reaction.",
    "start": 2071.85,
    "end": 2075.21,
    "i": 650,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "昨天就該播出這個的，因為昨天我們才看到市場反應。",
+   "grammar": "Should have done 表過去本該做卻未做。",
+   "vocab": [
+    {
+     "term": "reaction",
+     "zh": "反應"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Should have run",
+     "kind": "grammar"
+    },
+    {
+     "text": "reaction",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "But it's still going on.",
    "start": 2075.29,
    "end": 2076.29,
    "i": 651,
-   "zh": "",
+   "zh": "但它仍在持續進行。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "still going on",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And I, you know, I don't know if Rowan would like to walk back his comments or not.",
    "start": 2076.49,
    "end": 2079.97,
    "i": 652,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而且，你知道的，我不知道 Rowan 會不會想收回他的言論。",
+   "grammar": "walk back 表「收回言論（先前發表的爭議談話）」。",
+   "vocab": [
+    {
+     "term": "walk back",
+     "zh": "收回（言論）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "walk back",
+     "kind": "phrase"
+    },
+    {
+     "text": "comments",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "But it impacted Apollo, too, obviously, because they got a very large insurer, theme annuities as well.",
    "start": 2080.07,
    "end": 2088.29,
    "i": 653,
-   "zh": "",
+   "zh": "但這顯然也對 Apollo 造成了影響，因為他們也有一家非常大的保險公司，即 Athene annuities。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "insurer",
+     "zh": "保險公司"
+    },
+    {
+     "term": "annuities",
+     "zh": "年金險"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "impacted",
+     "kind": "vocab"
+    },
+    {
+     "text": "insurer",
+     "kind": "fin"
+    },
+    {
+     "text": "annuities",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And he was talking specifically again about sort of these smaller operators in the Caymans and their business model being dependent on this capital ARB.",
    "start": 2088.71,
    "end": 2096.83,
    "i": 654,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "他剛才又特別談到開曼群島這些較小的營運商，以及他們的商業模式如何依賴這種資本套利。",
+   "grammar": "being dependent on 形容詞片語作補充說明。",
+   "vocab": [
+    {
+     "term": "operators",
+     "zh": "營運商、業者"
+    },
+    {
+     "term": "capital ARB",
+     "zh": "資本套利"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "operators",
+     "kind": "vocab"
+    },
+    {
+     "text": "business model",
+     "kind": "fin"
+    },
+    {
+     "text": "capital ARB",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "That said, it did have a significant impact.",
    "start": 2097.11,
    "end": 2098.83,
    "i": 655,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "話雖如此，這確實帶來了顯著的影響。",
+   "grammar": "That said 作為「話雖如此」的轉折片語。",
+   "vocab": [
+    {
+     "term": "significant impact",
+     "zh": "重大影響"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "That said",
+     "kind": "phrase"
+    },
+    {
+     "text": "significant impact",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Yeah.",
    "start": 2099.07,
    "end": 2099.21,
    "i": 656,
-   "zh": "",
+   "zh": "對。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "Yeah",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Look, I wish he had been a little more specific.",
    "start": 2099.37,
    "end": 2101.49,
    "i": 657,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "聽著，我希望他當時能說得更具體一點。",
+   "grammar": "I wish + 過去完成式表達對過去事物的遺憾或假設。",
+   "vocab": [
+    {
+     "term": "specific",
+     "zh": "具體的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "wish he had been",
+     "kind": "grammar"
+    },
+    {
+     "text": "specific",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I wish he had been in sweeping.",
    "start": 2101.89,
    "end": 2103.01,
    "i": 658,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我希望他不要以偏概全。",
+   "grammar": "un-sweeping 或 not sweeping 表不一竿子打翻一船人。",
+   "vocab": [
+    {
+     "term": "sweeping",
+     "zh": "籠統的、全面的（通常指以偏概全）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sweeping",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I've made those same mistakes.",
    "start": 2103.45,
    "end": 2104.77,
    "i": 659,
-   "zh": "",
+   "zh": "我自己也犯過那些同樣的錯誤。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "mistakes",
+     "zh": "錯誤"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mistakes",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And when I do it, you have to pull back.",
    "start": 2105.07,
    "end": 2107.11,
    "i": 660,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而當我這麼做時，你就得踩煞車收手。",
+   "grammar": "pull back 表「打退堂鼓、縮手、撤回」。",
+   "vocab": [
+    {
+     "term": "pull back",
+     "zh": "收手、退縮"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "pull back",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "You making a mistake with hyperbole.",
@@ -15841,17 +16166,16 @@
    ]
   }
  ],
- "ai_pending": 30,
  "usage": {
-  "requests": 33,
-  "prompt_tokens": 25183,
-  "completion_tokens": 110929,
+  "requests": 34,
+  "prompt_tokens": 25973,
+  "completion_tokens": 114795,
   "reasoning_tokens": 0,
   "models": {
    "gemini-3.5-flash-lite": {
-    "requests": 33,
-    "prompt_tokens": 25183,
-    "completion_tokens": 110929,
+    "requests": 34,
+    "prompt_tokens": 25973,
+    "completion_tokens": 114795,
     "reasoning_tokens": 0
    }
   },

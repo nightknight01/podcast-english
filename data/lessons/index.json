@@ -1,5 +1,67 @@
 [
  {
+  "id": "ep_2b2aea6b33ab",
+  "source_id": "pe_2b2aea6b33ab",
+  "kind": "audio",
+  "title": "Markets and AI After the Sell-off, More Pain for NVIDIA and Oil Tumbles",
+  "show": "Squawk on the Street",
+  "date": "2026-12-11",
+  "provider": "openai",
+  "created": "2026-12-11T18:08:41+08:00",
+  "n": 777,
+  "usage": {
+   "requests": 34,
+   "prompt_tokens": 25973,
+   "completion_tokens": 114795,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-3.5-flash-lite": {
+     "requests": 34,
+     "prompt_tokens": 25973,
+     "completion_tokens": 114795,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
+  "id": "ep_7223688d5c50",
+  "source_id": "pod_295e359479fe",
+  "kind": "audio",
+  "title": "Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy",
+  "show": "Mad Money w/ Jim Cramer",
+  "date": "2026-12-11",
+  "provider": "openai",
+  "created": "2026-12-11T17:30:02+08:00",
+  "n": 789,
+  "usage": {
+   "requests": 28,
+   "prompt_tokens": 23424,
+   "completion_tokens": 85147,
+   "reasoning_tokens": 0,
+   "models": {
+    "gemini-4-hydrogen": {
+     "requests": 15,
+     "prompt_tokens": 14182,
+     "completion_tokens": 43915,
+     "reasoning_tokens": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "requests": 13,
+     "prompt_tokens": 9242,
+     "completion_tokens": 41232,
+     "reasoning_tokens": 0
+    }
+   },
+   "model": "gemini-4-hydrogen",
+   "free": true,
+   "est_usd": 0.0
+  }
+ },
+ {
   "id": "iv_xai_202612",
   "source_id": "yt_JtqP8AufO64",
   "kind": "interview",
@@ -33,35 +95,6 @@
   "n": 196
  },
  {
-  "id": "ep_2b2aea6b33ab",
-  "source_id": "pe_2b2aea6b33ab",
-  "kind": "audio",
-  "title": "Markets and AI After the Sell-off, More Pain for NVIDIA and Oil Tumbles",
-  "show": "Squawk on the Street",
-  "date": "2026-12-11",
-  "provider": "openai",
-  "created": "2026-12-11T18:08:41+08:00",
-  "n": 777,
-  "usage": {
-   "requests": 33,
-   "prompt_tokens": 25183,
-   "completion_tokens": 110929,
-   "reasoning_tokens": 0,
-   "models": {
-    "gemini-3.5-flash-lite": {
-     "requests": 33,
-     "prompt_tokens": 25183,
-     "completion_tokens": 110929,
-     "reasoning_tokens": 0
-    }
-   },
-   "model": "gemini-4-hydrogen",
-   "free": true,
-   "est_usd": 0.0
-  },
-  "ai_pending": 30
- },
- {
   "id": "ep_c3f45c8d10e3",
   "source_id": "pod_2b0e1983838e",
   "kind": "audio",
@@ -88,41 +121,6 @@
    "free": true,
    "est_usd": 0.0
   }
- },
- {
-  "id": "ep_7223688d5c50",
-  "source_id": "pod_295e359479fe",
-  "kind": "audio",
-  "title": "Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy",
-  "show": "Mad Money w/ Jim Cramer",
-  "date": "2026-12-11",
-  "provider": "openai",
-  "created": "2026-12-11T17:30:02+08:00",
-  "n": 789,
-  "usage": {
-   "requests": 25,
-   "prompt_tokens": 20575,
-   "completion_tokens": 74954,
-   "reasoning_tokens": 0,
-   "models": {
-    "gemini-4-hydrogen": {
-     "requests": 12,
-     "prompt_tokens": 11333,
-     "completion_tokens": 33722,
-     "reasoning_tokens": 0
-    },
-    "gemini-3.5-flash-lite": {
-     "requests": 13,
-     "prompt_tokens": 9242,
-     "completion_tokens": 41232,
-     "reasoning_tokens": 0
-    }
-   },
-   "model": "gemini-4-hydrogen",
-   "free": true,
-   "est_usd": 0.0
-  },
-  "ai_pending": 90
  },
  {
   "id": "ar_9971214ac3af",

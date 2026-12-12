@@ -8,7 +8,7 @@
  "link": "https://podcasts.apple.com/us/podcast/cramers-exclusives-with-lowes-costco-helen-of-troy/id147247199?i=1000806873487&uo=4",
  "apple": "https://podcasts.apple.com/us/podcast/cramers-exclusives-with-lowes-costco-helen-of-troy/id147247199?i=1000806873487&uo=4",
  "created": "2026-12-11T17:30:02+08:00",
- "notice": "有 3 批句子的 AI 解釋失敗，可重新處理。 AI 免費額度用完：還有 90 句沒有翻譯與解釋，已標記為待補，額度恢復後的每日更新會自動接著做。",
+ "notice": "",
  "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/dd3c6111-ca0c-4bbc-950c-250b762e6074/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=dd3c6111-ca0c-4bbc-950c-250b762e6074&feed=TkQfZXMD",
  "duration": 2662.74,
  "asr_model": "faster-whisper small cpu int8",
@@ -8298,53 +8298,125 @@
    "start": 1019.17,
    "end": 1021.09,
    "i": 271,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "是的，這是因為你可以讓所有問題都獲得解答。",
+   "grammar": "get + 受詞 + 過去分詞 (使...被...)",
+   "vocab": [
+    {
+     "term": "get ... answered",
+     "zh": "使...獲得解答"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "get all your questions answered",
+     "kind": "grammar"
+    },
+    {
+     "text": "questions",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "We basically loaded every bit of product knowledge from our internal database, from our suppliers, training videos, training material.",
    "start": 1021.25,
    "end": 1028.99,
    "i": 272,
-   "zh": "",
+   "zh": "我們基本上把內部資料庫、供應商、訓練影片和教材裡的所有產品知識都載入進去了。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "internal database",
+     "zh": "內部資料庫"
+    },
+    {
+     "term": "supplier",
+     "zh": "供應商"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "product knowledge",
+     "kind": "phrase"
+    },
+    {
+     "text": "internal database",
+     "kind": "phrase"
+    },
+    {
+     "text": "suppliers",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And so any question you can come up with, I challenge you to go to Lowe's.com, go to my Lowe and ask any question about...",
    "start": 1028.99,
    "end": 1035.71,
    "i": 273,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "所以你想到的任何問題，我鼓勵你去 Lowe's.com 或 my Lowe 問問看任何關於...",
+   "grammar": "關係代名詞省略 (question [that] you can come up with)",
+   "vocab": [
+    {
+     "term": "come up with",
+     "zh": "想出"
+    },
+    {
+     "term": "challenge",
+     "zh": "鼓勵、挑戰"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "come up with",
+     "kind": "phrase"
+    },
+    {
+     "text": "any question you can come up with",
+     "kind": "grammar"
+    }
+   ]
   },
   {
    "en": "I know you're an avid gardener.",
    "start": 1035.71,
    "end": 1036.61,
    "i": 274,
-   "zh": "",
+   "zh": "我知道你是個熱愛園藝的人。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "avid",
+     "zh": "熱衷的、酷愛的"
+    },
+    {
+     "term": "gardener",
+     "zh": "園丁、園藝愛好者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "avid",
+     "kind": "vocab"
+    },
+    {
+     "text": "gardener",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "No, but I'm going to tell you that you're the first person who has sat there who actually has a plan with AI.",
    "start": 1036.61,
    "end": 1042.11,
    "i": 275,
-   "zh": "",
-   "grammar": "",
+   "zh": "不，但我要告訴你，你是第一個坐在那裡、真正對 AI 有規劃的人。",
+   "grammar": "雙重關係子句修飾先行詞 person",
    "vocab": [
+    {
+     "term": "actually",
+     "zh": "真正地、實際上"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -8354,83 +8426,181 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "who has sat there",
+     "kind": "grammar"
+    },
+    {
+     "text": "has a plan",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "I mean, I keep hearing about people saying, listen, and when it gets installed, you want to have to hit number one for customer service.",
    "start": 1042.71,
    "end": 1049.95,
    "i": 276,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我的意思是，我一直聽到人們說，聽著，當它安裝好時，你會想要按 1 來接通客服。",
+   "grammar": "keep + V-ing (一直持續做某事)",
+   "vocab": [
+    {
+     "term": "get installed",
+     "zh": "被安裝"
+    },
+    {
+     "term": "customer service",
+     "zh": "客戶服務"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "keep hearing",
+     "kind": "grammar"
+    },
+    {
+     "text": "gets installed",
+     "kind": "phrase"
+    },
+    {
+     "text": "customer service",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Well, let me take you one step further.",
    "start": 1050.11,
    "end": 1051.67,
    "i": 277,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "好，讓我帶你更進一步了解。",
+   "grammar": "let + 受詞 + 原形動詞 (使役動詞)",
+   "vocab": [
+    {
+     "term": "take ... one step further",
+     "zh": "帶...更進一步"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "let me take",
+     "kind": "grammar"
+    },
+    {
+     "text": "one step further",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "That same device, we use it in our store for our associates, call our employees associate.",
    "start": 1051.97,
    "end": 1056.11,
    "i": 278,
-   "zh": "",
+   "zh": "同樣的裝置，我們在門市也提供給員工使用，我們稱員工為「夥伴」。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "device",
+     "zh": "裝置"
+    },
+    {
+     "term": "associate",
+     "zh": "門市員工、夥伴"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "same device",
+     "kind": "phrase"
+    },
+    {
+     "text": "associates",
+     "kind": "vocab"
+    },
+    {
+     "text": "employees",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "We can track customer service scores of 200 basis points from associates that use this tool for product knowledge and customer assistance versus associates that don't.",
    "start": 1056.71,
    "end": 1066.47,
    "i": 279,
-   "zh": "",
-   "grammar": "",
+   "zh": "我們可以追蹤到，使用這個工具來獲取產品知識和協助顧客的員工，其客服分數比不使用的員工高出 200 個基點。",
+   "grammar": "versus 對比連接前後兩個名詞片語",
    "vocab": [
     {
      "term": "basis points",
-     "zh": "基點（0.01%）"
+     "zh": "基點（1%等於100基點）"
+    },
+    {
+     "term": "customer assistance",
+     "zh": "顧客協助"
+    },
+    {
+     "term": "track",
+     "zh": "追蹤"
     }
    ],
    "keywords": [
     {
      "text": "basis points",
      "kind": "fin"
+    },
+    {
+     "text": "customer service scores",
+     "kind": "phrase"
+    },
+    {
+     "text": "versus",
+     "kind": "grammar"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "So this is real.",
    "start": 1066.75,
    "end": 1067.67,
    "i": 280,
-   "zh": "",
+   "zh": "所以這是真實有效的。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "real",
+     "zh": "真實的、實質的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "this is",
+     "kind": "phrase"
+    },
+    {
+     "text": "real",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And our chief information and AI officer, Samantha Gauvalet, she's done an incredible job.",
    "start": 1067.89,
    "end": 1073.07,
    "i": 281,
-   "zh": "",
+   "zh": "而我們的資訊長暨 AI 長 Samantha Gauvalet，她做得非常出色。",
    "grammar": "",
    "vocab": [
+    {
+     "term": "chief information and AI officer",
+     "zh": "資訊長暨AI長"
+    },
+    {
+     "term": "incredible",
+     "zh": "極好的、驚人的"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -8440,40 +8610,81 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "chief information and AI officer",
+     "kind": "fin"
+    },
+    {
+     "text": "incredible job",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "She starts in this thing.",
    "start": 1073.17,
    "end": 1074.37,
    "i": 282,
-   "zh": "",
+   "zh": "她是這個領域的先驅。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "start in",
+     "zh": "開始著手"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "starts in",
+     "kind": "phrase"
+    },
+    {
+     "text": "this thing",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Yeah, she's incredible.",
    "start": 1074.49,
    "end": 1075.65,
    "i": 283,
-   "zh": "",
+   "zh": "是啊，她非常厲害。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "incredible",
+     "zh": "極出色的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "she's",
+     "kind": "vocab"
+    },
+    {
+     "text": "incredible",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And look, this thing's built on an open AI platform.",
    "start": 1075.85,
    "end": 1077.99,
    "i": 284,
-   "zh": "",
-   "grammar": "",
+   "zh": "你看，這個系統是建立在開放式 AI 平台上的。",
+   "grammar": "be built on (建立在...之上)",
    "vocab": [
+    {
+     "term": "platform",
+     "zh": "平台"
+    },
+    {
+     "term": "open AI",
+     "zh": "開放式人工智慧"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -8483,18 +8694,29 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "built on",
+     "kind": "grammar"
+    },
+    {
+     "text": "platform",
+     "kind": "vocab"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "It's generative, you know, AI.",
    "start": 1078.67,
    "end": 1080.49,
    "i": 285,
-   "zh": "",
+   "zh": "你知道的，這是生成式 AI。",
    "grammar": "",
    "vocab": [
+    {
+     "term": "generative",
+     "zh": "生成的"
+    },
     {
      "term": "AI",
      "zh": "人工智慧"
@@ -8504,138 +8726,305 @@
     {
      "text": "AI",
      "kind": "fin"
+    },
+    {
+     "text": "generative",
+     "kind": "vocab"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "So it's learning, it's getting smarter.",
    "start": 1080.75,
    "end": 1082.09,
    "i": 286,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "所以它一直在學習，也變得越來越聰明。",
+   "grammar": "get + 比較級 (變得越來越...)",
+   "vocab": [
+    {
+     "term": "smarter",
+     "zh": "更聰明的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "learning",
+     "kind": "vocab"
+    },
+    {
+     "text": "getting smarter",
+     "kind": "grammar"
+    }
+   ]
   },
   {
    "en": "And so we're thrilled with it.",
    "start": 1082.37,
    "end": 1083.71,
    "i": 287,
-   "zh": "",
+   "zh": "所以我們對此感到非常興奮。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "thrilled",
+     "zh": "非常興奮的、激動的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "thrilled with",
+     "kind": "phrase"
+    },
+    {
+     "text": "we're",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Again, 2 million inquiries over the weekend 40 million and growing.",
    "start": 1083.73,
    "end": 1087.35,
    "i": 288,
-   "zh": "",
+   "zh": "再說一次，週末有 200 萬次查詢，總計 4,000 萬次且持續成長中。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "inquiry",
+     "zh": "查詢、詢問"
+    },
+    {
+     "term": "growing",
+     "zh": "成長中的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "inquiries",
+     "kind": "vocab"
+    },
+    {
+     "text": "over the weekend",
+     "kind": "phrase"
+    },
+    {
+     "text": "growing",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And we think we're just at the beginning.",
    "start": 1087.85,
    "end": 1089.15,
    "i": 289,
-   "zh": "",
+   "zh": "而我們認為這才只是剛開始而已。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "at the beginning",
+     "zh": "在起初、剛開始"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "we think",
+     "kind": "phrase"
+    },
+    {
+     "text": "at the beginning",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "See, I start with that because I could start with the Federal Reserve and the fact that they want to slow the economy down because it's too hot.",
    "start": 1089.37,
    "end": 1096.71,
    "i": 290,
-   "zh": "",
-   "grammar": "",
+   "zh": "你看，我從這點切入，是因為我原本可以從聯準會談起，以及他們想讓過熱的經濟降溫這件事。",
+   "grammar": "the fact that 引導同位語子句",
    "vocab": [
     {
      "term": "Federal Reserve",
-     "zh": "聯準會（美國央行）"
+     "zh": "聯準會"
+    },
+    {
+     "term": "slow ... down",
+     "zh": "使...降溫/放緩"
+    },
+    {
+     "term": "hot",
+     "zh": "過熱的"
     }
    ],
    "keywords": [
     {
      "text": "Federal Reserve",
      "kind": "fin"
+    },
+    {
+     "text": "the fact that",
+     "kind": "grammar"
+    },
+    {
+     "text": "slow the economy down",
+     "kind": "phrase"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "But I think the way I look at your company now is I don't think it has the least cyclicality that I've ever seen it have.",
    "start": 1096.83,
    "end": 1104.71,
    "i": 291,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但我覺得我現在看待你們公司的方式是，我認為它的景氣循環性是我見過最低的。",
+   "grammar": "the way (that) + 主詞 + 動詞 (...的方式)",
+   "vocab": [
+    {
+     "term": "cyclicality",
+     "zh": "景氣循環性"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "the way I look at",
+     "kind": "grammar"
+    },
+    {
+     "text": "cyclicality",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And one of the reasons is because you have an understanding of do it yourself.",
    "start": 1105.19,
    "end": 1108.57,
    "i": 292,
-   "zh": "",
+   "zh": "其中一個原因是你們對「DIY（自己動手做）」市場有深入的了解。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "do it yourself",
+     "zh": "自己動手做、DIY"
+    },
+    {
+     "term": "understanding",
+     "zh": "了解"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "one of the reasons",
+     "kind": "phrase"
+    },
+    {
+     "text": "do it yourself",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "So if I have a 3% mortgage and I'm not going anywhere, I may be every bit as good of customers if I'm on the move.",
    "start": 1108.85,
    "end": 1115.27,
    "i": 293,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "所以如果我有 3% 的房貸利率且不打算搬家，我作為顧客的價值可能跟正在搬家的人一樣好。",
+   "grammar": "every bit as + 形容詞 (完全一樣...)",
+   "vocab": [
+    {
+     "term": "mortgage",
+     "zh": "房貸、抵押貸款"
+    },
+    {
+     "term": "on the move",
+     "zh": "在移動中、搬家"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "mortgage",
+     "kind": "fin"
+    },
+    {
+     "text": "every bit as",
+     "kind": "grammar"
+    },
+    {
+     "text": "on the move",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Yeah, so Jim, let me give you historical demand drivers.",
    "start": 1115.27,
    "end": 1119.11,
    "i": 294,
-   "zh": "",
+   "zh": "是的，Jim，讓我告訴你歷史上的需求驅動因素。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "historical",
+     "zh": "歷史上的"
+    },
+    {
+     "term": "demand driver",
+     "zh": "需求驅動因素"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "historical",
+     "kind": "vocab"
+    },
+    {
+     "text": "demand drivers",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "This is over multiple decades of our business.",
    "start": 1119.33,
    "end": 1122.21,
    "i": 295,
-   "zh": "",
+   "zh": "這是我們公司橫跨數十年來的經驗。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "multiple",
+     "zh": "多個的"
+    },
+    {
+     "term": "decade",
+     "zh": "十年"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "multiple decades",
+     "kind": "phrase"
+    },
+    {
+     "text": "our business",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "It's the age of the housing stock.",
    "start": 1122.37,
    "end": 1124.43,
    "i": 296,
-   "zh": "",
+   "zh": "首先是現有房屋存量的屋齡。",
    "grammar": "",
    "vocab": [
+    {
+     "term": "housing stock",
+     "zh": "房屋存量"
+    },
     {
      "term": "stock",
      "zh": "股票"
@@ -8645,53 +9034,136 @@
     {
      "text": "stock",
      "kind": "fin"
+    },
+    {
+     "text": "age",
+     "kind": "vocab"
+    },
+    {
+     "text": "housing stock",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "And we're now at 44 years old, oldest on record.",
    "start": 1124.59,
    "end": 1126.93,
    "i": 297,
-   "zh": "",
+   "zh": "而我們現在的屋齡來到 44 年，是有紀錄以來最老的。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "on record",
+     "zh": "有紀錄以來的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "44 years old",
+     "kind": "phrase"
+    },
+    {
+     "text": "oldest on record",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "It is personal disposable income.",
    "start": 1127.47,
    "end": 1129.07,
    "i": 298,
-   "zh": "",
+   "zh": "其次是個人可支配所得。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "personal disposable income",
+     "zh": "個人可支配所得"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "personal disposable income",
+     "kind": "fin"
+    },
+    {
+     "text": "It is",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "The average lowest customer has a household income north of $100,000 with $400,000 in accumulated equity.",
    "start": 1129.69,
    "end": 1137.05,
    "i": 299,
-   "zh": "",
+   "zh": "Lowe's 的一般顧客家庭年收入超過 10 萬美元，並擁有 40 萬美元的累積房屋淨值。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "household income",
+     "zh": "家庭所得"
+    },
+    {
+     "term": "north of",
+     "zh": "超過、高於"
+    },
+    {
+     "term": "accumulated equity",
+     "zh": "累積淨值"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "household income",
+     "kind": "fin"
+    },
+    {
+     "text": "north of",
+     "kind": "phrase"
+    },
+    {
+     "text": "accumulated equity",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And what people don't perceive is that they perceive that home improvement is a duopoly in the US.",
    "start": 1137.55,
    "end": 1143.05,
    "i": 300,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而人們沒察覺到的是，他們認為美國的居家修繕市場是一個雙頭寡占市場。",
+   "grammar": "what 引導名詞子句當主詞",
+   "vocab": [
+    {
+     "term": "perceive",
+     "zh": "察覺、認為"
+    },
+    {
+     "term": "home improvement",
+     "zh": "居家修繕"
+    },
+    {
+     "term": "duopoly",
+     "zh": "雙頭寡占"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what people don't perceive",
+     "kind": "grammar"
+    },
+    {
+     "text": "home improvement",
+     "kind": "fin"
+    },
+    {
+     "text": "duopoly",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "It's not.",
@@ -11821,9 +12293,21 @@
    "start": 1535.74,
    "end": 1540.42,
    "i": 421,
-   "zh": "",
+   "zh": "上週，它為股東做了一件事，就是發放了 30 美元的特別股利。",
    "grammar": "",
    "vocab": [
+    {
+     "term": "shareholder",
+     "zh": "股東"
+    },
+    {
+     "term": "pay out",
+     "zh": "發放（款項或股利）"
+    },
+    {
+     "term": "special dividend",
+     "zh": "特別股利"
+    },
     {
      "term": "dividend",
      "zh": "股利"
@@ -11833,18 +12317,33 @@
     {
      "text": "dividend",
      "kind": "fin"
+    },
+    {
+     "text": "shareholders",
+     "kind": "fin"
+    },
+    {
+     "text": "paying out",
+     "kind": "phrase"
+    },
+    {
+     "text": "special dividend",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Please remember to reinvest that dividend in Costco stock.",
    "start": 1540.78,
    "end": 1542.92,
    "i": 422,
-   "zh": "",
-   "grammar": "",
+   "zh": "請記得將那筆股利再投資於好市多（Costco）股票。",
+   "grammar": "remember to + V 表示記得去做某事。",
    "vocab": [
+    {
+     "term": "reinvest",
+     "zh": "再投資"
+    },
     {
      "term": "dividend",
      "zh": "股利"
@@ -11862,150 +12361,388 @@
     {
      "text": "stock",
      "kind": "fin"
+    },
+    {
+     "text": "remember to",
+     "kind": "grammar"
+    },
+    {
+     "text": "reinvest",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "Do not take it out.",
    "start": 1543.02,
    "end": 1543.76,
    "i": 423,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "不要把它領出來。",
+   "grammar": "否定祈使句 Do not + 原形動詞。",
+   "vocab": [
+    {
+     "term": "take out",
+     "zh": "領出、提領"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Do not",
+     "kind": "grammar"
+    },
+    {
+     "text": "take it out",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "We already know Costco sales jumped really 12 percent.",
    "start": 1544.04,
    "end": 1546.2,
    "i": 424,
-   "zh": "",
+   "zh": "我們已經知道好市多的銷售額大漲了 12%。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "sales",
+     "zh": "銷售額、營收"
+    },
+    {
+     "term": "jump",
+     "zh": "大漲、飆升"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "sales",
+     "kind": "fin"
+    },
+    {
+     "text": "jumped",
+     "kind": "vocab"
+    },
+    {
+     "text": "12 percent",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "Remember, what we learned tonight was the profits were even faster than sales.",
    "start": 1546.26,
    "end": 1549.56,
    "i": 425,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "記住，我們今晚學到的是，獲利成長甚至比銷售額還快。",
+   "grammar": "what 引導名詞子句作主詞。",
+   "vocab": [
+    {
+     "term": "profit",
+     "zh": "獲利、利潤"
+    },
+    {
+     "term": "sales",
+     "zh": "銷售額"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what we learned",
+     "kind": "grammar"
+    },
+    {
+     "text": "profits",
+     "kind": "fin"
+    },
+    {
+     "text": "sales",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "Nineteen percent.",
    "start": 1550.02,
    "end": 1550.74,
    "i": 426,
-   "zh": "",
+   "zh": "百分之十九。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "percent",
+     "zh": "百分比"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Nineteen",
+     "kind": "vocab"
+    },
+    {
+     "text": "percent",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Membership renewals are exceeding previous levels.",
    "start": 1551.38,
    "end": 1553.58,
    "i": 427,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "會員續約率正超越以往的水準。",
+   "grammar": "現在進行式 be + V-ing 表持續趨勢。",
+   "vocab": [
+    {
+     "term": "membership",
+     "zh": "會員資格"
+    },
+    {
+     "term": "renewal",
+     "zh": "續約"
+    },
+    {
+     "term": "exceed",
+     "zh": "超越"
+    },
+    {
+     "term": "previous",
+     "zh": "先前的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Membership",
+     "kind": "vocab"
+    },
+    {
+     "text": "renewals",
+     "kind": "fin"
+    },
+    {
+     "text": "are exceeding",
+     "kind": "grammar"
+    },
+    {
+     "text": "previous levels",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Will my renewal rate climb back to 90 percent?",
    "start": 1553.72,
    "end": 1555.6,
    "i": 428,
-   "zh": "",
+   "zh": "續約率會回升到 90% 嗎？",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "renewal rate",
+     "zh": "續約率"
+    },
+    {
+     "term": "climb back to",
+     "zh": "回升至"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "renewal rate",
+     "kind": "fin"
+    },
+    {
+     "text": "climb back to",
+     "kind": "phrase"
+    },
+    {
+     "text": "90 percent",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "So let's check them with Ron Vakras.",
    "start": 1555.88,
    "end": 1557.06,
    "i": 429,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "所以讓我們跟 Ron Vakras 確認一下這些數據。",
+   "grammar": "let's + 原形動詞表示提議。",
+   "vocab": [
+    {
+     "term": "check with",
+     "zh": "向……確認"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "let's",
+     "kind": "grammar"
+    },
+    {
+     "text": "check",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "He's Costco's President and CEO to find out what's going on here.",
    "start": 1557.18,
    "end": 1559.98,
    "i": 430,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "他是好市多的總裁兼執行長，我們來了解這裡發生了什麼事。",
+   "grammar": "what's going on 作 find out 的受詞。",
+   "vocab": [
+    {
+     "term": "President",
+     "zh": "總裁"
+    },
+    {
+     "term": "CEO",
+     "zh": "執行長"
+    },
+    {
+     "term": "find out",
+     "zh": "找出、了解"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "President",
+     "kind": "fin"
+    },
+    {
+     "text": "CEO",
+     "kind": "fin"
+    },
+    {
+     "text": "find out",
+     "kind": "phrase"
+    },
+    {
+     "text": "what's going on",
+     "kind": "grammar"
+    }
+   ]
   },
   {
    "en": "Mr. Vakras, welcome back to Mad Money.",
    "start": 1560.2,
    "end": 1561.52,
    "i": 431,
-   "zh": "",
+   "zh": "Vakras 先生，歡迎回到《Mad Money》節目。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "welcome back to",
+     "zh": "歡迎回到"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "welcome back",
+     "kind": "phrase"
+    },
+    {
+     "text": "Mad Money",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Thank you, Jim.",
    "start": 1563.02,
    "end": 1563.72,
    "i": 432,
-   "zh": "",
+   "zh": "謝謝你，Jim。",
    "grammar": "",
    "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "keywords": [
+    {
+     "text": "Thank you",
+     "kind": "phrase"
+    },
+    {
+     "text": "Jim",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Good to see you.",
    "start": 1563.84,
    "end": 1564.34,
    "i": 433,
-   "zh": "",
+   "zh": "很高興見到你。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "see",
+     "zh": "見面"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Good to",
+     "kind": "phrase"
+    },
+    {
+     "text": "see you",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Okay, so Ron, I mean, these are just fantastic numbers.",
    "start": 1564.38,
    "end": 1566.84,
    "i": 434,
-   "zh": "",
+   "zh": "好的，Ron，我是說，這些數字真是太棒了。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "fantastic",
+     "zh": "極好的"
+    },
+    {
+     "term": "numbers",
+     "zh": "數據、數字（常指財報數據）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "I mean",
+     "kind": "phrase"
+    },
+    {
+     "text": "fantastic",
+     "kind": "vocab"
+    },
+    {
+     "text": "numbers",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And I'm trying to figure out, we've got a Federal Reserve Chairman who, like you and me, want prices to be lower.",
    "start": 1567.06,
    "end": 1571.92,
    "i": 435,
-   "zh": "",
-   "grammar": "",
+   "zh": "我一直在想，我們有一位聯準會主席，他和你我一樣，都希望物價能更低。",
+   "grammar": "who 引導關係子句修飾 Chairman。",
    "vocab": [
+    {
+     "term": "figure out",
+     "zh": "想出、弄清楚"
+    },
+    {
+     "term": "Federal Reserve Chairman",
+     "zh": "聯準會主席"
+    },
+    {
+     "term": "price",
+     "zh": "物價、價格"
+    },
     {
      "term": "Federal Reserve",
      "zh": "聯準會（美國央行）"
@@ -12015,18 +12752,41 @@
     {
      "text": "Federal Reserve",
      "kind": "fin"
+    },
+    {
+     "text": "figure out",
+     "kind": "phrase"
+    },
+    {
+     "text": "Federal Reserve Chairman",
+     "kind": "fin"
+    },
+    {
+     "text": "who",
+     "kind": "grammar"
+    },
+    {
+     "text": "prices",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "And the only company that seems to be taking its cue from the Fed is you.",
    "start": 1572.4,
    "end": 1576.36,
    "i": 436,
-   "zh": "",
-   "grammar": "",
+   "zh": "而唯一似乎在看聯準會臉色行事的公司就是你們。",
+   "grammar": "that 引導關係子句修飾 company。",
    "vocab": [
+    {
+     "term": "take one's cue from",
+     "zh": "看……的臉色行事、受……啟發"
+    },
+    {
+     "term": "the Fed",
+     "zh": "聯準會（Federal Reserve 簡稱）"
+    },
     {
      "term": "Fed",
      "zh": "聯準會"
@@ -12036,139 +12796,381 @@
     {
      "text": "Fed",
      "kind": "fin"
+    },
+    {
+     "text": "that",
+     "kind": "grammar"
+    },
+    {
+     "text": "taking its cue from",
+     "kind": "phrase"
+    },
+    {
+     "text": "the Fed",
+     "kind": "fin"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "How much of what you do is to consider that what the American consumer needs to have a break because their days are just so darn hard.",
    "start": 1576.72,
    "end": 1584.62,
    "i": 437,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "你們所做的有多少是考量到美國消費者需要喘口氣，因為他們的日子實在太難過了。",
+   "grammar": "what you do 作名詞子句。",
+   "vocab": [
+    {
+     "term": "consider",
+     "zh": "考量"
+    },
+    {
+     "term": "consumer",
+     "zh": "消費者"
+    },
+    {
+     "term": "have a break",
+     "zh": "喘口氣、休息"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what you do",
+     "kind": "grammar"
+    },
+    {
+     "text": "consider",
+     "kind": "vocab"
+    },
+    {
+     "text": "consumer",
+     "kind": "fin"
+    },
+    {
+     "text": "have a break",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "There's no question about that, Jim.",
    "start": 1585.94,
    "end": 1587.54,
    "i": 438,
-   "zh": "",
+   "zh": "這點毫無疑問，Jim。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "no question about",
+     "zh": "毫無疑問"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "no question",
+     "kind": "phrase"
+    },
+    {
+     "text": "about that",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "I mean, this has been the culture.",
    "start": 1587.76,
    "end": 1588.72,
    "i": 439,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我是說，這一向是我們的企業文化。",
+   "grammar": "現在完成式 has been 表從過去持續到現在。",
+   "vocab": [
+    {
+     "term": "culture",
+     "zh": "文化"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "I mean",
+     "kind": "phrase"
+    },
+    {
+     "text": "has been",
+     "kind": "grammar"
+    },
+    {
+     "text": "culture",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "You've followed Costco for many, many years.",
    "start": 1588.9,
    "end": 1590.68,
    "i": 440,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "你追蹤研究好市多已經很多很多年了。",
+   "grammar": "現在完成式配 for + 一段時間。",
+   "vocab": [
+    {
+     "term": "follow",
+     "zh": "追蹤、關注（公司或市場）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "You've followed",
+     "kind": "grammar"
+    },
+    {
+     "text": "for many, many years",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And we've always been about driving down prices.",
    "start": 1591.06,
    "end": 1593.14,
    "i": 441,
-   "zh": "",
+   "zh": "而我們一直以來都致力於壓低價格。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "drive down",
+     "zh": "壓低、迫使下降"
+    },
+    {
+     "term": "prices",
+     "zh": "價格"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "driving down",
+     "kind": "phrase"
+    },
+    {
+     "text": "prices",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And now even more so than it may have been needed in the past is that we've got to be there.",
    "start": 1593.9,
    "end": 1598.58,
    "i": 442,
-   "zh": "",
+   "zh": "而現在比過去任何時候都更需要的是，我們必須挺身而出。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "even more so",
+     "zh": "更加如此"
+    },
+    {
+     "term": "in the past",
+     "zh": "在過去"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "even more so",
+     "kind": "phrase"
+    },
+    {
+     "text": "in the past",
+     "kind": "phrase"
+    },
+    {
+     "text": "we've got to",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "We talk amongst our managers that our job is to show up where our members need us.",
    "start": 1598.86,
    "end": 1603.3,
    "i": 443,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們在管理層之間討論到，我們的工作就是在會員需要我們的地方出現。",
+   "grammar": "where 引導地方副詞子句。",
+   "vocab": [
+    {
+     "term": "amongst",
+     "zh": "在……之間"
+    },
+    {
+     "term": "manager",
+     "zh": "經理、主管"
+    },
+    {
+     "term": "show up",
+     "zh": "出現"
+    },
+    {
+     "term": "member",
+     "zh": "會員"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "managers",
+     "kind": "vocab"
+    },
+    {
+     "text": "show up",
+     "kind": "phrase"
+    },
+    {
+     "text": "where",
+     "kind": "grammar"
+    },
+    {
+     "text": "members",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And that may be at the gas pumps at some point.",
    "start": 1603.48,
    "end": 1605.78,
    "i": 444,
-   "zh": "",
+   "zh": "在某些時候，那可能是在加油站。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "gas pump",
+     "zh": "加油機、加油站"
+    },
+    {
+     "term": "at some point",
+     "zh": "在某個時候"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "gas pumps",
+     "kind": "phrase"
+    },
+    {
+     "text": "at some point",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "It may be at grocery prices.",
    "start": 1605.84,
    "end": 1607.04,
    "i": 445,
-   "zh": "",
+   "zh": "也可能是在生鮮雜貨的價格上。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "grocery",
+     "zh": "生鮮雜貨"
+    },
+    {
+     "term": "prices",
+     "zh": "價格"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "grocery",
+     "kind": "vocab"
+    },
+    {
+     "text": "prices",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "But where can we show up to best take care of our members?",
    "start": 1607.04,
    "end": 1610.36,
    "i": 446,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但我們能從哪裡著手，才能最好地照顧我們的會員呢？",
+   "grammar": "to + V 表目的（為了……）。",
+   "vocab": [
+    {
+     "term": "show up",
+     "zh": "出現、著手"
+    },
+    {
+     "term": "take care of",
+     "zh": "照顧"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "show up",
+     "kind": "phrase"
+    },
+    {
+     "text": "to best take care of",
+     "kind": "grammar"
+    },
+    {
+     "text": "members",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And everybody is heads down and working towards that with all they've got.",
    "start": 1611.2,
    "end": 1615.06,
    "i": 447,
-   "zh": "",
+   "zh": "每個人都埋頭苦幹，傾盡全力朝這個目標努力。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "heads down",
+     "zh": "埋頭苦幹"
+    },
+    {
+     "term": "work towards",
+     "zh": "朝……努力"
+    },
+    {
+     "term": "with all one's got",
+     "zh": "傾盡全力"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "heads down",
+     "kind": "phrase"
+    },
+    {
+     "text": "working towards",
+     "kind": "phrase"
+    },
+    {
+     "text": "all they've got",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Now, I'll tell you, there was really a horrible number this morning this Consumer Price Index, which was tomatoes.",
    "start": 1615.4,
    "end": 1620.32,
    "i": 448,
-   "zh": "",
-   "grammar": "",
+   "zh": "現在我告訴你，今天早上消費者物價指數裡有個真的很糟的數字，那就是番茄。",
+   "grammar": "which 引導非限定關係子句。",
    "vocab": [
+    {
+     "term": "horrible",
+     "zh": "糟糕的"
+    },
+    {
+     "term": "Consumer Price Index",
+     "zh": "消費者物價指數（CPI）"
+    },
     {
      "term": "index",
      "zh": "指數"
@@ -12178,371 +13180,960 @@
     {
      "text": "index",
      "kind": "fin"
+    },
+    {
+     "text": "horrible",
+     "kind": "vocab"
+    },
+    {
+     "text": "Consumer Price Index",
+     "kind": "fin"
+    },
+    {
+     "text": "which",
+     "kind": "grammar"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "I get my tomatoes at Costco.",
    "start": 1620.62,
    "end": 1621.92,
    "i": 449,
-   "zh": "",
+   "zh": "我的番茄都是在好市多買的。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "get",
+     "zh": "買、取得"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "get",
+     "kind": "vocab"
+    },
+    {
+     "text": "tomatoes",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "And tomatoes are always red, they're plump, and they're good.",
    "start": 1622.14,
    "end": 1623.96,
    "i": 450,
-   "zh": "",
+   "zh": "而且他們的番茄總是又紅、又飽滿，又好吃。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "plump",
+     "zh": "飽滿的"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "red",
+     "kind": "vocab"
+    },
+    {
+     "text": "plump",
+     "kind": "vocab"
+    },
+    {
+     "text": "good",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "How are you able to have consistently low price for tomatoes?",
    "start": 1624.24,
    "end": 1626.6,
    "i": 451,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "你們是如何能夠讓番茄維持一貫的低價？",
+   "grammar": "be able to + V（能夠…）",
+   "vocab": [
+    {
+     "term": "consistently",
+     "zh": "一貫地、穩定地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "able to",
+     "kind": "grammar"
+    },
+    {
+     "text": "consistently",
+     "kind": "vocab"
+    },
+    {
+     "text": "low price",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And the price of tomatoes in this country went up double digit?",
    "start": 1626.76,
    "end": 1629.06,
    "i": 452,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而且這個國家的番茄價格上漲了兩位數？",
+   "grammar": "動詞片語 go up（上漲）",
+   "vocab": [
+    {
+     "term": "double digit",
+     "zh": "兩位數的（漲幅）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "went up",
+     "kind": "grammar"
+    },
+    {
+     "text": "double digit",
+     "kind": "fin"
+    },
+    {
+     "text": "price of tomatoes",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "You know what?",
    "start": 1630.68,
    "end": 1631.26,
    "i": 453,
-   "zh": "",
+   "zh": "你知道嗎？",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "You know what?",
+     "zh": "你知道嗎？（口語引出重點）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "You know",
+     "kind": "phrase"
+    },
+    {
+     "text": "what",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "We've got great partnerships with our suppliers and we use our size to our advantage.",
    "start": 1631.32,
    "end": 1635.16,
    "i": 454,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們與供應商建立了良好的合作關係，並善用我們的規模優勢。",
+   "grammar": "現在完成式 have got（擁有）",
+   "vocab": [
+    {
+     "term": "partnership",
+     "zh": "合作夥伴關係"
+    },
+    {
+     "term": "supplier",
+     "zh": "供應商"
+    },
+    {
+     "term": "to our advantage",
+     "zh": "對我們有利"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "We've got",
+     "kind": "grammar"
+    },
+    {
+     "text": "partnerships",
+     "kind": "vocab"
+    },
+    {
+     "text": "suppliers",
+     "kind": "fin"
+    },
+    {
+     "text": "to our advantage",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And as we've gotten bigger as an organization, we continue to look at global buying too.",
    "start": 1635.16,
    "end": 1640.0,
    "i": 455,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "隨著我們組織規模越來越大，我們也持續關注全球採購。",
+   "grammar": "as 引導時間狀語從句（隨著…）",
+   "vocab": [
+    {
+     "term": "organization",
+     "zh": "組織、企業"
+    },
+    {
+     "term": "global buying",
+     "zh": "全球採購"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "as",
+     "kind": "grammar"
+    },
+    {
+     "text": "organization",
+     "kind": "vocab"
+    },
+    {
+     "text": "global buying",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "How do we maximize relationships with suppliers, with farmers, with whoever it may be, to try and ensure that we're going to get the best price for our member out there as well?",
    "start": 1640.38,
    "end": 1649.4,
    "i": 456,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們該如何最大化與供應商、農民或任何合作對象的關係，以確保我們的會員也能獲得最優惠的價格？",
+   "grammar": "whoever it may be（無論是誰）",
+   "vocab": [
+    {
+     "term": "maximize",
+     "zh": "最大化"
+    },
+    {
+     "term": "ensure",
+     "zh": "確保"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "whoever it may be",
+     "kind": "grammar"
+    },
+    {
+     "text": "maximize",
+     "kind": "vocab"
+    },
+    {
+     "text": "suppliers",
+     "kind": "fin"
+    },
+    {
+     "text": "best price",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "So we use our size to our advantage.",
    "start": 1649.7,
    "end": 1651.54,
    "i": 457,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "所以我們善用我們的規模優勢。",
+   "grammar": "use A to one's advantage（利用A取得優勢）",
+   "vocab": [
+    {
+     "term": "size",
+     "zh": "規模"
+    },
+    {
+     "term": "advantage",
+     "zh": "優勢"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "use",
+     "kind": "vocab"
+    },
+    {
+     "text": "size",
+     "kind": "vocab"
+    },
+    {
+     "text": "to our advantage",
+     "kind": "grammar"
+    }
+   ]
   },
   {
    "en": "As you know, we don't need a lot of margin.",
    "start": 1652.06,
    "end": 1653.74,
    "i": 458,
-   "zh": "",
-   "grammar": "",
+   "zh": "如你所知，我們不需要很高的毛利率。",
+   "grammar": "As you know（如你所知，插入語）",
    "vocab": [
     {
      "term": "margin",
-     "zh": "利潤率"
+     "zh": "毛利率、利潤空間"
     }
    ],
    "keywords": [
     {
      "text": "margin",
      "kind": "fin"
+    },
+    {
+     "text": "As you know",
+     "kind": "grammar"
     }
-   ],
-   "ai_pending": true
+   ]
   },
   {
    "en": "We just want to sell a lot of goods.",
    "start": 1653.88,
    "end": 1655.1,
    "i": 459,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們只是想賣出大量的商品。",
+   "grammar": "want to + V（想要…）",
+   "vocab": [
+    {
+     "term": "goods",
+     "zh": "商品、貨物"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "want to",
+     "kind": "grammar"
+    },
+    {
+     "text": "goods",
+     "kind": "fin"
+    },
+    {
+     "text": "a lot of",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And so with that kind of focus, suppliers want to drive to the top line too.",
    "start": 1655.56,
    "end": 1660.68,
    "i": 460,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "因此，在這種專注於薄利多銷的策略下，供應商也希望能衝高營收。",
+   "grammar": "with + 名詞片語表伴隨條件",
+   "vocab": [
+    {
+     "term": "focus",
+     "zh": "焦點、策略重點"
+    },
+    {
+     "term": "drive to",
+     "zh": "推動、衝刺"
+    },
+    {
+     "term": "top line",
+     "zh": "營收、總營業額（財報第一行）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "with that kind of",
+     "kind": "grammar"
+    },
+    {
+     "text": "suppliers",
+     "kind": "fin"
+    },
+    {
+     "text": "top line",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "And they will invest in a company that they know we're going to pass it off to the consumer.",
    "start": 1661.12,
    "end": 1665.18,
    "i": 461,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而且他們會投資一家他們知道會把優惠回饋給消費者的公司。",
+   "grammar": "that 引導關係子句修飾 company",
+   "vocab": [
+    {
+     "term": "invest in",
+     "zh": "投資於"
+    },
+    {
+     "term": "pass off to",
+     "zh": "轉嫁、讓利給"
+    },
+    {
+     "term": "consumer",
+     "zh": "消費者"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "that",
+     "kind": "grammar"
+    },
+    {
+     "text": "invest in",
+     "kind": "fin"
+    },
+    {
+     "text": "pass it off",
+     "kind": "phrase"
+    },
+    {
+     "text": "consumer",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "Now, did you see a lot of what I guess people are calling panic buying?",
    "start": 1665.78,
    "end": 1669.76,
    "i": 462,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "那麼，你們有看到很多大家所謂的「恐慌性搶購」嗎？",
+   "grammar": "what 引導名詞子句（…的現象）",
+   "vocab": [
+    {
+     "term": "panic buying",
+     "zh": "恐慌性搶購"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what",
+     "kind": "grammar"
+    },
+    {
+     "text": "panic buying",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "My wife says the lines were incredibly long.",
    "start": 1669.98,
    "end": 1672.6,
    "i": 463,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我太太說排隊的人潮長得驚人。",
+   "grammar": "省略 that 的名詞子句作賓語",
+   "vocab": [
+    {
+     "term": "line",
+     "zh": "排隊隊伍"
+    },
+    {
+     "term": "incredibly",
+     "zh": "極其、驚人地"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "says",
+     "kind": "grammar"
+    },
+    {
+     "text": "lines",
+     "kind": "vocab"
+    },
+    {
+     "text": "incredibly",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "Every time she went, it was toilet paper and it was paper towels, Kirkland signature.",
    "start": 1672.72,
    "end": 1676.86,
    "i": 464,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "每次她去的時候，大家都在搶衛生紙和廚房紙巾，而且是科克蘭自有品牌。",
+   "grammar": "Every time 引導時間狀語從句（每次…）",
+   "vocab": [
+    {
+     "term": "toilet paper",
+     "zh": "衛生紙"
+    },
+    {
+     "term": "paper towels",
+     "zh": "廚房紙巾"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Every time",
+     "kind": "grammar"
+    },
+    {
+     "text": "toilet paper",
+     "kind": "phrase"
+    },
+    {
+     "text": "paper towels",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And what are people afraid of?",
    "start": 1677.64,
    "end": 1679.06,
    "i": 465,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "那人們在害怕什麼呢？",
+   "grammar": "疑問詞 what 搭配介系詞 of 放句尾",
+   "vocab": [
+    {
+     "term": "be afraid of",
+     "zh": "害怕…"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "what",
+     "kind": "grammar"
+    },
+    {
+     "text": "afraid of",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Is this like because they see cyber crime and they want to go into Costco?",
    "start": 1679.16,
    "end": 1682.36,
    "i": 466,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "這是不是因為他們看到網路犯罪，所以想衝去好市多？",
+   "grammar": "because 引導原因狀語從句",
+   "vocab": [
+    {
+     "term": "cyber crime",
+     "zh": "網路犯罪"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "because",
+     "kind": "grammar"
+    },
+    {
+     "text": "cyber crime",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Yeah.",
    "start": 1684.3,
    "end": 1684.58,
    "i": 467,
-   "zh": "",
+   "zh": "是的。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "Yeah",
+     "zh": "是的（口語）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Yeah",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "You know what, Jim?",
    "start": 1684.96,
    "end": 1685.52,
    "i": 468,
-   "zh": "",
+   "zh": "吉姆，你知道嗎？",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "You know what",
+     "zh": "你知道嗎"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "You know",
+     "kind": "phrase"
+    },
+    {
+     "text": "what",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "When most things happen around the world, for some reason, everybody runs to toilet paper and water.",
    "start": 1685.78,
    "end": 1689.78,
    "i": 469,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "當世界各地發生大多數突發事件時，不知為何，大家都會跑去搶衛生紙和瓶裝水。",
+   "grammar": "When 引導時間狀語從句",
+   "vocab": [
+    {
+     "term": "for some reason",
+     "zh": "不知為何、出於某種原因"
+    },
+    {
+     "term": "run to",
+     "zh": "跑去搶購"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "When",
+     "kind": "grammar"
+    },
+    {
+     "text": "around the world",
+     "kind": "phrase"
+    },
+    {
+     "text": "for some reason",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "And what makes you feel better to get through those tough times?",
    "start": 1690.06,
    "end": 1693.0,
    "i": 470,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "而什麼能讓你感覺好一點，度過那些艱難時期呢？",
+   "grammar": "make + O + V（使某人…）",
+   "vocab": [
+    {
+     "term": "get through",
+     "zh": "度過、熬過"
+    },
+    {
+     "term": "tough times",
+     "zh": "艱難時期"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "makes you feel",
+     "kind": "grammar"
+    },
+    {
+     "text": "get through",
+     "kind": "phrase"
+    },
+    {
+     "text": "tough times",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "But we did see last week of October and the first week of November, we did see increased traffic.",
    "start": 1693.16,
    "end": 1698.52,
    "i": 471,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "不過我們確實在十月最後一週和十一月第一週，看到來客數明顯增加。",
+   "grammar": "助動詞 did 置於動詞前表強調",
+   "vocab": [
+    {
+     "term": "increased",
+     "zh": "增加的"
+    },
+    {
+     "term": "traffic",
+     "zh": "客流量、來客數"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "did see",
+     "kind": "grammar"
+    },
+    {
+     "text": "increased",
+     "kind": "vocab"
+    },
+    {
+     "text": "traffic",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "We saw people running in to buy goods that they felt comfortable with.",
    "start": 1699.0,
    "end": 1701.9,
    "i": 472,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們看到人們跑進來買他們覺得安心的商品。",
+   "grammar": "see + O + V-ing（看到某人正在…）",
+   "vocab": [
+    {
+     "term": "run in",
+     "zh": "跑進來"
+    },
+    {
+     "term": "feel comfortable with",
+     "zh": "對…感到安心"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "saw people running",
+     "kind": "grammar"
+    },
+    {
+     "text": "goods",
+     "kind": "fin"
+    },
+    {
+     "text": "comfortable with",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "The good thing about it was I was out in our warehouses too, along with seeing those that have been sold.",
    "start": 1702.3,
    "end": 1707.12,
    "i": 473,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "這件事的好處是，我也親自到賣場巡視，同時看到那些已經賣出的商品。",
+   "grammar": "along with + V-ing（除了…之外還…）",
+   "vocab": [
+    {
+     "term": "warehouse",
+     "zh": "倉儲賣場（Costco 門市稱呼）"
+    },
+    {
+     "term": "along with",
+     "zh": "連同、以及"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "along with",
+     "kind": "grammar"
+    },
+    {
+     "text": "warehouses",
+     "kind": "fin"
+    },
+    {
+     "text": "have been sold",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "We were also selling $1,300 massage chairs and fine wine too.",
    "start": 1707.56,
    "end": 1710.96,
    "i": 474,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我們當時也賣出了 1,300 美元的按摩椅和高級葡萄酒。",
+   "grammar": "過去進行式表當時持續的銷售情況",
+   "vocab": [
+    {
+     "term": "massage chair",
+     "zh": "按摩椅"
+    },
+    {
+     "term": "fine wine",
+     "zh": "高級葡萄酒"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "were also selling",
+     "kind": "grammar"
+    },
+    {
+     "text": "massage chairs",
+     "kind": "phrase"
+    },
+    {
+     "text": "fine wine",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "So taking advantage of that traffic in our buildings, people didn't just run in for water.",
    "start": 1711.48,
    "end": 1715.8,
    "i": 475,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "因此，趁著賣場裡的這波人潮，人們不只是衝進來買水而已。",
+   "grammar": "現在分詞片語 taking advantage of 作狀語",
+   "vocab": [
+    {
+     "term": "take advantage of",
+     "zh": "利用、趁著"
+    },
+    {
+     "term": "traffic",
+     "zh": "客流量"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "taking advantage of",
+     "kind": "grammar"
+    },
+    {
+     "text": "traffic",
+     "kind": "fin"
+    },
+    {
+     "text": "run in",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Yeah.",
    "start": 1716.18,
    "end": 1716.38,
    "i": 476,
-   "zh": "",
+   "zh": "沒錯。",
    "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "vocab": [
+    {
+     "term": "Yeah",
+     "zh": "沒錯（口語）"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Yeah",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "They bought some extra water and they may have made an extra Costco trip just to get some comfort that they've got goods at their home.",
    "start": 1716.44,
    "end": 1721.88,
    "i": 477,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "他們多買了一些水，而且可能多跑了一趟好市多，只是為了讓自己安心，確定家裡有囤貨。",
+   "grammar": "may have + p.p.（過去可能已經…）",
+   "vocab": [
+    {
+     "term": "extra",
+     "zh": "額外的"
+    },
+    {
+     "term": "comfort",
+     "zh": "安心、安慰"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "may have made",
+     "kind": "grammar"
+    },
+    {
+     "text": "extra",
+     "kind": "vocab"
+    },
+    {
+     "text": "goods",
+     "kind": "fin"
+    }
+   ]
   },
   {
    "en": "But they also took advantage of those things they never knew they had to have.",
    "start": 1722.1,
    "end": 1725.58,
    "i": 478,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "但他們也順便買了那些他們從不知道自己「非買不可」的東西。",
+   "grammar": "省略關係代名詞 that 的定語從句",
+   "vocab": [
+    {
+     "term": "take advantage of",
+     "zh": "利用、順便把握"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "those things they",
+     "kind": "grammar"
+    },
+    {
+     "text": "took advantage of",
+     "kind": "phrase"
+    },
+    {
+     "text": "had to have",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Well, I think we should mention the fine wine situation.",
    "start": 1725.72,
    "end": 1727.92,
    "i": 479,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "嗯，我覺得我們應該提一下高級葡萄酒的銷售情況。",
+   "grammar": "should + V（應該…）",
+   "vocab": [
+    {
+     "term": "mention",
+     "zh": "提到"
+    },
+    {
+     "term": "situation",
+     "zh": "情況、銷售狀況"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "should mention",
+     "kind": "grammar"
+    },
+    {
+     "text": "fine wine",
+     "kind": "phrase"
+    },
+    {
+     "text": "situation",
+     "kind": "vocab"
+    }
+   ]
   },
   {
    "en": "I think there are people who say, well, wait a second.",
    "start": 1728.34,
    "end": 1729.92,
    "i": 480,
-   "zh": "",
-   "grammar": "",
-   "vocab": [],
-   "keywords": [],
-   "ai_pending": true
+   "zh": "我想有些人會說，嗯，等一下。",
+   "grammar": "who 引導關係子句修飾 people",
+   "vocab": [
+    {
+     "term": "wait a second",
+     "zh": "等一下"
+    }
+   ],
+   "keywords": [
+    {
+     "text": "who",
+     "kind": "grammar"
+    },
+    {
+     "text": "wait a second",
+     "kind": "phrase"
+    }
+   ]
   },
   {
    "en": "Costco must be losing money on that wine.",
@@ -19208,17 +20799,16 @@
    ]
   }
  ],
- "ai_pending": 90,
  "usage": {
-  "requests": 25,
-  "prompt_tokens": 20575,
-  "completion_tokens": 74954,
+  "requests": 28,
+  "prompt_tokens": 23424,
+  "completion_tokens": 85147,
   "reasoning_tokens": 0,
   "models": {
    "gemini-4-hydrogen": {
-    "requests": 12,
-    "prompt_tokens": 11333,
-    "completion_tokens": 33722,
+    "requests": 15,
+    "prompt_tokens": 14182,
+    "completion_tokens": 43915,
     "reasoning_tokens": 0
    },
    "gemini-3.5-flash-lite": {
