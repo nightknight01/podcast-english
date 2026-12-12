@@ -13,7 +13,7 @@
   "date": "2026-12-12",
   "n": 3
  },
- "updated": "2026-12-11T17:14:51+08:00",
+ "updated": "2026-12-12T07:51:53+08:00",
  "shows": [
   {
    "id": "mad-money",
@@ -25,6 +25,16 @@
    "feed_url": "https://feeds.simplecast.com/TkQfZXMD",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/4d/57/e84d5746-50da-fb14-22a7-c5b218b9596a/mza_2643393047694258872.jpg/600x600bb.jpg",
    "episodes": [
+    {
+     "id": "ep_e445bb20d163",
+     "title": "Cramer’s Must-Know Rules for New Investors",
+     "date": "2026-12-12",
+     "duration": 2662.0,
+     "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/255ff192-3620-417f-8792-d6e944a3fcf5/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=255ff192-3620-417f-8792-d6e944a3fcf5&feed=TkQfZXMD",
+     "link": "https://podcasts.apple.com/us/podcast/cramers-must-know-rules-for-new-investors/id147247199?i=1000807058127&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/cramers-must-know-rules-for-new-investors/id147247199?i=1000807058127&uo=4",
+     "published": "2026-12-12T00:07:15+00:00"
+    },
     {
      "id": "ep_7223688d5c50",
      "title": "Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy",
@@ -314,16 +324,6 @@
      "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4",
      "published": "2026-10-29T23:36:35+00:00"
-    },
-    {
-     "id": "ep_cb03d956d78b",
-     "title": "Mad Money w/ Jim Cramer 10/28/26",
-     "date": "2026-10-29",
-     "duration": 2659.0,
-     "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/30d8c233-c538-48c4-bd1f-e05b52bdd92c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=30d8c233-c538-48c4-bd1f-e05b52bdd92c&feed=TkQfZXMD",
-     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
-     "published": "2026-10-29T11:25:43+00:00"
     }
    ]
   },
@@ -344,7 +344,7 @@
      "duration": 668.0,
      "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/051088d0-7da1-4f26-87b3-e0c555906deb/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=051088d0-7da1-4f26-87b3-e0c555906deb&feed=ehQdhOq1",
      "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
-     "apple": "",
+     "apple": "https://podcasts.apple.com/us/podcast/light-calendar-leaves-ai-inflation-fears-in-focus/id1421968445?i=1000806924661&uo=4",
      "published": "2026-12-11T08:00:00+00:00"
     },
     {
@@ -650,13 +650,23 @@
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg",
    "episodes": [
     {
+     "id": "ep_71965edd61a1",
+     "title": "Volatile Week for the Market, AI Concerns Grow & Cyber Risks Ramp Up",
+     "date": "2026-12-11",
+     "duration": 2540.0,
+     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/259fd837-a4d8-45ed-b876-f72b3d0bb4fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=259fd837-a4d8-45ed-b876-f72b3d0bb4fb&feed=GcylmXl7",
+     "link": "https://podcasts.apple.com/us/podcast/volatile-week-for-the-market-ai-concerns-grow-cyber/id1475116211?i=1000807003041&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/volatile-week-for-the-market-ai-concerns-grow-cyber/id1475116211?i=1000807003041&uo=4",
+     "published": "2026-12-11T17:35:29+00:00"
+    },
+    {
      "id": "ep_38fe6189a5d2",
      "title": "Fed Rate Debate, AI Data Center Risk and Oil’s Slide",
      "date": "2026-12-11",
      "duration": 2569.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/b9b28b22-1055-4aae-998c-b7e65935402c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=b9b28b22-1055-4aae-998c-b7e65935402c&feed=GcylmXl7",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/fed-rate-debate-ai-data-center-risk-and-oils-slide/id1475116211?i=1000806998908&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/fed-rate-debate-ai-data-center-risk-and-oils-slide/id1475116211?i=1000806998908&uo=4",
      "published": "2026-12-11T17:09:58+00:00"
     },
     {
@@ -665,8 +675,8 @@
      "date": "2026-12-11",
      "duration": 2461.0,
      "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/75b5b474-960e-435d-a4d8-115d82011488/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=75b5b474-960e-435d-a4d8-115d82011488&feed=GcylmXl7",
-     "link": "https://www.cnbc.com",
-     "apple": "",
+     "link": "https://podcasts.apple.com/us/podcast/markets-and-ai-after-the-sell-off-more-pain-for/id1475116211?i=1000806984702&uo=4",
+     "apple": "https://podcasts.apple.com/us/podcast/markets-and-ai-after-the-sell-off-more-pain-for/id1475116211?i=1000806984702&uo=4",
      "published": "2026-12-11T15:55:16+00:00"
     },
     {
@@ -938,16 +948,6 @@
      "link": "https://podcasts.apple.com/us/podcast/nvidias-big-week-ai-trade-risks-2027-market-outlook/id1475116211?i=1000804906753&uo=4",
      "apple": "https://podcasts.apple.com/us/podcast/nvidias-big-week-ai-trade-risks-2027-market-outlook/id1475116211?i=1000804906753&uo=4",
      "published": "2026-11-30T18:23:17+00:00"
-    },
-    {
-     "id": "ep_56eb49fdf0f1",
-     "title": "eBay CEO on Cyber Monday, Early Anthropic Investor Byron Deeter & Looking Ahead to Jensen Huang on the Hill",
-     "date": "2026-11-30",
-     "duration": 2532.0,
-     "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/74fa1e74-156c-41e4-b48f-523db3daa88c/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=74fa1e74-156c-41e4-b48f-523db3daa88c&feed=GcylmXl7",
-     "link": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4",
-     "apple": "https://podcasts.apple.com/us/podcast/ebay-ceo-on-cyber-monday-early-anthropic-investor-byron/id1475116211?i=1000804906861&uo=4",
-     "published": "2026-11-30T18:21:38+00:00"
     }
    ],
    "pick": "earliest_of_day",

@@ -17,9 +17,19 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/92728f12-3d53-46b8-9a33-60e9b83ad72d/0e4cf6e6-0eeb-460f-ae6f-4513cfbac98c/3000x3000/mad-money-podcast-cover-art-3000x3000-v04.jpg?aid=rss_feed",
   "added": "2026-12-07T03:09:22+08:00",
-  "updated": "2026-12-11T17:14:49+08:00",
+  "updated": "2026-12-12T07:51:50+08:00",
   "focus_episode": "ep_c94a853236af",
   "episodes": [
+   {
+    "id": "ep_e445bb20d163",
+    "title": "Cramer’s Must-Know Rules for New Investors",
+    "date": "2026-12-12",
+    "published": "2026-12-12T00:07:15+00:00",
+    "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/255ff192-3620-417f-8792-d6e944a3fcf5/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=255ff192-3620-417f-8792-d6e944a3fcf5&feed=TkQfZXMD",
+    "duration": 2662.0,
+    "link": "https://podcasts.apple.com/us/podcast/cramers-must-know-rules-for-new-investors/id147247199?i=1000807058127&uo=4",
+    "apple": "https://podcasts.apple.com/us/podcast/cramers-must-know-rules-for-new-investors/id147247199?i=1000807058127&uo=4"
+   },
    {
     "id": "ep_7223688d5c50",
     "title": "Cramer’s Exclusives with Lowe’s, Costco & Helen of Troy",
@@ -309,16 +319,6 @@
     "duration": 2659.0,
     "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4",
     "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-29-26/id147247199?i=1000798798445&uo=4"
-   },
-   {
-    "id": "ep_cb03d956d78b",
-    "title": "Mad Money w/ Jim Cramer 10/28/26",
-    "date": "2026-10-29",
-    "published": "2026-10-29T11:25:43+00:00",
-    "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/9e7e94dd-0e87-46ac-9860-c63be80507ed/episodes/30d8c233-c538-48c4-bd1f-e05b52bdd92c/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7e94dd-0e87-46ac-9860-c63be80507ed&awEpisodeId=30d8c233-c538-48c4-bd1f-e05b52bdd92c&feed=TkQfZXMD",
-    "duration": 2659.0,
-    "link": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4",
-    "apple": "https://podcasts.apple.com/us/podcast/mad-money-w-jim-cramer-10-28-26/id147247199?i=1000798696305&uo=4"
    }
   ]
  },
@@ -331,7 +331,7 @@
   "source_kind": "apple",
   "image": "https://image.simplecastcdn.com/images/a19abb17-6f24-426f-adef-94b61ff8dc28/c9b0ecda-8fdb-40ae-9069-ea9ded189f6b/3000x3000/smu2026squarefinal.jpg?aid=rss_feed",
   "added": "2026-12-07T05:21:00+08:00",
-  "updated": "2026-12-11T17:14:50+08:00",
+  "updated": "2026-12-12T07:51:51+08:00",
   "focus_episode": "ep_a1a2fd97d73f",
   "episodes": [
    {
@@ -341,7 +341,8 @@
     "published": "2026-12-11T08:00:00+00:00",
     "audio": "https://mgln.ai/e/1388/afp-928686-injected.calisto.simplecastaudio.com/000bbcee-f0f7-4fa4-be0e-4e92e601892a/episodes/051088d0-7da1-4f26-87b3-e0c555906deb/audio/128/default.mp3?aid=rss_feed&awCollectionId=000bbcee-f0f7-4fa4-be0e-4e92e601892a&awEpisodeId=051088d0-7da1-4f26-87b3-e0c555906deb&feed=ehQdhOq1",
     "duration": 668.0,
-    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast"
+    "link": "https://www.schwab.com/learn/story/fridays-schwab-market-update-podcast",
+    "apple": "https://podcasts.apple.com/us/podcast/light-calendar-leaves-ai-inflation-fears-in-focus/id1421968445?i=1000806924661&uo=4"
    },
    {
     "id": "ep_39128d5ac104",
